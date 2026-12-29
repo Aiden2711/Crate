@@ -11,20 +11,16 @@
 [![Licence: MIT or Apache-2.0](https://img.shields.io/badge/licence-MIT%20or%20Apache--2.0-blue)](#licence)
 ![Written in Rust](https://img.shields.io/badge/written%20in-Rust-b7410e)
 ![Windows and Linux](https://img.shields.io/badge/platforms-Windows%20%7C%20Linux-444)
-![Version 0.1.0](https://img.shields.io/badge/version-0.1.0-6b7280)
+![Version 0.2.0](https://img.shields.io/badge/version-0.2.0-6b7280)
 
-<table>
-<tr>
-<td align="center" width="25%"><h2>⚡ 0.13 s</h2>to text on screen<br><sub>Kate: 1.1 s</sub></td>
-<td align="center" width="25%"><h2>🪶 32 MB</h2>of memory<br><sub>Kate: 106 MB</sub></td>
-<td align="center" width="25%"><h2>📦 10 MB</h2>one program file<br><sub>Kate installed: 564 MB</sub></td>
-<td align="center" width="25%"><h2>⬇️ 4 MB</h2>to download<br><sub>Windows zip</sub></td>
-</tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/figures-dark.svg">
+  <img src="docs/images/figures-light.svg" width="880" alt="0.13 seconds to text on screen (Kate 1.1). 32 MB of memory (Kate 106). A 10 MB program file (Kate installed: 564 MB). A 4 MB download.">
+</picture>
 
-<sub>Measured against Kate 25.12 on one Windows 11 machine. <a href="#speed-and-memory">Method and limits</a>.</sub>
+<sub>Version 0.1.0 measured against Kate 25.12 on one Windows 11 machine. <a href="#speed-and-memory">Method and limits</a>.</sub>
 
-[Download](https://github.com/Aiden2711/Crate/releases/latest) · [Speed](#speed-and-memory) · [Features](#what-you-get) · [Build it](#build-and-run) · [Shortcuts](#shortcuts) · [Limits](#what-is-not-there-yet) · [Licence](#licence)
+[Download](https://github.com/Aiden2711/Crate/releases/latest) · [Speed](#speed-and-memory) · [Features](#what-you-get) · [Shortcuts](#shortcuts) · [Limits](#what-is-not-there-yet) · [Licence](#licence)
 
 <img src="docs/images/editor.png" alt="Crate editing a Rust file in its dark theme, with the Documents panel open" width="100%">
 
@@ -59,51 +55,13 @@ It is an independent project, not made or endorsed by KDE.
 
 | | |
 |---|---|
-| **Editing** | Tabs, split views, word wrap, undo and redo, bookmarks, marks on changed lines, comment and case tools, an optional Vi mode |
+| **Editing** | Multiple cursors, code folding, word completion, automatic indentation, tabs, split views, word wrap, undo and redo, bookmarks, marks on changed lines, comment and case tools, an optional Vi mode |
 | **Finding** | Find and Replace bars, search across open files or a folder, Quick Open, go to line, matching bracket |
-| **Editing** | Multiple cursors, code folding, completion from the words in the file, automatic indentation (newer than the 0.1.0 download) |
 | **Code** | Highlighting for Rust, C, C++, Python, JavaScript, TypeScript, JSON, TOML and Markdown, in Kate's styles; a mini-map |
 | **Tools** | Side panels for documents, project, Git status and symbols; a command runner; an LSP client for diagnostics; plugins |
 | **Kate files** | Reads and writes `.katesession`, `.kateproject`, `.kateconfig` and `kate:` modelines |
 | **Languages** | The interface follows your system in 85 left-to-right languages, using Kate's translations where Kate has them |
 | **Files** | Keeps the byte order mark and line endings it found, and saves through a temporary file |
-
-## Build and run
-
-You need a recent stable [Rust](https://rustup.rs) toolchain.
-
-```sh
-git clone https://github.com/Aiden2711/Crate.git
-cd Crate
-cargo run --release -p crate-app
-```
-
-The program lands in `target/release/` as `Crate` (`Crate.exe` on Windows). Open files from the command line, with an
-optional line and column:
-
-```sh
-Crate src/main.rs:42 README.md
-```
-
-<details>
-<summary><b>Make installable packages</b></summary>
-
-<br>
-
-Windows 10/11 (needs the Windows SDK), giving a portable zip in `dist/`:
-
-```powershell
-powershell -ExecutionPolicy Bypass -File packaging\windows\build.ps1
-```
-
-Linux `.deb`, `.rpm`, Arch and Flatpak packages, built in Docker:
-
-```sh
-bash packaging/linux/build.sh
-bash packaging/linux/test.sh
-```
-
-</details>
 
 ## Shortcuts
 
@@ -178,5 +136,5 @@ Unless you say otherwise, a contribution you submit is licensed in the same two 
 
 ## Thanks
 
-To the [Kate](https://kate-editor.org) and [KDE](https://kde.org) developers, designers and translators, whose editor
-Crate learns from.
+To the [Kate](https://kate-editor.org) and [KDE](https://kde.org) developers, designers and translators, whose work
+Crate is based on.
