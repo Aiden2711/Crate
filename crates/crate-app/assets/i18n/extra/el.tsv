@@ -1,0 +1,50 @@
+Toggle Bookmark	Εναλλαγή σελιδοδείκτη
+Start LSP Server	Εκκίνηση εξυπηρετητή LSP
+Stop LSP Server	Διακοπή εξυπηρετητή LSP
+Load Plugins from ./plugins	Φόρτωση προσθέτων από το ./plugins
+Breeze Dark Color Scheme	Σκούρο χρωματικό σχήμα Breeze
+No diagnostics	Κανένα διαγνωστικό μήνυμα
+No symbols	Κανένα σύμβολο
+No changes	Καμία αλλαγή
+Not a Git repository	Δεν είναι αποθετήριο Git
+No .kateproject in this folder	Δεν υπάρχει .kateproject σε αυτόν τον φάκελο
+File name, or :line	Όνομα αρχείου ή :γραμμή
+Run a shell command	Εκτέλεση εντολής κελύφους
+Regex error: {}	Σφάλμα κανονικής έκφρασης: {}
+Could not save settings: {}	Δεν ήταν δυνατή η αποθήκευση των ρυθμίσεων: {}
+Save failed: {}	Η αποθήκευση απέτυχε: {}
+Saved {}	Αποθηκεύτηκε: {}
+Opened {}	Άνοιξε: {}
+Open failed: {}	Το άνοιγμα απέτυχε: {}
+Copied {} chars	Χαρακτήρες που αντιγράφηκαν: {}
+Line {}	Γραμμή {}
+LSP connected: {}	Ο LSP συνδέθηκε: {}
+LSP diagnostics: {}	Διαγνωστικά LSP: {}
+LSP exited: {}	Ο LSP τερματίστηκε: {}
+New document	Νέο έγγραφο
+Saved {} file(s)	Αρχεία που αποθηκεύτηκαν: {}
+Saved {} file(s). Not saved: {}	Αρχεία που αποθηκεύτηκαν: {}. Δεν αποθηκεύτηκαν: {}
+{}: no file name yet, use Save As	{}: δεν έχει ακόμη όνομα αρχείου, χρησιμοποιήστε «Αποθήκευση ως»
+{} document(s) with unsaved changes were kept open	Έγγραφα με μη αποθηκευμένες αλλαγές που έμειναν ανοικτά: {}
+Saved session {}	Η συνεδρία αποθηκεύτηκε: {}
+Session save failed: {}	Η αποθήκευση της συνεδρίας απέτυχε: {}
+Could not open {}: {}	Δεν ήταν δυνατό το άνοιγμα του {}: {}
+Replaced {} occurrence(s)	Αντικαταστάσεις: {}
+Replace error: {}	Σφάλμα αντικατάστασης: {}
+Found {} match(es)	Ταιριάσματα που βρέθηκαν: {}
+Search error: {}	Σφάλμα αναζήτησης: {}
+Bookmark added at line {}	Προστέθηκε σελιδοδείκτης στη γραμμή {}
+Bookmark removed at line {}	Αφαιρέθηκε σελιδοδείκτης από τη γραμμή {}
+Vi Mode ON (NORMAL)	Λειτουργία Vi ενεργή (ΚΑΝΟΝΙΚΗ)
+Vi Mode OFF	Λειτουργία Vi ανενεργή
+Plugin {}: {}	Πρόσθετο {}: {}
+enabled	ενεργοποιήθηκε
+disabled	απενεργοποιήθηκε
+Loaded {} external plugin(s) from {}	Εξωτερικά πρόσθετα που φορτώθηκαν: {} (από {})
+Loaded {}; {} error(s): {}	Φορτώθηκαν: {}; σφάλματα: {}: {}
+LSP stopped	Ο LSP σταμάτησε
+Starting {}...	Εκκίνηση {}...
+No default LSP configured for {}	Δεν έχει ρυθμιστεί εξυπηρετητής LSP για {}
+Stopped running shell command	Η εντολή διακόπηκε
+Loaded session ({} file(s))	Η συνεδρία φορτώθηκε (αρχεία: {})
+Session load failed: {}	Η φόρτωση της συνεδρίας απέτυχε: {}

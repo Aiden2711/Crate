@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Crate
+GenericName=Advanced Text Editor
+Comment=Lightweight Rust port of Kate
+Exec=crate %F
+Icon=crate
+Terminal=false
+Categories=Utility;TextEditor;Development;IDE;
+MimeType=text/plain;
+StartupNotify=true

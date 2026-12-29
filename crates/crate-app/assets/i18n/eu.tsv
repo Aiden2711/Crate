@@ -1,0 +1,308 @@
+F&ind:	Bilatu:
+Search...	Bilatu...
+File	Fitxategia
+Edit	Editatu
+Selection	Hautapena
+View	Ikuspegia
+Go	Joan
+Projects	Proiektuak
+LSP Client	LSP bezeroa
+Sessions	Saioak
+Tools	Tresnak
+Settings	Ezarpenak
+Help	Laguntza
+New	Berria
+Open...	Ireki...
+Open Recent	Ireki oraintsukoa
+Clear List	Garbitu zerrenda
+Save	Gorde
+Save As...	Gorde honela...
+Save All	Gorde dena
+Close	Itxi
+Close All	Itxi guztiak
+Quit	Irten
+Undo	Desegin
+Redo	Berregin
+Cut	Ebaki
+Copy	Kopiatu
+Paste	Itsatsi
+Select All	Hautatu dena
+Deselect	Desautatu
+Find...	Aurkitu...
+Find Next	Bilatu hurrengoa
+Find Previous	Bilatu aurrekoa
+Replace...	Ordeztu...
+Replace	Ordeztu
+Replace All	Ordeztu denak
+Find:	Bilatu:
+Replace:	Ordeztu:
+Match case	Bereizi maiuskulak
+Regular expression	Adierazpen erregularra
+Search in Files	Aurkitu fitxategietan
+Split Vertical	Zatitu bertikalki
+Split Horizontal	Zatitu horizontalki
+Close Current View	Itxi uneko ikuspegia
+Tool Views	Tresna ikuspegiak
+Documents	Dokumentuak
+Project	Proiektua
+Symbol Outline	Ikurren ingerada
+Output	Irteerakoa
+Diagnostics	Diagnostikoa
+Search	Bilatu
+Enlarge Font	Handiagotu letra-tipoa
+Shrink Font	Txikiagotu letra-tipoa
+Quick Open	Bizkor ireki
+Go to Line...	Joan lerrora...
+Previous Tab	Aurreko fitxa
+Next Tab	Hurrengo fitxa
+Back	Atzera
+Forward	Aurrerantz
+Bookmarks	Laster-markak
+Toggle Bookmark	Txandakatu laster-marka
+Open Folder...	Ireki karpeta...
+Reload	Birzamatu
+New Session	Saio berria
+Save Session As...	Gorde saioa honela...
+Manage Sessions...	Kudeatu saioak...
+Vi Input Mode	Vi sarrera modua
+Show Statusbar	Erakutsi egoera-barra
+Show Scrollbar Mini-Map	Erakutsi labaintze-barrako mapa-txikia
+Plugins	Pluginak
+Welcome Page	Ongietorri orria
+Welcome	Ongi etorri
+Welcome to Crate	Ongi etorri Cratera
+Crate - Advanced Text Editor	Crate - Testu-editore aurreratua
+New File	Fitxategi berria
+Open File...	Ireki fitxategia...
+Recent Documents and Projects	Azken aldiko dokumentuak eta proiektuak
+No recent documents or projects	Ez dago azken aldiko dokumenturik edo proiekturik
+Saved Sessions	Gordetako saioak
+No saved sessions	Ez dago gordetako saiorik
+Visit homepage	Bisitatu atariko orria
+Get involved	Engaia zaitez
+Read handbook	Irakurri eskuliburua
+Show the welcome page for new windows	Erakutsi ongietorri-orria leiho berrietan
+Untitled	Titulu gabea
+Line	Lerroa
+Column	Zutabea
+Modified	Aldatua
+Terminal	Terminala
+Clear	Garbitu
+Stop	Gelditu
+Search text	Testua bilatzeko
+Replacement text	Ordezko testua
+Unknown command: :{}	Ez dago halako komandorik:  ":{}"
+The document "{}" has been modified. Do you want to save your changes or discard them?	'{}' dokumentua aldatu egin da. Zure aldaketak gorde edo baztertu nahi dituzu?
+Close Document	Itxi dokumentua
+Discard	Baztertu
+Cancel	Ezeztatu
+New Window	Leiho berria
+Open With	Ireki honekin
+Reload All	Birzamatu dena
+Close Other	Itxi besteak
+Close Orphaned	Itxi umezurtzak
+Close Window	Itxi leihoa
+File Actions	Fitxategien ekintzak
+Split View	Zatitu ikuspegia
+Sidebar Buttons	Alboko-barrako botoiak
+Focus Toolview	Arreta Tresna-ikuspegira
+Windows	Leihoak
+Go to Previous Location	Joan aurreko kokalekura
+Go to Next Location	Joan hurrengo kokalekura.
+Recent Sessions	Azkenaldiko saioak
+All Sessions	Saio guztiak
+Save Session	Gorde saioa
+Diagnostics View	Diagnostiko ikuspegia
+Window Color Scheme	Leihoaren kolore-antolaera
+Show Tabs	Erakutsi fitxak
+Show Path in Titlebar	Erakutsi bide-izena titulu-barran
+Show Navigation Bar	Erakutsi nabigatzeko barra
+Rename...	Berrizendatu...
+Delete	Ezabatua
+Compare	Konparatu
+Copy Location	Kopiatu kokalekua
+Copy Filename	Kopiatu fitxategi-izena
+Open Containing Folder	Ireki hau barnean duen karpeta
+Properties	Propietateak
+Previous Split View	Aurreko ikuspegi zatitua
+Next Split View	Hurrengo ikuspegi zatitua
+Left Split View	Ezkerreko zatiketa ikuspegia
+Right Split View	Eskuineko ikuspegi zatitua
+Upward Split View	Goranzko ikuspegi zatitua
+Downward Split View	Beheranzko ikuspegi zatitua
+Move Document to New Vertical Split	Mugitu dokumentua zatiketa bertikal berrira
+Move Document to New Horizontal Split	Mugitu dokumentua zatiketa horizontal berrira
+Toggle Orientation	Txandakatu orientazioa
+Close Inactive Views	Itxi ikuspegi ez-aktiboak
+Hide Inactive Views	Itxi ikuspegi ez-aktiboak
+Toggle Scroll Synchronization	Txandakatu kiribiltze-sinkronizazioa
+Move Splitter Left	Eraman zatitzailea ezkerrera
+Move Splitter Right	Eraman zatitzailea eskuinera
+Move Splitter Up	Eraman zatitzailea gora
+Move Splitter Down	Eraman zatitzailea behera
+Show Sidebars	Erakutsi alboko-barrak
+Hide All Tool Views	Ezkutatu Tresna-ikuspegi guztiak
+Show {}	Erakutsi {}
+Show {} Button	Erakutsi {} botoia
+Focus {}	Arreta {}(e)ra
+Main Toolbar	Tresna-barra nagusia
+Hamburger Menu Toolbar	Hanburger menu tresna-barra
+Quick Fix	Konponketa azkarra
+Next Item	Hurrengo elementua
+Previous Item	Aurreko elementua
+Clear Diagnostics Filter	Garbitu diagnostikoaen eragazkia
+Show Hover Info	Erakutsi gainetik igarotze informazioa
+All	Dena
+Errors	Erroreak
+Warnings	Abisuak
+Filter...	...iragazi
+Other Application...	Beste aplikazio batzuk...
+Save As with Encoding...	Gorde honela kodeketa honekin...
+Save Copy As...	Gorde kopia honela...
+Print/Export	Inprimatu/Esportatu
+Copy as HTML	Kopiatu HTML gisa
+Copy File Location	Kopiatu fitxategien kokalekua
+Paste From File	Itsatsi fitxategitik
+Swap with Clipboard Contents	Trukatu arbeleko edukiarekin
+Clipboard History Paste	Arbelaren historia itsastea
+Input Modes	Sarrera moduak
+Overwrite Mode	Gainidazte modua
+Read Only Mode	'Irakurtzeko soilik' modua
+Find Variants	Aurkitu aldaerak
+Block Selection Mode	Bloke-hautapen modua
+Toggle Comment	Txandakatu iruzkina
+Join Lines	Elkartu lerroak
+Capitalization	Aurreneko letra larriz ipintzea
+Clean Indentation	Garbitu koska
+Convert Indentation to Spaces	Koskak zuriune bihurtu
+Convert Indentation to Tabs	Koskak tabulazio bihurtu
+Format Indentation	Koskaren formatua
+Align On...	Lerrokatu hemen...
+Apply Word Wrap	Aplikatu itzulbiratzea
+Add Caret above Cursor	Gehitu testu-kurtsorea kurtsorearen gainean
+Add Caret below Cursor	Gehitu testu-kurtsorea kurtsorearen azpian
+Add Cursors to Line Ends	Gehitu kurtsoreak lerroen bukaeran
+Find and Select Next Occurrence	Aurkitu eta hautatu hurrengo agerraldia
+Find and Select All Occurrences	Aurkitu eta hautatu agerraldi guztiak
+Reset Font Size	Berrezarri letra-tipoaren neurria
+Word Wrap	Itzulbira
+Borders	Ertzak
+Code Folding	Kodea tolestea
+Auto Reload Document	Automatikoki birzamatu dokumentua
+Show Non-Printable Spaces	Erakutsi zuriune inprimagaitzak
+Force RTL Direction	Behartu RTL noranzkoa
+Go to Previous Editing Location	Joan editatzeko aurreko kokalekura
+Go to Next Editing Location	Joan editatzeko hurrengo kokalekura
+Go to Previous Modified Line	Joan aldatutako aurreko lerrora
+Go to Next Modified Line	Joan aldatutako hurrengo lerrora
+Go to Matching Bracket	Joan bat datorkion parentesira
+Select to Matching Bracket	Hautatu bat datorkion parentesiraino
+Mode	Modua
+Highlighting	Nabarmentzea
+Indentation	Koska
+Encoding	Kodeketa
+Add Byte Order Mark (BOM)	Erantsi Byte-en Orden Marka (BOM)
+End of Line	Lerroaren amaiera
+Scripts	Script-ak
+Switch to Command Line	Aldatu komando-lerrora
+Invoke Code Completion	Deitu kode osatzea
+Word Completion	Hitz osatzea
+Spelling	Ortografia
+Text to Speech	Testutik hizketara
+Editor Color Theme	Editorearen kolore-gaia
+Export as HTML...	Esportatu HTML gisa...
+Switch to Next Input Mode	Aldatu hurrengo sarrera-modura
+Normal	Arrunta
+Find Selected	Bilatu hautatutakoa
+Find Selected Backwards	Bilatu hautatua atzerantz
+Uppercase	Maiuskulak
+Lowercase	Minuskulak
+Capitalize	Kapitalizatu
+Dynamic Word Wrap Indicators	Itzulbiratze dinamikoaren adierazleak
+Static Word Wrap	Itzulbiratze estatikoa
+Show Static Word Wrap Marker	Erakutsi itzulbira estatikoaren marka
+Show Icon Border	Erakutsi ikonoen ertza
+Show Line Numbers	Erakutsi lerro-zenbakiak
+Show Scrollbar Marks	Erakutsi labaintze-barrako markak
+Show Folding Markers	Erakutsi tolesturaren markak
+Toggle Current Node	Txandakatu uneko nodoa
+Toggle Contained Nodes	Txandakatu barnean dituen nodoak
+Fold Toplevel Nodes	Tolestu goi mailako nodoak
+Unfold Toplevel Nodes	Zabaldu goi mailako nodoak
+Clear All Bookmarks	Garbitu laster-marka guztiak
+Mode:	Modua:
+Plain text	Testu laua
+Whole words	Hitz osoak
+Escape sequences	Ihes-sekuentziak
+Find All	Bilatu denak
+Full Screen Mode	Pantaila osoko modua
+Application Style	Aplikazioaren estiloa
+Show Menubar	Erakutsi menu-barra
+Configure Language...	Konfiguratu hizkuntza...
+Configure Keyboard Shortcuts...	Konfiguratu teklatuko lasterbideak...
+Configure Toolbars...	Konfiguratu tresna-barrak...
+Configure {}...	Konfiguratu {}...
+{} Handbook	{} eskuliburua
+What's This?	Zer da hau?
+Report Bug...	Eman akats baten berri...
+Donate	Egin dohaintza
+About {}	{}-(r)i buruz
+About KDE	KDEri buruz
+Print...	Inprimatu...
+Print Preview	Inprimaketaren aurrebista
+Default	Lehenetsia
+Toolbars Shown	Erakutsitako tresna-barrak
+Find Action...	Bilatu ekintza...
+Find in Files	Aurkitu fitxategietan
+Find in Files Variants	Bilatu fitxategien aldaeretan
+Go to Next Match	Joan hurrengo bat-etortzera
+Go to Previous Match	Joan aurreko bat-etortzera
+Find in Files (in a New Tab)	Bilatu fitxategietan (fitxa berri batean)
+Cut Matching Lines	Ebaki bat datozen lerroak
+Copy Matching Lines	Kopiatu bat datozen lerroak
+Next	Hurrengoa
+Replace Checked	Ordeztu hauta-markadunak
+In Open Files	Irekitako fitxategietan
+In Current File	Uneko fitxategian
+In Folder	karpetan
+Activate Previous Project	Aktibatu aurreko proiektua
+Activate Next Project	Aktibatu hurrengo proiektua
+Close Project	Itxi proiektua
+Close All Projects	Itxi proiektu denak
+Close Orphaned Projects	Itxi proiektu umezurtzak
+Project TODOs	Proiektuko zereginak
+Commit	Finkatu
+Staged	Prestatuta
+Untracked	Jarraitu gabe
+Go to Definition	Joan definiziora
+Go to Declaration	Joan deklaraziora
+Go to Type Definition	Joan Mota definiziora
+Find Implementations	Bilatu inplementazioak
+Highlight	Nabarmendu
+Symbol Info	Ikurren informazioa
+Search and Go to Symbol	Bilatu eta joan ikurrera
+Format	Formatua
+Expand Selection	Zabaldu hautapena
+Shrink Selection	Txikiagotu hautapena
+Close All Dynamic Reference Tabs	Itxi erreferentzia dinamikoko fitxa guztiak
+Restart LSP Server	Berrabiarazi LSP zerbitzaria
+Restart All LSP Servers	Berrabiarazi LSP zerbitzari guztiak
+More options	Aukera gehiago
+Symbols	Ikurrak
+Previous Document	Aurreko dokumentua
+Next Document	Hurrengo dokumentua
+Show Active Document	Erakutsi dokumentu aktiboa
+Show Terminal Panel	Erakutsi terminal-panela
+Focus Terminal Panel	Fokuratu terminal-panela
+Split Terminal Vertically	Zatitu terminal bertikalki
+Split Terminal Horizontally	Zatitu terminala horizontalki
+New Terminal Tab	Terminal-fitxa berria
+Pipe to Terminal	Bideratu terminalera
+Synchronize Terminal with Current Document	Sinkronizatu terminala uneko dokumentuarekin
+Run Current Document	Exekutatu uneko dokumentua
+Filter Through Command...	Iragazi komando bidez...
+External Tools	Kanpoko tresnak
+Last Used Views	Erabilitako azken ikuspegiak
+Breeze Classic	Breeze klasikoa
+Breeze Dark	Breeze iluna
+Breeze Light	Breeze argia

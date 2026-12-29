@@ -1,0 +1,50 @@
+Toggle Bookmark	Veksle bokmerke
+Start LSP Server	Start LSP-tjeneren
+Stop LSP Server	Stopp LSP-tjeneren
+Load Plugins from ./plugins	Last inn programtillegg fra ./plugins
+Breeze Dark Color Scheme	Fargeoppsettet Breeze mørk
+No diagnostics	Ingen diagnostikk
+No symbols	Ingen symboler
+No changes	Ingen endringer
+Not a Git repository	Ikke et Git-depot
+No .kateproject in this folder	Ingen .kateproject i denne mappa
+File name, or :line	Filnavn eller :linje
+Run a shell command	Kjør en skallkommando
+Regex error: {}	Feil i regulært uttrykk: {}
+Could not save settings: {}	Kunne ikke lagre innstillingene: {}
+Save failed: {}	Kunne ikke lagre: {}
+Saved {}	Lagret: {}
+Opened {}	Åpnet: {}
+Open failed: {}	Kunne ikke åpne: {}
+Copied {} chars	Kopierte tegn: {}
+Line {}	Linje {}
+LSP connected: {}	LSP tilkoblet: {}
+LSP diagnostics: {}	LSP-diagnostikk: {}
+LSP exited: {}	LSP avsluttet: {}
+New document	Nytt dokument
+Saved {} file(s)	Lagrede filer: {}
+Saved {} file(s). Not saved: {}	Lagrede filer: {}. Ikke lagret: {}
+{}: no file name yet, use Save As	{}: har ikke filnavn ennå, bruk «Lagre som»
+{} document(s) with unsaved changes were kept open	Dokumenter med ulagrede endringer som ble holdt åpne: {}
+Saved session {}	Økta er lagret: {}
+Session save failed: {}	Kunne ikke lagre økta: {}
+Could not open {}: {}	Kunne ikke åpne {}: {}
+Replaced {} occurrence(s)	Utførte erstatninger: {}
+Replace error: {}	Feil ved erstatting: {}
+Found {} match(es)	Treff funnet: {}
+Search error: {}	Søkefeil: {}
+Bookmark added at line {}	Bokmerke lagt til på linje {}
+Bookmark removed at line {}	Bokmerke fjernet fra linje {}
+Vi Mode ON (NORMAL)	Vi-modus på (NORMAL)
+Vi Mode OFF	Vi-modus av
+Plugin {}: {}	Programtillegg {}: {}
+enabled	slått på
+disabled	slått av
+Loaded {} external plugin(s) from {}	Eksterne programtillegg lastet: {} (fra {})
+Loaded {}; {} error(s): {}	Lastet: {}; feil: {}: {}
+LSP stopped	LSP stoppet
+Starting {}...	Starter {}...
+No default LSP configured for {}	Ingen LSP-tjener satt opp for {}
+Stopped running shell command	Kommandoen ble stoppet
+Loaded session ({} file(s))	Økta er lastet (filer: {})
+Session load failed: {}	Kunne ikke laste økta: {}

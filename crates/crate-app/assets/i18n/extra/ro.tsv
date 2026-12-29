@@ -1,0 +1,51 @@
+Toggle Bookmark	Comută semnul de carte
+Start LSP Server	Pornește serverul LSP
+Stop LSP Server	Oprește serverul LSP
+Load Plugins from ./plugins	Încarcă extensii din ./plugins
+Breeze Dark Color Scheme	Schema de culori Breeze întunecată
+Show Scrollbar Mini-Map	Arată minimapa de pe bara de derulare
+No diagnostics	Niciun diagnostic
+No symbols	Niciun simbol
+No changes	Nicio modificare
+Not a Git repository	Nu este un depozit Git
+No .kateproject in this folder	Nu există .kateproject în acest dosar
+File name, or :line	Nume de fișier sau :linie
+Run a shell command	Execută o comandă de shell
+Regex error: {}	Eroare în expresia regulată: {}
+Could not save settings: {}	Setările nu au putut fi salvate: {}
+Save failed: {}	Salvarea a eșuat: {}
+Saved {}	Salvat: {}
+Opened {}	Deschis: {}
+Open failed: {}	Deschiderea a eșuat: {}
+Copied {} chars	Caractere copiate: {}
+Line {}	Linia {}
+LSP connected: {}	LSP conectat: {}
+LSP diagnostics: {}	Diagnostice LSP: {}
+LSP exited: {}	LSP s-a închis: {}
+New document	Document nou
+Saved {} file(s)	Fișiere salvate: {}
+Saved {} file(s). Not saved: {}	Fișiere salvate: {}. Nesalvate: {}
+{}: no file name yet, use Save As	{}: nu are încă nume de fișier, folosiți „Salvează ca”
+{} document(s) with unsaved changes were kept open	Documente cu modificări nesalvate păstrate deschise: {}
+Saved session {}	Sesiune salvată: {}
+Session save failed: {}	Salvarea sesiunii a eșuat: {}
+Could not open {}: {}	Nu s-a putut deschide {}: {}
+Replaced {} occurrence(s)	Înlocuiri efectuate: {}
+Replace error: {}	Eroare la înlocuire: {}
+Found {} match(es)	Potriviri găsite: {}
+Search error: {}	Eroare la căutare: {}
+Bookmark added at line {}	Semn de carte adăugat la linia {}
+Bookmark removed at line {}	Semn de carte eliminat de la linia {}
+Vi Mode ON (NORMAL)	Modul Vi activat (NORMAL)
+Vi Mode OFF	Modul Vi dezactivat
+Plugin {}: {}	Extensia {}: {}
+enabled	activată
+disabled	dezactivată
+Loaded {} external plugin(s) from {}	Extensii externe încărcate: {} (din {})
+Loaded {}; {} error(s): {}	Încărcate: {}; erori: {}: {}
+LSP stopped	LSP oprit
+Starting {}...	Se pornește {}...
+No default LSP configured for {}	Niciun server LSP configurat pentru {}
+Stopped running shell command	Comandă oprită
+Loaded session ({} file(s))	Sesiune încărcată (fișiere: {})
+Session load failed: {}	Încărcarea sesiunii a eșuat: {}

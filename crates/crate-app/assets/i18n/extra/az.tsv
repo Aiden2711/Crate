@@ -1,0 +1,53 @@
+Save All	Hamısını saxla
+Go to Line...	Sətrə keç...
+Toggle Bookmark	Əlfəcini əlavə et/sil
+Start LSP Server	LSP serverini başlat
+Stop LSP Server	LSP serverini dayandır
+Load Plugins from ./plugins	./plugins qovluğundan qoşmaları yüklə
+Breeze Dark Color Scheme	Breeze tünd rəng sxemi
+Show the welcome page for new windows	Yeni pəncərələrdə salamlama səhifəsini göstər
+No diagnostics	Diaqnostika yoxdur
+No symbols	Simvol yoxdur
+No changes	Dəyişiklik yoxdur
+Not a Git repository	Git anbarı deyil
+No .kateproject in this folder	Bu qovluqda .kateproject yoxdur
+File name, or :line	Fayl adı və ya :sətir
+Run a shell command	Qabıq əmrini icra et
+Regex error: {}	Müntəzəm ifadə xətası: {}
+Could not save settings: {}	Ayarlar saxlanılmadı: {}
+Save failed: {}	Saxlanılmadı: {}
+Saved {}	Saxlanıldı: {}
+Opened {}	Açıldı: {}
+Open failed: {}	Açılmadı: {}
+Copied {} chars	Kopyalanan simvollar: {}
+Line {}	Sətir {}
+LSP connected: {}	LSP qoşuldu: {}
+LSP diagnostics: {}	LSP diaqnostikası: {}
+LSP exited: {}	LSP bağlandı: {}
+New document	Yeni sənəd
+Saved {} file(s)	Saxlanılan fayllar: {}
+Saved {} file(s). Not saved: {}	Saxlanılan fayllar: {}. Saxlanılmayan: {}
+{}: no file name yet, use Save As	{}: hələ fayl adı yoxdur, “Fərqli saxla” seçimindən istifadə edin
+{} document(s) with unsaved changes were kept open	Saxlanılmamış dəyişikliklərə görə açıq qalan sənədlər: {}
+Saved session {}	Sessiya saxlanıldı: {}
+Session save failed: {}	Sessiya saxlanılmadı: {}
+Could not open {}: {}	{} açılmadı: {}
+Replaced {} occurrence(s)	Edilən əvəzləmələr: {}
+Replace error: {}	Əvəzləmə xətası: {}
+Found {} match(es)	Tapılan uyğunluqlar: {}
+Search error: {}	Axtarış xətası: {}
+Bookmark added at line {}	{}-ci sətrə əlfəcin əlavə edildi
+Bookmark removed at line {}	{}-ci sətirdən əlfəcin silindi
+Vi Mode ON (NORMAL)	Vi rejimi açıqdır (NORMAL)
+Vi Mode OFF	Vi rejimi bağlıdır
+Plugin {}: {}	Qoşma {}: {}
+enabled	aktivdir
+disabled	söndürülüb
+Loaded {} external plugin(s) from {}	Yüklənən xarici qoşmalar: {} (yer: {})
+Loaded {}; {} error(s): {}	Yüklənən: {}; xətalar: {}: {}
+LSP stopped	LSP dayandırıldı
+Starting {}...	{} başladılır...
+No default LSP configured for {}	{} üçün LSP serveri ayarlanmayıb
+Stopped running shell command	Əmr dayandırıldı
+Loaded session ({} file(s))	Sessiya yükləndi (fayllar: {})
+Session load failed: {}	Sessiya yüklənmədi: {}

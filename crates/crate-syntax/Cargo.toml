@@ -1,0 +1,8 @@
+[package]
+name = "crate-syntax"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+crop = "0.4"

@@ -1,0 +1,56 @@
+Clear List	Ro‘yxatni tozalash
+Replace All	Hammasini almashtirish
+Go to Line...	Satrga o‘tish...
+Toggle Bookmark	Xatcho‘pni qo‘yish/olib tashlash
+Start LSP Server	LSP serverini ishga tushirish
+Stop LSP Server	LSP serverini to‘xtatish
+Vi Input Mode	Vi kiritish rejimi
+Load Plugins from ./plugins	./plugins jildidan plaginlarni yuklash
+Breeze Dark Color Scheme	Breeze qorong‘i rang sxemasi
+Show Scrollbar Mini-Map	Aylantirish panelidagi mini-xaritani ko‘rsatish
+No diagnostics	Diagnostika xabarlari yo‘q
+No symbols	Belgilar yo‘q
+No changes	O‘zgarishlar yo‘q
+Not a Git repository	Git ombori emas
+No .kateproject in this folder	Bu jildda .kateproject yo‘q
+File name, or :line	Fayl nomi yoki :satr
+Run a shell command	Qobiq buyrug‘ini bajarish
+Regex error: {}	Muntazam ifodada xato: {}
+Could not save settings: {}	Moslamalarni saqlab bo‘lmadi: {}
+Save failed: {}	Saqlab bo‘lmadi: {}
+Saved {}	Saqlandi: {}
+Opened {}	Ochildi: {}
+Open failed: {}	Ochib bo‘lmadi: {}
+Copied {} chars	Nusxalangan belgilar: {}
+Line {}	{}-satr
+LSP connected: {}	LSP ulandi: {}
+LSP diagnostics: {}	LSP diagnostikasi: {}
+LSP exited: {}	LSP yakunlandi: {}
+New document	Yangi hujjat
+Saved {} file(s)	Saqlangan fayllar: {}
+Saved {} file(s). Not saved: {}	Saqlangan fayllar: {}. Saqlanmagan: {}
+{}: no file name yet, use Save As	{}: hali fayl nomi yo‘q, “Boshqacha saqlash”dan foydalaning
+{} document(s) with unsaved changes were kept open	Saqlanmagan o‘zgarishlar tufayli ochiq qolgan hujjatlar: {}
+Saved session {}	Seans saqlandi: {}
+Session save failed: {}	Seansni saqlab bo‘lmadi: {}
+Could not open {}: {}	{} ochilmadi: {}
+Replaced {} occurrence(s)	Bajarilgan almashtirishlar: {}
+Replace error: {}	Almashtirishda xato: {}
+Found {} match(es)	Topilgan mosliklar: {}
+Search error: {}	Qidirishda xato: {}
+Bookmark added at line {}	{}-satrga xatcho‘p qo‘shildi
+Bookmark removed at line {}	{}-satrdan xatcho‘p olib tashlandi
+Vi Mode ON (NORMAL)	Vi rejimi yoqilgan (ODDIY)
+Vi Mode OFF	Vi rejimi o‘chirilgan
+Plugin {}: {}	Plagin {}: {}
+enabled	yoqilgan
+disabled	o‘chirilgan
+Loaded {} external plugin(s) from {}	Yuklangan tashqi plaginlar: {} (joyi: {})
+Loaded {}; {} error(s): {}	Yuklandi: {}; xatolar: {}: {}
+LSP stopped	LSP to‘xtatildi
+Starting {}...	{} ishga tushirilmoqda...
+No default LSP configured for {}	{} uchun LSP serveri sozlanmagan
+Stopped running shell command	Buyruq to‘xtatildi
+Loaded session ({} file(s))	Seans yuklandi (fayllar: {})
+Session load failed: {}	Seansni yuklab bo‘lmadi: {}
+Dynamic Word Wrap	Soʻzlarni dinamik koʻchirish

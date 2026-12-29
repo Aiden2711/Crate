@@ -1,0 +1,100 @@
+Selection	തെരഞ്ഞെടുപ്പ്
+Projects	പദ്ധതികൾ
+LSP Client	LSP ക്ലയന്റ്
+Open...	തുറക്കുക...
+Save As...	ഇങ്ങനെ സൂക്ഷിക്കുക...
+Save All	എല്ലാം സൂക്ഷിക്കുക
+Close All	എല്ലാം അടയ്ക്കുക
+Match case	അക്ഷരവലിപ്പം പൊരുത്തപ്പെടുത്തുക
+Search in Files	ഫയലുകളിൽ തിരയുക
+Split Vertical	ലംബമായി വിഭജിക്കുക
+Split Horizontal	തിരശ്ചീനമായി വിഭജിക്കുക
+Close Current View	നിലവിലെ കാഴ്ച അടയ്ക്കുക
+Tool Views	ഉപകരണ കാഴ്ചകൾ
+Documents	രേഖകൾ
+Project	പദ്ധതി
+Symbol Outline	ചിഹ്ന രൂപരേഖ
+Output	ഫലം
+Diagnostics	രോഗനിർണ്ണയങ്ങൾ
+Search	തിരയുക
+Go to Line...	വരിയിലേക്ക് പോകുക...
+Previous Tab	മുമ്പത്തെ ടാബ്
+Next Tab	അടുത്ത ടാബ്
+Toggle Bookmark	ഓർമ്മക്കുറിപ്പ് ഇടുക/നീക്കുക
+Open Folder...	ഫോൾഡർ തുറക്കുക...
+Start LSP Server	LSP സെർവർ ആരംഭിക്കുക
+Stop LSP Server	LSP സെർവർ നിർത്തുക
+New Session	പുതിയ പ്രവർത്തനവേള
+Save Session As...	പ്രവർത്തനവേള ഇങ്ങനെ സൂക്ഷിക്കുക...
+Manage Sessions...	പ്രവർത്തനവേളകൾ കൈകാര്യം ചെയ്യുക...
+Vi Input Mode	Vi നിവേശന രീതി
+Load Plugins from ./plugins	./plugins-ൽ നിന്ന് പ്ലഗിനുകൾ ചേർക്കുക
+Breeze Dark Color Scheme	ബ്രീസ് ഇരുണ്ട വർണ്ണ പദ്ധതി
+Show Scrollbar Mini-Map	സ്ക്രോൾബാർ ചെറുഭൂപടം കാണിക്കുക
+Welcome Page	സ്വാഗത താൾ
+Welcome	സ്വാഗതം
+Welcome to Crate	Crate-ലേക്ക് സ്വാഗതം
+Crate - Advanced Text Editor	Crate - നൂതന പാഠ എഡിറ്റർ
+New File	പുതിയ ഫയൽ
+Open File...	ഫയൽ തുറക്കുക...
+Recent Documents and Projects	സമീപകാല രേഖകളും പദ്ധതികളും
+No recent documents or projects	സമീപകാല രേഖകളോ പദ്ധതികളോ ഇല്ല
+Saved Sessions	സൂക്ഷിച്ച പ്രവർത്തനവേളകൾ
+No saved sessions	സൂക്ഷിച്ച പ്രവർത്തനവേളകളില്ല
+Visit homepage	ഹോംപേജ് സന്ദർശിക്കുക
+Get involved	പങ്കാളിയാകുക
+Read handbook	കൈപ്പുസ്തകം വായിക്കുക
+Show the welcome page for new windows	പുതിയ ജാലകങ്ങളിൽ സ്വാഗത താൾ കാണിക്കുക
+Line	വരി
+Column	നിര
+Modified	മാറ്റം വരുത്തി
+No diagnostics	രോഗനിർണ്ണയ സന്ദേശങ്ങളില്ല
+No symbols	ചിഹ്നങ്ങളില്ല
+No changes	മാറ്റങ്ങളില്ല
+Not a Git repository	ഇതൊരു Git ശേഖരമല്ല
+No .kateproject in this folder	ഈ ഫോൾഡറിൽ .kateproject ഇല്ല
+File name, or :line	ഫയലിന്റെ പേര്, അല്ലെങ്കിൽ :വരി
+Run a shell command	ഷെൽ ആജ്ഞ പ്രവർത്തിപ്പിക്കുക
+Regex error: {}	റെഗുലർ എക്സ്പ്രഷൻ പിഴവ്: {}
+Could not save settings: {}	ക്രമീകരണങ്ങൾ സൂക്ഷിക്കാനായില്ല: {}
+Save failed: {}	സൂക്ഷിക്കൽ പരാജയപ്പെട്ടു: {}
+Saved {}	സൂക്ഷിച്ചു: {}
+Opened {}	തുറന്നു: {}
+Open failed: {}	തുറക്കാനായില്ല: {}
+Copied {} chars	പകർത്തിയ അക്ഷരങ്ങൾ: {}
+Line {}	വരി {}
+LSP connected: {}	LSP ബന്ധിപ്പിച്ചു: {}
+LSP diagnostics: {}	LSP രോഗനിർണ്ണയങ്ങൾ: {}
+LSP exited: {}	LSP പുറത്തുകടന്നു: {}
+New document	പുതിയ രേഖ
+Saved {} file(s)	സൂക്ഷിച്ച ഫയലുകൾ: {}
+Saved {} file(s). Not saved: {}	സൂക്ഷിച്ച ഫയലുകൾ: {}. സൂക്ഷിക്കാത്തവ: {}
+{}: no file name yet, use Save As	{}: ഇതുവരെ ഫയൽ പേരില്ല, “ഇങ്ങനെ സൂക്ഷിക്കുക” ഉപയോഗിക്കുക
+{} document(s) with unsaved changes were kept open	സൂക്ഷിക്കാത്ത മാറ്റങ്ങൾ കാരണം തുറന്നുവെച്ച രേഖകൾ: {}
+Saved session {}	പ്രവർത്തനവേള സൂക്ഷിച്ചു: {}
+Session save failed: {}	പ്രവർത്തനവേള സൂക്ഷിക്കാനായില്ല: {}
+Could not open {}: {}	{} തുറക്കാനായില്ല: {}
+Replaced {} occurrence(s)	നടത്തിയ പകരംവെക്കലുകൾ: {}
+Replace error: {}	പകരംവെക്കലിൽ പിഴവ്: {}
+Found {} match(es)	കണ്ടെത്തിയ പൊരുത്തങ്ങൾ: {}
+Search error: {}	തിരയലിൽ പിഴവ്: {}
+Bookmark added at line {}	വരി {}-ൽ ഓർമ്മക്കുറിപ്പ് ചേർത്തു
+Bookmark removed at line {}	വരി {}-ൽ നിന്ന് ഓർമ്മക്കുറിപ്പ് നീക്കി
+Vi Mode ON (NORMAL)	Vi രീതി ഓൺ (സാധാരണം)
+Vi Mode OFF	Vi രീതി ഓഫ്
+Plugin {}: {}	പ്ലഗിൻ {}: {}
+enabled	പ്രവർത്തനസജ്ജം
+disabled	പ്രവർത്തനരഹിതം
+Loaded {} external plugin(s) from {}	ചേർത്ത ബാഹ്യ പ്ലഗിനുകൾ: {} ({}-ൽ നിന്ന്)
+Loaded {}; {} error(s): {}	ചേർത്തവ: {}; പിഴവുകൾ: {}: {}
+LSP stopped	LSP നിർത്തി
+Starting {}...	{} ആരംഭിക്കുന്നു...
+No default LSP configured for {}	{}-നായി LSP സെർവർ ക്രമീകരിച്ചിട്ടില്ല
+Stopped running shell command	ആജ്ഞ നിർത്തി
+Loaded session ({} file(s))	പ്രവർത്തനവേള ചേർത്തു (ഫയലുകൾ: {})
+Session load failed: {}	പ്രവർത്തനവേള ചേർക്കാനായില്ല: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	രേഖ “{}” മാറ്റം വരുത്തിയിരിക്കുന്നു. മാറ്റങ്ങൾ സൂക്ഷിക്കണോ ഉപേക്ഷിക്കണോ?
+Discard	ഉപേക്ഷിക്കുക
+Cancel	റദ്ദാക്കുക
+Terminal	ടെർമിനൽ
+Dynamic Word Wrap	ഡൈനാമിക് വേഡ് റാപ്പ്

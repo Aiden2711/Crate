@@ -1,0 +1,82 @@
+Selection	การเลือก
+Projects	โครงการ
+LSP Client	ไคลเอนต์ LSP
+Save All	บันทึกทั้งหมด
+Match case	ตรงตามตัวพิมพ์
+Search in Files	ค้นหาในแฟ้ม
+Project	โครงการ
+Symbol Outline	โครงร่างสัญลักษณ์
+Output	ผลลัพธ์
+Diagnostics	การวินิจฉัย
+Search	ค้นหา
+Go to Line...	ไปยังบรรทัด...
+Previous Tab	แท็บก่อนหน้า
+Next Tab	แท็บถัดไป
+Toggle Bookmark	เปิด/ปิดที่คั่นหน้า
+Open Folder...	เปิดโฟลเดอร์...
+Start LSP Server	เริ่มเซิร์ฟเวอร์ LSP
+Stop LSP Server	หยุดเซิร์ฟเวอร์ LSP
+Load Plugins from ./plugins	โหลดปลั๊กอินจาก ./plugins
+Breeze Dark Color Scheme	ชุดสี Breeze มืด
+Show Scrollbar Mini-Map	แสดงแผนที่ย่อบนแถบเลื่อน
+Welcome Page	หน้าต้อนรับ
+Welcome	ยินดีต้อนรับ
+Welcome to Crate	ยินดีต้อนรับสู่ Crate
+New File	แฟ้มใหม่
+Recent Documents and Projects	เอกสารและโครงการล่าสุด
+No recent documents or projects	ไม่มีเอกสารหรือโครงการล่าสุด
+Saved Sessions	วาระงานที่บันทึกไว้
+No saved sessions	ไม่มีวาระงานที่บันทึกไว้
+Visit homepage	ไปยังหน้าแรกของโครงการ
+Get involved	ร่วมพัฒนา
+Read handbook	อ่านคู่มือ
+Show the welcome page for new windows	แสดงหน้าต้อนรับเมื่อเปิดหน้าต่างใหม่
+Line	บรรทัด
+Column	คอลัมน์
+No diagnostics	ไม่มีข้อมูลวินิจฉัย
+No symbols	ไม่มีสัญลักษณ์
+No changes	ไม่มีการเปลี่ยนแปลง
+Not a Git repository	ไม่ใช่คลัง Git
+No .kateproject in this folder	ไม่มี .kateproject ในโฟลเดอร์นี้
+File name, or :line	ชื่อแฟ้ม หรือ :บรรทัด
+Run a shell command	เรียกใช้คำสั่งเชลล์
+Regex error: {}	นิพจน์ปรกติผิดพลาด: {}
+Could not save settings: {}	ไม่สามารถบันทึกการตั้งค่า: {}
+Save failed: {}	บันทึกไม่สำเร็จ: {}
+Saved {}	บันทึกแล้ว: {}
+Opened {}	เปิดแล้ว: {}
+Open failed: {}	เปิดไม่สำเร็จ: {}
+Copied {} chars	จำนวนอักขระที่คัดลอก: {}
+Line {}	บรรทัดที่ {}
+LSP connected: {}	เชื่อมต่อ LSP แล้ว: {}
+LSP diagnostics: {}	ข้อมูลวินิจฉัย LSP: {}
+LSP exited: {}	LSP จบการทำงาน: {}
+New document	เอกสารใหม่
+Saved {} file(s)	จำนวนแฟ้มที่บันทึก: {}
+Saved {} file(s). Not saved: {}	จำนวนแฟ้มที่บันทึก: {} ยังไม่ได้บันทึก: {}
+{}: no file name yet, use Save As	{}: ยังไม่มีชื่อแฟ้ม ให้ใช้ “บันทึกเป็น”
+{} document(s) with unsaved changes were kept open	จำนวนเอกสารที่ยังไม่บันทึกซึ่งเปิดค้างไว้: {}
+Saved session {}	บันทึกวาระงานแล้ว: {}
+Session save failed: {}	บันทึกวาระงานไม่สำเร็จ: {}
+Could not open {}: {}	ไม่สามารถเปิด {}: {}
+Replaced {} occurrence(s)	จำนวนที่แทนที่: {}
+Replace error: {}	การแทนที่ผิดพลาด: {}
+Found {} match(es)	จำนวนที่พบ: {}
+Search error: {}	การค้นหาผิดพลาด: {}
+Bookmark added at line {}	เพิ่มที่คั่นหน้าที่บรรทัด {}
+Bookmark removed at line {}	ลบที่คั่นหน้าออกจากบรรทัด {}
+Vi Mode ON (NORMAL)	เปิดโหมด Vi (ปกติ)
+Vi Mode OFF	ปิดโหมด Vi
+Plugin {}: {}	ปลั๊กอิน {}: {}
+enabled	เปิดใช้งาน
+disabled	ปิดใช้งาน
+Loaded {} external plugin(s) from {}	จำนวนปลั๊กอินภายนอกที่โหลด: {} (จาก {})
+Loaded {}; {} error(s): {}	โหลดแล้ว: {} ข้อผิดพลาด: {}: {}
+LSP stopped	หยุด LSP แล้ว
+Starting {}...	กำลังเริ่ม {}...
+No default LSP configured for {}	ยังไม่ได้ตั้งค่าเซิร์ฟเวอร์ LSP สำหรับ {}
+Stopped running shell command	หยุดคำสั่งแล้ว
+Loaded session ({} file(s))	โหลดวาระงานแล้ว (จำนวนแฟ้ม: {})
+Session load failed: {}	โหลดวาระงานไม่สำเร็จ: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	เอกสาร “{}” ถูกแก้ไข ต้องการบันทึกหรือละทิ้งการเปลี่ยนแปลง?
+Cancel	ยกเลิก

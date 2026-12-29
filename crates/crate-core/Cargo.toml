@@ -1,0 +1,19 @@
+[package]
+name = "crate-core"
+version.workspace = true
+edition.workspace = true
+# fuzzy.rs and urlinfo.rs are ports of LGPL code; see THIRD-PARTY.md.
+license = "(MIT OR Apache-2.0) AND LGPL-2.0-or-later"
+
+[dependencies]
+crop = "0.4"
+memchr = "2"
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha1 = "0.10"
+url = "2"
+
+[dev-dependencies]
+proptest = "1"
+tempfile = "3"

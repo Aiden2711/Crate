@@ -1,0 +1,14 @@
+# Packs the already compiled tree in $CRATE_STAGE; see in-container.sh.
+pkgname=crate-editor
+pkgver=${CRATE_VERSION}
+pkgrel=1
+pkgdesc="Lightweight text editor modelled on Kate"
+arch=(x86_64)
+license=('MIT OR Apache-2.0' 'LGPL-3.0-or-later' 'LGPL-2.0-or-later')
+depends=(glibc gcc-libs libx11 libxcursor libxi libxrandr libxcb libxkbcommon libxkbcommon-x11 wayland ttf-dejavu)
+optdepends=('git: change markers and project status' 'xdg-desktop-portal: file dialogs')
+options=(!strip !debug)
+
+package() {
+    cp -a "$CRATE_STAGE"/. "$pkgdir"/
+}

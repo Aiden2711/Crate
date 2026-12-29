@@ -1,0 +1,272 @@
+F&ind:	Finn:
+Search...	Søk ...
+File	Fil
+Edit	Rediger
+Selection	Utvalg
+View	Vis
+Go	Gå
+Projects	Prosjekter
+LSP Client	LSP-klient
+Sessions	Økter
+Tools	Verktøy
+Settings	Innstillinger
+Help	Hjelp
+New	Ny
+Open...	Åpne ...
+Open Recent	Nylig brukt
+Clear List	Tøm liste
+Save	Lagre
+Save As...	Lagre som ...
+Save All	Lagre alle
+Close	Lukk
+Close All	Lukk alle
+Quit	Avslutt
+Undo	Angre
+Redo	Gjør om
+Cut	Klipp ut
+Copy	Kopier
+Paste	Lim inn
+Select All	Merk alt
+Deselect	Fjern merking
+Find...	Finn ...
+Find Next	Finn neste
+Find Previous	Finn forrige
+Replace...	Erstatt ...
+Replace	Erstatt
+Replace All	Erstatt alle
+Find:	Finn:
+Replace:	Erstatt:
+Match case	Skill mellom store og små bokstaver
+Regular expression	Regulært uttrykk
+Search in Files	Finn i filer
+Split Vertical	Del loddrett
+Split Horizontal	Del vannrett
+Close Current View	Lukk ruta
+Tool Views	Verktøyvisninger
+Documents	Dokumenter
+Project	Prosjekt
+Symbol Outline	Symbolomriss
+Output	Utdata
+Diagnostics	Diagnostikk
+Search	Søk
+Enlarge Font	Forstørr skrift
+Shrink Font	Krymp skrift
+Quick Open	Hurtigåpne
+Go to Line...	Gå til linje ...
+Previous Tab	Forrige fane
+Next Tab	Neste fane
+Back	Tilbake
+Forward	Frem
+Bookmarks	Bokmerker
+Open Folder...	Åpne mappe ...
+Reload	Last inn på nytt
+New Session	Ny økt
+Save Session As...	Lagre økt som ...
+Manage Sessions...	Håndter økter ...
+Vi Input Mode	Inndatamodus som i vi
+Show Statusbar	Vis statuslinje
+Show Scrollbar Mini-Map	Vis minikart for rullefelt
+Plugins	Programtillegg
+Welcome Page	Velkomstside
+Welcome	Velkommen
+Welcome to Crate	Velkommen til Crate
+Crate - Advanced Text Editor	Crate – Avansert skriveprogram for KDE
+New File	Ny fil
+Open File...	Åpne fil ...
+Recent Documents and Projects	Nylig brukte dokumenter og prosjekter
+No recent documents or projects	Ingen nylig brukte dokumenter eller prosjekter
+Saved Sessions	Lagrede økter
+No saved sessions	Ingen lagrede økter
+Visit homepage	Besøk nettstedet
+Get involved	Delta selv
+Read handbook	Les håndboken
+Show the welcome page for new windows	Vis velkomstsiden for nye vinduer
+Untitled	Uten tittel
+Line	Linje
+Column	Kolonne
+Modified	Endret
+Terminal	Terminal
+Clear	Tøm
+Stop	Stopp
+Search text	Tekst å lete etter
+Replacement text	Tekst å erstatte med
+Unknown command: :{}	Kommandoen finnes ikke: «:{}»
+The document "{}" has been modified. Do you want to save your changes or discard them?	Dokumentet «{}» er endret. Vil du lagre eller forkaste endringene?
+Close Document	Lukk dokument
+Discard	Forkast
+Cancel	Avbryt
+New Window	Nytt vindu
+Open With	Åpne med
+Reload All	Last inn alt på nytt
+Close Other	Lukk andre
+Close Orphaned	Lukk utdaterte
+Close Window	Lukk vindu
+File Actions	Filhandlinger
+Split View	Delt visning
+Sidebar Buttons	Knapper på sidestolpen
+Focus Toolview	Fokuser verktøyvisning
+Windows	Vinduer
+Go to Previous Location	Gå til forrige plassering
+Go to Next Location	Gå til neste plassering
+Recent Sessions	Nylige økter
+All Sessions	Alle økter
+Save Session	Lagre økt
+Diagnostics View	Diagnosevisning
+Window Color Scheme	Fargetema for vinduer
+Show Tabs	Vis faner
+Show Path in Titlebar	Vis stien i tittellinja
+Show Navigation Bar	Vis navigasjonslinje
+Rename...	Endre navn ...
+Delete	Slett
+Compare	Sammenligne
+Copy Location	Kopier filadresse
+Copy Filename	Kopier filnavn
+Open Containing Folder	Åpne omliggende mappe
+Properties	Egenskaper
+Previous Split View	Forrige delte visning
+Next Split View	Neste delte visning
+Left Split View	Venstre rute
+Right Split View	Høyre rute
+Upward Split View	Øvre delte rute
+Downward Split View	Nedre rute
+Move Document to New Vertical Split	Flytt dokumentet til en ny loddrett deling
+Move Document to New Horizontal Split	Flytt dokumentet til en ny horisontal deling
+Toggle Orientation	Vend orientering
+Close Inactive Views	Lukk inaktive visninger
+Hide Inactive Views	Gjem inaktive visninger
+Toggle Scroll Synchronization	Slå på/av rullesynkronisering
+Move Splitter Left	Flytt deleren mot venstre
+Move Splitter Right	Flytt deleren mot høyre
+Move Splitter Up	Flytt deleren oppover
+Move Splitter Down	Flytt deleren nedover
+Show Sidebars	Vis sidestolper
+Hide All Tool Views	Skjul alle verktøyvisninger
+Show {}	Vis {}
+Show {} Button	Vis {}-knapp
+Focus {}	Fokus {}
+Main Toolbar	Hovedverktøylinje
+Hamburger Menu Toolbar	Hamburgermeny-verktøylinje
+Quick Fix	Hurtigfiks
+Next Item	Neste element
+Previous Item	Forrige element
+Clear Diagnostics Filter	Tøm diagnostikkfilter
+Show Hover Info	Vis overleggsinfo
+All	Alle
+Errors	Feil
+Warnings	Advarsler
+Filter...	Filter ...
+Other Application...	Annet program ...
+Copy as HTML	Kopier som HTML
+Input Modes	Inndatamoduser
+Overwrite Mode	Overskrivingsmodus
+Read Only Mode	Lesemodus
+Find Variants	Finn varianter
+Block Selection Mode	Blokkmerkingsmodus
+Toggle Comment	Slå på/av kommentar
+Join Lines	Slå sammen linjer
+Clean Indentation	Fjern innrykk
+Apply Word Wrap	Bruk tekstbryting
+Word Wrap	Tekstbryting
+Borders	Kantlinjer
+Code Folding	Kodebryting
+Show Non-Printable Spaces	Vis tomrom som ikke kan skrives
+Select to Matching Bracket	Merk til par-parentes
+Mode	Modus
+Highlighting	Syntaksmerking
+Indentation	Innrykk
+Encoding	Tegnkoding
+Add Byte Order Mark (BOM)	Legg til merke for byterekkefølge (BOM)
+End of Line	Slutten av linja
+Scripts	Skripter
+Switch to Command Line	Gå til kommandolinja
+Invoke Code Completion	Utfør kodefullføring
+Word Completion	Fullføring av ord
+Spelling	Stavekontroll
+Normal	Normal
+Find Selected	Finn det utvalgte
+Find Selected Backwards	Finn det utvalgte bakover
+Uppercase	Store bokstaver
+Lowercase	Små bokstaver
+Capitalize	Store forbokstaver
+Dynamic Word Wrap Indicators	Merke for fleksibel tekstbryting
+Static Word Wrap	Statisk tekstbryting
+Show Static Word Wrap Marker	Vis merke for statisk tekstbryting
+Show Icon Border	Vis ikonkant
+Show Line Numbers	Vis linjenummer
+Show Scrollbar Marks	Vis rullefeltmerker
+Show Folding Markers	Vis brytemerker
+Fold Toplevel Nodes	Fold sammen toppnivånoder
+Clear All Bookmarks	Fjern alle bokmerkene
+Plain text	Ren tekst
+Whole words	Hele ord
+Escape sequences	Skiftesekvenser
+Find All	Finn alle
+Full Screen Mode	Fullskjermmodus
+Application Style	Programstil
+Show Menubar	Vis menylinje
+Configure Language...	Sett opp språk ...
+Configure Keyboard Shortcuts...	Sett opp hurtigtaster ...
+Configure Toolbars...	Sett opp verktøylinjer ...
+Configure {}...	Sett opp {} ...
+{} Handbook	{}-håndbok
+What's This?	Hva er dette?
+Report Bug...	Meld fra om feil ...
+Donate	Gi pengegave
+About {}	Om {}
+About KDE	Om KDE
+Print...	Skriv ut ...
+Print Preview	Forhåndsvisning av utskrift
+Default	Standard
+Toolbars Shown	Viste verktøylinjer
+Find Action...	Finn handling ...
+Find in Files	Finn i filer
+Find in Files Variants	Finn i filer (varianter)
+Go to Next Match	Gå til neste treff
+Go to Previous Match	Gå til forrige treff
+Find in Files (in a New Tab)	Finn i filer (i ny fane)
+Cut Matching Lines	Klipp ut samsvarende linjer
+Copy Matching Lines	Kopier samsvarende linjer
+Next	Neste
+Replace Checked	Erstatt merkede
+In Open Files	I åpne filer
+In Current File	I gjeldende fil
+In Folder	I mappe
+Activate Previous Project	Aktiver forrige prosjekt
+Activate Next Project	Aktiver neste prosjekt
+Close Project	Lukk prosjekt
+Close All Projects	Lukk alle prosjekt
+Close Orphaned Projects	Lukk foreldreløse prosjekt
+Project TODOs	Gjøremål for prosjektet
+Commit	Lever inn
+Staged	Forberedt
+Untracked	Ikke sporet
+Go to Definition	Gå til definisjon
+Go to Declaration	Går til deklarasjon
+Go to Type Definition	Gå til typedefinisjon
+Find Implementations	Finn implementasjoner
+Highlight	Marker
+Symbol Info	Symbolinfo
+Search and Go to Symbol	Søk og gå til symbol
+Format	Format
+Expand Selection	Utvid utvalg
+Shrink Selection	Legg sammen utvalg
+Close All Dynamic Reference Tabs	Lukk alle faner med dynamisk referanse
+Restart LSP Server	Start LSP-tjeneren på ny
+Restart All LSP Servers	Start alle LSP-tjenerene på ny
+More options	Flere valg
+Symbols	Symboler
+Previous Document	Forrige dokument
+Next Document	Neste dokument
+Show Active Document	Vis aktivt dokument
+Show Terminal Panel	Vis terminalpanel
+Focus Terminal Panel	Fokuser terminalpanelet
+Split Terminal Vertically	Splitt terminalvinduet loddrett
+Split Terminal Horizontally	Splitt terminalvinduet vannrett
+New Terminal Tab	Ny terminalfane
+Pipe to Terminal	Send i rør til terminalen
+Synchronize Terminal with Current Document	Synkroniser terminalen med gjeldende dokument
+Run Current Document	Kjør gjeldende dokument
+Filter Through Command...	Filtrer gjennom kommando ...
+External Tools	Eksterne verktøy
+Last Used Views	Sist brukte visninger
+Breeze Dark	Breeze mørk

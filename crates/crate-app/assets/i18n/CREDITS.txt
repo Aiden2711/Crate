@@ -1,0 +1,4924 @@
+Translators and notices, copied from the Kate and KDE Frameworks files these translations come from.
+
+## af
+
+kate:
+# UTF-8 test:äëïöü
+# Copyright (C) 2001 Free Software Foundation, Inc.
+# Frikkie Thirion <frikkie.thirion@deneloptronics.co.za>, 2001,2002, 2005.
+
+kconfigwidgets6:
+# Last-Translator: JUANITA FRANZ <JUANITA.FRANZ@VR-WEB.DE>
+# Language-Team: AFRIKAANS <translate-discuss-af@lists.sourceforge.net>
+
+kparts6:
+# Last-Translator: JUANITA FRANZ <JUANITA.FRANZ@VR-WEB.DE>
+# Language-Team: AFRIKAANS <translate-discuss-af@lists.sourceforge.net>
+
+ktexteditor6:
+# Last-Translator: Juanita Franz <juanita.franz@vr-web.de>
+# Language-Team: AFRIKAANS <translate-discuss-af@lists.sourceforge.net>
+
+ktextwidgets6:
+# Last-Translator: JUANITA FRANZ <JUANITA.FRANZ@VR-WEB.DE>
+# Language-Team: AFRIKAANS <translate-discuss-af@lists.sourceforge.net>
+
+kxmlgui6:
+# Last-Translator: JUANITA FRANZ <JUANITA.FRANZ@VR-WEB.DE>
+# Language-Team: AFRIKAANS <translate-discuss-af@lists.sourceforge.net>
+
+## ast
+
+katekonsoleplugin:
+# Copyright (C) 2023 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2023, 2024 Enol P. <enolp@softastur.org>
+
+kateproject:
+# Copyright (C) 2023 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2023 Enol P. <enolp@softastur.org>
+
+kconfigwidgets6:
+# Last-Translator: Enol P. <enolp@softastur.org>
+# Language-Team: Asturian <alministradores@softastur.org>
+
+kxmlgui6:
+# Last-Translator: Enol P. <enolp@softastur.org>
+# Language-Team: Asturian <alministradores@softastur.org>
+
+## az
+
+kate:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Kheyyam Gojayev <xxmn77@gmail.com>, 2021, 2022, 2023.
+
+kate:
+# Last-Translator: Kheyyam <xxmn77@gmail.com>
+# Language-Team: Azerbaijani <kde-i18n-doc@kde.org>
+
+kateexternaltoolsplugin:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Kheyyam Gojayev <xxmn77@gmail.com>, 2021, 2022, 2023.
+
+katefiletree:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Kheyyam Gojayev <xxmn77@gmail.com>, 2021, 2022, 2023.
+
+katekonsoleplugin:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Kheyyam Gojayev <xxmn77@gmail.com>, 2021, 2023.
+
+kateproject:
+# Copyright (C) 2025 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2021, 2022, 2023, 2025 Kheyyam Gojayev <xxmn77@gmail.com>
+
+katesearch:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Kheyyam Gojayev <xxmn77@gmail.com>, 2021, 2022, 2023.
+
+katetextfilter:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Kheyyam Gojayev <xxmn77@gmail.com>, 2021.
+
+kconfigwidgets6:
+# Last-Translator: Kheyyam <xxmn77@gmail.com>
+# Language-Team: Azerbaijani <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: Kheyyam <xxmn77@gmail.com>
+# Language-Team: Azerbaijani <kde-i18n-doc@kde.org>
+
+ktextwidgets6:
+# Last-Translator: Kheyyam Gojayev <xxmn77@gmail.com>
+# Language-Team: Azerbaijani <kde-i18n-doc@kde.org>
+
+kxmlgui6:
+# Last-Translator: Kheyyam <xxmn77@gmail.com>
+# Language-Team: Azerbaijani <kde-i18n-doc@kde.org>
+
+lspclient:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Kheyyam Gojayev <xxmn77@gmail.com>, 2021, 2022, 2023.
+
+tabswitcherplugin:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Kheyyam Gojayev <xxmn77@gmail.com>, 2021, 2022.
+
+## be
+
+kate:
+# Eugene Zelenko <greendeath@mail.ru>, 2002-2004.
+# Ihar Hrachyshka <ihar.hrachyshka@gmail.com>, 2006.
+# Darafei Praliaskouski <symbol@akeeri.tk>, 2006.
+# Siarhei Liantsevich <serzh.by@gmail.com>, 2007.
+# Darafei Praliaskouski <komzpa@licei2.com>, 2007.
+# Darafei Praliaskouski <komzpa@gmail.com>, 2008.
+
+katekonsoleplugin:
+# Darafei Praliaskouski <komzpa@licei2.com>, 2007.
+
+kconfigwidgets6:
+# Last-Translator: Darafei Praliaskouski <komzpa@gmail.com>
+# Language-Team: Belarusian
+
+kparts6:
+# Last-Translator: Darafei Praliaskouski <komzpa@gmail.com>
+# Language-Team: Belarusian
+
+ktexteditor6:
+# Last-Translator: Darafei Praliaskouski <komzpa@licei2.com>
+# Language-Team: Belarusian <i18n@mova.org>
+
+ktextwidgets6:
+# Last-Translator: Darafei Praliaskouski <komzpa@gmail.com>
+# Language-Team: Belarusian
+
+kxmlgui6:
+# Last-Translator: Alaksandr Suša <isushik94@gmail.com>
+# Language-Team: Belarusian
+
+## bg
+
+kate:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Zlatko Popov <zlatkopopov@fsa-bg.org>, 2006, 2007.
+# Yasen Pramatarov <yasen@lindeas.com>, 2009, 2010, 2011.
+# SPDX-FileCopyrightText: 2022-2026 Mincho Kondarev <mkondarev@yahoo.de>
+
+katefiletree:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2022, 2024-2026 Mincho Kondarev <mkondarev@yahoo.de>
+
+katekonsoleplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Yasen Pramatarov <yasen@lindeas.com>, 2011.
+# SPDX-FileCopyrightText: 2022, 2023, 2024 Mincho Kondarev <mkondarev@yahoo.de>
+
+kateproject:
+# Language  translations for kate package.
+# Copyright (C) 2022 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Automatically generated, 2022.
+# SPDX-FileCopyrightText: 2022, 2024, 2026 Mincho Kondarev <mkondarev@yahoo.de>
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Yasen Pramatarov <yasen@lindeas.com>, 2011.
+# SPDX-FileCopyrightText: 2022-2026 Mincho Kondarev <mkondarev@yahoo.de>
+
+katetextfilter:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2024 Mincho Kondarev <mkondarev@yahoo.de>
+
+kconfigwidgets6:
+# Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>
+# Language-Team: Bulgarian <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>
+# Language-Team: Bulgarian <kde-i18n-doc@kde.org>
+
+kxmlgui6:
+# Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>
+# Language-Team: Bulgarian <kde-i18n-doc@kde.org>
+
+lspclient:
+# Language  translations for kate package.
+# Copyright (C) 2022 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Automatically generated, 2022.
+# SPDX-FileCopyrightText: 2022, 2024-2026 Mincho Kondarev <mkondarev@yahoo.de>
+
+tabswitcherplugin:
+# Language  translations for kate package.
+# Copyright (C) 2022 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Automatically generated, 2022.
+# Mincho Kondarev <mkondarev@yahoo.de>, 2022.
+
+## br
+
+kate:
+# KDE breton translation
+# Thierry Vignaud <tvignaud@mandriva.com>, 2004-2005
+
+kate:
+# Last-Translator: Thierry Vignaud <tvignaud@mandriva.com>
+# Language-Team: br <LL@li.org>
+
+kconfigwidgets6:
+# Last-Translator: Jañ-Mai Drapier <jan-mai.drapier@mail.dotcom.fr>
+# Language-Team: Brezhoneg <Suav.Icb@wanadoo.fr>
+
+ktexteditor6:
+# Last-Translator: Thierry Vignaud <tvignaud.com>
+# Language-Team: Brezhoneg <Suav.Icb.fr>
+
+ktextwidgets6:
+# Last-Translator: Jañ-Mai Drapier <jan-mai.drapier@mail.dotcom.fr>
+# Language-Team: Brezhoneg <Suav.Icb@wanadoo.fr>
+
+kxmlgui6:
+# Last-Translator: Jañ-Mai Drapier <jan-mai.drapier@mail.dotcom.fr>
+# Language-Team: Brezhoneg <Suav.Icb@wanadoo.fr>
+
+## bs
+
+kate:
+# translation of kate.po to bosanski
+# Bosnian translation for kdesdk
+# Copyright (c) 2010 Rosetta Contributors and Canonical Ltd 2010
+# This file is distributed under the same license as the kdesdk package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2010.
+# KDE 4 <megaribi@epn.ba>, 2011.
+
+kate:
+# Last-Translator: Samir Ribić <megaribi@epn.ba>
+# Language-Team: bosanski <bs@li.org>
+
+katefiletree:
+# Bosnian translations for PACKAGE package
+# engleski prevodi za paket PACKAGE.
+# Copyright (C) 2015 This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Samir ribic <megaribi@localhost>, 2015.
+
+katekonsoleplugin:
+# Translation of katekonsoleplugin.po to Bosnian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2007, 2009.
+
+kateproject:
+# Bosnian translations for kde package.
+# Copyright (C) 2012 This_file_is_part_of_KDE
+# This file is distributed under the same license as the kde package.
+# Samir Ribic <megaribi@epn.ba>, 2012.
+
+katesearch:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <megaribi@epn.ba>, YEAR.
+
+kconfigwidgets6:
+# Last-Translator: Ademovic Saudin <sademovic1@etf.unsa.ba>
+# Language-Team: bosanski <bs@li.org>
+
+kio6:
+# Last-Translator: irfan <irfankurtagic@outlook.com>
+# Language-Team: English <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: Samir Ribić <megaribi@epn.ba>
+# Language-Team: bosanski <bs@li.org>
+
+ktextwidgets6:
+# Last-Translator: Ademovic Saudin <sademovic1@etf.unsa.ba>
+# Language-Team: bosanski <bs@li.org>
+
+kxmlgui6:
+# Last-Translator: irfan <irfankurtagic@outlook.com>
+# Language-Team: English <kde-i18n-doc@kde.org>
+
+tabswitcherplugin:
+# Bosnian translations for PACKAGE package
+# engleski prevodi za paket PACKAGE.
+# Copyright (C) 2015 This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Samir ribic <megaribi@localhost>, 2015.
+
+## ca
+
+kate:
+# Translation of kate.po to Catalan
+# Copyright (C) 1999-2026 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2 or later.
+# SPDX-FileCopyrightText: 1999-2002, 2004-2006 Sebastià Pla i Sanz <sps@sastia.com>
+# SPDX-FileCopyrightText: 2003, 2014-2017, 2019-2022 Antoni Bella Pérez <antonibella5@yahoo.com>
+# SPDX-FileCopyrightText: 2004-2005 Albert Astals Cid <aacid@kde.org>
+# SPDX-FileCopyrightText: 2009-2010 Manuel Tortosa Moreno <manutortosa@chakra-project.org>
+# SPDX-FileCopyrightText: 2007-2026 Josep M. Ferrer <txemaq@gmail.com>
+
+katefiletree:
+# Translation of katefiletree.po to Catalan
+# Copyright (C) 2014-2026 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# SPDX-FileCopyrightText: 2016-2019, 2021-2026 Josep M. Ferrer <txemaq@gmail.com>
+# SPDX-FileCopyrightText: 2014, 2021 Antoni Bella Pérez <antonibella5@yahoo.com>
+
+katekonsoleplugin:
+# Translation of katekonsoleplugin.po to Catalan
+# Copyright (C) 2007-2024 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# SPDX-FileCopyrightText: 2007-2008, 2010, 2013, 2017, 2020-2021, 2023-2024 Josep M. Ferrer <txemaq@gmail.com>
+# SPDX-FileCopyrightText: 2009 Manuel Tortosa <manutortosa@gmail.com>
+# SPDX-FileCopyrightText: 2013-2014, 2019-2021 Antoni Bella Pérez <antonibella5@yahoo.com>
+
+kateproject:
+# Translation of kateproject.po to Catalan
+# Copyright (C) 2012-2026 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# SPDX-FileCopyrightText: 2014, 2018, 2021 Antoni Bella Pérez <antonibella5@yahoo.com>
+# SPDX-FileCopyrightText: 2012-2013, 2015-2016, 2018-2026 Josep M. Ferrer <txemaq@gmail.com>
+
+katesearch:
+# Translation of katesearch.po to Catalan
+# Copyright (C) 2011-2026 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# SPDX-FileCopyrightText: 2011-2014, 2016-2018, 2020-2026 Josep M. Ferrer <txemaq@gmail.com>
+# SPDX-FileCopyrightText: 2014-2015, 2017, 2019-2022 Antoni Bella Pérez <antonibella5@yahoo.com>
+
+katetextfilter:
+# Translation of katetextfilter.po to Catalan
+# Copyright (C) 2002-2024 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# SPDX-FileCopyrightText: 2002-2003, 2014-2015, 2021 Antoni Bella Pérez <antonibella5@yahoo.com>
+# SPDX-FileCopyrightText: 2005-2008, 2010, 2013-2014, 2018, 2021, 2024 Josep M. Ferrer <txemaq@gmail.com>
+# SPDX-FileCopyrightText: 2009 Manuel Tortosa <manutortosa@gmail.com>
+
+kconfigwidgets6:
+# Last-Translator: Josep M. Ferrer <txemaq@gmail.com>
+# Language-Team: Catalan <kde-i18n-ca@kde.org>
+
+ktexteditor6:
+# Last-Translator: Josep M. Ferrer <txemaq@gmail.com>
+# Language-Team: Catalan <kde-i18n-ca@kde.org>
+
+kxmlgui6:
+# Last-Translator: Josep M. Ferrer <txemaq@gmail.com>
+# Language-Team: Catalan <kde-i18n-ca@kde.org>
+
+lspclient:
+# Translation of lspclient.po to Catalan
+# Copyright (C) 2019-2026 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# SPDX-FileCopyrightText: 2019-2026 Josep M. Ferrer <txemaq@gmail.com>
+# SPDX-FileCopyrightText: 2019-2022 Antoni Bella Pérez <antonibella5@yahoo.com>
+
+tabswitcherplugin:
+# Translation of tabswitcherplugin.po to Catalan
+# Copyright (C) 2014-2022 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# SPDX-FileCopyrightText: 2014, 2020 Antoni Bella Pérez <antonibella5@yahoo.com>
+# SPDX-FileCopyrightText: 2022 Josep M. Ferrer <txemaq@gmail.com>
+
+## ca@valencia
+
+kate:
+# Translation of kate.po to Catalan (Valencian)
+# Copyright (C) 1999-2026 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2 or later.
+# SPDX-FileCopyrightText: 1999-2002, 2004-2006 Sebastià Pla i Sanz <sps@sastia.com>
+# SPDX-FileCopyrightText: 2003, 2014-2017, 2019-2022 Antoni Bella Pérez <antonibella5@yahoo.com>
+# SPDX-FileCopyrightText: 2004-2005 Albert Astals Cid <aacid@kde.org>
+# SPDX-FileCopyrightText: 2009-2010 Manuel Tortosa Moreno <manutortosa@chakra-project.org>
+# SPDX-FileCopyrightText: 2007-2026 Josep M. Ferrer <txemaq@gmail.com>
+
+kateexternaltoolsplugin:
+# Translation of kateexternaltoolsplugin.po to Catalan (Valencian)
+# Copyright (C) 2019-2026 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# SPDX-FileCopyrightText: 2019, 2021-2023, 2026 Josep M. Ferrer <txemaq@gmail.com>
+# SPDX-FileCopyrightText: 2020-2021 Antoni Bella Pérez <antonibella5@yahoo.com>
+
+katefiletree:
+# Translation of katefiletree.po to Catalan (Valencian)
+# Copyright (C) 2014-2025 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# SPDX-FileCopyrightText: 2016-2019, 2021-2025 Josep M. Ferrer <txemaq@gmail.com>
+# SPDX-FileCopyrightText: 2014, 2021 Antoni Bella Pérez <antonibella5@yahoo.com>
+
+katekonsoleplugin:
+# Translation of katekonsoleplugin.po to Catalan (Valencian)
+# Copyright (C) 2007-2024 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# SPDX-FileCopyrightText: 2007-2008, 2010, 2013, 2017, 2020-2021, 2023-2024 Josep M. Ferrer <txemaq@gmail.com>
+# SPDX-FileCopyrightText: 2009 Manuel Tortosa <manutortosa@gmail.com>
+# SPDX-FileCopyrightText: 2013-2014, 2019-2021 Antoni Bella Pérez <antonibella5@yahoo.com>
+
+kateproject:
+# Translation of kateproject.po to Catalan (Valencian)
+# Copyright (C) 2012-2026 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# SPDX-FileCopyrightText: 2014, 2018, 2021 Antoni Bella Pérez <antonibella5@yahoo.com>
+# SPDX-FileCopyrightText: 2012-2013, 2015-2016, 2018-2026 Josep M. Ferrer <txemaq@gmail.com>
+
+katesearch:
+# Translation of katesearch.po to Catalan (Valencian)
+# Copyright (C) 2011-2026 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# SPDX-FileCopyrightText: 2011-2014, 2016-2018, 2020-2026 Josep M. Ferrer <txemaq@gmail.com>
+# SPDX-FileCopyrightText: 2014-2015, 2017, 2019-2022 Antoni Bella Pérez <antonibella5@yahoo.com>
+
+katetextfilter:
+# Translation of katetextfilter.po to Catalan (Valencian)
+# Copyright (C) 2002-2024 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# SPDX-FileCopyrightText: 2002-2003, 2014-2015, 2021 Antoni Bella Pérez <antonibella5@yahoo.com>
+# SPDX-FileCopyrightText: 2005-2008, 2010, 2013-2014, 2018, 2021, 2024 Josep M. Ferrer <txemaq@gmail.com>
+# SPDX-FileCopyrightText: 2009 Manuel Tortosa <manutortosa@gmail.com>
+
+kconfigwidgets6:
+# Last-Translator: Josep M. Ferrer <txemaq@gmail.com>
+# Language-Team: Catalan <kde-i18n-ca@kde.org>
+
+ktexteditor6:
+# Last-Translator: Josep M. Ferrer <txemaq@gmail.com>
+# Language-Team: Catalan <kde-i18n-ca@kde.org>
+
+kxmlgui6:
+# Last-Translator: Josep M. Ferrer <txemaq@gmail.com>
+# Language-Team: Catalan <kde-i18n-ca@kde.org>
+
+lspclient:
+# Translation of lspclient.po to Catalan (Valencian)
+# Copyright (C) 2019-2026 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# SPDX-FileCopyrightText: 2019-2026 Josep M. Ferrer <txemaq@gmail.com>
+# SPDX-FileCopyrightText: 2019-2022 Antoni Bella Pérez <antonibella5@yahoo.com>
+
+tabswitcherplugin:
+# Translation of tabswitcherplugin.po to Catalan (Valencian)
+# Copyright (C) 2014-2022 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# SPDX-FileCopyrightText: 2014, 2020 Antoni Bella Pérez <antonibella5@yahoo.com>
+# SPDX-FileCopyrightText: 2022 Josep M. Ferrer <txemaq@gmail.com>
+
+## cs
+
+kate:
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2010-2020, 2023-2024, 2026 Vít Pelčák <vit@pelcak.org>
+# Lukáš Tinkl <ltinkl@redhat.com>, 2011.
+# Tomáš Chvátal <tomas.chvatal@gmail.com>, 2012, 2013.
+# SPDX-FileCopyrightText: 2021, 2023, 2024 Vit Pelcak <vit@pelcak.org>
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
+# SPDX-FileCopyrightText: 2025 Jan Papez (honyczek)
+
+katefiletree:
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# Vít Pelčák <vit@pelcak.org>, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2019.
+# Lukáš Tinkl <ltinkl@redhat.com>, 2011.
+# Tomáš Chvátal <tomas.chvatal@gmail.com>, 2012, 2013.
+# SPDX-FileCopyrightText: 2021, 2023, 2024 Vit Pelcak <vit@pelcak.org>
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
+
+katekonsoleplugin:
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2012, 2013, 2014, 2018, 2020, 2021, 2023, 2024 Vit Pelcak <vit@pelcak.org>
+# Tomáš Chvátal <tomas.chvatal@gmail.com>, 2013.
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Tomáš Chvátal <tomas.chvatal@gmail.com>, 2012.
+# SPDX-FileCopyrightText: 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024 Vit Pelcak <vit@pelcak.org>
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2023 Vít Pelčák <vit@pelcak.org>
+# Lukáš Tinkl <ltinkl@redhat.com>, 2011.
+# Tomáš Chvátal <tomas.chvatal@gmail.com>, 2012.
+# SPDX-FileCopyrightText: 2021, 2022, 2023, 2024 Vit Pelcak <vit@pelcak.org>
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
+
+katetextfilter:
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# Tomáš Chvátal <tomas.chvatal@gmail.com>, 2013.
+# Vít Pelčák <vit@pelcak.org>, 2013, 2014, 2015, 2018.
+# Vit Pelcak <vit@pelcak.org>, 2021.
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
+
+kconfigwidgets6:
+# Last-Translator: Vit Pelcak <vit@pelcak.org>
+# Language-Team: Czech <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: Vit Pelcak <vit@pelcak.org>
+# Language-Team: Czech <kde-i18n-doc@kde.org>
+
+kxmlgui6:
+# Last-Translator: Vit Pelcak <vit@pelcak.org>
+# Language-Team: Czech <kde-i18n-doc@kde.org>
+
+lspclient:
+# Copyright (C) 2023 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2019, 2020, 2021, 2022, 2023, 2024 Vit Pelcak <vit@pelcak.org>
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Vít Pelčák <vit@pelcak.org>, 2014.
+# Vit Pelcak <vit@pelcak.org>, 2021.
+
+## csb
+
+kate:
+# translation of kate.po to Kashubian
+# Mark Kwidzińsczi <mark@linuxcsb.org>, 2006, 2007.
+# Michôł Òstrowsczi <michol@linuxcsb.org>, 2007.
+# Mark Kwidzińśczi <mark@linuxcsb.org>, 2009.
+
+kate:
+# Last-Translator: Mark Kwidzińśczi <mark@linuxcsb.org>
+# Language-Team: Kaszëbsczi <i18n-csb@linuxcsb.org>
+
+kconfigwidgets6:
+# Last-Translator: Mark Kwidzińśczi <mark@linuxcsb.org>
+# Language-Team: Kaszëbsczi <i18n-csb@linuxcsb.org>
+
+kio6:
+# Last-Translator: Michôł Òstrowsczi <michol@linuxcsb.org>
+# Language-Team: Kashubian <i18n-csb@linuxcsb.org>
+
+kparts6:
+# Last-Translator: Mark Kwidzińśczi <mark@linuxcsb.org>
+# Language-Team: Kaszëbsczi <i18n-csb@linuxcsb.org>
+
+ktextwidgets6:
+# Last-Translator: Mark Kwidzińśczi <mark@linuxcsb.org>
+# Language-Team: Kaszëbsczi <i18n-csb@linuxcsb.org>
+
+kxmlgui6:
+# Last-Translator: Mark Kwidzińśczi <mark@linuxcsb.org>
+# Language-Team: Kaszëbsczi <i18n-csb@linuxcsb.org>
+
+## cy
+
+kate:
+# translation of kate.po to Cymraeg
+# Translation of kate.po to Cymraeg
+# Bwrdd Gwaith yn Gymraeg.
+# Copyright (C) 2003, 2004 Free Software Foundation, Inc.
+# www.kyfieithu.co.uk<kyfieithu@dotmon.com>, www.gyfieithu.co.uk<kyfieithu@dotmon.com>, 2003.
+# KGyfieithu <kyfieithu@dotmon.com>, 2003.
+# KD at KGyfieithu <kyfieithu@dotmon.com>, 2003, 2004.
+
+kconfigwidgets6:
+# Last-Translator: Kevin Donnelly <kevin@dotmon.com>
+# Language-Team: Cymraeg
+
+kio6:
+# Last-Translator: KD at KGyfieithu <kyfieithu@dotmon.com>
+# Language-Team: Cymraeg <cy@li.org>
+
+kparts6:
+# Last-Translator: Kevin Donnelly <kevin@dotmon.com>
+# Language-Team: Cymraeg
+
+ktexteditor6:
+# Last-Translator: KD at KGyfieithu <kyfieithu@dotmon.com>
+# Language-Team: Cymraeg <cy@li.org>
+
+ktextwidgets6:
+# Last-Translator: Kevin Donnelly <kevin@dotmon.com>
+# Language-Team: Cymraeg
+
+kxmlgui6:
+# Last-Translator: Kevin Donnelly <kevin@dotmon.com>
+# Language-Team: Cymraeg
+
+## da
+
+kate:
+# translation of kate.po to Danish
+# Danish translation of kate
+# Copyright (C)
+# Erik Kjær Pedersen <erik@binghamton.edu>, 2001, 2002, 2003, 2004, 2005, 2006.
+# Lars K. Schunk <lars@schunk.dk>, 2001.
+# Martin Schlander <mschlander@opensuse.org>, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2020.
+# Anders Lund <anders@alweb.dk>, 2008, 2009.
+# scootergrisen, 2017, 2019.
+
+kateexternaltoolsplugin:
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Martin Schlander <mschlander@opensuse.org>, 2020.
+# SPDX-FileCopyrightText: 2026 Peter Noesgaard Andreasen <noesgaard@gmail.com>
+
+katefiletree:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Martin Schlander <mschlander@opensuse.org>, 2014, 2015, 2017.
+# SPDX-FileCopyrightText: 2026 Peter Noesgaard Andreasen <noesgaard@gmail.com>
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Martin Schlander <mschlander@opensuse.org>, 2008, 2009, 2014, 2018.
+# SPDX-FileCopyrightText: 2026 Peter Noesgaard Andreasen <noesgaard@gmail.com>
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Martin Schlander <mschlander@opensuse.org>, 2012, 2013, 2014, 2015, 2016.
+# SPDX-FileCopyrightText: 2026 Peter Noesgaard Andreasen <noesgaard@gmail.com>
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Martin Schlander <mschlander@opensuse.org>, 2011, 2012, 2013, 2014, 2015, 2016, 2018.
+# scootergrisen, 2017.
+# SPDX-FileCopyrightText: 2026 Peter Noesgaard Andreasen <noesgaard@gmail.com>
+
+katetextfilter:
+# translation of katetextfilter.po to
+# Danish translation of katetextfilter
+# Copyright (C).
+# Erik Kjær Pedersen <erik@binghamton.edu>, 2001, 2004, 2005.
+# Martin Schlander <mschlander@opensuse.org>, 2008, 2009, 2013, 2015.
+# SPDX-FileCopyrightText: 2026 Peter Noesgaard Andreasen <noesgaard@gmail.com>
+
+kconfigwidgets6:
+# Last-Translator: rasmus rosendahl-kaa <rasmus@rosendahl-kaa.name>
+# Language-Team: Danish <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: Martin Schlander <mschlander@opensuse.org>
+# Language-Team: Danish <kde-i18n-doc@kde.org>
+
+kxmlgui6:
+# Last-Translator: rasmus rosendahl-kaa <rasmus@rosendahl-kaa.name>
+# Language-Team: Danish <kde-i18n-doc@kde.org>
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Martin Schlander <mschlander@opensuse.org>, 2014, 2015.
+# SPDX-FileCopyrightText: 2026 Peter Noesgaard Andreasen <noesgaard@gmail.com>
+
+## de
+
+kate:
+# SPDX-FileCopyrightText: 2002 Stefan Winter <swinter@kde.org>
+# SPDX-FileCopyrightText: 2002-2004 Thomas Diehl <thd@kde.org>
+# SPDX-FileCopyrightText: 2004-2006 Stephan Johach <hunsum@gmx.de>
+# SPDX-FileCopyrightText: 2005-2006 Thomas Reitelbach <tr@erdfunkstelle.de>
+# SPDX-FileCopyrightText: 2006, 2008-2011, 2013-2021 Burkhard Lück <lueck@hube-lueck.de>
+# SPDX-FileCopyrightText: 2007-2013, 2016, 2020, 2022-2023 Frederik Schwarzer <schwarzer@kde.org>
+# SPDX-FileCopyrightText: 2009-2010, 2013 Rolf Eike Beer <kde@opensource.sf-tec.de>
+# SPDX-FileCopyrightText: 2010 Johannes Obermayr <johannesobermayr@gmx.de>
+# SPDX-FileCopyrightText: 2010-2011 Panagiotis Papadopoulos <pano_90@gmx.net>
+# SPDX-FileCopyrightText: 2022 Frank Steinmetzger <dev-kde@felsenfleischer.de>
+# SPDX-FileCopyrightText: 2022, 2024-2025 Alois Spitzbart <spitz234@hotmail.com>
+# SPDX-FileCopyrightText: 2025-2026 Alexander Becker <alex-at-kde-l10n-de@freenet.de>
+# SPDX-FileCopyrightText: 2026 Philipp Kiemle <l10n.daphipz@fastmail.de>
+
+katefiletree:
+# SPDX-FileCopyrightText: 2014, 2016, 2018-2019, 2021 Burkhard Lück <lueck@hube-lueck.de>
+# SPDX-FileCopyrightText: 2014, 2016, 2022-2023 Frederik Schwarzer <schwarzer@kde.org>
+# SPDX-FileCopyrightText: 2022 Frank Steinmetzger <dev-kde@felsenfleischer.de>
+# SPDX-FileCopyrightText: 2025-2026 Alexander Becker <alex-at-kde-l10n-de@freenet.de>
+
+katekonsoleplugin:
+# SPDX-FileCopyrightText: 2007-2009, 2018 Frederik Schwarzer <schwarzer@kde.org>
+# SPDX-FileCopyrightText: 2008 Thomas Reitelbach <tr@erdfunkstelle.de>
+# SPDX-FileCopyrightText: 2013-2014, 2018, 2020-2021 Burkhard Lück <lueck@hube-lueck.de>
+# SPDX-FileCopyrightText: 2025 Alexander Becker <alex-at-kde-l10n-de@freenet.de>
+# SPDX-FileCopyrightText: 2026 Philipp Kiemle <l10n.daphipz@fastmail.de>
+
+kateproject:
+# SPDX-FileCopyrightText: 2012-2013, 2016, 2022-2023 Frederik Schwarzer <schwarzer@kde.org>
+# SPDX-FileCopyrightText: 2013-2016, 2018-2021 Burkhard Lück <lueck@hube-lueck.de>
+# SPDX-FileCopyrightText: 2025-2026 Alexander Becker <alex-at-kde-l10n-de@freenet.de>
+# SPDX-FileCopyrightText: 2026 Philipp Kiemle <l10n.daphipz@fastmail.de>
+
+katesearch:
+# SPDX-FileCopyrightText: 2011-2012, 2014, 2016, 2022-2023 Frederik Schwarzer <schwarzer@kde.org>
+# SPDX-FileCopyrightText: 2011-2021 Burkhard Lück <lueck@hube-lueck.de>
+# SPDX-FileCopyrightText: 2022 Frank Steinmetzger <dev-kde@felsenfleischer.de>
+# SPDX-FileCopyrightText: 2024 Alois.spitzbart <spitz234@hotmail.com>
+# SPDX-FileCopyrightText: 2025-2026 Alexander Becker <alex-at-kde-l10n-de@freenet.de>
+
+katetextfilter:
+# SPDX-FileCopyrightText: 2002, 2005 Thomas Fischer <thomas.fischer@t-fischer.net>
+# SPDX-FileCopyrightText: 2005 Thomas Reitelbach <tr@erdfunkstelle.de>
+# SPDX-FileCopyrightText: 2007, 2009 Frederik Schwarzer <schwarzer@kde.org>
+# SPDX-FileCopyrightText: 2013, 2015, 2018, 2021 Burkhard Lück <lueck@hube-lueck.de>
+# SPDX-FileCopyrightText: 2025 Alexander Becker <alex-at-kde-l10n-de@freenet.de>
+
+kconfigwidgets6:
+# Last-Translator: Flori G <Renner03@protonmail.com>
+# Language-Team: German <kde-i18n-de@kde.org>
+
+ktexteditor6:
+# Last-Translator: Alexander Becker <alex-at-kde-l10n-de@freenet.de>
+# Language-Team: German <kde-i18n-de@kde.org>
+
+kxmlgui6:
+# Last-Translator: Frank Steinmetzger <dev-kde@felsenfleischer.de>
+# Language-Team: German <kde-i18n-de@kde.org>
+
+lspclient:
+# Copyright (C) 2025 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2019, 2022-2023 Frederik Schwarzer <schwarzer@kde.org>
+# SPDX-FileCopyrightText: 2019-2021 Burkhard Lück <lueck@hube-lueck.de>
+# SPDX-FileCopyrightText: 2025-2026 Alexander Becker <alex-at-kde-l10n-de@freenet.de>
+# SPDX-FileCopyrightText: 2026 Frank Steinmetzger <dev-kde@felsenfleischer.de>
+
+tabswitcherplugin:
+# SPDX-FileCopyrightText: 2014, 2021 Burkhard Lück <lueck@hube-lueck.de>
+# SPDX-FileCopyrightText: 2022 Frederik Schwarzer <schwarzer@kde.org>
+
+## el
+
+kate:
+# translation of kate.po to greek
+# translation of kate1.po to
+# translation of kate.po to
+# Copyright (C) 2000,2002,2003, 2005, 2006, 2007 Free Software Foundation, Inc.
+# Dimitris Kamenopoulos <el97146@mail.ntua.gr>, 2000-2002.
+# Stergios Dramis <sdramis@egnatia.ee.auth.gr>, 2002-2003.
+# Spiros Georgaras <sng@hellug.gr>, 2005, 2006, 2007.
+# Toussis Manolis <koppermind@yahoo.com>, 2005.
+# Toussis Manolis <manolis@koppermind.homelinux.org>, 2005, 2007, 2008, 2009.
+# Antonis Geralis <capoiosct@gmail.com>, 2012.
+# Dimitrios Glentadakis <dglent@gmail.com>, 2012, 2013.
+# Stelios <sstavra@gmail.com>, 2012, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023.
+# Bouklis Panos <panos@echidna-band.com>, 2012.
+# Dimitris Kardarakos <dimkard@gmail.com>, 2014.
+# SPDX-FileCopyrightText: 2016, 2026 Petros Vidalis <pvidalis@gmail.com>
+
+kateexternaltoolsplugin:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Stelios <sstavra@gmail.com>, 2019, 2020, 2023.
+# SPDX-FileCopyrightText: 2024 Antonis Geralis <capoiosct@gmail.com>
+
+katefiletree:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Dimitris Kardarakos <dimkard@gmail.com>, 2014.
+# Stelios <sstavra@gmail.com>, 2018, 2019, 2021, 2023.
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to greek
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Spiros Georgaras <sng@hellug.gr>, 2007.
+# Toussis Manolis <manolis@koppermind.homelinux.org>, 2007, 2008, 2009.
+# Antonis Geralis <capoiosct@gmail.com>, 2011.
+# Dimitris Kardarakos <dimkard@gmail.com>, 2014.
+# Stelios <sstavra@gmail.com>, 2018, 2020, 2021.
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Bouklis Panos <panos@echidna-band.com>, 2012.
+# Stelios <sstavra@gmail.com>, 2012, 2016, 2018, 2019, 2020, 2021, 2023.
+# Dimitris Kardarakos <dimkard@gmail.com>, 2014.
+# Petros Vidalis <pvidalis@gmail.com>, 2016.
+# SPDX-FileCopyrightText: 2024 Antonis Geralis <capoiosct@gmail.com>
+
+katesearch:
+# katesearch.po translation el
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Stelios <sstavra@gmail.com>, 2012, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2023.
+# Dimitrios Glentadakis <dglent@gmail.com>, 2012.
+# Dimitris Kardarakos <dimkard@gmail.com>, 2014, 2015.
+# SPDX-FileCopyrightText: 2016, 2026 Petros Vidalis <pvidalis@gmail.com>
+# SPDX-FileCopyrightText: 2024 Antonis Geralis <capoiosct@gmail.com>
+
+katetextfilter:
+# translation of katetextfilter.po to Greek
+# Copyright (C) 2002, 2003, 2004, 2005, 2007 Free Software Foundation, Inc.
+# Stergios Dramis <sdramis@egnatia.ee.auth.gr>, 2002-2004.
+# Spiros Georgaras <sng@hellug.gr>, 2005, 2007.
+# Dimitrios Glentadakis <dglent@gmail.com>, 2012.
+# Dimitris Kardarakos <dimkard@gmail.com>, 2014.
+# Stelios <sstavra@gmail.com>, 2018, 2021.
+
+kconfigwidgets6:
+# Last-Translator: Stelios <sstavra@gmail.com>
+# Language-Team: Greek <kde-i18n-el@kde.org>
+
+ktexteditor6:
+# Last-Translator: Antonis Geralis <capoiosct@gmail.com>
+# Language-Team: Greek <kde-i18n-el@kde.org>
+
+kxmlgui6:
+# Last-Translator: Stelios <sstavra@gmail.com>
+# Language-Team: Greek <kde-i18n-el@kde.org>
+
+lspclient:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Stelios <sstavra@gmail.com>, 2019, 2020, 2021, 2023.
+
+tabswitcherplugin:
+# el translation of tabswitcherplugin.po
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Stelios <sstavra@gmail.com>, 2015, 2021, 2023.
+# SPDX-FileCopyrightText: 2024 Antonis Geralis <capoiosct@gmail.com>
+
+## en_GB
+
+kate:
+# translation of kate.po to British English
+# Copyright (C) 2002,2003, 2004, 2005 Free Software Foundation, Inc.
+# Malcolm Hunter <malcolm.hunter@gmx.co.uk>, 2002,2003, 2004, 2005.
+# Andrew Coles <andrew_coles@yahoo.co.uk>, 2004, 2005, 2009, 2010.
+# SPDX-FileCopyrightText: 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024 Steve Allewell <steve.allewell@gmail.com>
+
+kateexternaltoolsplugin:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Steve Allewell <steve.allewell@gmail.com>, 2019, 2021, 2022, 2023.
+
+katefiletree:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2014, 2016, 2018, 2019, 2021, 2022, 2024 Steve Allewell <steve.allewell@gmail.com>
+
+katekonsoleplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Andrew Coles <andrew_coles@yahoo.co.uk>, 2009.
+# SPDX-FileCopyrightText: 2014, 2017, 2019, 2021, 2023, 2024 Steve Allewell <steve.allewell@gmail.com>
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2014, 2015, 2016, 2018, 2019, 2021, 2022, 2023, 2024 Steve Allewell <steve.allewell@gmail.com>
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2024 Steve Allewell <steve.allewell@gmail.com>
+
+katetextfilter:
+# translation of katetextfilter.po to British English
+# Copyright (C) 2004, 2005 Free Software Foundation, Inc.
+# Malcolm Hunter <malcolm.hunter@gmx.co.uk>, 2004, 2005.
+# Andrew Coles <andrew_coles@yahoo.co.uk>, 2005, 2009, 2015.
+# SPDX-FileCopyrightText: 2017, 2018, 2021, 2024 Steve Allewell <steve.allewell@gmail.com>
+
+kconfigwidgets6:
+# Last-Translator: Steve Allewell <steve.allewell@gmail.com>
+# Language-Team: British English
+
+ktexteditor6:
+# Last-Translator: Steve Allewell <steve.allewell@gmail.com>
+# Language-Team: British English
+
+kxmlgui6:
+# Last-Translator: Steve Allewell <steve.allewell@gmail.com>
+# Language-Team: British English
+
+lspclient:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2019, 2020, 2021, 2022, 2024 Steve Allewell <steve.allewell@gmail.com>
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Steve Allewell <steve.allewell@gmail.com>, 2014, 2020, 2022.
+
+## eo
+
+kate:
+# translation of kate.po to Esperanto
+# Copyright (C) 2002, 2003, 2004 Free Software Foundation, Inc.
+# Heiko Evermann <heiko@evermann.de>, 2002, 2003.
+# Matthias Peick <matthias@peick.de>, 2004.
+# Oliver Kellogg <olivermkellogg@gmail.com>, 2023.
+
+kateexternaltoolsplugin:
+# Translation of kateexternaltoolsplugin.pot into esperanto.
+# Copyright (C) 2019 Free Software Foundation, Inc.
+# This file is distributed under the same license as the kate package.
+# Oliver Kellogg <olivermkellogg@gmail.com>, 2023.
+
+katefiletree:
+# Translation of katefiletree.pot into esperanto.
+# Copyright (C) 2014 Free Software Foundation, Inc.
+# This file is distributed under the same license as the kate package.
+# Oliver Kellogg <olivermkellogg@gmail.com>, 2023.
+
+katekonsoleplugin:
+# Translation of katekonsoleplugin into esperanto.
+# Copyright (C) 2009 Free Software Foundation, Inc.
+# This file is distributed under the same license as the kate package.
+# Axel Rousseau <axel@esperanto-jeunes.org>, 2009.
+# Michael Moroni <michael.moroni@mailoo.org>, 2012.
+# Oliver Kellogg <olivermkellogg@gmail.com>, 2023.
+
+kateproject:
+# Translation of kateproject.pot into esperanto.
+# Copyright (C) 2012 Free Software Foundation, Inc.
+# This file is distributed under the same license as the kate package.
+# Oliver Kellogg <olivermkellogg@gmail.com>, 2023.
+
+katesearch:
+# Translation of katesearch.pot into esperanto.
+# Copyright (C) 2011 Free Software Foundation, Inc.
+# This file is distributed under the same license as the kate package.
+# Oliver Kellogg <olivermkellogg@gmail.com>, 2023.
+
+katetextfilter:
+# Translation of katetextfilter into esperanto.
+# Copyright (C) 2009 Free Software Foundation, Inc.
+# This file is distributed under the same license as the "kate" package.
+# Axel Rousseau <axel@esperanto-jeunes.org>, 2009.
+# Michael Moroni <michael.moroni@mailoo.org>, 2012.
+# Oliver Kellogg <olivermkellogg@gmail.com>, 2023.
+
+kconfigwidgets6:
+# Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>
+# Language-Team: Esperanto <kde-i18n-eo@kde.org>
+
+ktexteditor6:
+# Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>
+# Language-Team: Esperanto <kde-i18n-eo@kde.org>
+
+kxmlgui6:
+# Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>
+# Language-Team: Esperanto <kde-i18n-eo@kde.org>
+
+lspclient:
+# Translation of Language Server Protocol client (lspclient) into esperanto.
+# Copyright (C) 2019 Free Software Foundation, Inc.
+# This file is distributed under the same license as the kate package.
+# Oliver Kellogg <olivermkellogg@gmail.com>, 2023.
+
+tabswitcherplugin:
+# Translation of tabswitcherplugin.pot into esperanto.
+# Copyright (C) 2014 Free Software Foundation, Inc.
+# This file is distributed under the same license as the kate package.
+# Oliver Kellogg <olivermkellogg@gmail.com>, 2023.
+
+## es
+
+kate:
+# Spanish translations for kate.po package.
+# Copyright (C) 2000-2026 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2000-2002 Pablo de Vicente <vicente@oan.es>
+# SPDX-FileCopyrightText: 2003, 2005 Jaime Robles <jaime@kde.org>
+# SPDX-FileCopyrightText: 2003-2004 Miguel Revilla Rodríguez <yo@miguelrevilla.com>
+# SPDX-FileCopyrightText: 2003-2006 Pablo de Vicente <p.devicente@wanadoo.es>
+# SPDX-FileCopyrightText: 2005, 2007-2026 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2009, 2011-2013 Cristina Yenyxe González García <the.blue.valkyrie@gmail.com>
+# SPDX-FileCopyrightText: 2012-2015 Rocio Gallego <traducciones@rociogallego.com>
+
+katefiletree:
+# Spanish translations for katefiletree.po package.
+# Copyright (C) 2014-2026 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Automatically generated, 2014.
+# SPDX-FileCopyrightText: 2014, 2016, 2018-2019, 2021-2022, 2024-2026 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2014 Rocio Gallego <traducciones@rociogallego.com>
+
+katekonsoleplugin:
+# Spanish translations for katekonsoleplugin.po package.
+# Copyright (C) 2007-2025 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2007, 2008, 2009, 2013, 2017, 2019, 2021, 2023, 2024, 2025 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2014 Rocio Gallego <traducciones@rociogallego.com>
+
+kateproject:
+# Spanish translations for kateproject.po package.
+# Copyright (C) 2012-2026 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2012, 2014-2016, 2018-2026 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2012 Cristina Yenyxe Gonzalez Garcia <the.blue.valkyrie@gmail.com>
+# SPDX-FileCopyrightText: 2013-2015 Rocio Gallego <traducciones@rociogallego.com>
+
+katesearch:
+# Spanish translations for katesearch.po package.
+# Copyright (C) 2011-2026 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2011-2012 Cristina Yenyxe González García <the.blue.valkyrie@gmail.com>
+# SPDX-FileCopyrightText: 2012, 2015-2026 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2013-2014 Rocio Gallego <traducciones@rociogallego.com>
+
+katetextfilter:
+# Spanish translations for katetextfilter.po package.
+# Copyright (C) 2004-2025 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2004, 2005, 2006 Santiago Fernandez Sancho <santi@kde-es.org>
+# SPDX-FileCopyrightText: 2007, 2009, 2013, 2015, 2018, 2020, 2021, 2024, 2025 Eloy Cuadra <ecuadra@eloihr.net>
+
+kconfigwidgets6:
+# Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>
+# Language-Team: Spanish <kde-l10n-es@kde.org>
+
+ktexteditor6:
+# Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>
+# Language-Team: Spanish <kde-l10n-es@kde.org>
+
+kxmlgui6:
+# Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>
+# Language-Team: Spanish <kde-l10n-es@kde.org>
+
+lspclient:
+# Spanish translations for lspclient.po package.
+# Copyright (C) 2019-2026 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Automatically generated, 2019.
+# SPDX-FileCopyrightText: 2019-2026 Eloy Cuadra <ecuadra@eloihr.net>
+
+tabswitcherplugin:
+# Spanish translations for tabswitcherplugin.po package.
+# Copyright (C) 2014-2025 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Automatically generated, 2014.
+# SPDX-FileCopyrightText: 2014, 2020, 2022, 2025 Eloy Cuadra <ecuadra@eloihr.net>
+
+## et
+
+kate:
+# translation of kate.po to Estonian
+# Copyright (C) 1999, 2003 Free Software Foundation, Inc.
+# Hasso Tepper <hasso@linux.ee>, 1999, 2003.
+# Marek Laane <bald@starman.ee>, 2003-2009.
+# Marek Laane <bald@smail.ee>, 2009, 2010, 2011, 2012, 2013, 2014, 2016, 2019, 2020.
+# Mihkel Tõnnov <mihhkel@gmail.com>, 2020, 2022.
+
+kate:
+# Last-Translator: Mihkel Tõnnov <mihhkel@gmail.com>
+# Language-Team: Estonian <>
+
+kateexternaltoolsplugin:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Marek Laane <qiilaq69@gmail.com>, 2019.
+# Mihkel Tõnnov <mihhkel@gmail.com>, 2020.
+
+katefiletree:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Marek Laane <qiilaq69@gmail.com>, 2016, 2019.
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to Estonian
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Marek Laane <bald@smail.ee>, 2007-2008, 2009, 2011, 2014, 2016, 2019.
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Marek Laane <bald@smail.ee>, 2012, 2014, 2016, 2019.
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Marek Laane <bald@smail.ee>, 2011, 2012, 2014, 2016, 2019, 2020.
+
+katetextfilter:
+# Copyright (C) 2009 Free Software Foundation, Inc.
+# Marek Laane <bald@smail.ee>, 2005,2007, 2009, 2014, 2016, 2019.
+
+kconfigwidgets6:
+# Last-Translator: Mihkel Tõnnov <mihhkel@gmail.com>
+# Language-Team: Estonian <>
+
+ktexteditor6:
+# Last-Translator: Mihkel Tõnnov <mihhkel@gmail.com>
+# Language-Team: Estonian <>
+
+ktextwidgets6:
+# Last-Translator: Marek Laane <qiilaq69@gmail.com>
+# Language-Team: Estonian <kde-et@lists.linux.ee>
+
+kxmlgui6:
+# Last-Translator: Mihkel Tõnnov <mihhkel@gmail.com>
+# Language-Team: Estonian <>
+
+lspclient:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Marek Laane <qiilaq69@gmail.com>, 2019, 2020.
+# Mihkel Tõnnov <mihhkel@gmail.com>, 2020.
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Marek Laane <qiilaq69@gmail.com>, 2016.
+
+## eu
+
+kate:
+# Translation for kate.po to Euskara/Basque (eu).
+# Copyright (C) 2002-2026 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2024, 2025, 2026 KDE euskaratzeko proiektuaren arduraduna <xalba@ni.eus>
+# Translators:
+# Marcos  <marcos@euskalgnu.org>, 2002, 2003, 2004, 2005, 2006.
+# Iñigo Salvador Azurmendi <xalba@ni.eus>, 2004, 2005, 2011, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026.
+# Juan Irigoien <juanirigoien@irakasle.net>, 2004.
+# Juan Irigoien <juanirigoien@yahoo.es>, 2004.
+# Iñaki Larrañaga Murgoitio <dooteo@euskalgnu.org>, 2011.
+
+kateexternaltoolsplugin:
+# Translation for kateexternaltoolsplugin.po to Euskara/Basque (eu).
+# Copyright (C) 2019-2023 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# KDE euskaratzeko proiektuko arduraduna <xalba@ni.eus>.
+# Translators:
+# Iñigo Salvador Azurmendi <xalba@ni.eus>, 2019, 2022, 2023.
+
+katefiletree:
+# Translation for katefiletree.po to Euskara/Basque (eu).
+# Copyright (C) 2018-2025 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2024, 2025, 2026 KDE euskaratzeko proiektuaren arduraduna <xalba@ni.eus>
+# Translators:
+# Iñigo Salvador Azurmendi <xalba@ni.eus>, 2018, 2019, 2022, 2024, 2025.
+
+katekonsoleplugin:
+# Translation for katekonsoleplugin.po to Euskara/Basque (eu)
+# Copyright (C) 2011-2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2024 KDE euskaratzeko proiektuko arduraduna <xalba@ni.eus>
+# Translators:
+# Iñigo Salvador Azurmendi <xalba@ni.eus>, 2011, 2018, 2019, 2022, 2023, 2024.
+# Iñaki Larrañaga Murgoitio <dooteo@euskalgnu.org>, 2011.
+
+kateproject:
+# Translation for kateproject.po to Euskara/Basque (eu).
+# Copyright (C) 2018-2026 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2023, 2024, 2025, 2026 KDE euskaratzeko proiektuaren arduraduna <xalba@ni.eus>
+# Translators:
+# Iñigo Salvador Azurmendi <xalba@ni.eus>, 2018, 2019, 2020, 2022, 2023, 2024, 2025, 2026.
+
+katesearch:
+# Translation for katesearch.po to Euskara/Basque (eu).
+# Copyright (C) 2011-2026 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2023, 2024, 2025, 2026 KDE euskaratzeko proiektuaren arduraduna <xalba@ni.eus>
+# Translators:
+# Iñigo Salvador Azurmendi <xalba@ni.eus>, 2011, 2018, 2019, 2020, 2022, 2023, 2024, 2025, 2026.
+# Iñaki Larrañaga Murgoitio <dooteo@euskalgnu.org>, 2011.
+
+katetextfilter:
+# Translation for katetextfilter.po to Euskara/Basque (eu).
+# Copyright (C) 2003-2018, Free Software Foundation.
+# Copyright (C) 2019-2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2024 KDE euskaratzeko proiektuko arduraduna <xalba@ni.eus>
+# Translators:
+# Marcos  <marcos@euskalgnu.org>, 2003, 2005.
+# Ion Gaztañaga <igaztanaga@gmail.com>, 2005.
+# Iñigo Salvador Azurmendi <xalba@ni.eus>, 2011, 2018, 2022, 2024.
+# Iñaki Larrañaga Murgoitio <dooteo@euskalgnu.org>, 2011.
+
+kconfigwidgets6:
+# Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>
+# Language-Team: Basque <kde-i18n-eu@kde.org>
+
+ktexteditor6:
+# Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>
+# Language-Team: Basque <kde-i18n-eu@kde.org>
+
+kxmlgui6:
+# Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>
+# Language-Team: Basque <kde-i18n-eu@kde.org>
+
+lspclient:
+# Translation for lspclient.po to Euskara/Basque (eu).
+# Copyright (C) 2019-2026 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2024, 2025, 2026 KDE euskaratzeko proiektuaren arduraduna <xalba@ni.eus>
+# Translators:
+# Iñigo Salvador Azurmendi <xalba@ni.eus>, 2019, 2020, 2022, 2023, 2024, 2025, 2026.
+
+tabswitcherplugin:
+# Translation for tabswitcherplugin.po to Euskara/Basque (eu).
+# Copyright (C) 2018, Free Software Foundation.
+# Copyright (C) 2019-2022 This file is copyright:
+# This package is distributed under the same license as the kate package.
+# KDE euskaratzeko proiektuko arduraduna <xalba@ni.eus>.
+# Translators:
+# Iñigo Salvador Azurmendi <xalba@ni.eus>, 2018, 2022.
+
+## fi
+
+kate:
+# Finnish messages for kate.
+# Copyright © 2002, 2003, 2004, 2005, 2006, 2009, 2010, 2011, 2012 This_file_is_part_of_KDE
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2022, 2024 Lasse Liehu <lasse.liehu@gmail.com>
+# Kim Enkovaara <kim.enkovaara@iki.fi>, 2002, 2003.
+# Tapio Kautto <eleknader@phnet.fi>, 2004.
+# Ilpo Kantonen <ilpo@iki.fi>, 2005, 2006.
+# Teemu Rytilahti <tpr@d5k.net>, 2003, 2005.
+# Niklas Laxström <niklas.laxstrom+kdetrans@gmail.com>, 2006.
+# SPDX-FileCopyrightText: 2009, 2024, 2025, 2026 Tommi Nieminen <translator@legisign.org>
+# Tommi Nieminen <translator@legisign.org>, 2009, 2010, 2011, 2012, 2014, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024.
+# Jorma Karvonen <karvonen.jorma@gmail.com>, 2011, 2012.
+# Jiri Grönroos <jiri.gronroos+kde@iki.fi>, 2012.
+# KDE Finnish translation sprint participants:
+# Author: Artnay
+# Author: Lliehu
+
+kateexternaltoolsplugin:
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2019, 2020, 2021, 2022, 2023, 2026 Tommi Nieminen <translator@legisign.org>
+
+katefiletree:
+# Finnish messages for kate.
+# Copyright © 2002, 2003, 2004, 2005, 2006, 2009, 2010, 2011, 2012 This_file_is_part_of_KDE
+# This file is distributed under the same license as the kate package.
+# Kim Enkovaara <kim.enkovaara@iki.fi>, 2002, 2003.
+# Tapio Kautto <eleknader@phnet.fi>, 2004.
+# Ilpo Kantonen <ilpo@iki.fi>, 2005, 2006.
+# Teemu Rytilahti <tpr@d5k.net>, 2003, 2005.
+# Niklas Laxström <niklas.laxstrom+kdetrans@gmail.com>, 2006.
+# SPDX-FileCopyrightText: 2009, 2025 Tommi Nieminen <translator@legisign.org>
+# Tommi Nieminen <translator@legisign.org>, 2009, 2010, 2011, 2012, 2014, 2016, 2019, 2021, 2022, 2023, 2024.
+# Lasse Liehu <lasse.liehu@gmail.com>, 2010, 2011, 2012, 2013, 2014.
+# Jorma Karvonen <karvonen.jorma@gmail.com>, 2011, 2012.
+# Jiri Grönroos <jiri.gronroos+kde@iki.fi>, 2012.
+# KDE Finnish translation sprint participants:
+# Author: Artnay
+# Author: Lliehu
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Mikko Piippo <piippo@cc.helsinki.fi>, 2008.
+# SPDX-FileCopyrightText: 2009, 2010, 2018, 2020, 2021, 2023, 2024 Tommi Nieminen <translator@legisign.org>
+# Lasse Liehu <lasse.liehu@gmail.com>, 2013, 2014.
+# KDE Finnish translation sprint participants:
+# Author: Artnay
+# Author: Lliehu
+
+kateproject:
+# Copyright © 2012 This_file_is_part_of_KDE
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2012, 2014, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 Tommi Nieminen <translator@legisign.org>
+# Lasse Liehu <lasse.liehu@gmail.com>, 2013, 2014, 2015, 2016.
+# Tommi Nieminen <translator@legisign.org>, 2024.
+# KDE Finnish translation sprint participants:
+# Author: Lliehu
+
+katesearch:
+# Copyright © 2011, 2012 This_file_is_part_of_KDE
+# This file is distributed under the same license as the kde-baseapps package.
+# SPDX-FileCopyrightText: 2012, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 Tommi Nieminen <translator@legisign.org>
+# Lasse Liehu <lasse.liehu@gmail.com>, 2011, 2013, 2014, 2015, 2016, 2017, 2022.
+# Jiri Grönroos <jiri.gronroos+kde@iki.fi>, 2012.
+# Tommi Nieminen <translator@legisign.org>, 2024.
+# KDE Finnish translation sprint participants:
+# Author: Artnay
+# Author: Lliehu
+# Author: Rytilahti
+
+katetextfilter:
+# translation of katetextfilter.po to finnish
+# translation of katetextfilter.po to Finnish
+# Copyright (C) 2003, 2005 Free Software Foundation, Inc.
+# Kim Enkovaara <kim.enkovaara@iki.fi>, 2003.
+# Ilpo Kantonen <ilpo@iki.fi>, 2005.
+# SPDX-FileCopyrightText: 2010, 2018, 2021, 2024 Tommi Nieminen <translator@legisign.org>
+# Lasse Liehu <lasse.liehu@gmail.com>, 2013, 2015, 2022.
+# KDE Finnish translation sprint participants:
+
+kconfigwidgets6:
+# Last-Translator: Tommi Nieminen <translator@legisign.org>
+# Language-Team: Finnish <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: Tommi Nieminen <translator@legisign.org>
+# Language-Team: Finnish <kde-i18n-doc@kde.org>
+
+kxmlgui6:
+# Last-Translator: Tommi Nieminen <translator@legisign.org>
+# Language-Team: Finnish <kde-i18n-doc@kde.org>
+
+lspclient:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 Tommi Nieminen <translator@legisign.org>
+# Tommi Nieminen <translator@legisign.org>, 2024.
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Tommi Nieminen <translator@legisign.org>, 2014, 2020, 2022.
+
+## fr
+
+kate:
+# translation of kate.po to
+# traduction de kate.po en Français
+# Copyright (C) 2002,2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2012, 2013 Free Software Foundation, Inc.
+# Ludovic Grossard <grossard@kde.org>, 2002,2003.
+# Gérard Delafond <gerard@delafond.org>, 2002, 2003, 2004.
+# Matthieu Robin <kde@macolu.org>, 2002.
+# Gilles CAULIER <caulier.gilles@free.fr>, 2003.
+# Charles de Miramon <cmiramon@kde-france.org>, 2003.
+# Matthieu Robin <kde@macolu.org>, 2004, 2006.
+# Nicolas Ternisien <nicolas.ternisien@gmail.com>, 2004, 2005.
+# Nicolas Ternisien <nicolas.ternisien@gmail.com>, 2005, 2008.
+# Matthieu Robin <matthieu@macolu.org>, 2005.
+# Sébastien Renard <Sebastien.Renard@digitalfox.org>, 2008.
+# Joëlle Cornavin <jcorn@free.fr>, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014.
+# Maxime Corteel <mcorteel@gmail.com>, 2014, 2015, 2016, 2017, 2019.
+# Vincent Pinon <vpinon@kde.org>, 2017.
+# Simon Depiets <sdepiets@gmail.com>, 2018, 2019, 2020.
+# William Oprandi <william.oprandi@gmail.com>, 2019.
+# SPDX-FileCopyrightText: 2020-2026 Xavier Besnard <xavier.besnard@kde.org>
+# Xavier Besnard <xavier.besnard@kde.org>, 2023.
+# SPDX-FileCopyrightText: 2026 Olivier Delaune <olivier.delaune@wanadoo.fr>
+
+kateexternaltoolsplugin:
+# SPDX-FileCopyrightText: 2021-2024, 2026 Xavier Besnard <xavier.besnard@kde.org>
+# Simon Depiets <sdepiets@gmail.com>, 2020.
+# Xavier Besnard <xavier.besnard@kde.org>, 2023.
+
+katefiletree:
+# translation of kate.po to
+# traduction de kate.po en Français
+# Copyright (C) 2002,2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2012, 2013 Free Software Foundation, Inc.
+# Ludovic Grossard <grossard@kde.org>, 2002,2003.
+# Gérard Delafond <gerard@delafond.org>, 2002, 2003, 2004.
+# Matthieu Robin <kde@macolu.org>, 2002.
+# Gilles CAULIER <caulier.gilles@free.fr>, 2003.
+# Charles de Miramon <cmiramon@kde-france.org>, 2003.
+# Matthieu Robin <kde@macolu.org>, 2004, 2006.
+# Nicolas Ternisien <nicolas.ternisien@gmail.com>, 2004, 2005.
+# Nicolas Ternisien <nicolas.ternisien@gmail.com>, 2005, 2008.
+# Matthieu Robin <matthieu@macolu.org>, 2005.
+# Sébastien Renard <Sebastien.Renard@digitalfox.org>, 2008.
+# Joëlle Cornavin <jcorn@free.fr>, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014.
+# Maxime Corteel <mcorteel@gmail.com>, 2014.
+# Vincent Pinon <vpinon@kde.org>, 2017, 2019.
+# Simon Depiets <sdepiets@gmail.com>, 2018.
+# SPDX-FileCopyrightText: 2021, 2022, 2024, 2025 Xavier Besnard <xavier.besnard@kde.org>
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to Français
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Nicolas Ternisien <nicolas.ternisien@gmail.com>, 2008.
+# Joëlle Cornavin <jcorn@free.fr>, 2007, 2008, 2009, 2012.
+# SPDX-FileCopyrightText: 2013, 2014, 2024 Xavier Besnard <xavier.besnard@kde.org>
+# Maxime Corteel <mcorteel@gmail.com>, 2018.
+# Simon Depiets <sdepiets@gmail.com>, 2019.
+# Xavier Besnard <xavier.besnard@kde.org>, 2021.
+# Xavier Besnard <xavier.besnard@kde.org>, 2023.
+
+kateproject:
+# translation of kateproject.po to Français
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Joëlle Cornavin <jcorn@free.fr>, 2012, 2013, 2014.
+# Maxime Corteel <mcorteel@gmail.com>, 2014, 2015.
+# Vincent Pinon <vpinon@kde.org>, 2017.
+# Simon Depiets <sdepiets@gmail.com>, 2018, 2019.
+# Thomas Vergnaud <thomas.vergnaud@gmx.fr>, 2020.
+# SPDX-FileCopyrightText: 2021-2026 Xavier Besnard <xavier.besnard@kde.org>
+# Xavier Besnard <xavier.besnard@kde.org>, 2023.
+# SPDX-FileCopyrightText: 2026 Olivier Delaune <olivier.delaune@wanadoo.fr>
+
+katesearch:
+# translation of katesearch.po to Français
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Joëlle Cornavin <jcorn@free.fr>, 2011, 2012, 2013.
+# SPDX-FileCopyrightText: 2013-2014, 2024-2026 Xavier Besnard <xavier.besnard@kde.org>
+# Maxime Corteel <mcorteel@gmail.com>, 2015, 2017, 2019.
+# Vincent Pinon <vpinon@kde.org>, 2017.
+# Simon Depiets <sdepiets@gmail.com>, 2018, 2019.
+# SPDX-FileCopyrightText: 2020, 2021, 2022, 2023 Xavier Besnard <xavier.besnard@kde.org>
+# Xavier Besnard <xavier.besnard@kde.org>, 2023.
+
+katetextfilter:
+# translation of katetextfilter.po to
+# translation of katetextfilter.po to Français
+# Copyright (C) 2002,2003, 2004, 2005, 2007, 2008, 2009 Free Software Foundation, Inc.
+# Laurent Rathle <lrathle@kde-france.org>, 2002,2003.
+# Nicolas Ternisien <nicolast@libertysurf.fr>, 2004.
+# Nicolas Ternisien <nicolas.ternisien@gmail.com>, 2005.
+# Joëlle Cornavin <jcorn@free.fr>, 2007, 2008, 2009, 2012.
+# SPDX-FileCopyrightText: 2013, 2024 Xavier Besnard <xavier.besnard@kde.org>
+# Maxime Corteel <mcorteel@gmail.com>, 2015.
+# Simon Depiets <sdepiets@gmail.com>, 2018.
+# SPDX-FileCopyrightText: 2021, 2023 Xavier Besnard <xavier.besnard@kde.org>
+
+kconfigwidgets6:
+# Last-Translator: Xavier Besnard <xavier.besnard@kde.org>
+# Language-Team: French <French <kde-francophone@kde.org>>
+
+ktexteditor6:
+# Last-Translator: Xavier Besnard <xavier.besnard@kde.org>
+# Language-Team: French <French <kde-francophone@kde.org>>
+
+kxmlgui6:
+# Last-Translator: Xavier Besnard <xavier.besnard@kde.org>
+# Language-Team: French <French <kde-francophone@kde.org>>
+
+lspclient:
+# SPDX-FileCopyrightText: 2020, 2021, 2022, 2023, 2024, 2025, 2026 Xavier Besnard <xavier.besnard@kde.org>
+# Simon Depiets <sdepiets@gmail.com>, 2020.
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Vincent Pinon <vpinon@kde.org>, 2017.
+# SPDX-FileCopyrightText: 2020, 2022, 2024 Xavier Besnard <xavier.besnard@kde.org>
+
+## fy
+
+kate:
+# translation of kate.po to
+# Rinse de Vries <rinsedevries@kde.nl>, 2004, 2005, 2006.
+# Rinse de Vries <RinseDeVries@home.nl>, 2006.
+
+kconfigwidgets6:
+# Last-Translator: Berend Ytsma <berendy@gmail.com>
+# Language-Team: nl <kde-i18n-doc@lists.kde.org>
+
+ktexteditor6:
+# Last-Translator: Berend Ytsma <berendy@gmail.com>
+# Language-Team: Frysk <kde-i18n-fry@kde.org>
+
+ktextwidgets6:
+# Last-Translator: Berend Ytsma <berendy@gmail.com>
+# Language-Team: nl <kde-i18n-doc@lists.kde.org>
+
+kxmlgui6:
+# Last-Translator: Berend Ytsma <berendy@gmail.com>
+# Language-Team: nl <kde-i18n-doc@lists.kde.org>
+
+## ga
+
+kate:
+# translation of kate.po to Irish
+# Copyright (C) 2002 Free Software Foundation, Inc.
+# Séamus Ó Ciardhuáin <seoc@cnds.ucd.ie>, 2002
+# Kevin Scannell <kscanne@gmail.com>, 2009
+# Aindriú Mac Giolla Eoin <aindriu80@yahoo.com>, 2025, 2026.
+# SPDX-FileCopyrightText: 2026 deck <altronic25@protonmail.com>
+
+kate:
+# Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@gmail.com>
+# Language-Team: Irish <gaeilge-gnulinux@lists.sourceforge.net>
+
+kateexternaltoolsplugin:
+# SPDX-FileCopyrightText: 2026 Aindriú Mac Giolla Eoin <aindriu80@yahoo.com>
+
+katefiletree:
+# SPDX-FileCopyrightText: 2026 Aindriú Mac Giolla Eoin <aindriu80@yahoo.com>
+
+katekonsoleplugin:
+# Irish translation of katekonsoleplugin
+# Copyright (C) 2009 This_file_is_part_of_KDE
+# This file is distributed under the same license as the katekonsoleplugin package.
+# Kevin Scannell <kscanne@gmail.com>, 2009.
+# Aindriú Mac Giolla Eoin <aindriu80@gmail.com>, 2025.
+# SPDX-FileCopyrightText: 2026 Charlotte <altronic25@protonmail.com>
+
+kateproject:
+# Irish translation of kateproject
+# Copyright (C) 2012 This_file_is_part_of_KDE
+# This file is distributed under the same license as the kateproject package.
+# Kevin Scannell <kscanne@gmail.com>, 2012.
+# Aindriú Mac Giolla Eoin <aindriu80@gmail.com>, 2025.
+# SPDX-FileCopyrightText: 2025 Charlotte <altronic25@protonmail.com>
+
+katesearch:
+# SPDX-FileCopyrightText: 2026 Aindriú Mac Giolla Eoin <aindriu80@yahoo.com>
+
+katetextfilter:
+# Irish translation of katetextfilter
+# Copyright (C) 2009 This_file_is_part_of_KDE
+# This file is distributed under the same license as the katetextfilter package.
+# Kevin Scannell <kscanne@gmail.com>, 2009.
+# Aindriú Mac Giolla Eoin <aindriu80@gmail.com>, 2025.
+
+kconfigwidgets6:
+# Last-Translator: Kevin Scannell <kscanne@gmail.com>
+# Language-Team: Irish <gaeilge-gnulinux@lists.sourceforge.net>
+
+ktexteditor6:
+# Last-Translator: Kevin Scannell <kscanne@gmail.com>
+# Language-Team: Irish <gaeilge-gnulinux@lists.sourceforge.net>
+
+ktextwidgets6:
+# Last-Translator: Kevin Scannell <kscanne@gmail.com>
+# Language-Team: Irish <gaeilge-gnulinux@lists.sourceforge.net>
+
+kxmlgui6:
+# Last-Translator: Charlotte <altronic25@protonmail.com>
+# Language-Team: Irish Team
+
+lspclient:
+# SPDX-FileCopyrightText: 2026 Aindriú Mac Giolla Eoin <aindriu80@yahoo.com>
+# SPDX-FileCopyrightText: 2026 charlotte <altronic25@protonmail.com>
+
+tabswitcherplugin:
+# SPDX-FileCopyrightText: 2026 Aindriú Mac Giolla Eoin <aindriu80@yahoo.com>
+
+## gl
+
+kate:
+# translation of kate.po to galician
+# Galician translation of kate.
+# Copyright (C) 2002, 2003, 2004, 2006, 2008, 2009 Free Software Foundation, Inc.
+# Xabi García <xabigf@gmx.net>, 2002, 2003, 2004.
+# Xabier García Feal <xabigf@gmx.net>, 2004.
+# Xabi G. Feal <xabigf@gmx.net>, 2006.
+# mvillarino <mvillarino@users.sourceforge.net>, 2008, 2009.
+# Marce Villarino <mvillarino@kde-espana.es>, 2009, 2011, 2012, 2013, 2014.
+# Adrián Chaves Fernández <adriyetichaves@gmail.com>, 2015, 2016, 2017.
+# SPDX-FileCopyrightText: 2024, 2025 Adrián Chaves (Gallaecio)
+
+kateexternaltoolsplugin:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2024 Adrián Chaves (Gallaecio)
+
+katefiletree:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Adrián Chaves Fernández <adriyetichaves@gmail.com>, 2015, 2017.
+# SPDX-FileCopyrightText: 2024, 2025 Adrián Chaves (Gallaecio)
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to galician
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# mvillarino <mvillarino@users.sourceforge.net>, 2007, 2008, 2009.
+# Marce Villarino <mvillarino@gmail.com>, 2009, 2013.
+# Adrián Chaves Fernández <adriyetichaves@gmail.com>, 2015, 2017.
+# SPDX-FileCopyrightText: 2024 Adrián Chaves (Gallaecio)
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Marce Villarino <mvillarino@kde-espana.es>, 2012, 2013.
+# Adrián Chaves Fernández <adriyetichaves@gmail.com>, 2015, 2016.
+# SPDX-FileCopyrightText: 2023, 2024, 2025 Adrián Chaves (Gallaecio)
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Marce Villarino <mvillarino@kde-espana.es>, 2012, 2013.
+# Adrián Chaves Fernández <adriyetichaves@gmail.com>, 2015, 2017.
+# SPDX-FileCopyrightText: 2023, 2024, 2025 Adrián Chaves (Gallaecio)
+
+katetextfilter:
+# translation of katetextfilter.po to galician
+# SPDX-FileCopyrightText: 2024 Adrián Chaves (Gallaecio)
+# mvillarino <mvillarino@users.sourceforge.net>, 2006, 2007, 2008, 2009.
+# Xabi G. Feal <xabigf@gmx.net>, 2006.
+# Marce Villarino <mvillarino@gmail.com>, 2009, 2013.
+# Adrián Chaves Fernández (Gallaecio) <adriyetichaves@gmail.com>, 2015.
+
+kconfigwidgets6:
+# Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.io>
+# Language-Team: Proxecto Trasno (proxecto@trasno.gal)
+
+ktexteditor6:
+# Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>
+# Language-Team: Proxecto Trasno (proxecto@trasno.gal)
+
+kxmlgui6:
+# Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>
+# Language-Team: Proxecto Trasno (proxecto@trasno.gal)
+
+lspclient:
+# Copyright (C) 2023 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2023, 2024, 2025 Adrián Chaves (Gallaecio)
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Adrián Chaves Fernández <adriyetichaves@gmail.com>, 2015.
+# Adrián Chaves (Gallaecio) <adrian@chaves.io>, 2023.
+
+## hi
+
+kate:
+# translation of kate.po to Hindi
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Ravishankar Shrivastava <raviratlami@yahoo.com>, 2008.
+# G Karunakar <karunakar@indlinux.org>, 2017.
+# Raghavendra Kamath <raghu@raghukamath.com>, 2021.
+# SPDX-FileCopyrightText: 2024 kali <skkalwar999@gmail.com>
+
+kate:
+# Last-Translator: kali <skkalwar999@gmail.com>
+# Language-Team: Sanskrit <kde-i18n-doc@kde.org>
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to Hindi
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Ravishankar Shrivastava <raviratlami@yahoo.com>, 2008.
+# G Karunakar <karunakar@indlinux.org>, 2017.
+
+kconfigwidgets6:
+# Last-Translator: kali <skkalwar999@gmail.com>
+# Language-Team: Sanskrit <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: kali <skkalwar999@gmail.com>
+# Language-Team: Sanskrit <kde-i18n-doc@kde.org>
+
+ktextwidgets6:
+# Last-Translator: kali <skkalwar999@gmail.com>
+# Language-Team: Hindi <kde-i18n-doc@kde.org>
+
+kxmlgui6:
+# Last-Translator: kali <skkalwar999@gmail.com>
+# Language-Team: Hindi <kde-i18n-doc@kde.org>
+
+## hne
+
+kate:
+# translation of kate.po to Hindi
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Ravishankar Shrivastava <raviratlami@yahoo.com>, 2008.
+# Ravishankar Shrivastava <raviratlami@aol.in>, 2009.
+
+kate:
+# Last-Translator: Ravishankar Shrivastava <raviratlami@aol.in>
+# Language-Team: Hindi <kde-i18n-doc@lists.kde.org>
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to Hindi
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Ravishankar Shrivastava <raviratlami@yahoo.com>, 2008.
+# Ravishankar Shrivastava <raviratlami@aol.in>, 2009.
+
+kconfigwidgets6:
+# Last-Translator: Ravishankar Shrivastava <raviratlami@aol.in>
+# Language-Team: Hindi <kde-i18n-doc@lists.kde.org>
+
+kparts6:
+# Last-Translator: Ravishankar Shrivastava <raviratlami@aol.in>
+# Language-Team: Hindi <kde-i18n-doc@lists.kde.org>
+
+ktextwidgets6:
+# Last-Translator: Ravishankar Shrivastava <raviratlami@aol.in>
+# Language-Team: Hindi <kde-i18n-doc@lists.kde.org>
+
+kxmlgui6:
+# Last-Translator: Ravishankar Shrivastava <raviratlami@aol.in>
+# Language-Team: Hindi <kde-i18n-doc@lists.kde.org>
+
+## hr
+
+kate:
+# Translation of kate to Croatian
+# Marko Dimjasevic <marko@dimjasevic.net>, 2009.
+# Andrej Dundovic <adundovi@gmail.com>, 2010.
+
+kconfigwidgets6:
+# Last-Translator: Marko Dimjašević <marko@dimjasevic.net>
+# Language-Team: Croatian <kde-croatia-list@lists.sourceforge.net>
+
+kio6:
+# Last-Translator: Igor Dobrača <igor.dobraca@skole.hr>
+# Language-Team: Croatian <kde-croatia-list@lists.sourceforge.net>
+
+kparts6:
+# Last-Translator: Marko Dimjašević <marko@dimjasevic.net>
+# Language-Team: Croatian <kde-croatia-list@lists.sourceforge.net>
+
+ktexteditor6:
+# Last-Translator: Marko Dimjasevic <marko@dimjasevic.net>
+# Language-Team: Croatian <kde-croatia-list@lists.sourceforge.net>
+
+ktextwidgets6:
+# Last-Translator: Marko Dimjašević <marko@dimjasevic.net>
+# Language-Team: Croatian <kde-croatia-list@lists.sourceforge.net>
+
+kxmlgui6:
+# Last-Translator: Igor Dobrača <igor.dobraca@skole.hr>
+# Language-Team: Croatian <kde-croatia-list@lists.sourceforge.net>
+
+## hsb
+
+kate:
+# translation of kate.po to Hornjoserbšćina
+# <hertn@gmx.de>, 2005.
+
+kconfigwidgets6:
+# Last-Translator: Eduard Werner <edi.werner@gmx.de>
+# Language-Team: en_US <kde-i18n-doc@lists.kde.org>
+
+kparts6:
+# Last-Translator: Eduard Werner <edi.werner@gmx.de>
+# Language-Team: en_US <kde-i18n-doc@lists.kde.org>
+
+ktexteditor6:
+# Last-Translator: Eduard Werner <edi.werner@gmx.de>
+# Language-Team: en_US <kde-i18n-doc@lists.kde.org>
+
+ktextwidgets6:
+# Last-Translator: Eduard Werner <edi.werner@gmx.de>
+# Language-Team: en_US <kde-i18n-doc@lists.kde.org>
+
+kxmlgui6:
+# Last-Translator: Eduard Werner <edi.werner@gmx.de>
+# Language-Team: en_US <kde-i18n-doc@lists.kde.org>
+
+## hu
+
+kate:
+# Tamas Szanto <tszanto@interware.hu>, 2001.
+# Kristóf Kiszel <ulysses@kubuntu.org>, 2011, 2014, 2015.
+# Balázs Úr <urbalazs@gmail.com>, 2012, 2013, 2014.
+# Kiszel Kristóf <kiszel.kristof@gmail.com>, 2017.
+# SPDX-FileCopyrightText: 2021, 2022, 2024 Kristof Kiszel <ulysses@fsf.hu>
+
+kateexternaltoolsplugin:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2021, 2022, 2024 Kristof Kiszel <ulysses@fsf.hu>
+
+katefiletree:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Kristóf Kiszel <ulysses@kubuntu.org>, 2014.
+# SPDX-FileCopyrightText: 2021, 2024 Kristof Kiszel <ulysses@fsf.hu>
+
+katekonsoleplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Tamas Szanto <tszanto@interware.hu>, 2008.
+# Kristóf Kiszel <ulysses@kubuntu.org>, 2011, 2014.
+# Balázs Úr <urbalazs@gmail.com>, 2014.
+# SPDX-FileCopyrightText: 2021, 2024 Kristof Kiszel <ulysses@fsf.hu>
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Balázs Úr <urbalazs@gmail.com>, 2012, 2013.
+# Kristóf Kiszel <ulysses@kubuntu.org>, 2014, 2015.
+# Kiszel Kristóf <kiszel.kristof@gmail.com>, 2017.
+# SPDX-FileCopyrightText: 2021-2022, 2026 Kristof Kiszel <ulysses@fsf.hu>
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Kristóf Kiszel <ulysses@kubuntu.org>, 2011, 2012, 2014, 2015.
+# Balázs Úr <urbalazs@gmail.com>, 2012, 2013.
+# Kiszel Kristóf <kiszel.kristof@gmail.com>, 2017.
+# SPDX-FileCopyrightText: 2021, 2022, 2024 Kristof Kiszel <ulysses@fsf.hu>
+
+katetextfilter:
+# Tamas Szanto <tszanto@interware.hu>, 2001.
+# Kristóf Kiszel <ulysses@kubuntu.org>, 2011, 2015.
+# Balázs Úr <urbalazs@gmail.com>, 2013.
+# Kristof Kiszel <ulysses@fsf.hu>, 2021.
+
+kconfigwidgets6:
+# Last-Translator: Kristof Kiszel <ulysses@fsf.hu>
+# Language-Team: Hungarian <kde-l10n-hu@kde.org>
+
+kio6:
+# Last-Translator: Kristof Kiszel <ulysses@fsf.hu>
+# Language-Team: Hungarian <kde-l10n-hu@kde.org>
+
+ktexteditor6:
+# Last-Translator: Kristof Kiszel <ulysses@fsf.hu>
+# Language-Team: Hungarian <kde-l10n-hu@kde.org>
+
+kxmlgui6:
+# Last-Translator: Kristof Kiszel <ulysses@fsf.hu>
+# Language-Team: Hungarian <kde-l10n-hu@kde.org>
+
+lspclient:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2021, 2022, 2024 Kristof Kiszel <ulysses@fsf.hu>
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Kristóf Kiszel <ulysses@kubuntu.org>, 2014.
+# SPDX-FileCopyrightText: 2021, 2024 Kristof Kiszel <ulysses@fsf.hu>
+
+## ia
+
+kate:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2011, 2012, 2013, 2014, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 g.sora <g.sora@tiscali.it>
+# giovanni <g.sora@tiscali.it>, 2024, 2025.
+
+kateexternaltoolsplugin:
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2019, 2020, 2021, 2022, 2023, 2026 Giovanni Sora <g.sora@tiscali.it>
+
+katefiletree:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2014, 2016, 2019, 2021, 2022, 2024, 2025, 2026 Giovanni Sora <g.sora@tiscali.it>
+
+katekonsoleplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# g.sora <g.sora@tiscali.it>, 2011, 2013, 2014, 2019, 2020, 2021, 2023, 2024.
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2012, 2013, 2014, 2016, 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 Giovanni Sora <g.sora@tiscali.it>
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2011, 2012, 2013, 2014, 2016, 2017, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 g.sora <g.sora@tiscali.it>
+
+katetextfilter:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2011, 2013, 2016, 2018, 2021, 2024 g.sora <g.sora@tiscali.it>
+
+kconfigwidgets6:
+# Last-Translator: giovanni <g.sora@tiscali.it>
+# Language-Team: Interlingua <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: giovanni <g.sora@tiscali.it>
+# Language-Team: Italian <kde-i18n-doc@kde.org>
+
+kxmlgui6:
+# Last-Translator: giovanni <g.sora@tiscali.it>
+# Language-Team: Interlingua <kde-i18n-doc@kde.org>
+
+lspclient:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2019, 2020, 2021, 2022, 2023, 2024, 2026 Giovanni Sora <g.sora@tiscali.it>
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Giovanni Sora <g.sora@tiscali.it>, 2015, 2017, 2021, 2022.
+
+## id
+
+kate:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the kate package.
+# Arif Budiman <arifpedia@gmail.com>, 2014, 2017.
+# Andhika Padmawan <andhika.padmawan@gmail.com>, 2014.
+# SPDX-FileCopyrightText: 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024 Wantoyo <wantoyek@gmail.com>
+# Linerly <linerly@protonmail.com>, 2022.
+
+kate:
+# Last-Translator: Wantoyèk <wantoyek@gmail.com>
+# Language-Team: https://t.me/Localizations_KDE_Indonesia
+
+kateexternaltoolsplugin:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Wantoyo <wantoyek@gmail.com>, 2019, 2021, 2022.
+
+katefiletree:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Budiman Jojo <budimanjojo@gmail.com>, 2014.
+# SPDX-FileCopyrightText: 2017, 2018, 2019, 2020, 2021, 2024 Wantoyo <wantoyek@gmail.com>
+# Translators:
+
+katekonsoleplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Budiman Jojo <budimanjojo@gmail.com>, 2014.
+# Wantoyo <wantoyek@gmail.com>, 2017, 2018, 2019.
+# Translators:
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Budiman Jojo <budimanjojo@gmail.com>, 2014.
+# SPDX-FileCopyrightText: 2017, 2018, 2019, 2021, 2022, 2024 Wantoyo <wantoyek@gmail.com>
+# Translators:
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Budiman Jojo <budimanjojo@gmail.com>, 2014.
+# Rendiyono Wahyu Saputro <rendi.7936@gmail.com>, 2015.
+# Wantoyo <wantoyek@gmail.com>, 2017, 2018, 2019, 2020, 2022.
+# Translators:
+
+katetextfilter:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Wantoyo <wantoyek@gmail.com>, 2019.
+
+kconfigwidgets6:
+# Last-Translator: Wantoyèk <wantoyek@gmail.com>
+# Language-Team: Indonesian <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: Wantoyèk <wantoyek@gmail.com>
+# Language-Team: Indonesian <kde-i18n-doc@kde.org>
+
+ktextwidgets6:
+# Last-Translator: Wantoyo <wantoyek@gmail.com>
+# Language-Team: Indonesian <kde-i18n-doc@kde.org>
+
+kxmlgui6:
+# Last-Translator: Wantoyèk <wantoyek@gmail.com>
+# Language-Team: https://t.me/Localizations_KDE_Indonesia
+
+lspclient:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Wantoyo <wantoyek@gmail.com>, 2019, 2020.
+
+tabswitcherplugin:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Rendiyono Wahyu Saputro <rendi.7936@gmail.com>, 2015
+# Translators:
+
+## ie
+
+kate:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+kate:
+# Last-Translator: OIS <mistresssilvara@hotmail.com>
+# Language-Team: Interlingue <kde-i18n-doc@kde.org>
+
+katefiletree:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+katetextfilter:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+kxmlgui6:
+# Last-Translator: OIS <mistresssilvara@hotmail.com>
+# Language-Team: kde-i18n-doc@kde.org
+
+## is
+
+kate:
+# translation of kate.po to Icelandic
+# Bjarni R. Einarsson, <bre@mmedia.is>, 1998.
+# Richard Allen <ra@ra.is>, 1999.
+# Pjetur G. Hjaltason <pjetur@pjetur.net>, 2003.
+# Arnar Leósson <leosson@frisurf.no>, 2003.
+# Börkur Ingi Jónsson <berkz@internet.is>, 2004.
+# Arnar Leosson <leosson@frisurf.no>, 2004, 2005.
+# SPDX-FileCopyrightText: 2009, 2011, 2015, 2025, 2026 Sveinn í Felli <sveinki@nett.is>
+# SPDX-FileCopyrightText: 2023, 2024 Guðmundur Erlingsson <gudmundure@gmail.com>
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to Icelandic
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Sveinn í Felli <sveinki@nett.is>, 2011.
+# SPDX-FileCopyrightText: 2023, 2024 Guðmundur Erlingsson <gudmundure@gmail.com>
+
+katesearch:
+# translation of katesearch.po to Icelandic
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2011, 2025 Sveinn í Felli <sveinki@nett.is>
+# SPDX-FileCopyrightText: 2023, 2024 Guðmundur Erlingsson <gudmundure@gmail.com>
+
+katetextfilter:
+# translation of katetextfilter.po to Icelandic
+# Copyright (C) 2003, 2005, 2009, 2011 Free Software Foundation, Inc.
+# Pjetur G. Hjaltason <pjetur@pjetur.net>, 2003.
+# Arnar Leosson <leosson@frisurf.no>, 2005.
+# Sveinn í Felli <sveinki@nett.is>, 2011.
+# SPDX-FileCopyrightText: 2023 Guðmundur Erlingsson <gudmundure@gmail.com>
+
+kconfigwidgets6:
+# Last-Translator: Sveinn í Felli <sv1@fellsnet.is>
+# Language-Team: Icelandic
+
+ktexteditor6:
+# Last-Translator: Sveinn í Felli <sv1@fellsnet.is>
+# Language-Team: Icelandic
+
+kxmlgui6:
+# Last-Translator: Sveinn í Felli <sv1@fellsnet.is>
+# Language-Team: Icelandic
+
+## it
+
+kate:
+# translation of kate.po to Italian
+# Andrea Rizzi <rizzi@kde.org>, 2003, 2004, 2005.
+# Andrea RIZZI <arizzi@pi.infn.it>, 2004.
+# Andrea RIZZI <rizzi@kde.org>, 2004, 2005.
+# Andrea Celli <andrea.celli@libero.it>, 2005, 2006.
+# Andrea Celli <andrea.celli@libero.it>, 2006.
+# Federico Zenith <federico.zenith@member.fsf.org>, 2007, 2008, 2009.
+# Nicola Ruggero <nicola@nxnt.org>, 2008, 2009, 2010, 2011, 2012, 2013.
+# Pino Toscano <toscano.pino@tiscali.it>, 2013.
+# Vincenzo Reale <smart2128vr@gmail.com>, 2014.
+# SPDX-FileCopyrightText: 2016-2026 Paolo Zamponi <feus73@gmail.com>
+
+katefiletree:
+# translation of kate.po to Italian
+# Andrea Rizzi <rizzi@kde.org>, 2003, 2004, 2005.
+# Andrea RIZZI <arizzi@pi.infn.it>, 2004.
+# Andrea RIZZI <rizzi@kde.org>, 2004, 2005.
+# Andrea Celli <andrea.celli@libero.it>, 2005, 2006.
+# Andrea Celli <andrea.celli@libero.it>, 2006.
+# Federico Zenith <federico.zenith@member.fsf.org>, 2007, 2008, 2009.
+# Nicola Ruggero <nicola@nxnt.org>, 2008, 2009, 2010, 2011, 2012, 2013.
+# Pino Toscano <toscano.pino@tiscali.it>, 2013.
+# Vincenzo Reale <smart2128vr@gmail.com>, 2014.
+# SPDX-FileCopyrightText: 2016, 2018-2019, 2021-2022, 2024-2026 Paolo Zamponi <feus73@gmail.com>
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to Italian
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Federico Zenith <federico.zenith@member.fsf.org>, 2007, 2008, 2009.
+# Federico Zenith <zenith@chemeng.ntnu.no>, 2008, 2014.
+# SPDX-FileCopyrightText: 2017, 2019, 2021, 2023, 2024 Paolo Zamponi <feus73@gmail.com>
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Nicola Ruggero <nicola@nxnt.org>, 2013.
+# Vincenzo Reale <smart2128vr@gmail.com>, 2014.
+# SPDX-FileCopyrightText: 2016, 2018-2019, 2021-2026 Paolo Zamponi <feus73@gmail.com>
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the kate package.
+# Federico Zenith <federico.zenith@member.fsf.org>, 2011, 2012, 2013, 2014, 2015.
+# SPDX-FileCopyrightText: 2016-2026 Paolo Zamponi <feus73@gmail.com>
+
+katetextfilter:
+# translation of katetextfilter.po to Italian
+# Copyright (C) 2003, 2005, 2007 Free Software Foundation, Inc.
+# Daniele Medri <madrid@linuxmeeting.net>, 2003, 2005.
+# Marco L. Spolaore <mspolaore@e-tree.com>, 2005.
+# Federico Zenith <federico.zenith@member.fsf.org>, 2007, 2010, 2013, 2015.
+# SPDX-FileCopyrightText: 2018, 2021, 2024 Paolo Zamponi <feus73@gmail.com>
+
+kconfigwidgets6:
+# Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>
+# Language-Team: Italian <kde-i18n-it@kde.org>
+
+ktexteditor6:
+# Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>
+# Language-Team: Italian <kde-i18n-it@kde.org>
+
+kxmlgui6:
+# Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>
+# Language-Team: Italian <kde-i18n-it@kde.org>
+
+lspclient:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2019-2026 Paolo Zamponi <feus73@gmail.com>
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Vincenzo Reale <smart2128vr@gmail.com>, 2014, 2020, 2022.
+
+## ja
+
+kate:
+# Translation of kate into Japanese.
+# This file is distributed under the same license as the kdesdk package.
+# Noboru Sinohara <shinobo@leo.bekkoame.ne.jp>, 2002.
+# Taiki Komoda <kom@kde.gr.jp>, 2002, 2003, 2004, 2005.
+# AWASHIRO Ikuya <ikuya@oooug.jp>, 2004.
+# Kurose Shushi <md81@bird.email.ne.jp>, 2004.
+# oki <s-ooki@mic.jp>, 2004.
+# Shinsaku Nakagawa <shinsaku@users.sourceforge.jp>, 2004.
+# Toyohiro Asukai <toyohiro@ksmplus.com>, 2004.
+# hu <hu_renraku@yahoo.co.jp>, 2005.
+# Shinichi Tsunoda <tsuno@ngy.1st.ne.jp>, 2005.
+# Tom Mishima <tom340@kde.gr.jp>, 2005.
+# Yukiko Bando <ybando@k6.dion.ne.jp>, 2006, 2007, 2008, 2009.
+# Fumiaki Okushi <okushi@kde.gr.jp>, 2005, 2006, 2011, 2012, 2013.
+# SPDX-FileCopyrightText: 2024 Ryuichi Yamada <ryuichi_ya220@outlook.jp>
+# SPDX-FileCopyrightText: 2026 Mint <5602mint@gmail.com>
+
+katekonsoleplugin:
+# Translation of katekonsoleplugin into Japanese.
+# This file is distributed under the same license as the kdesdk package.
+# Noboru Sinohara <shinobo@leo.bekkoame.ne.jp>, 2002.
+# Taiki Komoda <kom@kde.gr.jp>, 2002, 2003, 2004, 2005.
+# AWASHIRO Ikuya <ikuya@oooug.jp>, 2004.
+# Kurose Shushi <md81@bird.email.ne.jp>, 2004.
+# oki <s-ooki@mic.jp>, 2004.
+# Shinsaku Nakagawa <shinsaku@users.sourceforge.jp>, 2004.
+# Toyohiro Asukai <toyohiro@ksmplus.com>, 2004.
+# hu <hu_renraku@yahoo.co.jp>, 2005.
+# Shinichi Tsunoda <tsuno@ngy.1st.ne.jp>, 2005.
+# Tom Mishima <tom340@kde.gr.jp>, 2005.
+# Yukiko Bando <ybando@k6.dion.ne.jp>, 2006, 2007, 2008.
+# Fumiaki Okushi <okushi@kde.gr.jp>, 2005, 2006, 2011, 2014.
+
+kateproject:
+# SPDX-FileCopyrightText: 2026 Mint <5602mint@gmail.com>
+
+katesearch:
+# SPDX-FileCopyrightText: 2026 Mint <5602mint@gmail.com>
+
+kconfigwidgets6:
+# Last-Translator: UTUMI Hirosi <utuhiro78@yahoo.co.jp>
+# Language-Team: Japanese <kde-jp@kde.org>
+
+ktexteditor6:
+# Last-Translator: Fumiaki Okushi <okushi@kde.gr.jp>
+# Language-Team: Japanese <kde-jp@kde.org>
+
+kxmlgui6:
+# Last-Translator: Ryuichi Yamada <ryuichi_ya220@outlook.jp>
+# Language-Team: Japanese <kde-jp@kde.org>
+
+tabswitcherplugin:
+# SPDX-FileCopyrightText: 2026 Mint <5602mint@gmail.com>
+
+## ka
+
+kate:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+katefiletree:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+katekonsoleplugin:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+kateproject:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+katesearch:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+katetextfilter:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+kconfigwidgets6:
+# Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>
+# Language-Team: Georgian <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>
+# Language-Team: Georgian <kde-i18n-doc@kde.org>
+
+kxmlgui6:
+# Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>
+# Language-Team: Georgian <kde-i18n-doc@kde.org>
+
+lspclient:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+tabswitcherplugin:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+## kk
+
+kate:
+# translation of kate.po to Karakh
+# Sairan Kikkarin <sairan@computer.org>, 2005, 2006, 2007, 2008.
+# Sairan Kikkarin <sairan@computer.org>, 2010, 2011, 2012, 2013.
+
+kate:
+# Last-Translator: Sairan Kikkarin <sairan@computer.org>
+# Language-Team: Kazakh <kde-i18n-doc@kde.org>
+
+katekonsoleplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Sairan Kikkarin <sairan@computer.org>, 2010, 2013.
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Sairan Kikkarin <sairan@computer.org>, 2012, 2013.
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Sairan Kikkarin <sairan@computer.org>, 2011, 2012, 2013.
+
+kconfigwidgets6:
+# Last-Translator: Sairan Kikkarin <sairan@computer.org>
+# Language-Team: Kazakh <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: Sairan Kikkarin <sairan@computer.org>
+# Language-Team: Kazakh <kde-i18n-doc@kde.org>
+
+ktextwidgets6:
+# Last-Translator: Sairan Kikkarin <sairan@computer.org>
+# Language-Team: Kazakh <kde-i18n-doc@kde.org>
+
+kxmlgui6:
+# Last-Translator: Sairan Kikkarin <sairan@computer.org>
+# Language-Team: Kazakh <kde-i18n-doc@kde.org>
+
+## km
+
+kate:
+# translation of kate.po to Khmer
+# Khoem Sokhem <khoemsokhem@khmeros.info>, 2006, 2007, 2008, 2009, 2010.
+# Chan Sambathratanak <ratanak@khmeros.info>, 2011.
+
+kate:
+# Last-Translator: Chan Sambathratanak <ratanak@khmeros.info>
+# Language-Team: Khmer <support@khmeros.info>
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to Khmer
+# Khoem Sokhem <khoemsokhem@khmeros.info>, 2008, 2009, 2010.
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+
+katesearch:
+# translation of katesearch.po to Khmer
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Khoem Sokhem <khoemsokhem@khmeros.info>, 2011.
+# sutha <sutha@khmeros.info>, 2012.
+
+kconfigwidgets6:
+# Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>
+# Language-Team: Khmer
+
+ktexteditor6:
+# Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>
+# Language-Team: Khmer
+
+ktextwidgets6:
+# Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>
+# Language-Team: Khmer
+
+kxmlgui6:
+# Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>
+# Language-Team: Khmer
+
+## ko
+
+kate:
+# Korean messages for kate
+# Copyright (C) 2001 Free Software Foundation, Inc.
+# Sae-keun Kim <segni@susekorea.net>, 2001.
+# Louis JANG <louis@mizi.com>, 2001.
+# Lee Seok <ddoman@kde.or.kr>, 2004.
+# SPDX-FileCopyrightText: 2008-2009, 2011-2026 Shinjo Park <kde@peremen.name>
+# Cedna <sptcedna@gmail.com>, 2010.
+# JungHee Lee <daemul72@gmail.com>, 2019.
+
+kateexternaltoolsplugin:
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2019, 2020, 2021, 2022, 2023, 2026 Shinjo Park <kde@peremen.name>
+
+katefiletree:
+# Korean messages for kate
+# Copyright (C) 2001 Free Software Foundation, Inc.
+# Sae-keun Kim <segni@susekorea.net>, 2001.
+# Louis JANG <louis@mizi.com>, 2001.
+# Lee Seok <ddoman@kde.or.kr>, 2004.
+# SPDX-FileCopyrightText: 2008, 2009, 2011, 2012, 2013, 2014, 2015, 2016, 2019, 2020, 2021, 2022, 2023, 2024, 2025 Shinjo Park <kde@peremen.name>
+# Cedna <sptcedna@gmail.com>, 2010.
+
+katekonsoleplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2008, 2010, 2014, 2018, 2020, 2021, 2023, 2024 Shinjo Park <kde@peremen.name>
+# Minori Hiraoka <minori@mnetwork.co.kr>, 2018.
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2012-2016, 2019-2026 Shinjo Park <kde@peremen.name>
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 Shinjo Park <kde@peremen.name>
+
+katetextfilter:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2008, 2010, 2014, 2015, 2018, 2021, 2024 Shinjo Park <kde@peremen.name>
+
+kconfigwidgets6:
+# Last-Translator: Shinjo Park <kde@peremen.name>
+# Language-Team: Korean <kde-kr@kde.org>
+
+ktexteditor6:
+# Last-Translator: Shinjo Park <kde@peremen.name>
+# Language-Team: Korean <kde-kr@kde.org>
+
+kxmlgui6:
+# Last-Translator: Shinjo Park <kde@peremen.name>
+# Language-Team: Korean <kde-kr@kde.org>
+
+lspclient:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 Shinjo Park <kde@peremen.name>
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Shinjo Park <kde@peremen.name>, 2015, 2021, 2022.
+
+## ku
+
+kate:
+# translation of kate.po to Kurdish
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Erdal Ronahi <erdal.ronahi@nospam.gmail.com>, 2007, 2008.
+
+kconfigwidgets6:
+# Last-Translator: Erdal Ronahî <erdal.ronahi@nospam.gmail.com>
+# Language-Team: Kurdish Team http://pckurd.net
+
+kparts6:
+# Last-Translator: Erdal Ronahî <erdal.ronahi@nospam.gmail.com>
+# Language-Team: Kurdish Team http://pckurd.net
+
+ktexteditor6:
+# Last-Translator: Erdal Ronahi <erdal.ronahi@nospam.gmail.com>
+# Language-Team: Kurdish <ubuntu-l10n-kur@lists.ubuntu.com>
+
+ktextwidgets6:
+# Last-Translator: Erdal Ronahî <erdal.ronahi@nospam.gmail.com>
+# Language-Team: Kurdish Team http://pckurd.net
+
+kxmlgui6:
+# Last-Translator: Erdal Ronahî <erdal.ronahi@nospam.gmail.com>
+# Language-Team: Kurdish Team http://pckurd.net
+
+## lt
+
+kate:
+# translation of kate.po to Lithuanian
+# Ričardas Čepas <rch@richard.eu.org>, 2002.
+# Donatas Glodenis <dgvirtual@akl.lt>, 2004-2005.
+# Tomas Straupis <tomasstraupis@gmail.com>, 2010, 2011.
+# Remigijus Jarmalavičius <remigijus@jarmalavicius.lt>, 2011, 2012.
+# Liudas Ališauskas <liudas@akmc.lt>, 2012, 2013, 2015.
+# Mindaugas Baranauskas <opensuse.lietuviu.kalba@gmail.com>, 2015, 2016, 2017.
+
+katefiletree:
+# Lithuanian translations for trunk-kf package.
+# Copyright (C) 2014 This_file_is_part_of_KDE
+# This file is distributed under the same license as the trunk-kf package.
+# Automatically generated, 2014.
+# Mindaugas Baranauskas <opensuse.lietuviu.kalba@gmail.com>, 2017.
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to Lithuanian
+# This file is distributed under the same license as the katekonsoleplugin package.
+# Donatas Glodenis <dgvirtual@akl.lt>, 2007.
+# Remigijus Jarmalavičius <remigijus@jarmalavicius.lt>, 2011.
+# Liudas Ališauskas <liudas@akmc.lt>, 2012.
+
+kateproject:
+# Lithuanian translations for l package.
+# Copyright (C) 2012 This_file_is_part_of_KDE
+# This file is distributed under the same license as the l package.
+# Automatically generated, 2012.
+# Liudas Alisauskas <liudas@akmc.lt>, 2013.
+# Liudas Ališauskas <liudas@aksioma.lt>, 2014.
+
+katesearch:
+# Lithuanian translations for l package.
+# Copyright (C) 2011 This_file_is_part_of_KDE
+# This file is distributed under the same license as the l package.
+# Automatically generated, 2011.
+# Remigijus Jarmalavičius <remigijus@jarmalavicius.lt>, 2011, 2012.
+# Liudas Ališauskas <liudas@akmc.lt>, 2012, 2013.
+# Mindaugas Baranauskas <opensuse.lietuviu.kalba@gmail.com>, 2017.
+
+kconfigwidgets6:
+# Last-Translator: Moo <<>>
+# Language-Team: Lithuanian <kde-i18n-lt@kde.org>
+
+kio6:
+# Last-Translator: Moo
+# Language-Team: Lithuanian <kde-i18n-lt@kde.org>
+
+ktexteditor6:
+# Last-Translator: Mindaugas Baranauskas <opensuse.lietuviu.kalba@gmail.com>
+# Language-Team: Lithuanian <kde-i18n-lt@kde.org>
+
+ktextwidgets6:
+# Last-Translator: Moo
+# Language-Team: Lithuanian <kde-i18n-lt@kde.org>
+
+kxmlgui6:
+# Last-Translator: Andrius Štikonas <andrius@stikonas.eu>
+# Language-Team: Lithuanian <kde-i18n-lt@kde.org>
+
+tabswitcherplugin:
+# Lithuanian translations for trunk-kf package.
+# Copyright (C) 2014 This_file_is_part_of_KDE
+# This file is distributed under the same license as the trunk-kf package.
+# Automatically generated, 2014.
+# liudas@aksioma.lt <liudas@aksioma.lt>, 2014.
+
+## lv
+
+kate:
+# translation of kate.po to Latvian
+# Copyright (C) 2006, 2007, 2008, 2012 Free Software Foundation, Inc.
+# Maris Nartiss <maris.nartiss@gmail.com>, 2006.
+# Maris Nartiss <maris.kde@gmail.com>, 2006, 2008, 2012.
+# Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008, 2010.
+# Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
+# Einars Sprugis <einars8@gmail.com>, 2012.
+# Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2012.
+# SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
+
+katefiletree:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2024, 2025 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to Latvian
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008.
+# Maris Nartiss <maris.kde@gmail.com>, 2008.
+# Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
+# Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011, 2012.
+# SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
+
+kateproject:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2024, 2025 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
+
+katesearch:
+# translation of katesearch.po to Latvian
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Einars Sprugis <einars8@gmail.com>, 2011.
+# Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2012.
+# Maris Nartiss <maris.kde@gmail.com>, 2012.
+# SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
+
+katetextfilter:
+# translation of katetextfilter.po to Latvian
+# Copyright (C) 2008 Free Software Foundation, Inc.
+# Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008, 2010.
+# Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2012.
+# SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
+
+kconfigwidgets6:
+# Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>
+# Language-Team: Latvian <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>
+# Language-Team: Latvian <kde-i18n-doc@kde.org>
+
+kxmlgui6:
+# Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>
+# Language-Team: Latvian <kde-i18n-doc@kde.org>
+
+lspclient:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2024, 2025 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
+
+tabswitcherplugin:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
+
+## mai
+
+kate:
+# translation of kate.po to Maithili
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Rajesh Ranjan <rajesh672@gmail.com>, 2010.
+
+kate:
+# Last-Translator: Rajesh Ranjan <rajesh672@gmail.com>
+# Language-Team: Maithili <bhashaghar@googlegroups.com>
+
+kconfigwidgets6:
+# Last-Translator: Rajesh Ranjan <rranjan@redhat.com>
+# Language-Team: Hindi <fedora-trans-hi@redhat.com>
+
+kio6:
+# Last-Translator: Rajesh Ranjan <rajesh672@gmail.com>
+# Language-Team: Maithili <maithili.sf.net>
+
+ktexteditor6:
+# Last-Translator: Rajesh Ranjan <rajesh672@gmail.com>
+# Language-Team: Maithili <maithili.sf.net>
+
+ktextwidgets6:
+# Last-Translator: Rajesh Ranjan <rranjan@redhat.com>
+# Language-Team: Hindi <fedora-trans-hi@redhat.com>
+
+kxmlgui6:
+# Last-Translator: Rajesh Ranjan <rranjan@redhat.com>
+# Language-Team: Hindi <fedora-trans-hi@redhat.com>
+
+## mk
+
+kate:
+# translation of kate.po to Macedonian
+# Copyright (C) 2000,2002,2003, 2004, 2005, 2006, 2007 Free Software Foundation, Inc.
+# Damjan Janevski <miopa@usa.net>, 2000.
+# Maratonec 4 <maraton@localhost.localdomain>, 2002.
+# Arangel Angov <ufo@linux.net.mk>, 2002,2003.
+# Novica Nakov <novica@bagra.net.mk>, 2003.
+# Bozidar Proevski <bobibobi@freemail.com.mk>, 2004, 2005, 2006, 2007.
+# Kiril Angelov <angelovkiril@yahoo.com>, 2005.
+
+kconfigwidgets6:
+# Last-Translator: Bozidar Proevski <bobibobi@freemail.com.mk>
+# Language-Team: Macedonian <mkde-l10n@lists.sourceforge.net>
+
+ktexteditor6:
+# Last-Translator: Bozidar Proevski <bobibobi@freemail.com.mk>
+# Language-Team: Macedonian <mkde-l10n@lists.sourceforge.net>
+
+ktextwidgets6:
+# Last-Translator: Bozidar Proevski <bobibobi@freemail.com.mk>
+# Language-Team: Macedonian <mkde-l10n@lists.sourceforge.net>
+
+kxmlgui6:
+# Last-Translator: Bozidar Proevski <bobibobi@freemail.com.mk>
+# Language-Team: Macedonian <mkde-l10n@lists.sourceforge.net>
+
+## ml
+
+kate:
+# Malayalam translations for kate package.
+# Copyright (C) 2019 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Automatically generated, 2019.
+
+kconfigwidgets6:
+# Last-Translator: Subin Siby <subins2000@gmail.com>
+# Language-Team: SMC <smc.org.in>
+
+kio6:
+# Last-Translator: Vivek K J <vivekkj2004@gmail.com>
+# Language-Team: Malayalam <https://kde.smc.org.in/projects/kde/kiokio5/ml/>
+
+ktexteditor6:
+# Last-Translator: Vivek KJ Pazhedath <vivekkj2004@gmail.com>
+# Language-Team: Swathanthra|സ്വതന്ത്ര Malayalam|മലയാളം Computing|കമ്പ്യൂട്ടിങ്ങ് <smc-discuss@googlegroups.com>
+
+ktextwidgets6:
+# Last-Translator:
+# Language-Team: SMC <smc.org.in>
+
+kxmlgui6:
+# Last-Translator: Subin Siby <subins2000@gmail.com>
+# Language-Team: SMC <smc.org.in>
+
+## mr
+
+kate:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Chetan Khona <chetan@kompkin.com>, 2013.
+
+kate:
+# Last-Translator: Chetan Khona <chetan@kompkin.com>
+# Language-Team: American English <kde-i18n-doc@kde.org>
+
+katekonsoleplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Chetan Khona <chetan@kompkin.com>, 2013.
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Chetan Khona <chetan@kompkin.com>, 2013.
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Chetan Khona <chetan@kompkin.com>, 2013.
+
+kconfigwidgets6:
+# Last-Translator: Chetan Khona <chetan@kompkin.com>
+# Language-Team: Marathi <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: Chetan Khona <chetan@kompkin.com>
+# Language-Team: Marathi <kde-i18n-doc@kde.org>
+
+ktextwidgets6:
+# Last-Translator: Chetan Khona <chetan@kompkin.com>
+# Language-Team: Marathi <kde-i18n-doc@kde.org>
+
+kxmlgui6:
+# Last-Translator: Chetan Khona <chetan@kompkin.com>
+# Language-Team: Marathi <kde-i18n-doc@kde.org>
+
+## ms
+
+kate:
+# translation of kate.po to Malay
+# Copyright (C)
+# Muhammad Najmi Ahmad Zabidi <md_najmi@yahoo.com>,2003 .
+# Muhammad Najmi bin Ahmad Zabidi <md_najmi@yahoo.com>, 2003
+# Sharuzzaman Ahmat Raslan <sharuzzaman@myrealbox.com>, 2004
+
+katekonsoleplugin:
+# katekonsoleplugin Bahasa Melayu (Malay) (ms)
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Sharuzzaman Ahmat Raslan <sharuzzaman@gmail.com>, 2011.
+
+kconfigwidgets6:
+# Last-Translator: Sharuzzaman Ahmat Raslan <sharuzzaman@gmail.com>
+# Language-Team: Malay <kedidiemas@yahoogroups.com>
+
+kparts6:
+# Last-Translator: Sharuzzaman Ahmat Raslan <sharuzzaman@gmail.com>
+# Language-Team: Malay <kedidiemas@yahoogroups.com>
+
+ktexteditor6:
+# Last-Translator: Sharuzzaman Ahmat Raslan <sharuzzaman@myrealbox.com>
+# Language-Team: Malay <kedidiemas@yahoogroups.com>
+
+ktextwidgets6:
+# Last-Translator: Sharuzzaman Ahmat Raslan <sharuzzaman@gmail.com>
+# Language-Team: Malay <kedidiemas@yahoogroups.com>
+
+kxmlgui6:
+# Last-Translator: ye-yu <rafolwen98@gmail.com>
+# Language-Team: Malay <kde-i18n-doc@kde.org>
+
+## my
+
+kate:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+kate:
+# Last-Translator: ဇေယျာလွင် <lw1nzayar@yandex.com>
+# Language-Team: Burmese <kde-i18n-doc@kde.org>
+
+kateexternaltoolsplugin:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+katefiletree:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+katekonsoleplugin:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+kateproject:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+katesearch:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+kparts6:
+# Last-Translator:
+# Language-Team: Burmese <kde-i18n-doc@kde.org>
+
+kxmlgui6:
+# Last-Translator: ဇေယျာလွင် <lw1nzayar@yandex.com>
+# Language-Team: LANGUAGE <kde-i18n-doc@kde.org>
+
+lspclient:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+tabswitcherplugin:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+## nb
+
+kate:
+# Translation of kate to Norwegian Bokmål
+# Knut Yrvin <knut.yrvin@gmail.com>, 2004.
+# Bjørn Steensrud <bjornst@skogkatt.homelinux.org>, 2004, 2009, 2010, 2011, 2012, 2013, 2014, 2016.
+# Sven Harald Klein Bakke <sirius@nonline.org>, 2004.
+# Axel Bojer <fri_programvare@bojer.no>, 2004, 2005, 2006, 2007.
+# Nils Kristian Tomren <slx@nilsk.net>, 2005.
+# Kjetil Sørlund <translate@sorlund.no>, 2026.
+
+kateexternaltoolsplugin:
+# Translation of kateexternaltoolsplugin to Norwegian Bokmål
+# Kjetil Sørlund <translate@sorlund.no>, 2026.
+
+katefiletree:
+# Translation of katefiletree to Norwegian Bokmål
+# Knut Yrvin <knut.yrvin@gmail.com>, 2004.
+# Bjørn Steensrud <bjornst@skogkatt.homelinux.org>, 2004, 2009, 2010, 2011, 2012, 2013, 2014.
+# Sven Harald Klein Bakke <sirius@nonline.org>, 2004.
+# Axel Bojer <fri_programvare@bojer.no>, 2004, 2005, 2006, 2007.
+# Nils Kristian Tomren <slx@nilsk.net>, 2005.
+# Kjetil Sørlund <translate@sorlund.no>, 2026.
+
+katekonsoleplugin:
+# Translation of katekonsoleplugin to Norwegian Bokmål
+# Bjørn Steensrud <bjornst@skogkatt.homelinux.org>, 2009, 2013, 2014.
+# Kjetil Sørlund <translate@sorlund.no>, 2026.
+
+kateproject:
+# Translation of kateproject to Norwegian Bokmål
+# Bjørn Steensrud <bjornst@skogkatt.homelinux.org>, 2012, 2013, 2014, 2015, 2016.
+# Kjetil Sørlund <translate@sorlund.no>, 2026.
+
+katesearch:
+# Translation of katesearch to Norwegian Bokmål
+# Bjørn Steensrud <bjornst@skogkatt.homelinux.org>, 2011, 2012, 2013, 2014, 2015, 2016.
+# Kjetil Sørlund <translate@sorlund.no>, 2026.
+
+katetextfilter:
+# Translation of katetextfilter to Norwegian Bokmål
+# Bjørn Steensrud <bjornst@skogkatt.homelinux.org>, 2005, 2009, 2013, 2016.
+# Kjetil Sørlund <translate@sorlund.no>, 2026.
+
+kconfigwidgets6:
+# Last-Translator: Martin Hansen <mh306602@gmail.com>
+# Language-Team: Norwegian Bokmål <l10n-no@lister.huftis.org>
+
+ktexteditor6:
+# Last-Translator: Bjørn Steensrud <bjornst@skogkatt.homelinux.org>
+# Language-Team: Norwegian Bokmål <l10n-no@lister.huftis.org>
+
+kxmlgui6:
+# Last-Translator: Martin Hansen <mh306602@gmail.com>
+# Language-Team: Norwegian Bokmål <l10n-no@lister.huftis.org>
+
+lspclient:
+# Translation of lspclient to Norwegian Bokmål
+# Kjetil Sørlund <translate@sorlund.no>, 2026.
+
+tabswitcherplugin:
+# Translation of tabswitcherplugin to Norwegian Bokmål
+# Bjørn Steensrud <bjornst@skogkatt.homelinux.org>, 2014.
+# Kjetil Sørlund <translate@sorlund.no>, 2026.
+
+## nds
+
+kate:
+# translation of kate.po to Low Saxon
+# Translation of kate.po to Low Saxon
+# Copyright (C) 2004, 2005, 2006, 2007, 2008 Free Software Foundation, Inc.
+# Heiko Evermann <heiko@evermann.de>, 2004.
+# Volker Jockheck <volkae@gmx.net>, 2004.
+# Sönke Dibbern <s_dibbern@web.de>, 2004, 2005, 2006, 2007, 2008, 2009.
+# SD <s_dibbern@web.de>, 2006, 2014.
+# Manfred Wiese <m.j.wiese@web.de>, 2008, 2009, 2010, 2011.
+
+kate:
+# Last-Translator: Sönke Dibbern <s_dibbern@web.de>
+# Language-Team: Low Saxon <kde-i18n-nds@kde.org>
+
+katefiletree:
+# translation of kate.po to Low Saxon
+# Translation of kate.po to Low Saxon
+# Copyright (C) 2004, 2005, 2006, 2007, 2008 Free Software Foundation, Inc.
+# Heiko Evermann <heiko@evermann.de>, 2004.
+# Volker Jockheck <volkae@gmx.net>, 2004.
+# Sönke Dibbern <s_dibbern@web.de>, 2004, 2005, 2006, 2007, 2008, 2009.
+# SD <s_dibbern@web.de>, 2006, 2014.
+# Manfred Wiese <m.j.wiese@web.de>, 2008, 2009, 2010, 2011.
+
+katekonsoleplugin:
+# Translation of katekonsoleplugin.po to Low Saxon
+# translation of katekonsoleplugin.po to Low Saxon
+# Translation of katekonsoleplugin.po to
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Sönke Dibbern <s_dibbern@web.de>, 2008, 2009, 2014.
+# Manfred Wiese <m.j.wiese@web.de>, 2008, 2011.
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Sönke Dibbern <s_dibbern@web.de>, 2014.
+
+katesearch:
+# translation of katesearch.po to Low Saxon
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Manfred Wiese <m.j.wiese@web.de>, 2011, 2012.
+# Sönke Dibbern <s_dibbern@web.de>, 2014.
+
+kconfigwidgets6:
+# Last-Translator: Sönke Dibbern <s_dibbern@web.de>
+# Language-Team: Low Saxon <kde-i18n-nds@kde.org>
+
+ktexteditor6:
+# Last-Translator: Sönke Dibbern <s_dibbern@web.de>
+# Language-Team: Low Saxon <kde-i18n-nds@kde.org>
+
+ktextwidgets6:
+# Last-Translator: Sönke Dibbern <s_dibbern@web.de>
+# Language-Team: Low Saxon <kde-i18n-nds@kde.org>
+
+kxmlgui6:
+# Last-Translator: Sönke Dibbern <s_dibbern@web.de>
+# Language-Team: Low Saxon <kde-i18n-nds@kde.org>
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Sönke Dibbern <s_dibbern@web.de>, 2014.
+
+## ne
+
+kate:
+# translation of kate.po to Nepali
+# Nabin Gautam <nabin@mpp.org.np>, 2006, 2007.
+# Mahesh Subedi <submanesh@gmail.com>, 2007.
+# shyam krishna bal <shyamkrishna_bal@yahoo.com>, 2007.
+# Narayan Kumar Magar <narayan@mpp.org.np>, 2007.
+
+kate:
+# Last-Translator: Narayan Kumar Magar <narayan@mpp.org.np>
+# Language-Team: Nepali <info@mpp.org.np>
+
+kconfigwidgets6:
+# Last-Translator: Shyam Krishna Bal <shyamkrishna_bal@yahoo.com>
+# Language-Team: Nepali <info@mpp.org.np>
+
+ktexteditor6:
+# Last-Translator: Nabin Gautam <nabin@mpp.org.np>
+# Language-Team: Nepali <info@mpp.org.np>
+
+ktextwidgets6:
+# Last-Translator: Shyam Krishna Bal <shyamkrishna_bal@yahoo.com>
+# Language-Team: Nepali <info@mpp.org.np>
+
+kxmlgui6:
+# Last-Translator: Shyam Krishna Bal <shyamkrishna_bal@yahoo.com>
+# Language-Team: Nepali <info@mpp.org.np>
+
+## nl
+
+kate:
+# translation of kate.po to Dutch
+# KTranslator Generated File
+# Nederlandse vertaling van Kwrite
+# Copyright (C) 2000 KDE-Nederlands team <i18n@kde.nl>
+# Proef gelezen 25Jan2002 Douwe van der Schaaf <dvdsch@bigfoot.com>
+# SPDX-FileCopyrightText: 2009, 2024-2026 Freek de Kruijf <freekdekruijf@kde.nl>
+# Rinse de Vries, 2000, 2001, 20002.
+# Niels Reedijk <n.reedijk@planet.nl>, 2000.
+# Rinse de Vries <rinse@kde.nl>, 2003, 2004.
+# Wilbert Berendsen <wbsoft@xs4all.nl>, 2003, 2004.
+# Tom Albers <tomalbers@kde.nl>, 2004.
+# Rinse de Vries <rinsedevries@kde.nl>, 2004, 2005, 2007.
+# Bram Schoenmakers <bramschoenmakers@kde.nl>, 2005, 2006.
+# Kristof Bal <kristof.bal@gmail.com>, 2009.
+# Freek de Kruijf <freekdekruijf@kde.nl>, 2009, 2010, 2011.
+# Freek de Kruijf <freekdekruijf@kde.nl>, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023.
+# Luc Castermans <luc.castermans@kde.nl>, 2024.
+
+katefiletree:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2014, 2016, 2018-2019, 2021-2022, 2024-2026 Freek de Kruijf <freekdekruijf@kde.nl>
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to Dutch
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Rinse de Vries <rinsedevries@kde.nl>, 2007.
+# Kristof Bal <kristof.bal@gmail.com>, 2009.
+# SPDX-FileCopyrightText: 2009, 2013, 2014, 2017, 2019, 2021, 2023, 2024 Freek de Kruijf <freekdekruijf@kde.nl>
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2012-2016, 2018-2019, 2021-2026 Freek de Kruijf <freekdekruijf@kde.nl>
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2011-2012, 2023-2026 Freek de Kruijf <freekdekruijf@kde.nl>
+# Freek de Kruijf <freekdekruijf@kde.nl>, 2011, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022.
+
+katetextfilter:
+# translation of katetextfilter.po to Dutch
+# translation of katetextfilter.po to
+# Copyright (C) 2003, 2004, 2005, 2007, 2009 Free Software Foundation, Inc.
+# proefgelezen 06FEB2002 Douwe van der Schaaf <dvdsch@bigfoot.com>
+# Samuel Derous, 2003.
+# Rinse de Vries <rinse@kde.nl>, 2003.
+# Rinse de Vries <rinsedevries@kde.nl>, 2004, 2005, 2007.
+# SPDX-FileCopyrightText: 2009, 2013, 2015, 2018, 2021, 2024 Freek de Kruijf <freekdekruijf@kde.nl>
+
+kconfigwidgets6:
+# Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>
+# Language-Team:
+
+ktexteditor6:
+# Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>
+# Language-Team:
+
+kxmlgui6:
+# Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>
+# Language-Team:
+
+lspclient:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2019-2026 Freek de Kruijf <freekdekruijf@kde.nl>
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Freek de Kruijf <freek@opensuse.org>, 2014, 2020, 2022.
+
+## nn
+
+kate:
+# Translation of kate to Norwegian Nynorsk
+# Gaute Hvoslef Kvalnes <gaute@verdsveven.com>, 1999, 2000, 2002, 2003, 2004, 2005.
+# Karl Ove Hufthammer <karl@huftis.org>, 2004, 2007, 2008, 2009, 2010, 2013, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024.
+# Axel Bojer <fri_programvare@bojer.no>, 2004.
+
+kateexternaltoolsplugin:
+# Translation of kateexternaltoolsplugin to Norwegian Nynorsk
+# Karl Ove Hufthammer <karl@huftis.org>, 2019, 2020, 2024.
+
+katefiletree:
+# Translation of katefiletree to Norwegian Nynorsk
+# Gaute Hvoslef Kvalnes <gaute@verdsveven.com>, 1999, 2000, 2002, 2003, 2004, 2005.
+# Karl Ove Hufthammer <karl@huftis.org>, 2004, 2007, 2008, 2009, 2010, 2013, 2015, 2016, 2018, 2019, 2020, 2023, 2024.
+# Axel Bojer <fri_programvare@bojer.no>, 2004.
+
+katekonsoleplugin:
+# Translation of katekonsoleplugin to Norwegian Nynorsk
+# Karl Ove Hufthammer <karl@huftis.org>, 2007, 2008, 2009, 2010, 2015, 2018, 2020, 2021, 2023, 2024.
+# Eirik U. Birkeland <eirbir@gmail.com>, 2008.
+
+kateproject:
+# Translation of kateproject to Norwegian Nynorsk
+# Karl Ove Hufthammer <karl@huftis.org>, 2015, 2016, 2018, 2019, 2020, 2021, 2023, 2024.
+
+katesearch:
+# Translation of katesearch to Norwegian Nynorsk
+# Karl Ove Hufthammer <karl@huftis.org>, 2011, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2023, 2024.
+
+katetextfilter:
+# Translation of katetextfilter to Norwegian Nynorsk
+# Gaute Hvoslef Kvalnes <gaute@verdsveven.com>, 2002.
+# Karl Ove Hufthammer <karl@huftis.org>, 2007, 2008, 2009, 2015, 2018, 2024.
+# Eirik U. Birkeland <eirbir@gmail.com>, 2008.
+
+kconfigwidgets6:
+# Last-Translator: Karl Ove Hufthammer <karl@huftis.org>
+# Language-Team: Norwegian Nynorsk <l10n-no@lister.huftis.org>
+
+ktexteditor6:
+# Last-Translator: Karl Ove Hufthammer <karl@huftis.org>
+# Language-Team: Norwegian Nynorsk <l10n-no@lister.huftis.org>
+
+kxmlgui6:
+# Last-Translator: Karl Ove Hufthammer <karl@huftis.org>
+# Language-Team: Norwegian Nynorsk <l10n-no@lister.huftis.org>
+
+lspclient:
+# Translation of lspclient to Norwegian Nynorsk
+# Karl Ove Hufthammer <karl@huftis.org>, 2019, 2020, 2021, 2023.
+
+tabswitcherplugin:
+# Translation of tabswitcherplugin to Norwegian Nynorsk
+# Karl Ove Hufthammer <karl@huftis.org>, 2015, 2020.
+
+## oc
+
+kate:
+# translation of kate.po to Occitan (lengadocian)
+# Copyright (C) 2008 This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Yannig Marchegay (Kokoyaya) <yannig@marchegay.org>, 2007, 2008.
+
+kate:
+# Last-Translator: Yannig Marchegay (Kokoyaya) <yannig@marchegay.org>
+# Language-Team: Occitan (lengadocian) <ubuntu-l10n-oci@lists.ubuntu.com>
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to Occitan (lengadocian)
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Yannig Marchegay (Kokoyaya) <yannig@marchegay.org>, 2007, 2008.
+
+kconfigwidgets6:
+# Last-Translator:
+# Language-Team: Occitan <oc@li.org>
+
+kio6:
+# Last-Translator:
+# Language-Team: Occitan <oc@li.org>
+
+ktexteditor6:
+# Last-Translator: Yannig Marchegay (Kokoyaya) <yannig@marchegay.org>
+# Language-Team: Occitan (lengadocian) <ubuntu-l10n-oci@lists.ubuntu.com>
+
+ktextwidgets6:
+# Last-Translator:
+# Language-Team: Occitan <oc@li.org>
+
+kxmlgui6:
+# Last-Translator:
+# Language-Team: Occitan <oc@li.org>
+
+## pa
+
+kate:
+# translation of kate.po to Punjabi
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2007, 2010, 2011, 2012, 2019, 2021, 2024 A S Alam <aalam@users.sf.net>
+# ASB <aalam@users.sf.net>, 2007.
+# Amanpreet Singh Alam <apreet.alam@gmail.com>, 2008.
+# Amanpreet Singh <aalam@users.sf.net>, 2008.
+# Amanpreet Singh Alam <aalam@users.sf.net>, 2008, 2013, 2014, 2015, 2016.
+
+katefiletree:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2015, 2024 A S Alam <aalam@users.sf.net>
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to Punjabi
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# A S Alam <aalam@users.sf.net>, 2008, 2009, 2010.
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2012, 2024 A S Alam <aalam@users.sf.net>
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# A S Alam <aalam@users.sf.net>, 2011.
+
+kconfigwidgets6:
+# Last-Translator: A S Alam <aalam@punlinux.org>
+# Language-Team: Punjabi <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: A S Alam <aalam@punlinux.org>
+# Language-Team: Punjabi <kde-i18n-doc@kde.org>
+
+kxmlgui6:
+# Last-Translator: A S Alam <aalam@punlinux.org>
+# Language-Team: Punjabi <kde-i18n-doc@kde.org>
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2014, 2024 A S Alam <aalam@users.sf.net>
+
+## pl
+
+kate:
+# translation of kate.po to Polish
+# translation of kate.po to
+# Version: $Revision: 1756585 $
+# Kate polish translation file.
+# Main translation work:
+# SPDX-FileCopyrightText: 2011-2026 Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+# Jacek Stolarczyk <jacek@mer.chemia.polsl.gliwice.pl>\n"
+# Michal Rudolf <mrudolf@kdewebdev.org>, 2003, 2004.
+# Mikolaj Machowski <mikmach@wp.pl>, 2004, 2005.
+# Krzysztof Lichota <lichota@mimuw.edu.pl>, 2005, 2006.
+# Robert Gomulka <rgom@o2.pl>, 2006.
+# Marta Rybczyńska <kde-i18n@rybczynska.net>, 2008, 2012, 2013.
+# Michał Smoczyk <msmoczyk@wp.pl>, 2009, 2010.
+
+kateexternaltoolsplugin:
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2019, 2021-2023, 2026 Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+
+katefiletree:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2014, 2016, 2018, 2019, 2021, 2022, 2023, 2024, 2025 Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to Polish
+# translation of katekonsoleplugin.po to
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Michał Smoczyk <msmoczyk@wp.pl>, 2007, 2008, 2010.
+# Marta Rybczyńska <kde-i18n@rybczynska.net>, 2008.
+# Michal Smoczyk <msmoczyk@wp.pl>, 2009.
+# SPDX-FileCopyrightText: 2014, 2017, 2020, 2021, 2023, 2024 Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2012-2016, 2018-2026 Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+# Marta Rybczyńska <kde-i18n@rybczynska.net>, 2013.
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2011-2012, 2014-2026 Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+# Marta Rybczyńska <kde-i18n@rybczynska.net>, 2013.
+
+katetextfilter:
+# translation of katetextfilter.po to Polish
+# Version: $Revision: 1756483 $
+# translation of katetextfilter.po to
+# Copyright (C) 2002, 2005, 2007, 2010 Free Software Foundation, Inc.
+# Marcin Giedz <mgiedz@elka.pw.edu.pl>, 2002.
+# Krzysztof Lichota <lichota@mimuw.edu.pl>, 2005.
+# Marta Rybczyńska <kde-i18n@rybczynska.net>, 2007.
+# Michał Smoczyk <msmoczyk@wp.pl>, 2010.
+# SPDX-FileCopyrightText: 2014, 2015, 2018, 2020, 2021, 2024 Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+
+kconfigwidgets6:
+# Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+# Language-Team: Polish <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+# Language-Team: pl
+
+kxmlgui6:
+# Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+# Language-Team: pl
+
+lspclient:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2019-2026 Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>, 2014, 2015, 2021, 2022.
+
+## pt
+
+kate:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2026 César A. P. Cláudio <cesarapclaudio@gmail.com>
+
+kate:
+# Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>
+# Language-Team: Portuguese <kde-i18n-doc@kde.org>
+
+kateexternaltoolsplugin:
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2026 César A. P. Cláudio <cesarapclaudio@gmail.com>
+
+katefiletree:
+# SPDX-FileCopyrightText: 2026 César A. P. Cláudio <cesarapclaudio@gmail.com>
+
+katekonsoleplugin:
+
+kateproject:
+# SPDX-FileCopyrightText: 2026 César A. P. Cláudio <cesarapclaudio@gmail.com>
+
+katesearch:
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+
+katetextfilter:
+
+kconfigwidgets6:
+# Last-Translator: José Nuno Pires <zepires@gmail.com>
+# Language-Team: pt <kde-i18n-pt@kde.org>
+
+ktexteditor6:
+# Last-Translator: José Nuno Pires <zepires@gmail.com>
+# Language-Team: pt <kde-i18n-pt@kde.org>
+
+ktextwidgets6:
+# Last-Translator: José Nuno Pires <zepires@gmail.com>
+# Language-Team: pt <kde-i18n-pt@kde.org>
+
+kxmlgui6:
+# Last-Translator: César <cesarapclaudio@gmail.com>
+# Language-Team: Portuguese <kde-i18n-doc@kde.org>
+
+lspclient:
+
+tabswitcherplugin:
+
+## pt_BR
+
+kate:
+# Translation of kate.po to Brazilian Portuguese
+# Copyright (C) 2002-2020 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Lisiane Sztoltz <lisiane@conectiva.com.br>, 2002, 2003.
+# Henrique Pinto <stampede@coltec.ufmg.br>, 2003.
+# Lisiane Sztoltz Teixeira <lisiane@conectiva.com.br>, 2004.
+# Lisiane Sztoltz Teixeira <lisiane@kdemail.net>, 2004, 2005.
+# SPDX-FileCopyrightText: 2004, 2025-2026 Marcus Gama <marcus.gama@kde.org>
+# Lisiane Sztoltz Teixeira <lisiane.teixeira@gmail.com>, 2005.
+# Diniz Bortolotto <diniz.bortolotto@gmail.com>, 2007.
+# Marcus Gama <marcus.gama@kde.org>, 2007, 2008, 2009, 2010.
+# Fernando Boaglio <boaglio@kde.org>, 2008.
+# Luiz Fernando Ranghetti <elchevive@opensuse.org>, 2008, 2009, 2010, 2012, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023.
+# André Marcelo Alvarenga <alvarenga@kde.org>, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2019, 2020.
+# Marcus Vinícius de Andrade Gama <marcus.gama@kde.org>, 2010, 2011, 2012.
+# Aracele Torres <araceletorres@gmail.com>, 2010, 2017.
+# Camila de Azevedo Moura <camilaraw@gmail.com>, 2016.
+# SPDX-FileCopyrightText: 2024 Igor Moreira Padua <igorpadua@discente.ufg.br>
+# SPDX-FileCopyrightText: 2024, 2025 Geraldo Simiao <geraldosimiao@fedoraproject.org>
+# SPDX-FileCopyrightText: 2025, 2026 Guilherme Marçal Silva <guimarcalsilva@gmail.com>
+
+katefiletree:
+# Translation of katefiletree.po to Brazilian Portuguese
+# Copyright (C) 2014 This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# André Marcelo Alvarenga <alvarenga@kde.org>, 2014.
+# Luiz Fernando Ranghetti <elchevive@opensuse.org>, 2016, 2018, 2019, 2021, 2022, 2023.
+# SPDX-FileCopyrightText: 2024 Igor Moreira Padua <igorpadua@discente.ufg.br>
+# SPDX-FileCopyrightText: 2025 Guilherme Marçal Silva <guimarcalsilva@gmail.com>
+# SPDX-FileCopyrightText: 2025-2026 Marcus Gama <marcus.gama@kde.org>
+# SPDX-FileCopyrightText: 2025 Geraldo Simiao <geraldosimiao@fedoraproject.org>
+
+katekonsoleplugin:
+# Translation of katekonsoleplugin.po to Brazilian Portuguese
+# Copyright (C) 2007-2018 This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Marcus Gama <marcus.gama@kde.org>, 2007, 2008, 2009.
+# Maj Gama <marcus.gama@kde.org>, 2009.
+# André Marcelo Alvarenga <alvarenga@kde.org>, 2011, 2013, 2014, 2018.
+# Luiz Fernando Ranghetti <elchevive@opensuse.org>, 2019, 2020, 2021, 2023.
+# SPDX-FileCopyrightText: 2024 Igor Moreira Padua <igorpadua@discente.ufg.br>
+# SPDX-FileCopyrightText: 2024 Geraldo Simiao <geraldosimiao@fedoraproject.org>
+
+kateproject:
+# Translation of kateproject.po to Brazilian Portuguese
+# Copyright (C) 2012-2019 This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# André Marcelo Alvarenga <alvarenga@kde.org>, 2012, 2013, 2014, 2015, 2016, 2018, 2019.
+# SPDX-FileCopyrightText: 2012, 2025-2026 Marcus Gama <marcus.gama@kde.org>
+# Luiz Fernando Ranghetti <elchevive@opensuse.org>, 2012, 2015, 2018, 2019, 2020, 2021, 2022, 2023.
+# Camila de Azevedo Moura <camilaraw@gmail.com>, 2016.
+# SPDX-FileCopyrightText: 2024 Igor Moreira Padua <igorpadua@discente.ufg.br>
+# SPDX-FileCopyrightText: 2025 Guilherme Marçal Silva <guimarcalsilva@gmail.com>
+
+katesearch:
+# Translation of katesearch.po to Brazilian Portuguese
+# Copyright (C) 2011-2018 This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# André Marcelo Alvarenga <alvarenga@kde.org>, 2011, 2012, 2013, 2014, 2015, 2018.
+# Luiz Fernando Ranghetti <elchevive@opensuse.org>, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023.
+# Camila Moura <camila.moura@kde.org>, 2017.
+# Thiago Masato Costa Sueto <herzenschein@gmail.com>, 2019.
+# SPDX-FileCopyrightText: 2024 Igor Moreira Padua <igorpadua@discente.ufg.br>
+# SPDX-FileCopyrightText: 2025 Guilherme Marçal Silva <guimarcalsilva@gmail.com>
+# SPDX-FileCopyrightText: 2026 Marcus Gama <marcus.gama@kde.org>
+
+katetextfilter:
+# Translation of katetextfilter.po to Brazilian Portuguese
+# Copyright (C) 2002, 2005, 2007, 2009, 2013, 2015 Free Software Foundation, Inc.
+# Lisiane Sztoltz <lisiane@conectiva.com.br>, 2002.
+# Fernando Boaglio <fernando@boaglio.com>, 2005.
+# Marcus Gama <marcus.gama@kde.org>, 2007.
+# Luiz Fernando Ranghetti <elchevive@opensuse.org>, 2009, 2018, 2021.
+# André Marcelo Alvarenga <alvarenga@kde.org>, 2013, 2015.
+# SPDX-FileCopyrightText: 2025 Guilherme Marçal Silva <guimarcalsilva@gmail.com>
+
+kconfigwidgets6:
+# Last-Translator: Marcus Gama <marcus.gama@gmail.com>
+# Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>
+
+ktexteditor6:
+# Last-Translator: Guilherme Marçal Silva <guimarcalsilva@gmail.com>
+# Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>
+
+kxmlgui6:
+# Last-Translator: Marcus Gama <marcus.gama@gmail.com>
+# Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>
+
+lspclient:
+# Translation of lspclient.po to Brazilian Portuguese
+# Copyright (C) 2019-2020 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# André Marcelo Alvarenga <alvarenga@kde.org>, 2019, 2020.
+# Luiz Fernando Ranghetti <elchevive@opensuse.org>, 2019, 2020, 2021, 2022, 2023.
+# SPDX-FileCopyrightText: 2025 Guilherme Marçal Silva <guimarcalsilva@gmail.com>
+# SPDX-FileCopyrightText: 2025-2026 Marcus Gama <marcus.gama@kde.org>
+
+tabswitcherplugin:
+# Translation of tabswitcherplugin.po to Brazilian Portuguese
+# Copyright (C) 2014 This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# André Marcelo Alvarenga <alvarenga@kde.org>, 2014.
+# Luiz Fernando Ranghetti <elchevive@opensuse.org>, 2021, 2022.
+
+## ro
+
+kate:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Claudiu Costin <claudiuc@kde.org>, 2002,2003, 2004, 2005.
+# SPDX-FileCopyrightText: 2008, 2009, 2011, 2012, 2013, 2014, 2020, 2022, 2023, 2025, 2026 Sergiu Bivol <sergiu@cip.md>
+# Florin Cătălin RUSSEN <cfrussen@yahoo.co.uk>, 2011.
+# Cristian Oneț <onet.cristian@gmail.com>, 2011.
+
+kateexternaltoolsplugin:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Sergiu Bivol <sergiu@cip.md>, 2020.
+
+katefiletree:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Sergiu Bivol <sergiu@cip.md>, 2014, 2020.
+
+katekonsoleplugin:
+# translation of katekonsoleplugin to Romanian
+# Copyright (C) 2008 This_file_is_part_of_KDE
+# This file is distributed under the same license as the katekonsoleplugin package.
+# Laurenţiu Buzdugan <lbuz@rolix.org>, 2008".
+# Sergiu Bivol <sergiu@cip.md>, 2008, 2009, 2014.
+# Cristian Oneț <onet.cristian@gmail.com>, 2011.
+# Cristian Buzduga <cristianbzdg@gmail.com>, 2011.
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2013, 2020, 2021, 2026 Sergiu Bivol <sergiu@cip.md>
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Cristian Oneț <onet.cristian@gmail.com>, 2011.
+# SPDX-FileCopyrightText: 2011, 2014, 2020, 2026 Sergiu Bivol <sergiu@cip.md>
+
+katetextfilter:
+# Copyright (C) 2009 Free Software Foundation, Inc.
+# Claudiu Costin <claudiuc@kde.org>, 2003.
+# SPDX-FileCopyrightText: 2009, 2020, 2024, 2026 Sergiu Bivol <sergiu@cip.md>
+# Cristian Oneț <onet.cristian@gmail.com>, 2011.
+# Cristian Buzduga <cristianbzdg@gmail.com>, 2011.
+
+kconfigwidgets6:
+# Last-Translator: Sergiu Bivol <sergiu@cip.md>
+# Language-Team: Romanian <kde-i18n-ro@kde.org>
+
+ktexteditor6:
+# Last-Translator: Sergiu Bivol <sergiu@cip.md>
+# Language-Team: Romanian
+
+kxmlgui6:
+# Last-Translator: Sergiu Bivol <sergiu@cip.md>
+# Language-Team: Romanian <kde-i18n-ro@kde.org>
+
+lspclient:
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2020, 2026 Sergiu Bivol <sergiu@cip.md>
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2014, 2026 Sergiu Bivol <sergiu@cip.md>
+
+## ru
+
+kate:
+# translation of kate.po into Russian
+# translation of kate.po to
+# KDE3 - kdebase/kate.po Russian translation.
+# Copyright (C) 2005, KDE Russian translation team.
+# SPDX-FileCopyrightText: 2018-2026 Alexander Yavorsky <kekcuha@gmail.com>
+# Gregory Mokhin <mokhin@bog.msu.ru>, 2001.
+# Andrey Cherepanov <sibskull@mail.ru>, 2001-2005.
+# Leonid Kanter <leon@asplinux.ru>, 2004, 2005.
+# Gregory Mokhin <mok@kde.ru>, 2005.
+# Nick Shaforostoff <shafff@ukr.net>, 2005, 2006, 2008, 2009.
+# Evgeniy Ivanov <powerfox@kde.ru>, 2008.
+# Nick Shaforostoff <shaforostoff@kde.ru>, 2008, 2009, 2015.
+# Alexander Potashev <aspotashev@gmail.com>, 2010, 2011, 2014, 2015, 2016, 2017, 2019.
+# Yury G. Kudryashov <urkud.urkud@gmail.com>, 2012.
+# Yuri Efremov <yur.arh@gmail.com>, 2013.
+# Alexander Lakhin <exclusion@gmail.com>, 2013, 2014.
+# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025, 2026 Olesya Gerasimenko <translation-team@basealt.ru>
+# Alexander Yavorsky <kekcuha@gmail.com>, 2024.
+
+katefiletree:
+# translation of kate.po into Russian
+# translation of kate.po to
+# KDE3 - kdebase/kate.po Russian translation.
+# Copyright (C) 2005, KDE Russian translation team.
+# Gregory Mokhin <mokhin@bog.msu.ru>, 2001.
+# Andrey Cherepanov <sibskull@mail.ru>, 2001-2005.
+# Leonid Kanter <leon@asplinux.ru>, 2004, 2005.
+# Gregory Mokhin <mok@kde.ru>, 2005.
+# Nick Shaforostoff <shafff@ukr.net>, 2005, 2006, 2008, 2009.
+# Evgeniy Ivanov <powerfox@kde.ru>, 2008.
+# Nick Shaforostoff <shaforostoff@kde.ru>, 2008, 2009.
+# Alexander Potashev <aspotashev@gmail.com>, 2010, 2011, 2014, 2015, 2017.
+# Yury G. Kudryashov <urkud.urkud@gmail.com>, 2012.
+# Yuri Efremov <yur.arh@gmail.com>, 2013.
+# Alexander Lakhin <exclusion@gmail.com>, 2013, 2014.
+# Alexander Yavorsky <kekcuha@gmail.com>, 2019, 2022.
+# SPDX-FileCopyrightText: 2022, 2024, 2025 Olesya Gerasimenko <translation-team@basealt.ru>
+
+katekonsoleplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Nick Shaforostoff <shaforostoff@kde.ru>, 2009, 2011.
+# Alexander Potashev <aspotashev@gmail.com>, 2010, 2011, 2015.
+# Alexander Lakhin <exclusion@gmail.com>, 2014.
+# Alexander Yavorsky <kekcuha@gmail.com>, 2019, 2020, 2021, 2023, 2024.
+# SPDX-FileCopyrightText: 2024 Olesya Gerasimenko <translation-team@basealt.ru>
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Yuri Efremov <yur.arh@gmail.com>, 2013.
+# Alexander Lakhin <exclusion@gmail.com>, 2013.
+# Alexander Potashev <aspotashev@gmail.com>, 2015, 2016.
+# SPDX-FileCopyrightText: 2019-2020, 2022-2024, 2026 Alexander Yavorsky <kekcuha@gmail.com>
+# SPDX-FileCopyrightText: 2021, 2022, 2024, 2025 Olesya Gerasimenko <translation-team@basealt.ru>
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Alexander Potashev <aspotashev@gmail.com>, 2011, 2015, 2017, 2021.
+# Yuri Efremov <yur.arh@gmail.com>, 2013.
+# Alexander Lakhin <exclusion@gmail.com>, 2013.
+# SPDX-FileCopyrightText: 2018, 2019, 2020, 2021, 2022, 2023, 2026 Alexander Yavorsky <kekcuha@gmail.com>
+# SPDX-FileCopyrightText: 2021, 2022, 2024, 2025 Olesya Gerasimenko <translation-team@basealt.ru>
+
+katetextfilter:
+# KDE3 - kdeaddons/katetextfilter.po Russian translation.
+# Copyright (C) 2005 KDE Russian translation team.
+# Gregory Mokhin <mok@kde.ru>, 2001.
+# Pavel Maleev <rolland39@gmail.com>, 2009.
+# Alexander Potashev <aspotashev@gmail.com>, 2010, 2017.
+# Alexander Lakhin <exclusion@gmail.com>, 2014.
+# Alexander Yavorsky <kekcuha@gmail.com>, 2019.
+# SPDX-FileCopyrightText: 2022, 2024 Olesya Gerasimenko <translation-team@basealt.ru>
+
+kconfigwidgets6:
+# Last-Translator: Olesya Gerasimenko <translation-team@basealt.ru>
+# Language-Team: Basealt Translation Team
+
+ktexteditor6:
+# Last-Translator: Olesya Gerasimenko <goa@altlinux.org>
+# Language-Team: Basealt Translation Team
+
+kxmlgui6:
+# Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>
+# Language-Team: Russian <kde-russian@lists.kde.ru>
+
+lspclient:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Alexander Potashev <aspotashev@gmail.com>, 2019.
+# SPDX-FileCopyrightText: 2020, 2022, 2024, 2025, 2026 Alexander Yavorsky <kekcuha@gmail.com>
+# SPDX-FileCopyrightText: 2021, 2022, 2024, 2025 Olesya Gerasimenko <translation-team@basealt.ru>
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Alexander Potashev <aspotashev@gmail.com>, 2010, 2011, 2014, 2015.
+# Alexander Lakhin <exclusion@gmail.com>, 2013.
+# Olesya Gerasimenko <translation-team@basealt.ru>, 2022.
+# Alexander Yavorsky <kekcuha@gmail.com>, 2022.
+
+## sa
+
+kate:
+# SPDX-FileCopyrightText: 2024 kali <skkalwar999@gmail.com>
+
+kateexternaltoolsplugin:
+# Sanskrit translations for kate package.
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Kali <EMAIL@ADDRESS>, 2024.
+# SPDX-FileCopyrightText: 2024 kali <skkalwar999@gmail.com>
+
+katefiletree:
+# Sanskrit translations for kate package.
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Kali <EMAIL@ADDRESS>, 2024.
+# SPDX-FileCopyrightText: 2024 kali <skkalwar999@gmail.com>
+
+katekonsoleplugin:
+# Sanskrit translations for kate package.
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Kali <EMAIL@ADDRESS>, 2024.
+# SPDX-FileCopyrightText: 2024 kali <skkalwar999@gmail.com>
+
+kateproject:
+# SPDX-FileCopyrightText: 2024 kali <skkalwar999@gmail.com>
+
+katesearch:
+
+katetextfilter:
+# Sanskrit translations for kate package.
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Kali <EMAIL@ADDRESS>, 2024.
+
+kconfigwidgets6:
+# Last-Translator: kali <shreekantkalwar@gmail.com>
+# Language-Team: Sanskrit <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: kali <shreekantkalwar@gmail.com>
+# Language-Team: Sanskrit <kde-i18n-doc@kde.org>
+
+kxmlgui6:
+# Last-Translator: kali <shreekantkalwar@gmail.com>
+# Language-Team: Sanskrit <kde-i18n-doc@kde.org>
+
+lspclient:
+# SPDX-FileCopyrightText: 2024 kali <skkalwar999@gmail.com>
+
+tabswitcherplugin:
+# Sanskrit translations for kate package.
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Kali <EMAIL@ADDRESS>, 2024.
+# SPDX-FileCopyrightText: 2024 kali <skkalwar999@gmail.com>
+
+## se
+
+kate:
+# Translation of kate to Northern Sami
+# Børre Gaup <boerre@skolelinux.no>, 2002, 2003, 2004, 2005, 2006.
+
+kconfigwidgets6:
+# Last-Translator: Børre Gaup <boerre@skolelinux.no>
+# Language-Team: Northern Sami <l10n-no@lister.huftis.org>
+
+ktexteditor6:
+# Last-Translator: Børre Gaup <boerre@skolelinux.no>
+# Language-Team: Northern Sami <l10n-no@lister.huftis.org>
+
+ktextwidgets6:
+# Last-Translator: Børre Gaup <boerre@skolelinux.no>
+# Language-Team: Northern Sami <l10n-no@lister.huftis.org>
+
+kxmlgui6:
+# Last-Translator: Børre Gaup <boerre@skolelinux.no>
+# Language-Team: Northern Sami <l10n-no@lister.huftis.org>
+
+## si
+
+kate:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Danishka Navin <danishka@gmail.com>, 2009, 2011.
+
+kate:
+# Last-Translator: Danishka Navin <danishka@gmail.com>
+# Language-Team: Sinhala <danishka@gmail.com>
+
+katekonsoleplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Danishka Navin <danishka@gmail.com>, 2011.
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Danishka Navin <danishka@gmail.com>, 2011.
+
+kconfigwidgets6:
+# Last-Translator: Danishka Navin <danishka@gmail.com>
+# Language-Team: Sinhala <danishka@gmail.com>
+
+ktexteditor6:
+# Last-Translator: Danishka Navin <danishka@gmail.com>
+# Language-Team: Sinhala <info@hanthana.org>
+
+ktextwidgets6:
+# Last-Translator: Danishka Navin <danishka@gmail.com>
+# Language-Team: Sinhala <danishka@gmail.com>
+
+## sk
+
+kate:
+# translation of kate.po to Slovak
+# Stanislav Visnovsky <visnovsky@nenya.ms.mff.cuni.cz>, 2001-2002.
+# Stanislav Visnovsky <stano@ms.mff.cuni.cz>, 2002.
+# Stanislav Visnovsky <visnovsky@kde.org>, 2003, 2004.
+# Richard Fric <Richard.Fric@kdemail.net>, 2006, 2009.
+# Jozef Riha <jose1711@gmail.com>, 2006.
+# Roman Paholík <wizzardsk@gmail.com>, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019.
+# Mthw <jari_45@hotmail.com>, 2018, 2019.
+# Matej Mrenica <matejm98mthw@gmail.com>, 2019, 2020, 2021, 2022.
+# Dušan Kazik <prescott66@gmail.com>, 2020.
+# Ferdinand Galko <galko.ferdinand@gmail.com>, 2023.
+
+katefiletree:
+# translation of katefiletree.po to Slovak
+# Roman Paholík <wizzardsk@gmail.com>, 2014, 2016.
+# Mthw <jari_45@hotmail.com>, 2019.
+# Matej Mrenica <matejm98mthw@gmail.com>, 2019, 2021, 2022, 2023.
+# Ferdinand Galko <galko.ferdinand@gmail.com>, 2023.
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to Slovak
+# Richard Fric <Richard.Fric@kdemail.net>, 2007, 2009.
+# Roman Paholík <wizzardsk@gmail.com>, 2013, 2014, 2018.
+# Mthw <jari_45@hotmail.com>, 2018.
+# Dusan Kazik <prescott66@gmail.com>, 2020.
+# Matej Mrenica <matejm98mthw@gmail.com>, 2021.
+
+kateproject:
+# translation of kateproject.po to Slovak
+# Roman Paholík <wizzardsk@gmail.com>, 2012, 2013, 2014, 2015, 2016, 2019.
+# Mthw <jari_45@hotmail.com>, 2018, 2019.
+# Matej Mrenica <matejm98mthw@gmail.com>, 2019, 2020, 2021, 2022, 2023.
+# Ferdinand Galko <galko.ferdinand@gmail.com>, 2023.
+
+katesearch:
+# translation of katesearch.po to Slovak
+# Richard Fric <Richard.Fric@kdemail.net>, 2011.
+# Richard Frič <Richard.Fric@kdemail.net>, 2012.
+# SPDX-FileCopyrightText: 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2023 Roman Paholík <wizzardsk@gmail.com>
+# Mthw <jari_45@hotmail.com>, 2018, 2019.
+# Matej Mrenica <matejm98mthw@gmail.com>, 2019, 2020, 2021, 2022.
+# Ferdinand Galko <galko.ferdinand@gmail.com>, 2023.
+
+katetextfilter:
+# translation of katetextfilter.po to Slovak
+# Stanislav Visnovsky <visnovsky@nenya.ms.mff.cuni.cz>, 2001,2002.
+# Richard Fric <Richard.Fric@kdemail.net>, 2006, 2009.
+# Roman Paholík <wizzardsk@gmail.com>, 2013, 2015.
+# Mthw <jari_45@hotmail.com>, 2018.
+# Matej Mrenica <matejm98mthw@gmail.com>, 2021.
+
+kconfigwidgets6:
+# Last-Translator: Matej Mrenica <matejm98mthw@gmail.com>
+# Language-Team: Slovak <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: Roman Paholik <wizzardsk@gmail.com>
+# Language-Team: Slovak <kde-sk@linux.sk>
+
+kxmlgui6:
+# Last-Translator: Roman Paholik <wizzardsk@gmail.com>
+# Language-Team: Slovak <kde-sk@linux.sk>
+
+lspclient:
+# translation of lspclient.po to Slovak
+# Roman Paholík <wizzardsk@gmail.com>, 2019.
+# Matej Mrenica <matejm98mthw@gmail.com>, 2019, 2020, 2021, 2022.
+# Ferdinand Galko <galko.ferdinand@gmail.com>, 2023.
+
+tabswitcherplugin:
+# translation of tabswitcherplugin.po to Slovak
+# Roman Paholik <wizzardsk@gmail.com>, 2014.
+# Matej Mrenica <matejm98mthw@gmail.com>, 2021, 2022.
+
+## sl
+
+kate:
+# Copyright (C) 2023 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Primož Peterlin, <primoz.peterlin@biofiz.mf.uni-lj.si>, 2000.
+# Marko Samastur <markos@elite.org>, 2000.
+# Gregor Rakar <gregor.rakar@kiss.si>, 2001, 2003, 2004, 2005.
+# Jure Repinc <jlp@holodeck1.com>, 2006, 2008, 2009, 2011, 2012, 2013.
+# Jaka Kranjc <lynxlynxlynx@sourcemage.org>, 2007.
+# Andrej Mernik <andrejm@ubuntu.si>, 2012, 2013, 2014, 2015, 2016, 2017, 2018.
+# SPDX-FileCopyrightText: 2019, 2020, 2021, 2022, 2023 Matjaž Jeran <matjaz.jeran@amis.net>
+# Martin Srebotnjak <miles@filmsi.net>, 2022.
+
+katefiletree:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Andrej Mernik <andrejm@ubuntu.si>, 2014, 2016.
+# Matjaž Jeran <matjaz.jeran@amis.net>, 2019, 2021, 2022.
+
+katekonsoleplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Jure Repinc <jlp@holodeck1.com>, 2011.
+# Andrej Mernik <andrejm@ubuntu.si>, 2012, 2013, 2014, 2018.
+# Matjaž Jeran <matjaz.jeran@amis.net>, 2020, 2021.
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Andrej Mernik <andrejm@ubuntu.si>, 2012, 2013, 2014, 2015, 2016.
+# Jure Repinc <jlp@holodeck1.com>, 2012.
+# Matjaž Jeran <matjaz.jeran@amis.net>, 2019, 2021, 2022, 2023.
+# Martin Srebotnjak <miles@filmsi.net>, 2022.
+
+katesearch:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2011, 2012, 2024 Jure Repinc <jlp@holodeck1.com>
+# Andrej Mernik <andrejm@ubuntu.si>, 2012, 2013, 2014, 2015, 2016, 2017, 2018.
+# Matjaž Jeran <matjaz.jeran@amis.net>, 2019, 2020, 2021, 2022.
+
+katetextfilter:
+# Translation of katetextfilter.po to Slovenian
+# Copyright (C) 2003, 2005, 2006 Free Software Foundation, Inc.
+# Gregor Rakar <gregor.rakar@kiss.uni-lj.si>, 2003.
+# Gregor Rakar <gregor.rakar@kiss.si>, 2003, 2005.
+# Jure Repinc <jlp@holodeck1.com>, 2006, 2011.
+# Andrej Mernik <andrejm@ubuntu.si>, 2012, 2013, 2015.
+# Matjaž Jeran <matjaz.jeran@amis.net>, 2019, 2021.
+
+kconfigwidgets6:
+# Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>
+# Language-Team: Slovenian <lugos-slo@lugos.si>
+
+ktexteditor6:
+# Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>
+# Language-Team: Slovenian <lugos-slo@lugos.si>
+
+kxmlgui6:
+# Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>
+# Language-Team: Slovenian <lugos-slo@lugos.si>
+
+lspclient:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Matjaž Jeran <matjaz.jeran@amis.net>, 2020, 2021, 2022.
+# Martin Srebotnjak <miles@filmsi.net>, 2022.
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Andrej Mernik <andrejm@ubuntu.si>, 2014.
+# Matjaž Jeran <matjaz.jeran@amis.net>, 2022.
+
+## sq
+
+kate:
+# Albanian translation for kdesdk
+# Copyright (c) 2009 Rosetta Contributors and Canonical Ltd 2009
+# This file is distributed under the same license as the kdesdk package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2009.
+
+kate:
+# Last-Translator: Vilson Gjeci <vilsongjeci@gmail.com>
+# Language-Team: Albanian <sq@li.org>
+
+katekonsoleplugin:
+# Albanian translation for kdesdk
+# Copyright (c) 2009 Rosetta Contributors and Canonical Ltd 2009
+# This file is distributed under the same license as the kdesdk package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2009.
+
+kconfigwidgets6:
+# Last-Translator: Agron Selimaj <as9902613@gmail.com>
+# Language-Team: Albanian <sq@li.org>
+
+kio6:
+# Last-Translator: Agron Selimaj <as9902613@gmail.com>
+# Language-Team: sq
+
+ktexteditor6:
+# Last-Translator: Vilson Gjeci <vilsongjeci@gmail.com>
+# Language-Team: Albanian <sq@li.org>
+
+ktextwidgets6:
+# Last-Translator: Agron Selimaj <as9902613@gmail.com>
+# Language-Team: Albanian <sq@li.org>
+
+kxmlgui6:
+# Last-Translator: Agron Selimaj <as9902613@gmail.com>
+# Language-Team: sq
+
+## sr
+
+kate:
+# Translation of kate.po into Serbian.
+# Toplica Tanaskovic <toptan@kde.org.yu>, 2003, 2004.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2003, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017.
+# Dalibor Djuric <daliborddjuric@gmail.com>, 2010, 2011.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+kate:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+katefiletree:
+# Translation of katefiletree.po into Serbian.
+# Toplica Tanaskovic <toptan@kde.org.yu>, 2003, 2004.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2003, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2016.
+# Dalibor Djuric <daliborddjuric@gmail.com>, 2010, 2011.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+katekonsoleplugin:
+# Translation of katekonsoleplugin.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2007, 2009, 2013, 2014, 2017.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+kateproject:
+# Translation of kateproject.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2012, 2013, 2014, 2015, 2016, 2017.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+katesearch:
+# Translation of katesearch.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+katetextfilter:
+# Translation of katetextfilter.po into Serbian.
+# Toplica Tanaskovic <toptan@kde.org.yu>, 2003.
+# Bojan Bozovic <bole89@infosky.net>, 2003.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2005, 2007, 2009, 2013, 2015, 2017.
+# Slobodan Simic <slsimic@gmail.com>, 2005.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+kconfigwidgets6:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+ktexteditor6:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+ktextwidgets6:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+kxmlgui6:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+lspclient:
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+tabswitcherplugin:
+# Translation of tabswitcherplugin.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2014.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+## sr@ijekavian
+
+kate:
+# Translation of kate.po into Serbian.
+# Toplica Tanaskovic <toptan@kde.org.yu>, 2003, 2004.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2003, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017.
+# Dalibor Djuric <daliborddjuric@gmail.com>, 2010, 2011.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+kate:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+katefiletree:
+# Translation of katefiletree.po into Serbian.
+# Toplica Tanaskovic <toptan@kde.org.yu>, 2003, 2004.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2003, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2016.
+# Dalibor Djuric <daliborddjuric@gmail.com>, 2010, 2011.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+katekonsoleplugin:
+# Translation of katekonsoleplugin.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2007, 2009, 2013, 2014, 2017.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+kateproject:
+# Translation of kateproject.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2012, 2013, 2014, 2015, 2016, 2017.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+katesearch:
+# Translation of katesearch.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+katetextfilter:
+# Translation of katetextfilter.po into Serbian.
+# Toplica Tanaskovic <toptan@kde.org.yu>, 2003.
+# Bojan Bozovic <bole89@infosky.net>, 2003.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2005, 2007, 2009, 2013, 2015, 2017.
+# Slobodan Simic <slsimic@gmail.com>, 2005.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+kconfigwidgets6:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+ktexteditor6:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+ktextwidgets6:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+kxmlgui6:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+lspclient:
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+tabswitcherplugin:
+# Translation of tabswitcherplugin.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2014.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+## sr@ijekavianlatin
+
+kate:
+# Translation of kate.po into Serbian.
+# Toplica Tanaskovic <toptan@kde.org.yu>, 2003, 2004.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2003, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017.
+# Dalibor Djuric <daliborddjuric@gmail.com>, 2010, 2011.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+kate:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+katefiletree:
+# Translation of katefiletree.po into Serbian.
+# Toplica Tanaskovic <toptan@kde.org.yu>, 2003, 2004.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2003, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2016.
+# Dalibor Djuric <daliborddjuric@gmail.com>, 2010, 2011.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+katekonsoleplugin:
+# Translation of katekonsoleplugin.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2007, 2009, 2013, 2014, 2017.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+kateproject:
+# Translation of kateproject.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2012, 2013, 2014, 2015, 2016, 2017.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+katesearch:
+# Translation of katesearch.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+katetextfilter:
+# Translation of katetextfilter.po into Serbian.
+# Toplica Tanaskovic <toptan@kde.org.yu>, 2003.
+# Bojan Bozovic <bole89@infosky.net>, 2003.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2005, 2007, 2009, 2013, 2015, 2017.
+# Slobodan Simic <slsimic@gmail.com>, 2005.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+kconfigwidgets6:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+ktexteditor6:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+ktextwidgets6:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+kxmlgui6:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+lspclient:
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+tabswitcherplugin:
+# Translation of tabswitcherplugin.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2014.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+## sr@latin
+
+kate:
+# Translation of kate.po into Serbian.
+# Toplica Tanaskovic <toptan@kde.org.yu>, 2003, 2004.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2003, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017.
+# Dalibor Djuric <daliborddjuric@gmail.com>, 2010, 2011.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+kate:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+katefiletree:
+# Translation of katefiletree.po into Serbian.
+# Toplica Tanaskovic <toptan@kde.org.yu>, 2003, 2004.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2003, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2016.
+# Dalibor Djuric <daliborddjuric@gmail.com>, 2010, 2011.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+katekonsoleplugin:
+# Translation of katekonsoleplugin.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2007, 2009, 2013, 2014, 2017.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+kateproject:
+# Translation of kateproject.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2012, 2013, 2014, 2015, 2016, 2017.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+katesearch:
+# Translation of katesearch.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+katetextfilter:
+# Translation of katetextfilter.po into Serbian.
+# Toplica Tanaskovic <toptan@kde.org.yu>, 2003.
+# Bojan Bozovic <bole89@infosky.net>, 2003.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2005, 2007, 2009, 2013, 2015, 2017.
+# Slobodan Simic <slsimic@gmail.com>, 2005.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+kconfigwidgets6:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+ktexteditor6:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+ktextwidgets6:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+kxmlgui6:
+# Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>
+# Language-Team: Serbian <kde-i18n-sr@kde.org>
+
+lspclient:
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+tabswitcherplugin:
+# Translation of tabswitcherplugin.po into Serbian.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2014.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+
+## sv
+
+kate:
+# translation of kate.po to Swedish
+# Översättning kate.po till Svenska
+# Copyright (C) 2000,2002,2003, 2004, 2005, 2006, 2007, 2008, 2009 Free Software Foundation, Inc.
+# Anders Widell <d95-awi@nada.kth.se>, 1998.
+# Mattias Newzella <newzella@linux.nu>, 2000, 2001, 2002,2003, 2004.
+# Daniel Karlsson <chaotica@home.se>, 2001.
+# SPDX-FileCopyrightText: 2004-2010, 2024-2026 Stefan Asserhäll <stefan.asserhall@gmail.com>
+# Stefan Asserhall <stefan.asserhall@gmail.com>, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023.
+
+kateexternaltoolsplugin:
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2019-2023, 2026 Stefan Asserhäll <stefan.asserhall@gmail.com>
+
+katefiletree:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2014, 2016, 2018, 2019, 2021, 2022, 2023, 2024, 2025 Stefan Asserhäll <stefan.asserhall@gmail.com>
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to Swedish
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2007, 2008, 2009, 2013, 2014, 2017, 2019, 2021, 2023, 2024 Stefan Asserhäll <stefan.asserhall@gmail.com>
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2012-2016, 2018-2019, 2021-2026 Stefan Asserhäll <stefan.asserhall@gmail.com>
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# SPDX-FileCopyrightText: 2011-2023, 2025-2026 Stefan Asserhall <stefan.asserhall@gmail.com>
+# SPDX-FileCopyrightText: 2024 Stefan Asserhäll <stefan.asserhall@bredband.net>
+
+katetextfilter:
+# translation of katetextfilter.po to Swedish
+# Copyright (C).
+# SPDX-FileCopyrightText: 2004, 2005, 2007, 2009, 2013, 2015, 2018, 2021, 2024 Stefan Asserhäll <stefan.asserhall@gmail.com>
+
+kconfigwidgets6:
+# Last-Translator: Stefan Asserhäll <stefan.asserhall@bredband.net>
+# Language-Team: Swedish <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>
+# Language-Team: Swedish <kde-i18n-doc@kde.org>
+
+kxmlgui6:
+# Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>
+# Language-Team: Swedish <kde-i18n-doc@kde.org>
+
+lspclient:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 Stefan Asserhäll <stefan.asserhall@gmail.com>
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Stefan Asserhäll <stefan.asserhall@gmail.com>, 2014, 2020, 2022.
+
+## ta
+
+kate:
+# translation of kate.po to
+# translation of kate.po to
+# translation of kate.po to
+# translation of kate.po to Tamil
+# Copyright (C) 2004 Free Software Foundation, Inc.
+# Vasee Vaseeharan <vasee@ieee.org>, 2004.
+# Ambalam <tamilpc@ambalam.com>, 2004.
+# root <root@localhost.localdomain>, 2004.
+# SPDX-FileCopyrightText: 2020, 2021, 2022, 2023, 2024, 2025, 2026 Kishore G <kishore96@gmail.com>
+
+kateexternaltoolsplugin:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2024 Kishore G <kishore96@gmail.com>
+
+katefiletree:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2022, 2024, 2025 Kishore G <kishore96@gmail.com>
+
+katekonsoleplugin:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2022, 2023, 2024 Kishore G <kishore96@gmail.com>
+
+kateproject:
+# Copyright (C) 2024 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2024, 2025 Kishore G <kishore96@gmail.com>
+
+katesearch:
+# Copyright (C) 2023 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025 Kishore G <kishore96@gmail.com>
+
+kconfigwidgets6:
+# Last-Translator: Kishore G <kishore96@gmail.com>
+# Language-Team: Tamil <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: Kishore G <kishore96@gmail.com>
+# Language-Team: Tamil <kde-i18n-doc@kde.org>
+
+ktextwidgets6:
+# Last-Translator: Kishore G <kishore96@gmail.com>
+# Language-Team: Tamil <kde-i18n-doc@kde.org>
+
+kxmlgui6:
+# Last-Translator: Kishore G <kishore96@gmail.com>
+# Language-Team: Tamil <kde-l10n-ta@kde.org>
+
+lspclient:
+# Copyright (C) 2023 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2022, 2023 Kishore G <kishore96@gmail.com>
+
+tabswitcherplugin:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Kishore G <kishore96@gmail.com>, 2022.
+
+## te
+
+kate:
+# Translation of kate.po to Telugu
+# pavithran <pavithran.s@gmail.com>, 2007.
+# విజయ్ కిరణ్ కముజు <infyquest@gmail.com, 2007.
+
+kconfigwidgets6:
+# Last-Translator: Bhuvan Krishna <bhuvan@swecha.org>
+# Language-Team: Telugu <kde-i18n-doc@kde.org>
+
+kparts6:
+# Last-Translator: Bhuvan Krishna <bhuvan@swecha.org>
+# Language-Team: Telugu <kde-i18n-doc@kde.org>
+
+ktextwidgets6:
+# Last-Translator: Bhuvan Krishna <bhuvan@swecha.org>
+# Language-Team: Telugu <kde-i18n-doc@kde.org>
+
+kxmlgui6:
+# Last-Translator: Bhuvan Krishna <bhuvan@swecha.org>
+# Language-Team: Telugu <kde-i18n-doc@kde.org>
+
+## tg
+
+kate:
+# translation of kate.po to Tajik
+# Victor Ibragimov <victor.ibragimov@gmail.com>, 2003,2004, 2019.
+
+kate:
+# Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>
+# Language-Team: English <kde-i18n-doc@kde.org>
+
+kconfigwidgets6:
+# Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>
+# Language-Team: English <kde-i18n-doc@kde.org>
+
+kparts6:
+# Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>
+# Language-Team: English <kde-i18n-doc@kde.org>
+
+ktexteditor6:
+# Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>
+# Language-Team: English <kde-i18n-doc@kde.org>
+
+ktextwidgets6:
+# Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>
+# Language-Team: English <kde-i18n-doc@kde.org>
+
+kxmlgui6:
+# Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>
+# Language-Team: English <kde-i18n-doc@kde.org>
+
+## th
+
+kate:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Thanomsub Noppaburana <donga.nb@gmail.com>, 2008, 2010.
+
+kate:
+# Last-Translator: Thanomsub Noppaburana <donga.nb@gmail.com>
+# Language-Team: Thai <thai-l10n@googlegroups.com>
+
+katekonsoleplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Thanomsub Noppaburana <donga.nb@gmail.com>, 2008, 2010.
+
+kconfigwidgets6:
+# Last-Translator: Phuwanat Sakornsakolpat <narachai@gmail.com>
+# Language-Team: Thai <thai-l10n@googlegroups.com>
+
+kio6:
+# Last-Translator: Pongsakorn S. <kde@xerusion.me>
+# Language-Team: Thai
+
+ktexteditor6:
+# Last-Translator: Pongsakorn S. <kde@xerusion.me>
+# Language-Team: Thai
+
+ktextwidgets6:
+# Last-Translator: Phuwanat Sakornsakolpat <narachai@gmail.com>
+# Language-Team: Thai <thai-l10n@googlegroups.com>
+
+kxmlgui6:
+# Last-Translator: Pongsakorn S. <kde@xerusion.me>
+# Language-Team: Thai
+
+## tr
+
+kate:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Translators:
+# Adem Alp Yıldız <ademalp@linux-sevenler.org>, 2004.
+# Adil Yıldız <adil_yildiztr@yahoo.com>, 2004.
+# Görkem Çetin <gorkem@kde.org>, 2002-2004.
+# H. İbrahim Güngör <ibrahim@pardus.org.tr>, 2011.
+# Muhammet Kara <muhammet.k@gmail.com>, 2011.
+# Ozan Çağlayan <ozan@pardus.org.tr>, 2010.
+# obsoleteman <tulliana@gmail.com>, 2008-2009,2012.
+# Volkan Gezer <volkangezer@gmail.com>, 2013-2014, 2015, 2017, 2019, 2022.
+# Kaan Ozdincer <kaanozdincer@gmail.com>, 2014.
+# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
+
+katefiletree:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Volkan Gezer <volkangezer@gmail.com>, 2014, 2017, 2019, 2022.
+# Kaan Ozdincer <kaanozdincer@gmail.com>, 2014.
+# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
+
+katekonsoleplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Translators:
+# SPDX-FileCopyrightText: 2022, 2023, 2024 Emir SARI <emir_sari@icloud.com>
+# obsoleteman <tulliana@gmail.com>, 2008-2009.
+# Volkan Gezer <volkangezer@gmail.com>, 2013, 2014, 2019, 2022.
+# Kaan Ozdincer <kaanozdincer@gmail.com>, 2014.
+# Emir SARI <emir_sari@icloud.com>, 2023.
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Translators:
+# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
+# Volkan Gezer <volkangezer@gmail.com>, 2013, 2014, 2017, 2019, 2022.
+# Kaan Ozdincer <kaanozdincer@gmail.com>, 2014.
+# Emir SARI <emir_sari@icloud.com>, 2023.
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Translators:
+# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
+# obsoleteman <tulliana@gmail.com>, 2012.
+# Volkan Gezer <volkangezer@gmail.com>, 2013, 2014, 2017, 2019, 2022.
+# Kaan Ozdincer <kaanozdincer@gmail.com>, 2014.
+# Emir SARI <emir_sari@icloud.com>, 2023.
+
+katetextfilter:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Translators:
+# Adil Yıldız <adil_yildiztr@yahoo.com>, 2004.
+# Cemil MUTLU <mawilos@gmail.com>, 2005.
+# Mustafa Günay <mustafagunay@gmail.com>, 2007.
+# obsoleteman <tulliana@gmail.com>, 2009.
+# Volkan Gezer <volkangezer@gmail.com>, 2013, 2019, 2022.
+# Kaan Ozdincer <kaanozdincer@gmail.com>, 2014.
+# SPDX-FileCopyrightText: 2022, 2023, 2024 Emir SARI <emir_sari@icloud.com>
+
+kconfigwidgets6:
+# Last-Translator: Emir SARI <emir_sari@icloud.com>
+# Language-Team: Turkish <kde-l10n-tr@kde.org>
+
+ktexteditor6:
+# Last-Translator: Emir SARI <emir_sari@icloud.com>
+# Language-Team: Turkish <kde-l10n-tr@kde.org>
+
+kxmlgui6:
+# Last-Translator: Emir SARI <emir_sari@îcloud.com>
+# Language-Team: Turkish <kde-l10n-tr@kde.org>
+
+lspclient:
+# Copyright (C) 2023 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
+# Volkan Gezer <volkangezer@gmail.com>, 2022.
+# Emir SARI <emir_sari@icloud.com>, 2023.
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Volkan Gezer <volkangezer@gmail.com>, 2015, 2022.
+# SPDX-FileCopyrightText: 2022, 2023 Emir SARI <emir_sari@icloud.com>
+
+## uk
+
+kate:
+# Translation of kate.po to Ukrainian
+# Copyright (C) 2002-2021 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# Andriy Rysin <rysin@kde.org>, 2002, 2003, 2004, 2006.
+# Eugene Onischenko <oneugene@ukr.net>, 2002, 2004, 2005.
+# Ivan Petrouchtchak <fr.ivan@ukrainian-orthodox.org>, 2004, 2005, 2006, 2007.
+# SPDX-FileCopyrightText: 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 Yuri Chornoivan <yurchor@ukr.net>
+
+katefiletree:
+# Translation of katefiletree.po to Ukrainian
+# Copyright (C) 2014-2021 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# SPDX-FileCopyrightText: 2014, 2016, 2018, 2019, 2021, 2022, 2024, 2025, 2026 Yuri Chornoivan <yurchor@ukr.net>
+
+katekonsoleplugin:
+# Translation of katekonsoleplugin.po to Ukrainian
+# Copyright (C) 2007-2021 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# Ivan Petrouchtchak <fr.ivan@ukrainian-orthodox.org>, 2007.
+# Yuri Chornoivan <yurchor@ukr.net>, 2008, 2009, 2013, 2014, 2017, 2019, 2021, 2023, 2024.
+
+kateproject:
+# Translation of kateproject.po to Ukrainian
+# Copyright (C) 2012-2021 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# SPDX-FileCopyrightText: 2012, 2013, 2014, 2015, 2016, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026 Yuri Chornoivan <yurchor@ukr.net>
+
+katesearch:
+# Translation of katesearch.po to Ukrainian
+# Copyright (C) 2011-2021 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# SPDX-FileCopyrightText: 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 Yuri Chornoivan <yurchor@ukr.net>
+
+katetextfilter:
+# Translation of katetextfilter.po to Ukrainian
+# Copyright (C) 2002-2021 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# Andriy Rysin <rysin@kde.org>, 2002, 2006.
+# Ivan Petrouchtchak <ivanpetrouchtchak@yahoo.com>, 2004, 2005, 2007.
+# Yuri Chornoivan <yurchor@ukr.net>, 2009, 2010, 2013, 2015, 2018, 2021, 2024.
+
+kconfigwidgets6:
+# Last-Translator: Yuri Chornoivan <yurchor@ukr.net>
+# Language-Team: Ukrainian
+
+ktexteditor6:
+# Last-Translator: Yuri Chornoivan <yurchor@ukr.net>
+# Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>
+
+kxmlgui6:
+# Last-Translator: Yuri Chornoivan <yurchor@ukr.net>
+# Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>
+
+lspclient:
+# Translation of lspclient.po to Ukrainian
+# Copyright (C) 2019-2021 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# SPDX-FileCopyrightText: 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026 Yuri Chornoivan <yurchor@ukr.net>
+
+tabswitcherplugin:
+# Translation of tabswitcherplugin.po to Ukrainian
+# Copyright (C) 2014-2020 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+# Yuri Chornoivan <yurchor@ukr.net>, 2014, 2020, 2022.
+
+## uz
+
+kate:
+# translation of kate.po to
+# Copyright (C) 2003, 2004, 2005, 2006 Free Software Foundation, Inc.
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+
+katefiletree:
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+
+katekonsoleplugin:
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+
+kateproject:
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+
+katesearch:
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+
+katetextfilter:
+# translation of katetextfilter.po to Uzbek
+# Abdurahmonov Nurali <mavnur@gmail.com>, 2006.
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+
+kconfigwidgets6:
+# Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>
+# Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>
+
+kparts6:
+# Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>
+# Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>
+
+ktexteditor6:
+# Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>
+# Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>
+
+ktextwidgets6:
+# Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>
+# Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>
+
+kxmlgui6:
+# Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>
+# Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>
+
+lspclient:
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+
+tabswitcherplugin:
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+
+## uz@cyrillic
+
+kate:
+# translation of kate.po to
+# Copyright (C) 2003, 2004, 2005, 2006 Free Software Foundation, Inc.
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
+
+kconfigwidgets6:
+# Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>
+# Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>
+
+kio6:
+# Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>
+# Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>
+
+kparts6:
+# Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>
+# Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>
+
+ktexteditor6:
+# Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>
+# Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>
+
+ktextwidgets6:
+# Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>
+# Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>
+
+kxmlgui6:
+# Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>
+# Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>
+
+## vi
+
+kate:
+# Vietnamese translation for kate.
+# Copyright © 2006 Free Software Foundation, Inc.
+# Nguyễn Hưng Vũ <Vu.Hung@techviet.com>, 2002.
+# Phan Vĩnh Thịnh <teppi82@gmail.com>, 2006.
+# Lê Hoàng Phương <herophuong93@gmail.com>, 2011, 2012, 2014.
+# Phu Hung Nguyen <phu.nguyen@kdemail.net>, 2021, 2022, 2023.
+
+kate:
+# Last-Translator: Phu Hung Nguyen <phu.nguyen@kdemail.net>
+# Language-Team: Vietnamese <kde-l10n-vi@kde.org>
+
+kateexternaltoolsplugin:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Phu Hung Nguyen <phu.nguyen@kdemail.net>, 2021, 2022, 2023.
+
+katefiletree:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Phu Hung Nguyen <phu.nguyen@kdemail.net>, 2021, 2022, 2023.
+
+katekonsoleplugin:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Phu Hung Nguyen <phu.nguyen@kdemail.net>, 2021.
+
+kateproject:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Phu Hung Nguyen <phu.nguyen@kdemail.net>, 2021, 2022, 2023.
+
+katesearch:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Phu Hung Nguyen <phu.nguyen@kdemail.net>, 2021, 2022, 2023.
+
+katetextfilter:
+# Vietnamese translation for Kate Text Filter.
+# Copyright © 2006 KDE i18n Project for Vietnamese.
+# Nguyen Hung Vu <vuhung@fedu.uec.ac.jp>, 2002.
+# Clytie Siddall <clytie@riverland.net.au>, 2006.
+# Phu Hung Nguyen <phu.nguyen@kdemail.net>, 2021.
+
+kconfigwidgets6:
+# Last-Translator: Phu Hung Nguyen <phu.nguyen@kdemail.net>
+# Language-Team: Vietnamese <kde-l10n-vi@kde.org>
+
+ktexteditor6:
+# Last-Translator: Phu Hung Nguyen <phu.nguyen@kdemail.net>
+# Language-Team: Vietnamese <kde-l10n-vi@kde.org>
+
+ktextwidgets6:
+# Last-Translator: Phu Hung Nguyen <phu.nguyen@kdemail.net>
+# Language-Team: Vietnamese <kde-l10n-vi@kde.org>
+
+kxmlgui6:
+# Last-Translator: Phu Hung Nguyen <phu.nguyen@kdemail.net>
+# Language-Team: Vietnamese <kde-l10n-vi@kde.org>
+
+lspclient:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Phu Hung Nguyen <phu.nguyen@kdemail.net>, 2021, 2022, 2023.
+
+tabswitcherplugin:
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Phu Hung Nguyen <phu.nguyen@kdemail.net>, 2021, 2022.
+
+## wa
+
+kate:
+# translation of kate.po to Walloon
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Jean Cayron <jean.cayron@gmail.com>, 2008, 2009, 2011.
+# Jean Cayron <jean.cayron@base.be>, 2011.
+
+kate:
+# Last-Translator: Jean Cayron <jean.cayron@base.be>
+# Language-Team: Walloon <linux@walon.org>
+
+katekonsoleplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Jean Cayron <jean.cayron@gmail.com>, 2008.
+
+kconfigwidgets6:
+# Last-Translator: Jean Cayron <jean.cayron@base.be>
+# Language-Team: Walloon <linux-wa@walon.org>
+
+ktexteditor6:
+# Last-Translator: Jean Cayron <jean.cayron@base.be>
+# Language-Team: Walloon <linux@walon.org>
+
+ktextwidgets6:
+# Last-Translator: Jean Cayron <jean.cayron@base.be>
+# Language-Team: Walloon <linux-wa@walon.org>
+
+kxmlgui6:
+# Last-Translator: Jean Cayron <jean.cayron@base.be>
+# Language-Team: Walloon <linux-wa@walon.org>
+
+## xh
+
+kate:
+# translation of kate.po to
+# translation of kate.po to
+# translation of kate.po to
+# translation of kate.po to
+# translation of kate.po to Xhosa
+# K Desktop Environment - kdebase
+# Copyright (C) 2001 translate.org.za
+# Antoinette Dekeni <antoinette@transalate.org.za>, 2001.
+# Lwandle Mgidlana <lwandle@translate.org.za>, 2002
+# Thelma Lungcuzo <thelma@translate.org.za>, 2002
+
+kconfigwidgets6:
+# Last-Translator: Lwandle Mgidlana <lwandle@translate.org.za>
+# Language-Team: Xhosa <xhosa@translate.org.za>
+
+kparts6:
+# Last-Translator: Lwandle Mgidlana <lwandle@translate.org.za>
+# Language-Team: Xhosa <xhosa@translate.org.za>
+
+ktexteditor6:
+# Last-Translator: Lwandle Mgidlana <lwandle@translate.org.za>
+# Language-Team: Xhosa <xhosa@translate.org.za>
+
+ktextwidgets6:
+# Last-Translator: Lwandle Mgidlana <lwandle@translate.org.za>
+# Language-Team: Xhosa <xhosa@translate.org.za>
+
+kxmlgui6:
+# Last-Translator: Lwandle Mgidlana <lwandle@translate.org.za>
+# Language-Team: Xhosa <xhosa@translate.org.za>
+
+## zh_CN
+
+kate:
+
+katefiletree:
+
+katekonsoleplugin:
+
+kateproject:
+
+katesearch:
+
+katetextfilter:
+
+kconfigwidgets6:
+# Last-Translator:
+# Language-Team: Chinese Simplified
+
+ktexteditor6:
+# Last-Translator:
+# Language-Team: Chinese Simplified
+
+kxmlgui6:
+# Last-Translator:
+# Language-Team: Chinese Simplified
+
+lspclient:
+
+tabswitcherplugin:
+
+## zh_TW
+
+kate:
+# translation of kate.po to Chinese Traditional
+# Message Translateion for Kate
+# Copyright (C) 2001-2002, 2006, 2007, 2008 Free Software Foundation, Inc.
+# AceLan <acelan@kde.linux.org.tw>, 2001.
+# Roy Hiu-yeung Chan (voidoo) <voidoo@xychen.org>, 2002.
+# Frank Weng (a.k.a. Franklin) <franklin@goodhorse.idv.tw>, 2009.
+# Franklin Weng <franklin@goodhorse.idv.tw>, 2010, 2011, 2012, 2013, 2014, 2015, 2017.
+# Jeff Huang <s8321414@gmail.com>, 2016, 2017, 2018, 2020, 2022.
+# pan93412 <pan93412@gmail.com>, 2018, 2019, 2020.
+# Frank Weng (a.k.a. Franklin) <franklin at goodhorse dot idv dot tw>, 2006, 2008, 2009, 2010.
+# Franklin Weng <franklin at goodhorse dot idv dot tw>, 2007.
+# SPDX-FileCopyrightText: 2023-2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
+
+katefiletree:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Franklin, 2014.
+# Jeff Huang <s8321414@gmail.com>, 2016.
+# pan93412 <pan93412@gmail.com>, 2018, 2019.
+# SPDX-FileCopyrightText: 2023-2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
+
+katekonsoleplugin:
+# translation of katekonsoleplugin.po to Chinese Traditional
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Franklin Weng <franklin at goodhorse dot idv dot tw>, 2007.
+# Frank Weng (a.k.a. Franklin) <franklin at goodhorse dot idv dot tw>, 2008, 2009, 2013, 2014.
+# pan93412 <pan93412@gmail.com>, 2019.
+# Jeff Huang <s8321414@gmail.com>, 2020.
+# SPDX-FileCopyrightText: 2023, 2024 Kisaragi Hiu <mail@kisaragi-hiu.com>
+
+kateproject:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Franklin Weng <franklin at goodhorse dot idv dot tw>, 2012, 2013, 2014, 2015.
+# Jeff Huang <s8321414@gmail.com>, 2016, 2020.
+# pan93412 <pan93412@gmail.com>, 2018, 2019.
+# SPDX-FileCopyrightText: 2023-2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
+
+katesearch:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Franklin Weng <franklin@mail.everfocus.com.tw>, 2011, 2012, 2013, 2014, 2015, 2017.
+# Jeff Huang <s8321414@gmail.com>, 2016, 2017, 2020.
+# pan93412 <pan93412@gmail.com>, 2018, 2019, 2020.
+# SPDX-FileCopyrightText: 2023-2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
+
+katetextfilter:
+# translation of katetextfilter.po to Chinese Traditional
+# Traditional Chinese Translation of katetextfilter
+# Copyright (C) 2002, 2006, 2007 Free Software Foundation, Inc.
+# tonniewalker <tonniewalker@hotmail.com>, 2002.
+# Frank Weng (a.k.a. Franklin) <franklin at goodhorse dot idv dot tw>, 2006, 2009.
+# Franklin Weng <franklin at goodhorse dot idv dot tw>, 2007, 2013, 2015.
+# pan93412 <pan93412@gmail.com>, 2018.
+# SPDX-FileCopyrightText: 2023, 2024 Kisaragi Hiu <mail@kisaragi-hiu.com>
+
+kconfigwidgets6:
+# Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>
+# Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>
+
+ktexteditor6:
+# Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>
+# Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>
+
+kxmlgui6:
+# Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>
+# Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>
+
+lspclient:
+# Chinese translations for kate package
+# kate 套件的正體中文翻譯.
+# Copyright (C) 2019 This file is copyright:
+# This file is distributed under the same license as the kate package.
+# Automatically generated, 2019.
+# pan93412 <pan93412@gmail.com>, 2019, 2020.
+# Jeff Huang <s8321414@gmail.com>, 2020.
+# SPDX-FileCopyrightText: 2023, 2024, 2025, 2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
+
+tabswitcherplugin:
+# Copyright (C) YEAR This_file_is_part_of_KDE
+# This file is distributed under the same license as the PACKAGE package.
+# Franklin, 2014.
+# Kisaragi Hiu <mail@kisaragi-hiu.com>, 2023.

@@ -1,0 +1,318 @@
+F&ind:	ძებნა:
+Search...	ძებნა...
+File	ფაილი
+Edit	ჩასწორება
+Selection	მონიშნული
+View	ხედი
+Go	გადასვლა
+Projects	პროექტები
+LSP Client	LSP კლიენტი
+Sessions	სესიები
+Tools	ხელსაწყოები
+Settings	პარამეტრები
+Help	დახმარება
+New	ახალი
+Open...	გახსნა...
+Open Recent	ბოლოს გახსნილი ფაილების გახსნა
+Clear List	სიის გასუფთავება
+Save	შენახვა
+Save As...	შეინახვა როგორც...
+Save All	ყველას შენახვა
+Close	დაკეტვა
+Close All	ყველას დახურვა
+Quit	გასვლა
+Undo	დაბრუნება
+Redo	გამეორება
+Cut	ამოჭრა
+Copy	კოპირება
+Paste	ჩასმა
+Select All	ყველაფრის მონიშვნა
+Deselect	მონიშვნის მოხსნა
+Find...	პოვნა...
+Find Next	მომდევნოს მოძებნა
+Find Previous	წინას მოძებნა
+Replace...	ჩანაცვლება...
+Replace	ჩანაცვლება
+Replace All	ყველას ჩანაცვლება
+Find:	ძებნა:
+Replace:	ჩანაცვლება:
+Match case	დიდი და პატარა ასოების სხვაობა
+Regular expression	რეგულარულ გამოსახულება
+Search in Files	ფაილებში ძებნა
+Split Vertical	ვერტიკალურად გაყოფა
+Split Horizontal	ჰორიზონტალურად გაყოფა
+Close Current View	მიმდინარე ხედის დახურვა
+Tool Views	პროგრამის ხედები
+Documents	დოკუმენტები
+Project	პროექტი
+Symbol Outline	იდენტიფიკატორის სტრუქტურა
+Output	გამოტანა
+Diagnostics	დიაგნოსტიკა
+Search	ძებნა
+Enlarge Font	შრიფტის გაზრდა
+Shrink Font	შრიფტის შემცირება
+Quick Open	სწრაფი გახსნა
+Go to Line...	ხაზზე გადასვლა...
+Previous Tab	წინა ჩანართი
+Next Tab	შემდეგი ჩანართი
+Back	უკან
+Forward	წინ
+Bookmarks	სანიშნეები
+Toggle Bookmark	სანიშნეს გადართვა
+Open Folder...	საქაღალდის გახსნა...
+Reload	თავიდან ჩატვირთვა
+New Session	ახალი სესია
+Save Session As...	შესიის შენახვა, როგორც...
+Manage Sessions...	სესიების მართვა...
+Vi Input Mode	Vi-ის შეყვანის რეჟიმი
+Show Statusbar	სტატუსის ზოლის ჩვენება
+Show Scrollbar Mini-Map	მინირუკაზე ჩოჩიის ჩვენება
+Plugins	დამატებები
+Welcome Page	საწყისი გვერდი
+Welcome	კეთილი იყოს თქვენი მობრძანება
+Welcome to Crate	მოგესალმებით Crate-ში
+Crate - Advanced Text Editor	Crate - გაუმჯობესებული ტექსტური რედაქტორი
+New File	ახალი ფაილი
+Open File...	ფაილის გახსნა...
+Recent Documents and Projects	ახლახანს გახსნილი დოკუმენტები და პროექტები
+No recent documents or projects	ახლახანს გახსნილი დოკუმენტებისა და პროექტების გარეშე
+Saved Sessions	შენახული სესიები
+No saved sessions	შენახული სესიების გარეშე
+Visit homepage	ეწვიეთ მთავარ გვერდს
+Get involved	შემოგვიერთდით
+Read handbook	სახელმძღვანელოს წაკითხვა
+Show the welcome page for new windows	მისალმების გვერდის ჩვენება ახალი ფანჯრისთვის
+Untitled	უსახელო
+Line	ხაზი
+Column	სვეტი
+Modified	შეიცვალა
+Terminal	ტერმინალი
+Clear	სუფთა ცა
+Stop	შეჩერება
+Search text	მოსაძებნი ეტქსტი
+Replacement text	ჩასანაცვლებელი ტექსტი
+Unknown command: :{}	უცნობი ბრძანება: ":{}"
+The document "{}" has been modified. Do you want to save your changes or discard them?	დოკუმენტი {} შეიცვალა. გნებავთ ცვლილებების შენახვა თუ მოვაცილო ისინი?
+Close Document	დოკუმენტის დახურვა
+Discard	გაუქმება
+Cancel	გაუქმენა
+New Window	ახალი ფანჯარა
+Open With	გამხსნელი პროგრამა
+Reload All	ყველას თავიდან ჩატვირთვა
+Close Other	სხვების დახურვა
+Close Orphaned	მიტოვებულების დახურვა
+Close Window	ფანრჯის დახურვა
+File Actions	ფაილის ქმედებები
+Split View	ხედის გაყოფა
+Sidebar Buttons	გვერდითი პანელის ღილაკები
+Focus Toolview	ხელსაწყოების ხედზე გადასვლა
+Windows	ფანჯრები
+Go to Previous Location	წინა მდებარეობაზე გადასვლა
+Go to Next Location	შემდეგ მდებარეობაზე გადასვლა
+Recent Sessions	ბოლო სესიები
+All Sessions	ყველა სესია
+Save Session	სესიის შენახვა
+Diagnostics View	დიაგნოსტიკის ხედი
+Window Color Scheme	ფანჯრის ფერის სქემა
+Show Tabs	ჩანართების ჩვენება
+Show Path in Titlebar	სათაურში ბილიკის ჩვენება
+Show Navigation Bar	ნავიგაციის პანელის ჩვენება
+Rename...	სახელის გადარქმევა...
+Delete	წაშლა
+Compare	შედარება
+Copy Location	მდებარეობის კოპირება
+Copy Filename	ფაილის სახელის კოპირება
+Open Containing Folder	შემცველი საქაღალდის გახსნა
+Properties	პარამეტრები
+Previous Split View	წინა გაყოფილი ხედი
+Next Split View	შემდეგი გაყოფილი ხედი
+Left Split View	მარცხენა გაყოფილი ხედი
+Right Split View	მარჯვენა გაყოფილი ხედი
+Upward Split View	ხედის გაყოფა ზემო მიმართულებით
+Downward Split View	ხედის გაყოფა ქვემო მიმართულებით
+Move Document to New Vertical Split	დოკუმენტის ახალ შვეულ დანაყოფში გადატანა
+Move Document to New Horizontal Split	დოკუმენტის ახალ თარაზულ დანაყოფში გადატანა
+Toggle Orientation	ორიენტაციის გადართვა
+Close Inactive Views	არააქტიური ხედების დახურვა
+Hide Inactive Views	არააქტიური ხედების დამალვა
+Toggle Scroll Synchronization	ჩოჩიის სინქრონიზაციის გადართვა
+Move Splitter Left	გამყოფის მარცხნივ გაწევა
+Move Splitter Right	გამყოფის მარჯვენივ გაწევა
+Move Splitter Up	გამყოფის მაღლა აწევა
+Move Splitter Down	გამყოფის დაბლა ჩამოწევა
+Show Sidebars	გვერდითი პანელების ჩვენება
+Hide All Tool Views	ყველა გვერდით პანელის ხედის დამალვა
+Show {}	{}-ის ჩვენება
+Show {} Button	{} ღილაკის ჩვენება
+Focus {}	{}-ის ფოკუსი
+Main Toolbar	ხელსაწყოთა მთავარი ზოლი
+Hamburger Menu Toolbar	ჰამბურგერის მენიუს ზოლი
+Quick Fix	სწრაფი გასწორება
+Next Item	შემდეგი ელემენტი
+Previous Item	წინა ელემენტი
+Clear Diagnostics Filter	დიაგნოსტიკის ფილტრის გასუფთავება
+Show Hover Info	თაგუნას გადატარების ინფორმაციის ჩვენება
+All	ყველა
+Errors	შედომები
+Warnings	გაფრთხილებები
+Filter...	გაფილტვრა...
+Other Application...	სხვა აპლიკაცია...
+Save As with Encoding...	შენახვა როგორც, კოდირებით...
+Save Copy As...	ასლის შენახვა, როგორც...
+Print/Export	დაბეჭდვა/გატანა
+Copy as HTML	HTML-ად კოპირება
+Copy File Location	ფაილის მდებარეობის კოპირება
+Paste From File	ფაილიდან ჩასმა
+Swap with Clipboard Contents	გაცვლის ბუფერთან მიმოცვლა
+Clipboard History Paste	ჩასმა ბუფერის ისტორიიდან
+Input Modes	შეყვანის რეჟიმები
+Overwrite Mode	თავზე გადაწერის რეჟიმი
+Read Only Mode	მხოლოდ-წაკითხვის რეჟიმი
+Find Variants	ვარიანტების პოვნა
+Block Selection Mode	ბლოკის მონიშვნის რეჟიმი
+Toggle Comment	კომენტარის გადართვა
+Join Lines	ხაზების შეერთება
+Capitalization	კაპიტალიზაცია
+Clean Indentation	შეწევის მოსუფთავება
+Convert Indentation to Spaces	სწორების გადაყვანა ჰარეებში
+Convert Indentation to Tabs	სწორების გადაყვანა ჰარეებში
+Format Indentation	ფორმატის შეწევა
+Align On...	სწორება...
+Apply Word Wrap	სიტყვების გადატანა
+Add Caret above Cursor	კარეტს დამატება კურსორის ზემოდან
+Add Caret below Cursor	კარეტის დამატება კურსორის ქვეშ
+Add Cursors to Line Ends	ხაზის ბოლოებში კურსორების დამატება
+Find and Select Next Occurrence	შემდეგი დამთხვევის პოვნა და მონიშვნა
+Find and Select All Occurrences	ყველა დამთხვევის პოვნა და მონიშვნა
+Reset Font Size	ფონტის ზომის საწყის მნიშვნელობაზე დაბრუნება
+Word Wrap	სიტყვების გადატანა
+Borders	საზღვრები
+Code Folding	კოდის დაკეცვა
+Auto Reload Document	დოკუმენტის თავიდან ჩატვირთვა
+Show Non-Printable Spaces	არა-ბეჭდვადი გამოტოვებების ჩვენება
+Force RTL Direction	ნაძალადევი RTL ტექსტის მიმართულება
+Go to Previous Editing Location	წინა რედაქტირების ადგილას გადასვლა
+Go to Next Editing Location	შემდეგ რედაქტირების ადგილას გადასვლა
+Go to Previous Modified Line	წინა შეცვლილ ხაზზე გადასვლა
+Go to Next Modified Line	შემდეგ შეცვლილ ხაზზე გადასვლა
+Go to Matching Bracket	შეაბამის ბრჭყალზე გადასვლა
+Select to Matching Bracket	შესაბამის ბრჭყალამდე მონიშვნა
+Mode	რეჟიმი
+Highlighting	გამოკვეთა
+Indentation	სწორება
+Encoding	კოდირება
+Add Byte Order Mark (BOM)	ბაიტების მიმდევრობის ნიშნის (BOM) დამატება
+End of Line	ხაზის დასასრული
+Scripts	სკრიპტები
+Switch to Command Line	ბრძანების ხაზზე გადართვა
+Invoke Code Completion	კოდის დასრულების ჩაწოდება
+Word Completion	სიტყვების ავტომატური დასრულება
+Spelling	მართლწერა
+Text to Speech	ტექსტის-ხმამაღლა-წაკითხვა
+Editor Color Theme	რედაქტორის ფერის თემა
+Export as HTML...	HTML-ში გატანა...
+Switch to Next Input Mode	შემოტანის შემდეგ რეჟიმზე გადართვა
+Normal	ნორმალური
+Find Selected	მონიშნულის ძებნა
+Find Selected Backwards	მონიშნულის უკანა მიმართულებით ძებნა
+Uppercase	დიდი სიმბოლოები
+Lowercase	პატარა სიმბოლოები
+Capitalize	დიდი ასოთი აღნიშვნა
+Dynamic Word Wrap Indicators	სიტყვების დინამიკური გადატანის ინდიკატორები
+Static Word Wrap	სტატიკური სიტყვის გადატანა
+Show Static Word Wrap Marker	სტატიკური სიტყვის გადატანის ნიშნს ჩვენება
+Show Icon Border	ხატულის საზღვრის ჩვენება
+Show Line Numbers	ხაზის ნომრების ჩვენება
+Show Scrollbar Marks	ჩოჩიის ნიშნების ჩვენება
+Show Folding Markers	გაკეცვის მარკერების ჩვენება
+Toggle Current Node	მიმდინარე კვანძის გადართვა
+Toggle Contained Nodes	შეზღუდული კვანძების გადართვა
+Fold Toplevel Nodes	ზედა დონის კვანძების გაკეცვა
+Unfold Toplevel Nodes	ზედა დონის კვანძების გაკეცვის გაუქმება
+Clear All Bookmarks	ყველა სანიშნეს წაშლა
+Mode:	რეჟიმი:
+Plain text	ტექსტი
+Whole words	მთლიანი სიტყვები
+Escape sequences	მმართველი მიმდევრობები
+Find All	ყველას პოვნა
+Full Screen Mode	მთელ-ეკრანზე
+Application Style	აპლიკაციის სტილი
+Show Menubar	მენიუს ზოლის ჩვენება
+Configure Language...	ენის მორგება...
+Configure Keyboard Shortcuts...	კლავიატურის მალსახმობების მორგება...
+Configure Toolbars...	ხელსაწყოს პანელების მორგება...
+Configure {}...	{}-ის მორგება...
+{} Handbook	{}-ის სახელმძღვანელო
+What's This?	რა არის ეს?
+Report Bug...	შეცდომის ანგარიში...
+Donate	შეწირვა
+About {}	{}-ის შესახებ
+About KDE	KDE-ს შესახებ
+Print...	ბეჭდვა...
+Print Preview	დასაბეჭდის გადახედვა
+Default	ნაგულისხმევი
+Toolbars Shown	ნაჩვენები ხელსაწყოთა ზოლები
+Find Action...	ქმედების პოვნა...
+Find in Files	ფაილებში ძებნა
+Find in Files Variants	ფაილების ვარიანტებსი ძებნა
+Go to Next Match	შემდეგ დამთხვევაზე გადასვლა
+Go to Previous Match	წინა დამთხვევაზე გადასვლა
+Find in Files (in a New Tab)	ფაილებში ძებნა (ახალ ჩანართში)
+Cut Matching Lines	შესაბამისი ხაზების ამოჭრა
+Copy Matching Lines	შესაბამისი ხაზების კოპირება
+Next	შემდეგი
+Replace Checked	ჩანაცვლება ჩართულია
+In Open Files	ღია ფაილებში
+In Current File	მიმდინარე ფაილში
+In Folder	საქაღალდეში
+Activate Previous Project	წინა პროექტის გააქტიურება
+Activate Next Project	შემდეგი პროექტის გააქტიურება
+Close Project	პროექტის დახურვა
+Close All Projects	ყველა პროექტის დახურვა
+Close Orphaned Projects	მიტოვებული პროექტების დახურვა
+Project TODOs	პროექტის გეგმები
+External Tools	გარე ხელსაწყოები
+Commit	გადაცემა
+Staged	შუალედური შენახვით
+Untracked	მიუთვალყურებელი
+Go to Definition	აღწერაზე გადასვლა
+Go to Declaration	დეკლარაციაზე გადასვლა
+Go to Type Definition	ტიპის აღწერაზე გადასვლა
+Find Implementations	იმპლემენტაციების პოვნა
+Highlight	მოუნიშნავის გაბუნდოვნება
+Symbol Info	სიმბოლოს ინფორმაცია
+Search and Go to Symbol	სიმბოლოს პოვნა და გადასვლა
+Format	ფორმატი
+Expand Selection	მონიშნულის გაფართოება
+Shrink Selection	მონიშნულის შემცირება
+Close All Dynamic Reference Tabs	დინამიკური მიმართვების შემცველი ჩანართების დახურვა
+Restart LSP Server	LSP სერვერის რესტარტი
+Restart All LSP Servers	ყველა LSP სერვერის რესტარტი
+More options	მეტი პარამეტრი
+Symbols	სიმბოლოები
+Previous Document	წინა დოკუმენტი
+Next Document	შემდეგი დოკუმენტი
+Show Active Document	აქტიური დოკუმენტის ჩვენება
+Show Terminal Panel	ტერმინალის პანელის ჩვენება
+Focus Terminal Panel	ტერმინალის პანელის ფოკუსი
+Split Terminal Vertically	ტერმინალის გაყოფა ვერტიკალურად
+Split Terminal Horizontally	ტერმინალის გაყოფა ჰორიზონტალურად
+New Terminal Tab	ახალი ტერმინალის ჩანართი
+Pipe to Terminal	ტერმინალში გადამისამართება
+Synchronize Terminal with Current Document	ტერმინალის სინქრონიზაცია მიმდინარე დოკუმენტთნ
+Run Current Document	მიმდინარე დოკუმენტის გაშვება
+Filter Through Command...	ბრძანებით გაფილტვრა...
+Last Used Views	ბოლოს გამოყენებული ხედები
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Tab	ჩანართი
+Ins	Ins
+Space	სივრცე
+Left	მარცხენა
+Right	მარჯვენა
+Up	მაღლა
+Down	ქვემოთ
+Breeze Classic	Breeze კლასიკური
+Breeze Dark	Breeze მუქი
+Breeze Light	Breeze ღია

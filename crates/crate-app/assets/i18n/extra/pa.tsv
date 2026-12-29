@@ -1,0 +1,61 @@
+Selection	ਚੋਣ
+LSP Client	LSP ਕਲਾਈਂਟ
+Save All	ਸਭ ਸੰਭਾਲੋ
+Match case	ਅੱਖਰ ਆਕਾਰ ਮਿਲਾਓ
+Search in Files	ਫਾਈਲਾਂ ਵਿੱਚ ਖੋਜੋ
+Symbol Outline	ਚਿੰਨ੍ਹ ਰੂਪ-ਰੇਖਾ
+Diagnostics	ਜਾਂਚ
+Toggle Bookmark	ਬੁੱਕਮਾਰਕ ਲਾਓ/ਹਟਾਓ
+Start LSP Server	LSP ਸਰਵਰ ਸ਼ੁਰੂ ਕਰੋ
+Stop LSP Server	LSP ਸਰਵਰ ਰੋਕੋ
+Load Plugins from ./plugins	./plugins ਤੋਂ ਪਲੱਗਇਨ ਲੋਡ ਕਰੋ
+Breeze Dark Color Scheme	ਬਰੀਜ਼ ਗੂੜ੍ਹੀ ਰੰਗ ਸਕੀਮ
+Show Scrollbar Mini-Map	ਸਕਰੋਲ-ਪੱਟੀ ਛੋਟਾ-ਨਕਸ਼ਾ ਵੇਖਾਓ
+Crate - Advanced Text Editor	Crate - ਤਕਨੀਕੀ ਟੈਕਸਟ ਸੰਪਾਦਕ
+Show the welcome page for new windows	ਨਵੀਆਂ ਵਿੰਡੋਆਂ ਵਿੱਚ ਸਵਾਗਤ ਸਫ਼ਾ ਵੇਖਾਓ
+No diagnostics	ਕੋਈ ਜਾਂਚ ਸੁਨੇਹਾ ਨਹੀਂ
+No symbols	ਕੋਈ ਚਿੰਨ੍ਹ ਨਹੀਂ
+No changes	ਕੋਈ ਤਬਦੀਲੀ ਨਹੀਂ
+Not a Git repository	ਇਹ Git ਰਿਪੋਜ਼ਟਰੀ ਨਹੀਂ ਹੈ
+No .kateproject in this folder	ਇਸ ਫੋਲਡਰ ਵਿੱਚ ਕੋਈ .kateproject ਨਹੀਂ ਹੈ
+File name, or :line	ਫਾਈਲ ਦਾ ਨਾਂ, ਜਾਂ :ਲਾਈਨ
+Run a shell command	ਸ਼ੈੱਲ ਕਮਾਂਡ ਚਲਾਓ
+Regex error: {}	ਰੈਗੂਲਰ ਸਮੀਕਰਨ ਗਲਤੀ: {}
+Could not save settings: {}	ਸੈਟਿੰਗਾਂ ਸੰਭਾਲੀਆਂ ਨਹੀਂ ਜਾ ਸਕੀਆਂ: {}
+Save failed: {}	ਸੰਭਾਲਣਾ ਫੇਲ੍ਹ: {}
+Saved {}	ਸੰਭਾਲਿਆ: {}
+Opened {}	ਖੋਲ੍ਹਿਆ: {}
+Open failed: {}	ਖੋਲ੍ਹਣਾ ਫੇਲ੍ਹ: {}
+Copied {} chars	ਕਾਪੀ ਕੀਤੇ ਅੱਖਰ: {}
+Line {}	ਲਾਈਨ {}
+LSP connected: {}	LSP ਜੁੜ ਗਿਆ: {}
+LSP diagnostics: {}	LSP ਜਾਂਚ: {}
+LSP exited: {}	LSP ਬੰਦ ਹੋਇਆ: {}
+New document	ਨਵਾਂ ਦਸਤਾਵੇਜ਼
+Saved {} file(s)	ਸੰਭਾਲੀਆਂ ਫਾਈਲਾਂ: {}
+Saved {} file(s). Not saved: {}	ਸੰਭਾਲੀਆਂ ਫਾਈਲਾਂ: {}. ਨਾ ਸੰਭਾਲੀਆਂ: {}
+{}: no file name yet, use Save As	{}: ਹਾਲੇ ਫਾਈਲ ਦਾ ਨਾਂ ਨਹੀਂ, “ਇੰਝ ਸੰਭਾਲੋ” ਵਰਤੋ
+{} document(s) with unsaved changes were kept open	ਨਾ ਸੰਭਾਲੀਆਂ ਤਬਦੀਲੀਆਂ ਕਰਕੇ ਖੁੱਲ੍ਹੇ ਰੱਖੇ ਦਸਤਾਵੇਜ਼: {}
+Saved session {}	ਸ਼ੈਸ਼ਨ ਸੰਭਾਲਿਆ: {}
+Session save failed: {}	ਸ਼ੈਸ਼ਨ ਸੰਭਾਲਣਾ ਫੇਲ੍ਹ: {}
+Could not open {}: {}	{} ਖੋਲ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ: {}
+Replaced {} occurrence(s)	ਕੀਤੀਆਂ ਬਦਲੀਆਂ: {}
+Replace error: {}	ਬਦਲਣ ਵਿੱਚ ਗਲਤੀ: {}
+Found {} match(es)	ਲੱਭੇ ਮੇਲ: {}
+Search error: {}	ਖੋਜ ਗਲਤੀ: {}
+Bookmark added at line {}	ਲਾਈਨ {} ਉੱਤੇ ਬੁੱਕਮਾਰਕ ਜੋੜਿਆ
+Bookmark removed at line {}	ਲਾਈਨ {} ਤੋਂ ਬੁੱਕਮਾਰਕ ਹਟਾਇਆ
+Vi Mode ON (NORMAL)	Vi ਮੋਡ ਚਾਲੂ (ਸਧਾਰਨ)
+Vi Mode OFF	Vi ਮੋਡ ਬੰਦ
+Plugin {}: {}	ਪਲੱਗਇਨ {}: {}
+enabled	ਸਮਰੱਥ
+disabled	ਅਸਮਰੱਥ
+Loaded {} external plugin(s) from {}	ਲੋਡ ਕੀਤੇ ਬਾਹਰੀ ਪਲੱਗਇਨ: {} ({} ਤੋਂ)
+Loaded {}; {} error(s): {}	ਲੋਡ ਕੀਤੇ: {}; ਗਲਤੀਆਂ: {}: {}
+LSP stopped	LSP ਰੋਕਿਆ
+Starting {}...	{} ਸ਼ੁਰੂ ਹੋ ਰਿਹਾ ਹੈ...
+No default LSP configured for {}	{} ਲਈ ਕੋਈ LSP ਸਰਵਰ ਸੰਰਚਿਤ ਨਹੀਂ
+Stopped running shell command	ਕਮਾਂਡ ਰੋਕੀ ਗਈ
+Loaded session ({} file(s))	ਸ਼ੈਸ਼ਨ ਲੋਡ ਹੋਇਆ (ਫਾਈਲਾਂ: {})
+Session load failed: {}	ਸ਼ੈਸ਼ਨ ਲੋਡ ਕਰਨਾ ਫੇਲ੍ਹ: {}
+Cancel	ਰੱਦ ਕਰੋ

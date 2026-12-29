@@ -1,0 +1,318 @@
+F&ind:	Suchen:
+Search...	Suchen ...
+File	Datei
+Edit	Bearbeiten
+Selection	Auswahl
+View	Ansicht
+Go	Gehe zu
+Projects	Projekte
+LSP Client	LSP-Client
+Sessions	Sitzungen
+Tools	Extras
+Settings	Einstellungen
+Help	Hilfe
+New	Neu
+Open...	Öffnen ...
+Open Recent	Zuletzt geöffnete Dateien
+Clear List	Liste leeren
+Save	Speichern
+Save As...	Speichern unter ...
+Save All	Alle speichern
+Close	Schließen
+Close All	Alle schließen
+Quit	Beenden
+Undo	Rückgängig
+Redo	Wiederherstellen
+Cut	Ausschneiden
+Copy	Kopieren
+Paste	Einfügen
+Select All	Alles auswählen
+Deselect	Auswahl aufheben
+Find...	Suchen ...
+Find Next	Weitersuchen
+Find Previous	Frühere suchen
+Replace...	Ersetzen ...
+Replace	Ersetzen
+Replace All	Alle ersetzen
+Find:	Suchen:
+Replace:	Ersetzen:
+Match case	Groß-/Kleinschreibung beachten
+Regular expression	Regulärer Ausdruck
+Search in Files	In Dateien suchen
+Split Vertical	Senkrecht teilen
+Split Horizontal	Waagerecht teilen
+Close Current View	Aktuelle Ansicht schließen
+Tool Views	Werkzeugansichten
+Documents	Dokumente
+Project	Projekt
+Symbol Outline	Symbolgliederung
+Output	Ausgabe
+Diagnostics	Fehlerdiagnose
+Search	Suchen
+Enlarge Font	Schrift vergrößern
+Shrink Font	Schrift verkleinern
+Quick Open	Schnellöffner
+Go to Line...	Gehe zu Zeile ...
+Previous Tab	Vorheriges Unterfenster
+Next Tab	Nächstes Unterfenster
+Back	Zurück
+Forward	Vorwärts
+Bookmarks	Lesezeichen
+Toggle Bookmark	Lesezeichen umschalten
+Open Folder...	Ordner öffnen ...
+Reload	Neu laden
+New Session	Neue Sitzung
+Save Session As...	Sitzung speichern unter ...
+Manage Sessions...	Sitzungen verwalten ...
+Vi Input Mode	Vi-Eingabemodus
+Show Statusbar	Statusleiste anzeigen
+Show Scrollbar Mini-Map	Textgrafik auf Bildlaufleiste anzeigen
+Plugins	Module
+Welcome Page	Willkommen-Seite
+Welcome	Willkommen
+Welcome to Crate	Willkommen zu Crate
+Crate - Advanced Text Editor	Crate – Erweiterter Texteditor
+New File	Neue Datei
+Open File...	Datei öffnen ...
+Recent Documents and Projects	Zuletzt geöffnete Dokumente und Projekte
+No recent documents or projects	Keine zuletzt geöffneten Dokumente oder Projekte
+Saved Sessions	Gespeicherte Sitzungen
+No saved sessions	Keine gespeicherten Sitzungen
+Visit homepage	Internetseite besuchen
+Get involved	Machen Sie mit
+Read handbook	Handbuch lesen
+Show the welcome page for new windows	Willkommen-Seite in neuem Fenster anzeigen
+Untitled	Unbenannt
+Line	Zeile
+Column	Spalte
+Modified	Geändert
+Terminal	Terminal
+Clear	Leeren
+Stop	Anhalten
+Search text	Suchtext
+Replacement text	Ersetzungstext
+Unknown command: :{}	Unbekannter Befehl: „:{}“
+The document "{}" has been modified. Do you want to save your changes or discard them?	Das Dokument „{}“ wurde geändert. Möchten Sie die Änderungen speichern oder verwerfen?
+Close Document	Dokument schließen
+Discard	Verwerfen
+Cancel	Abbrechen
+New Window	Neues Fenster
+Open With	Öffnen mit
+Reload All	Alle neu laden
+Close Other	Andere schließen
+Close Orphaned	Verwaiste schließen
+Close Window	Fenster schließen
+File Actions	Datei-Aktionen
+Split View	Geteilte Ansicht
+Sidebar Buttons	Seitenleisten-Knöpfe
+Focus Toolview	Werkzeugansicht aktivieren
+Windows	Fenster
+Go to Previous Location	Zur vorherigen Position gehen
+Go to Next Location	Zur nächsten Position gehen
+Recent Sessions	Zuletzt geöffnete Sitzungen
+All Sessions	Alle Sitzungen
+Save Session	Sitzung speichern
+Diagnostics View	Fehlerdiagnose
+Window Color Scheme	Fenster-Farbschema
+Show Tabs	Reiter anzeigen
+Show Path in Titlebar	Pfad in der Titelleiste anzeigen
+Show Navigation Bar	Navigationsleiste anzeigen
+Rename...	Umbenennen ...
+Delete	Löschen
+Compare	Vergleichen
+Copy Location	Ort kopieren
+Copy Filename	Dateinamen kopieren
+Open Containing Folder	Ordner mit diesem Inhalt öffnen
+Properties	Eigenschaften
+Previous Split View	Vorherige Teilansicht
+Next Split View	Nächste Teilansicht
+Left Split View	Linke Teilansicht
+Right Split View	Rechte Teilansicht
+Upward Split View	Obere Teilansicht
+Downward Split View	Untere Teilansicht
+Move Document to New Vertical Split	Dokument in neue senkrecht geteilte Ansicht verschieben
+Move Document to New Horizontal Split	Dokument in neue waagrecht geteilte Ansicht verschieben
+Toggle Orientation	Ausrichtung wechseln
+Close Inactive Views	Inaktive Ansichten schließen
+Hide Inactive Views	Inaktive Ansichten ausblenden
+Toggle Scroll Synchronization	Bildlauf-Synchronisation umschalten
+Move Splitter Left	Unterteilung nach links verschieben
+Move Splitter Right	Unterteilung nach rechts verschieben
+Move Splitter Up	Unterteilung nach oben verschieben
+Move Splitter Down	Unterteilung nach unten verschieben
+Show Sidebars	Navigationsbereich anzeigen
+Hide All Tool Views	Alle Werkzeugansichten ausblenden
+Show {}	{} anzeigen
+Show {} Button	{}-Knopf anzeigen
+Focus {}	{} aktivieren
+Main Toolbar	Haupt-Werkzeugleiste
+Hamburger Menu Toolbar	Werkzeugleiste für Hamburger-Menü
+Quick Fix	Schnellkorrektur
+Next Item	Nächstes Element
+Previous Item	Vorheriges Element
+Clear Diagnostics Filter	Fehlerdiagnosefilter zurücksetzen
+Show Hover Info	Kurzinfo anzeigen
+All	Alle
+Errors	Fehler
+Warnings	Warnungen
+Filter...	Filter ...
+Other Application...	Andere Anwendung ...
+Save As with Encoding...	Mit Kodierung speichern unter ...
+Save Copy As...	Kopie speichern unter ...
+Print/Export	Druck/Export
+Copy as HTML	Als HTML kopieren
+Copy File Location	Dateispeicherort kopieren
+Paste From File	Aus Datei einfügen
+Swap with Clipboard Contents	Mit Inhalt der Zwischenablage tauschen
+Clipboard History Paste	Einfügen aus Zwischenablageverlauf
+Input Modes	Eingabemodi
+Overwrite Mode	Überschreiben-Modus
+Read Only Mode	Nur-Lesen-Modus
+Find Variants	Suchaktionen
+Block Selection Mode	Blockauswahlmodus
+Toggle Comment	Kommentar ein-/ausschalten
+Join Lines	Zeilen zusammenführen
+Capitalization	Großschreibung
+Clean Indentation	Einrückungen bereinigen
+Convert Indentation to Spaces	Tabulatoren in der Einrückung zu Leerzeichen umwandeln
+Convert Indentation to Tabs	Leerzeichen in der Einrückung zu Tabulatoren umwandeln
+Format Indentation	Einrücken
+Align On...	Ausrichten an ...
+Apply Word Wrap	Zeilenumbruch hinzufügen
+Add Caret above Cursor	Cursor oberhalb hinzufügen
+Add Caret below Cursor	Cursor unterhalb hinzufügen
+Add Cursors to Line Ends	Cursor an Zeilenenden hinzufügen
+Find and Select Next Occurrence	Nächstes Vorkommen suchen und auswählen
+Find and Select All Occurrences	Alle Vorkommen suchen und auswählen
+Reset Font Size	Schriftgröße zurücksetzen
+Word Wrap	Zeilenumbruch
+Borders	Randbereiche
+Code Folding	Quelltextausblendung
+Auto Reload Document	Dokument automatisch neu laden
+Show Non-Printable Spaces	Nicht druckbare Leerzeichen anzeigen
+Force RTL Direction	RTL-Zeilenrichtung erzwingen
+Go to Previous Editing Location	Zur vorherigen Bearbeitungsposition gehen
+Go to Next Editing Location	Zur nächsten Bearbeitungsposition gehen
+Go to Previous Modified Line	Zur vorherigen geänderten Zeile gehen
+Go to Next Modified Line	Zur nächsten geänderten Zeile gehen
+Go to Matching Bracket	Zur passenden Klammer
+Select to Matching Bracket	Bis zur passenden Klammer markieren
+Mode	Modus
+Highlighting	Hervorhebung
+Indentation	Einrückung
+Encoding	Kodierung
+Add Byte Order Mark (BOM)	Byte-Reihenfolge-Markierung (BOM) hinzufügen
+End of Line	Zeilenende
+Scripts	Skripte
+Switch to Command Line	Auf Befehlszeile umschalten
+Invoke Code Completion	Quelltextvervollständigung aufrufen
+Word Completion	Wortvervollständigung
+Spelling	Rechtschreibung
+Text to Speech	Sprachausgabe
+Editor Color Theme	Farbschema des Editors
+Export as HTML...	Als HTML exportieren ...
+Switch to Next Input Mode	Zu nächstem Eingabemodus wechseln
+Normal	Normal
+Find Selected	Auswahl suchen
+Find Selected Backwards	Auswahl suchen (rückwärts)
+Uppercase	Großschreibung
+Lowercase	Kleinschreibung
+Capitalize	Großschreibung am Wortanfang
+Dynamic Word Wrap Indicators	Anzeigen für dynamischen Zeilenumbruch
+Static Word Wrap	Statischer Zeilenumbruch
+Show Static Word Wrap Marker	Markierung für statischen Zeilenumbruch anzeigen
+Show Icon Border	Symbolrand anzeigen
+Show Line Numbers	Zeilennummern anzeigen
+Show Scrollbar Marks	Markierungen in Bildlaufleiste anzeigen
+Show Folding Markers	Markierungen für Quelltextausblendungen anzeigen
+Toggle Current Node	Aktuellen Knoten umschalten
+Toggle Contained Nodes	Enthaltene Knoten umschalten
+Fold Toplevel Nodes	Oberste Ebene einklappen
+Unfold Toplevel Nodes	Oberste Ebene ausklappen
+Clear All Bookmarks	Alle Lesezeichen löschen
+Mode:	Modus:
+Plain text	Einfacher Text
+Whole words	Ganze Wörter
+Escape sequences	Escape-Sequenzen
+Find All	Alle suchen
+Full Screen Mode	Vollbildmodus
+Application Style	Anwendungs-Stil
+Show Menubar	Menüleiste anzeigen
+Configure Language...	Sprache einrichten ...
+Configure Keyboard Shortcuts...	Tastaturkurzbefehle festlegen ...
+Configure Toolbars...	Werkzeugleisten einrichten ...
+Configure {}...	{} einrichten ...
+{} Handbook	Handbuch zu {}
+What's This?	Was ist das?
+Report Bug...	Probleme melden ...
+Donate	Spenden
+About {}	Über {}
+About KDE	Über KDE
+Print...	Drucken ...
+Print Preview	Druckvorschau
+Default	Standard
+Toolbars Shown	Angezeigte Werkzeugleisten
+Find Action...	Aktion suchen ...
+Find in Files	In Dateien suchen
+Find in Files Variants	Suchaktionen in Dateien
+Go to Next Match	Zum nächsten Treffer springen
+Go to Previous Match	Zum vorherigen Treffer springen
+Find in Files (in a New Tab)	In Dateien suchen (in neuem Unterfenster)
+Cut Matching Lines	Passende Zeilen ausschneiden
+Copy Matching Lines	Passende Zeilen kopieren
+Next	Weiter
+Replace Checked	Markierte ersetzen
+In Open Files	In geöffneten Dateien
+In Current File	In der aktuellen Datei
+In Folder	In Ordner
+Activate Previous Project	Vorheriges Projekt aktivieren
+Activate Next Project	Nächstes Projekt aktivieren
+Close Project	Projekt schließen
+Close All Projects	Alle Projekte schließen
+Close Orphaned Projects	Verwaiste Projekte schließen
+Project TODOs	„Zu erledigen“-Liste des Projekts
+External Tools	Externe Werkzeuge
+Commit	Einspielen
+Staged	Zum Commit vorgemerkt
+Untracked	Unversioniert
+Go to Definition	Zur Definition gehen
+Go to Declaration	Zur Deklaration gehen
+Go to Type Definition	Zur Typ-Definition gehen
+Find Implementations	Implementierung suchen
+Highlight	Hervorhebung
+Symbol Info	Symbolinformation
+Search and Go to Symbol	Symbol suchen und hingehen
+Format	Format
+Expand Selection	Auswahl erweitern
+Shrink Selection	Auswahl verkleinern
+Close All Dynamic Reference Tabs	Alle Unterfenster mit dynamischen Referenzen schließen
+Restart LSP Server	LSP-Server neu starten
+Restart All LSP Servers	Alle LSP-Server neu starten
+More options	Weitere Einstellungen
+Symbols	Symbole
+Previous Document	Vorheriges Dokument
+Next Document	Nächstes Dokument
+Show Active Document	Aktives Dokument anzeigen
+Show Terminal Panel	Terminalleiste anzeigen
+Focus Terminal Panel	Terminalleiste aktivieren
+Split Terminal Vertically	Terminal senkrecht teilen
+Split Terminal Horizontally	Terminal waagerecht teilen
+New Terminal Tab	Neues Terminal-Unterfenster
+Pipe to Terminal	An Terminal weitergeben
+Synchronize Terminal with Current Document	Terminal mit aktuellem Dokument abgleichen
+Run Current Document	Aktuelles Dokument ausführen
+Filter Through Command...	Filtern durch Befehl ...
+Last Used Views	Zuletzt verwendete Ansichten
+Ctrl	Strg
+Shift	Umschalt
+Alt	Alt
+Tab	Tab
+Ins	Einfg
+Space	Leertaste
+Left	Links
+Right	Rechts
+Up	Hoch
+Down	Herunter
+Breeze Classic	Breeze Klassisch
+Breeze Dark	Breeze Dunkel
+Breeze Light	Breeze Hell

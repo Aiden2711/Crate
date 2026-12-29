@@ -1,0 +1,91 @@
+Selection	Seleksie
+Projects	Projekte
+LSP Client	LSP-kliënt
+Open...	Maak oop...
+Clear List	Maak lys skoon
+Save As...	Stoor as...
+Save All	Stoor alles
+Replace All	Vervang alles
+Match case	Pas hooflettergebruik
+Search in Files	Soek in lêers
+Project	Projek
+Symbol Outline	Simbooloorsig
+Output	Afvoer
+Diagnostics	Diagnostiek
+Search	Soek
+Go to Line...	Gaan na reël...
+Previous Tab	Vorige oortjie
+Next Tab	Volgende oortjie
+Toggle Bookmark	Skakel boekmerk
+Open Folder...	Maak gids oop...
+Start LSP Server	Begin LSP-bediener
+Stop LSP Server	Stop LSP-bediener
+Save Session As...	Stoor sessie as...
+Vi Input Mode	Vi-invoermodus
+Load Plugins from ./plugins	Laai inproppe vanaf ./plugins
+Breeze Dark Color Scheme	Breeze donker kleurskema
+Show Scrollbar Mini-Map	Wys rolstaaf-minikaart
+Welcome Page	Welkombladsy
+Welcome	Welkom
+Welcome to Crate	Welkom by Crate
+New File	Nuwe lêer
+Recent Documents and Projects	Onlangse dokumente en projekte
+No recent documents or projects	Geen onlangse dokumente of projekte nie
+Saved Sessions	Gestoorde sessies
+No saved sessions	Geen gestoorde sessies nie
+Visit homepage	Besoek tuisblad
+Get involved	Raak betrokke
+Read handbook	Lees handleiding
+Show the welcome page for new windows	Wys die welkombladsy vir nuwe vensters
+Line	Reël
+Column	Kolom
+Stop	Stop
+No diagnostics	Geen diagnostiek
+No symbols	Geen simbole
+No changes	Geen veranderinge
+Not a Git repository	Nie 'n Git-bewaarplek nie
+No .kateproject in this folder	Geen .kateproject in hierdie gids nie
+File name, or :line	Lêernaam, of :reël
+Run a shell command	Voer 'n dopopdrag uit
+Regex error: {}	Fout in gereelde uitdrukking: {}
+Could not save settings: {}	Kon nie instellings stoor nie: {}
+Save failed: {}	Stoor het misluk: {}
+Saved {}	Gestoor: {}
+Opened {}	Oopgemaak: {}
+Open failed: {}	Oopmaak het misluk: {}
+Copied {} chars	Karakters gekopieer: {}
+Line {}	Reël {}
+LSP connected: {}	LSP gekoppel: {}
+LSP diagnostics: {}	LSP-diagnostiek: {}
+LSP exited: {}	LSP het afgesluit: {}
+New document	Nuwe dokument
+Saved {} file(s)	Lêers gestoor: {}
+Saved {} file(s). Not saved: {}	Lêers gestoor: {}. Nie gestoor nie: {}
+{}: no file name yet, use Save As	{}: nog geen lêernaam nie, gebruik "Stoor as"
+{} document(s) with unsaved changes were kept open	Dokumente met ongestoorde veranderinge wat oop gehou is: {}
+Saved session {}	Sessie gestoor: {}
+Session save failed: {}	Kon nie sessie stoor nie: {}
+Could not open {}: {}	Kon nie {} oopmaak nie: {}
+Replaced {} occurrence(s)	Vervangings gemaak: {}
+Replace error: {}	Vervangfout: {}
+Found {} match(es)	Passings gevind: {}
+Search error: {}	Soekfout: {}
+Bookmark added at line {}	Boekmerk by reël {} bygevoeg
+Bookmark removed at line {}	Boekmerk van reël {} verwyder
+Vi Mode ON (NORMAL)	Vi-modus aan (NORMAAL)
+Vi Mode OFF	Vi-modus af
+Plugin {}: {}	Inprop {}: {}
+enabled	geaktiveer
+disabled	gedeaktiveer
+Loaded {} external plugin(s) from {}	Eksterne inproppe gelaai: {} (vanaf {})
+Loaded {}; {} error(s): {}	Gelaai: {}; foute: {}: {}
+LSP stopped	LSP gestop
+Starting {}...	Begin tans {}...
+No default LSP configured for {}	Geen LSP-bediener vir {} opgestel nie
+Stopped running shell command	Opdrag gestop
+Loaded session ({} file(s))	Sessie gelaai (lêers: {})
+Session load failed: {}	Kon nie sessie laai nie: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	Die dokument "{}" is verander. Wil jy die veranderinge stoor of weggooi?
+Discard	Gooi weg
+Cancel	Kanselleer
+Terminal	Terminaal

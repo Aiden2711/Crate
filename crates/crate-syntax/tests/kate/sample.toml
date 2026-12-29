@@ -1,0 +1,9 @@
+# comment
+[package]
+name = "crate"
+version = 1
+on = true
+list = ["a", 1.5]
+date = 2026-12-29
+[[bin]]
+path = 'src/main.rs'

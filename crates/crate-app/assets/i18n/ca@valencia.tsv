@@ -1,0 +1,308 @@
+F&ind:	Busca:
+Search...	Busca...
+File	Fitxer
+Edit	Edita
+Selection	Selecció
+View	Visualitza
+Go	Ves
+Projects	Projectes
+LSP Client	Client LSP
+Sessions	Sessions
+Tools	Eines
+Settings	Configuració
+Help	Ajuda
+New	Nou
+Open...	Obri...
+Open Recent	Obri'n un de recent
+Clear List	Neteja la llista
+Save	Guarda
+Save As...	Anomena i guarda...
+Save All	Guarda-ho tot
+Close	Tanca
+Close All	Tanca-ho tot
+Quit	Ix
+Undo	Desfés
+Redo	Refés
+Cut	Retalla
+Copy	Copia
+Paste	Apega
+Select All	Tria-ho tot
+Deselect	Desselecciona
+Find...	Busca...
+Find Next	Busca la següent
+Find Previous	Busca l'anterior
+Replace...	Substituïx...
+Replace	Substituïx
+Replace All	Substituïx-ho tot
+Find:	Busca:
+Replace:	Substituïx:
+Match case	Coincidència de majúscules/minúscules
+Regular expression	Expressió regular
+Search in Files	Busca en fitxers
+Split Vertical	Dividix en vertical
+Split Horizontal	Dividix en horitzontal
+Close Current View	Tanca la vista actual
+Tool Views	Vistes d'eina
+Documents	Documents
+Project	Projecte
+Symbol Outline	Esquema de símbols
+Output	Eixida
+Diagnostics	Diagnòstics
+Search	Busca
+Enlarge Font	Augmenta la lletra
+Shrink Font	Minva la lletra
+Quick Open	Obertura ràpida
+Go to Line...	Ves fins a la línia...
+Previous Tab	Pestanya anterior
+Next Tab	Pestanya següent
+Back	Arrere
+Forward	Avant
+Bookmarks	Punts
+Toggle Bookmark	Canvia el punt
+Open Folder...	Obri una carpeta...
+Reload	Actualitza
+New Session	Sessió nova
+Save Session As...	Anomena i guarda la sessió...
+Manage Sessions...	Gestiona les sessions...
+Vi Input Mode	Mode d'entrada de Vi
+Show Statusbar	Mostra la barra d'estat
+Show Scrollbar Mini-Map	Mostra un mapa en miniatura en la barra de desplaçament
+Plugins	Connectors
+Welcome Page	Pàgina de benvinguda
+Welcome	Benvinguda
+Welcome to Crate	Us donem la benvinguda a Crate
+Crate - Advanced Text Editor	Crate: Editor avançat de text
+New File	Fitxer nou
+Open File...	Obri un fitxer...
+Recent Documents and Projects	Documents i projectes recents
+No recent documents or projects	No hi ha documents ni projectes recents
+Saved Sessions	Sessions guardades
+No saved sessions	No hi ha cap sessió guardada
+Visit homepage	Visiteu la pàgina web
+Get involved	Col·laboreu-hi
+Read handbook	Llegiu el manual
+Show the welcome page for new windows	Mostra una pàgina de benvinguda en les finestres noves
+Untitled	Sense títol
+Line	Línia
+Column	Columna
+Modified	Modificat
+Terminal	Terminal
+Clear	Neteja
+Stop	Para
+Search text	Text que s'ha de buscar
+Replacement text	Substituïx el text amb
+Unknown command: :{}	No es troba l'ordre: «:{}»
+The document "{}" has been modified. Do you want to save your changes or discard them?	S'ha modificat el document «{}». Voleu guardar els canvis o descartar-los?
+Close Document	Tanca el document
+Discard	Descarta
+Cancel	Cancel·la
+New Window	Finestra nova
+Open With	Obri amb
+Reload All	Actualitza-ho tot
+Close Other	Tanca els altres
+Close Orphaned	Tanca els orfes
+Close Window	Tanca la finestra
+File Actions	Accions de fitxer
+Split View	Dividix la vista
+Sidebar Buttons	Botons de la barra lateral
+Focus Toolview	Dona el focus a la vista d'eina
+Windows	Finestres
+Go to Previous Location	Ves fins a la ubicació anterior
+Go to Next Location	Ves fins a la ubicació següent
+Recent Sessions	Sessions recents
+All Sessions	Totes les sessions
+Save Session	Guarda la sessió
+Diagnostics View	Vista del diagnòstic
+Window Color Scheme	Esquema de color de les finestres
+Show Tabs	Mostra les pestanyes
+Show Path in Titlebar	Mostra el camí en la barra de títol
+Show Navigation Bar	Mostra la barra de navegació
+Rename...	Canvia el nom...
+Delete	Suprimix
+Compare	Compara
+Copy Location	Copia la ubicació
+Copy Filename	Copia el nom del fitxer
+Open Containing Folder	Obri la carpeta contenidora
+Properties	Propietats
+Previous Split View	Vista dividida anterior
+Next Split View	Vista dividida següent
+Left Split View	Vista dividida a l'esquerra
+Right Split View	Vista dividida a la dreta
+Upward Split View	Vista dividida a dalt
+Downward Split View	Vista dividida a baix
+Move Document to New Vertical Split	Mou el document a una divisió vertical nova
+Move Document to New Horizontal Split	Mou el document a una divisió horitzontal nova
+Toggle Orientation	Alterna l'orientació
+Close Inactive Views	Tanca les vistes inactives
+Hide Inactive Views	Oculta les vistes inactives
+Toggle Scroll Synchronization	Alterna la sincronització del desplaçament
+Move Splitter Left	Mou el divisor a l'esquerra
+Move Splitter Right	Mou el divisor a la dreta
+Move Splitter Up	Mou el divisor amunt
+Move Splitter Down	Mou el divisor avall
+Show Sidebars	Mostra les barres laterals
+Hide All Tool Views	Oculta totes les vistes d'eina
+Show {}	Mostra {}
+Show {} Button	Mostra el botó «{}»
+Focus {}	Dona el focus a {}
+Main Toolbar	Barra d'eines principal
+Hamburger Menu Toolbar	Barra d'eines del menú d'hamburguesa
+Quick Fix	Esmena ràpida
+Next Item	Element següent
+Previous Item	Element anterior
+Clear Diagnostics Filter	Neteja el filtre de diagnòstics
+Show Hover Info	Mostra la informació en passar-hi per damunt
+All	Tot
+Errors	Errors
+Warnings	Avisos
+Filter...	Filtre...
+Other Application...	Altres aplicacions...
+Save As with Encoding...	Anomena i guarda amb la codificació...
+Save Copy As...	Anomena i guarda una còpia...
+Print/Export	Impressió/Exportació
+Copy as HTML	Copia com a HTML
+Copy File Location	Copia la ubicació del fitxer
+Paste From File	Apegar des d'un fitxer
+Swap with Clipboard Contents	Canvia amb el contingut del porta-retalls
+Clipboard History Paste	Apega l'historial del porta-retalls
+Input Modes	Modes d'entrada
+Overwrite Mode	Mode sobreescriure
+Read Only Mode	Mode de només lectura
+Find Variants	Busca les variants
+Block Selection Mode	Mode de selecció per blocs
+Toggle Comment	Canvia els comentaris
+Join Lines	Unix les línies
+Capitalization	Escriu en majúscula la primera lletra
+Clean Indentation	Neteja el sagnat
+Convert Indentation to Spaces	Convertix el sagnat a espais
+Convert Indentation to Tabs	Convertix el sagnat a tabulacions
+Format Indentation	Format del sagnat
+Align On...	Alinea a...
+Apply Word Wrap	Aplica l'ajust de les paraules
+Add Caret above Cursor	Afig un cursor (accent circumflex) sobre el cursor
+Add Caret below Cursor	Afig un cursor (accent circumflex) baix el cursor
+Add Cursors to Line Ends	Afig cursors als finals de línia
+Find and Select Next Occurrence	Busca i selecciona l'ocurrència següent
+Find and Select All Occurrences	Busca i selecciona totes les ocurrències
+Reset Font Size	Reinicia la mida de la lletra
+Word Wrap	Ajust de les paraules
+Borders	Vores
+Code Folding	Plega el codi
+Auto Reload Document	Torna a carregar automàticament el document
+Show Non-Printable Spaces	Mostra els espais no imprimibles
+Force RTL Direction	Força la direcció RTL
+Go to Previous Editing Location	Ves fins a la ubicació d'edició anterior
+Go to Next Editing Location	Ves fins a la ubicació d'edició següent
+Go to Previous Modified Line	Ves fins a la línia modificada anterior
+Go to Next Modified Line	Ves fins a la línia modificada següent
+Go to Matching Bracket	Ves fins al parèntesi concordant
+Select to Matching Bracket	Selecciona fins al parèntesi que coincidisca
+Mode	Mode
+Highlighting	Ressaltat
+Indentation	Sagnat
+Encoding	Codificació
+Add Byte Order Mark (BOM)	Afig una marca d'ordre de byte (BOM)
+End of Line	Final de línia
+Scripts	Scripts
+Switch to Command Line	Canvia a la línia d'ordres
+Invoke Code Completion	Invoca la compleció del codi
+Word Completion	Compleció de paraules
+Spelling	Ortografia
+Text to Speech	Text a veu
+Editor Color Theme	Tema de color de l'editor
+Export as HTML...	Exporta com a HTML...
+Switch to Next Input Mode	Canvia al mode d'entrada següent
+Normal	Normal
+Find Selected	Busca la selecció
+Find Selected Backwards	Busca la selecció cap arrere
+Uppercase	Majúscules
+Lowercase	Minúscules
+Capitalize	Escriu en majúscula la primera lletra
+Dynamic Word Wrap Indicators	Indicadors de l'ajust dinàmic de les paraules
+Static Word Wrap	Ajust estàtic de les paraules
+Show Static Word Wrap Marker	Mostra els marcadors d'ajust estàtic de les paraules
+Show Icon Border	Mostra la vora de les icones
+Show Line Numbers	Mostra els números de les línies
+Show Scrollbar Marks	Mostra les marques de la barra de desplaçament
+Show Folding Markers	Mostra els marcadors plegables
+Toggle Current Node	Canvia el node actual
+Toggle Contained Nodes	Canvia els nodes continguts
+Fold Toplevel Nodes	Contrau els nodes de nivell superior
+Unfold Toplevel Nodes	Expandix els nodes de nivell superior
+Clear All Bookmarks	Neteja tots els punts
+Mode:	Mode:
+Plain text	Text net
+Whole words	Paraules completes
+Escape sequences	Seqüències d'escapada
+Find All	Busca-ho tot
+Full Screen Mode	Mode de pantalla completa
+Application Style	Estil de l'aplicació
+Show Menubar	Mostra la barra de menús
+Configure Language...	Configura l'idioma...
+Configure Keyboard Shortcuts...	Configura les dreceres de teclat...
+Configure Toolbars...	Configura les barres d'eines...
+Configure {}...	Configura {}...
+{} Handbook	Manual de {}
+What's This?	Què és açò?
+Report Bug...	Informeu d'un error...
+Donate	Donació
+About {}	Quant a {}
+About KDE	Quant a KDE
+Print...	Imprimix...
+Print Preview	Vista prèvia d'impressió
+Default	Predeterminat
+Toolbars Shown	Barres d'eines mostrades
+Find Action...	Busca una acció...
+Find in Files	Busca en fitxers
+Find in Files Variants	Variants de la busca en els fitxers
+Go to Next Match	Ves fins a la coincidència següent
+Go to Previous Match	Ves fins a la coincidència anterior
+Find in Files (in a New Tab)	Busca en els fitxers (en una pestanya nova)
+Cut Matching Lines	Retalla les línies coincidents
+Copy Matching Lines	Copia les línies coincidents
+Next	Següent
+Replace Checked	Substituïx les marcades
+In Open Files	En els fitxers oberts
+In Current File	En el fitxer actual
+In Folder	En la carpeta
+Activate Previous Project	Activa el projecte anterior
+Activate Next Project	Activa el projecte següent
+Close Project	Tanca el projecte
+Close All Projects	Tanca tots els projectes
+Close Orphaned Projects	Tanca els projectes orfes
+Project TODOs	TODO del projecte
+Commit	Comet
+Staged	Marcat
+Untracked	Sense seguiment
+Go to Definition	Ves fins a la definició
+Go to Declaration	Ves fins a la declaració
+Go to Type Definition	Ves fins a la definició del tipus
+Find Implementations	Troba les implementacions
+Highlight	Ressaltat
+Symbol Info	Informació dels símbols
+Search and Go to Symbol	Busca i ves fins al símbol
+Format	Format
+Expand Selection	Expandix la selecció
+Shrink Selection	Fes encollir la selecció
+Close All Dynamic Reference Tabs	Tanca totes les pestanyes de referència dinàmica
+Restart LSP Server	Reinicia el servidor LSP
+Restart All LSP Servers	Reinicia tots els servidors LSP
+More options	Més opcions
+Symbols	Símbols
+Previous Document	Document anterior
+Next Document	Document següent
+Show Active Document	Mostra el document actiu
+Show Terminal Panel	Mostra el quadro del terminal
+Focus Terminal Panel	Dona el focus al terminal
+Split Terminal Vertically	Dividix verticalment el terminal
+Split Terminal Horizontally	Dividix horitzontalment el terminal
+New Terminal Tab	Pestanya nova del terminal
+Pipe to Terminal	Conduïx al terminal
+Synchronize Terminal with Current Document	Sincronitza el terminal amb el document actual
+Run Current Document	Executa el document actual
+Filter Through Command...	Filtre a través d'ordres...
+External Tools	Eines externes
+Last Used Views	Vistes emprades per última vegada
+Breeze Classic	Brisa clàssica
+Breeze Dark	Brisa fosca
+Breeze Light	Brisa clara

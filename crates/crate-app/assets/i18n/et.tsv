@@ -1,0 +1,189 @@
+F&ind:	Otsing:
+File	Fail
+Edit	Redigeerimine
+View	Vaade
+Go	Liikumine
+Projects	Projektid
+LSP Client	LSP klient
+Sessions	Seansid
+Tools	Tööriistad
+Settings	Seadistused
+Help	Abi
+New	Uus
+Open...	Ava...
+Open Recent	Ava viimati kasutatud
+Clear List	Puhasta nimekiri
+Save	Salvesta
+Save As...	Salvestamine...
+Close	Sulge
+Close All	Sulge kõik
+Quit	Välju
+Undo	Võta tagasi
+Redo	Tee uuesti
+Cut	Lõika
+Copy	Kopeeri
+Paste	Aseta
+Select All	Vali kõik
+Deselect	Tühista valik
+Find...	Otsi...
+Find Next	Otsi järgmine
+Find Previous	Otsi eelmine
+Replace...	Asenda...
+Replace	Asenda
+Replace All	Asenda kõik
+Find:	Otsing:
+Replace:	Asendus:
+Match case	Tõstutundlik
+Regular expression	Regulaaravaldis
+Split Vertical	Poolita vertikaalselt
+Split Horizontal	Poolita horisontaalselt
+Close Current View	Sulge aktiivne vaade
+Tool Views	Tööriistavaated
+Documents	Dokumendid
+Project	Projekt
+Output	Väljund
+Search	Otsi
+Enlarge Font	Suurenda fonti
+Shrink Font	Vähenda fonti
+Quick Open	Ava kiiresti
+Previous Tab	Eelmine kaart
+Next Tab	Järgmine kaart
+Back	Tagasi
+Forward	Edasi
+Bookmarks	Järjehoidjad
+Reload	Laadi uuesti
+New Session	Uus seanss
+Save Session As...	Salvesta seanss kui...
+Manage Sessions...	Halda seansse...
+Vi Input Mode	VI sisestusrežiim
+Show Statusbar	Olekuriba näitamine
+Show Scrollbar Mini-Map	Kerimisriba minikaardi näitamine
+Plugins	Pluginad
+Crate - Advanced Text Editor	Crate - KDE võimas tekstiredaktor
+Open File...	Faili avamine...
+Untitled	Pealkirjata
+Line	Rida
+Column	Column
+Modified	Muudetud
+Terminal	Terminal
+Clear	Puhasta
+Stop	Peata
+Search text	Otsitav tekst
+Replacement text	Asendustekst
+Unknown command: :{}	Sellist käsku ei ole: ":{}"
+Close Document	Dokumendi sulgemine
+Discard	Unusta
+Open With	Ava rakendusega...
+Split View	Vaate poolitamine
+Recent Sessions	Hiljutised seansid
+All Sessions	Kõik seansid
+Save Session	Salvesta seanss
+Window Color Scheme	Akna värviskeem
+Show Tabs	Kaartide näitamine
+Show Path in Titlebar	Otsingutee näitamine tiitliribal
+Show Navigation Bar	Liikumisriba näitamine
+Rename...	Muuda nime ...
+Delete	Kustuta
+Compare	Võrdle
+Copy Location	Kopeeri asukoht
+Open Containing Folder	Ava vastav kataloog
+Properties	Omadused
+Previous Split View	Eelmine poolitatud vaade
+Next Split View	Järgmine poolitatud vaade
+Toggle Orientation	Lülita poolitamissuunda
+Close Inactive Views	Sulge mitteaktiivsed vaated
+Hide Inactive Views	Peida mitteaktiivsed vaated
+Move Splitter Left	Liiguta eraldaja vasakule
+Move Splitter Right	Liiguta eraldaja paremale
+Move Splitter Up	Liiguta eraldaja üles
+Move Splitter Down	Liiguta eraldaja alla
+Show Sidebars	Näita külgribasid
+Show {}	{} näitamine
+Main Toolbar	Peamine tööriistariba
+Copy as HTML	Kopeeri HTML-ina
+Input Modes	Sisestusrežiimid
+Overwrite Mode	Ülekirjutamisrežiim
+Read Only Mode	Kirjutuskaitstud režiim
+Find Variants	Otsi variante
+Block Selection Mode	Plokivaliku režiim
+Toggle Comment	Lülita kommentaari
+Join Lines	Ühenda read
+Clean Indentation	Eemalda treppimine
+Apply Word Wrap	Rakenda reamurdmist
+Reset Font Size	Lähtesta fondi suurus
+Word Wrap	Reamurdmine
+Borders	Piirded
+Code Folding	Koodi voltimine
+Auto Reload Document	Dokumendi automaatne taaslaadimine
+Show Non-Printable Spaces	Mittetrükitavate tühikute näitamine
+Select to Matching Bracket	Vali sobiva suluni
+Mode	Režiim
+Highlighting	Esiletõstmine
+Indentation	Treppimine
+Encoding	Kodeering
+Add Byte Order Mark (BOM)	Lisa baidijärjestuse tähis (BOM)
+End of Line	Rea lõpp
+Scripts	Skriptid
+Switch to Command Line	Lülita käsureale
+Invoke Code Completion	Käivita koodi lõpetamine
+Word Completion	Sõnalõpetus
+Spelling	Õigekirja kontroll
+Normal	Tavaline
+Find Selected	Otsi valikut
+Find Selected Backwards	Otsi valikut tagasisuunas
+Uppercase	Suurtähed
+Lowercase	Väiketähed
+Capitalize	Suur algustäht
+Dynamic Word Wrap Indicators	Dünaamilise reamurdmise märkijad
+Static Word Wrap	Staatiline reamurdmine
+Show Static Word Wrap Marker	Staatilise reamurdmise märkija näitamine
+Show Icon Border	Ikoonipiirde näitamine
+Show Line Numbers	Reanumbrite näitamine
+Show Scrollbar Marks	Kerimisriba märkide näitamine
+Show Folding Markers	Voltimismärkide näitamine
+Toggle Current Node	Lülita aktiivset sõlme
+Toggle Contained Nodes	Lülita sisalduvaid sõlmi
+Fold Toplevel Nodes	Ahenda tipptaseme sõlmed
+Unfold Toplevel Nodes	Laienda tipptaseme sõlmed
+Clear All Bookmarks	Kõrvalda kõik järjehoidjad
+Mode:	Režiim:
+Plain text	Lihttekst
+Whole words	Terved sõnad
+Escape sequences	Paojadad
+Find All	Otsi kõik
+Full Screen Mode	Täisekraanirežiim
+Show Menubar	Menüüriba näitamine
+{} Handbook	{} käsiraamat
+What's This?	Mis see on?
+Donate	Anneta
+About {}	{} info
+About KDE	KDE info
+Print Preview	Trükkimise eelvaatlus
+Default	Vaikimisi
+Toolbars Shown	Näidatavad tööriistaribad
+Find Action...	Otsi käske ...
+Go to Next Match	Liigu järgmisele esinemisele
+Go to Previous Match	Liigu eelmisele esinemisele
+Next	Järgmine
+In Open Files	Avatud failides
+In Current File	aktiivses failis
+In Folder	Kataloogis
+Go to Definition	Liigu definitsiooni peale
+Go to Declaration	Liigu deklaratsiooni peale
+Highlight	Tõsta esile
+Format	Vormind
+Restart LSP Server	Käivita LSP server uuesti
+Restart All LSP Servers	Käivita kõik LSP serverid uuesti
+Symbols	Sümbolid
+Close Other	Sulge teised
+Previous Document	Eelmine dokument
+Next Document	Järgmine dokument
+Pipe to Terminal	Toru kaudu terminali
+Synchronize Terminal with Current Document	Sünkrooni terminal aktiivse dokumendiga
+Run Current Document	Käivita aktiivne dokument
+Filter Through Command...	Filtreeri läbi käsu ...
+External Tools	Välised tööriistad
+Last Used Views	Viimati kasutatud vaated
+All	Kõik
+Breeze Dark	Breeze tume
+Breeze Light	Breeze hele

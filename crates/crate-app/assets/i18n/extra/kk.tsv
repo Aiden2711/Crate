@@ -1,0 +1,78 @@
+Selection	Ерекшелеу
+LSP Client	LSP клиенті
+Save All	Барлығын сақтау
+Match case	Регистрді ескеру
+Search in Files	Файлдардан іздеу
+Project	Жоба
+Symbol Outline	Таңбалар шолуы
+Output	Шығыс
+Diagnostics	Диагностика
+Go to Line...	Жолға өту...
+Previous Tab	Алдыңғы бет
+Next Tab	Келесі бет
+Toggle Bookmark	Бетбелгіні қосу/өшіру
+Open Folder...	Қалтаны ашу...
+Start LSP Server	LSP серверін іске қосу
+Stop LSP Server	LSP серверін тоқтату
+Load Plugins from ./plugins	./plugins қалтасынан плагиндерді жүктеу
+Breeze Dark Color Scheme	Breeze қара түстер сұлбасы
+Welcome Page	Қарсы алу беті
+Welcome	Қош келдіңіз
+Welcome to Crate	Crate-ке қош келдіңіз
+New File	Жаңа файл
+Recent Documents and Projects	Жуырдағы құжаттар мен жобалар
+No recent documents or projects	Жуырдағы құжаттар немесе жобалар жоқ
+Saved Sessions	Сақталған сеанстар
+No saved sessions	Сақталған сеанстар жоқ
+Visit homepage	Басты бетке өту
+Get involved	Қатысыңыз
+Read handbook	Нұсқаулықты оқу
+Show the welcome page for new windows	Жаңа терезелерде қарсы алу бетін көрсету
+Column	Баған
+No diagnostics	Диагностика хабарлары жоқ
+No symbols	Таңбалар жоқ
+No changes	Өзгерістер жоқ
+Not a Git repository	Git репозиторийі емес
+No .kateproject in this folder	Бұл қалтада .kateproject жоқ
+File name, or :line	Файл атауы немесе :жол
+Run a shell command	Қоршам командасын орындау
+Regex error: {}	Үлгілі өрнек қатесі: {}
+Could not save settings: {}	Параметрлер сақталмады: {}
+Save failed: {}	Сақтау сәтсіз аяқталды: {}
+Saved {}	Сақталды: {}
+Opened {}	Ашылды: {}
+Open failed: {}	Ашу сәтсіз аяқталды: {}
+Copied {} chars	Көшірілген таңбалар: {}
+Line {}	{}-жол
+LSP connected: {}	LSP қосылды: {}
+LSP diagnostics: {}	LSP диагностикасы: {}
+LSP exited: {}	LSP жұмысын аяқтады: {}
+New document	Жаңа құжат
+Saved {} file(s)	Сақталған файлдар: {}
+Saved {} file(s). Not saved: {}	Сақталған файлдар: {}. Сақталмағаны: {}
+{}: no file name yet, use Save As	{}: файл атауы әлі жоқ, «Басқаша сақтау» пәрменін қолданыңыз
+{} document(s) with unsaved changes were kept open	Сақталмаған өзгерістері бар ашық қалған құжаттар: {}
+Saved session {}	Сеанс сақталды: {}
+Session save failed: {}	Сеансты сақтау сәтсіз аяқталды: {}
+Could not open {}: {}	{} ашылмады: {}
+Replaced {} occurrence(s)	Жасалған алмастырулар: {}
+Replace error: {}	Алмастыру қатесі: {}
+Found {} match(es)	Табылған сәйкестіктер: {}
+Search error: {}	Іздеу қатесі: {}
+Bookmark added at line {}	{}-жолға бетбелгі қосылды
+Bookmark removed at line {}	{}-жолдан бетбелгі өшірілді
+Vi Mode ON (NORMAL)	Vi режимі қосулы (ҚАЛЫПТЫ)
+Vi Mode OFF	Vi режимі сөндірулі
+Plugin {}: {}	Плагин {}: {}
+enabled	қосылған
+disabled	сөндірілген
+Loaded {} external plugin(s) from {}	Жүктелген сыртқы плагиндер: {} (орны: {})
+Loaded {}; {} error(s): {}	Жүктелгені: {}; қателер: {}: {}
+LSP stopped	LSP тоқтатылды
+Starting {}...	{} іске қосылуда...
+No default LSP configured for {}	{} үшін LSP сервері бапталмаған
+Stopped running shell command	Команда тоқтатылды
+Loaded session ({} file(s))	Сеанс жүктелді (файлдар: {})
+Session load failed: {}	Сеансты жүктеу сәтсіз аяқталды: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	«{}» құжаты өзгертілген. Өзгерістерді сақтайсыз ба, әлде тастайсыз ба?
+Cancel	Бас тарту

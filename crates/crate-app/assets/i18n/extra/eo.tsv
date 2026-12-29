@@ -1,0 +1,51 @@
+Toggle Bookmark	Baskuligi legosignon
+Start LSP Server	Lanĉi LSP-servilon
+Stop LSP Server	Haltigi LSP-servilon
+Load Plugins from ./plugins	Ŝargi kromaĵojn el ./plugins
+Breeze Dark Color Scheme	Malhela kolorskemo Breeze
+Crate - Advanced Text Editor	Crate - Altnivela tekstredaktilo
+No diagnostics	Neniuj diagnozoj
+No symbols	Neniuj simboloj
+No changes	Neniuj ŝanĝoj
+Not a Git repository	Ne estas Git-deponejo
+No .kateproject in this folder	Neniu .kateproject en ĉi tiu dosierujo
+File name, or :line	Dosiernomo aŭ :linio
+Run a shell command	Ruli ŝelan komandon
+Regex error: {}	Eraro en regula esprimo: {}
+Could not save settings: {}	Ne eblis konservi la agordojn: {}
+Save failed: {}	Konservado malsukcesis: {}
+Saved {}	Konservita: {}
+Opened {}	Malfermita: {}
+Open failed: {}	Malfermado malsukcesis: {}
+Copied {} chars	Kopiitaj signoj: {}
+Line {}	Linio {}
+LSP connected: {}	LSP konektita: {}
+LSP diagnostics: {}	LSP-diagnozoj: {}
+LSP exited: {}	LSP finiĝis: {}
+New document	Nova dokumento
+Saved {} file(s)	Konservitaj dosieroj: {}
+Saved {} file(s). Not saved: {}	Konservitaj dosieroj: {}. Ne konservitaj: {}
+{}: no file name yet, use Save As	{}: ankoraŭ sen dosiernomo, uzu "Konservi kiel"
+{} document(s) with unsaved changes were kept open	Dokumentoj kun nekonservitaj ŝanĝoj lasitaj malfermitaj: {}
+Saved session {}	Seanco konservita: {}
+Session save failed: {}	Konservado de seanco malsukcesis: {}
+Could not open {}: {}	Ne eblis malfermi {}: {}
+Replaced {} occurrence(s)	Faritaj anstataŭigoj: {}
+Replace error: {}	Eraro de anstataŭigo: {}
+Found {} match(es)	Trovitaj kongruoj: {}
+Search error: {}	Eraro de serĉo: {}
+Bookmark added at line {}	Legosigno aldonita ĉe linio {}
+Bookmark removed at line {}	Legosigno forigita de linio {}
+Vi Mode ON (NORMAL)	Vi-reĝimo ŝaltita (NORMALA)
+Vi Mode OFF	Vi-reĝimo malŝaltita
+Plugin {}: {}	Kromaĵo {}: {}
+enabled	ŝaltita
+disabled	malŝaltita
+Loaded {} external plugin(s) from {}	Ŝargitaj eksteraj kromaĵoj: {} (el {})
+Loaded {}; {} error(s): {}	Ŝargitaj: {}; eraroj: {}: {}
+LSP stopped	LSP haltigita
+Starting {}...	Lanĉado de {}...
+No default LSP configured for {}	Neniu LSP-servilo agordita por {}
+Stopped running shell command	Komando haltigita
+Loaded session ({} file(s))	Seanco ŝargita (dosieroj: {})
+Session load failed: {}	Ŝargado de seanco malsukcesis: {}

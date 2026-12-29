@@ -1,0 +1,289 @@
+F&ind:	Keresés:
+Search...	Keresés...
+File	Fájl
+Edit	Szerkesztés
+Selection	Kijelölés
+View	Nézet
+Go	Ugrás
+Projects	Projektek
+LSP Client	LSP kliens
+Sessions	Munkamenetek
+Tools	Eszközök
+Settings	Beállítások
+Help	Súgó
+New	Új
+Open...	Megnyitás...
+Open Recent	Legutóbbi megnyitása
+Clear List	Lista törlése
+Save	Mentés
+Save As...	Mentés másként...
+Close	Bezárás
+Close All	Összes bezárása
+Quit	Kilépés
+Undo	Visszavonás
+Redo	Újra végrehajtás
+Cut	Kivágás
+Copy	Másolás
+Paste	Beillesztés
+Select All	Összes kijelölése
+Deselect	Kijelölés megszüntetése
+Find...	Keresés...
+Find Next	Következő keresése
+Find Previous	Előző keresése
+Replace...	Csere...
+Replace	Csere
+Replace All	Cserélje mindet
+Find:	Keresés:
+Replace:	Csere:
+Match case	Kis– és nagybetűk egyeztetése
+Regular expression	Reguláris kifejezés
+Search in Files	Keresés fájlokban
+Split Vertical	Felezés függőlegesen
+Split Horizontal	Felezés vízszintesen
+Close Current View	Az aktuális nézet bezárása
+Tool Views	Eszköznézetek
+Documents	Dokumentumok
+Project	Projekt
+Symbol Outline	Szimbólumadatok
+Output	Kimenet
+Diagnostics	Diagnosztika
+Search	Keresés
+Enlarge Font	Nagyobb betűméret
+Shrink Font	Kisebb betűméret
+Quick Open	Gyors megnyitás
+Go to Line...	Ugrás egy sorra...
+Previous Tab	Előző lap
+Next Tab	Következő lap
+Back	Vissza
+Forward	Előre
+Bookmarks	Könyvjelzők
+Toggle Bookmark	Könyvjelző be/ki
+Open Folder...	Mappa megnyitása...
+Reload	Újratöltés
+New Session	Új munkamenet
+Save Session As...	Munkamenet mentése másként...
+Manage Sessions...	Munkamenetkezelő...
+Vi Input Mode	Vi beviteli mód
+Show Statusbar	Állapotsor
+Show Scrollbar Mini-Map	Gördítősáv minitérkép megjelenítése
+Plugins	Bővítmények
+Welcome Page	Kezdőlap
+Welcome	Kezdőlap
+Welcome to Crate	Üdvözli a Crate
+Crate - Advanced Text Editor	Crate - a KDE szövegszerkesztője
+New File	Új fájl
+Open File...	Fájl megnyitása...
+Recent Documents and Projects	Legutóbbi dokumentumok és projektek
+No recent documents or projects	Nincsenek legutóbbi dokumentumok és projektek
+Saved Sessions	Mentett munkamenetek
+No saved sessions	Nincsenek mentett munkamenetek
+Visit homepage	Honlap megnyitása
+Get involved	Közreműködés
+Read handbook	Kézikönyv olvasása
+Untitled	Nincs cím
+Line	Sor
+Column	Oszlop
+Modified	Módosítva
+Terminal	Terminál
+Clear	Törlés
+Stop	Leállítás
+Search text	Keresendő szöveg
+Replacement text	Csere erre
+Unknown command: :{}	Nincs ilyen parancs: ":{}"
+Close Document	Dokumentum bezárása
+Discard	Eldobás
+Cancel	Mégse
+Open With	Megnyitás ezzel
+Split View	Nézetfelezés
+Sidebar Buttons	Oldalsáv gombjai
+Go to Previous Location	Ugrás az előző helyre
+Go to Next Location	Ugrás a következő helyre
+Recent Sessions	Legutóbbi munkamenetek
+All Sessions	Minden munkamenet
+Save Session	Munkamenet mentése
+Diagnostics View	Diagnosztikai nézet
+Window Color Scheme	Ablak színsémája
+Show Tabs	Fülek megjelenítése
+Show Path in Titlebar	Útvonal megjelenítése a címsorban
+Show Navigation Bar	Navigációs sáv megjelenítése
+Rename...	Átnevezés...
+Delete	Törlés
+Compare	Összehasonlítás
+Copy Location	Hely másolása
+Open Containing Folder	Tartalmazó mappa megnyitása
+Properties	Tulajdonságok
+Previous Split View	Előző osztott nézet
+Next Split View	Következő osztott nézet
+Toggle Orientation	Tájolás váltása
+Close Inactive Views	Inaktív nézetek bezárása
+Hide Inactive Views	Inaktív nézetek elrejtése
+Move Splitter Left	Elválasztó mozgatása balra
+Move Splitter Right	Elválasztó mozgatása jobbra
+Move Splitter Up	Elválasztó mozgatása felfelé
+Move Splitter Down	Elválasztó mozgatása lefelé
+Show Sidebars	Oldalsávok megjelenítése
+Show {}	{} megjelenítése
+Show {} Button	{} gomb megjelenítése
+Main Toolbar	Alap eszköztár
+Hamburger Menu Toolbar	Hamburger menü eszköztár
+Quick Fix	Gyors javítás
+Next Item	Következő elem
+Previous Item	Előző elem
+Clear Diagnostics Filter	Diagnosztikai szűrő törlése
+All	Mind
+Errors	Hibák
+Warnings	Figyelmeztetések
+Save As with Encoding...	Mentés másként kódolással...
+Save Copy As...	Másolat mentése másként...
+Print/Export	Nyomtatás/Exportálás
+Copy as HTML	Másolás HTML formátumban
+Copy File Location	Fájl helyének másolása
+Paste From File	Beillesztés fájlból
+Swap with Clipboard Contents	Csere a vágólap tartalmára
+Clipboard History Paste	Vágólap előzmények beillesztése
+Input Modes	Beviteli módok
+Overwrite Mode	Felülírás
+Read Only Mode	Írásvédett mód
+Find Variants	Variánsok keresése
+Block Selection Mode	Átváltás blokkos kijelölésre
+Toggle Comment	Megjegyzés be/ki
+Join Lines	Sorok összevonása
+Capitalization	Nagybetűsítés
+Clean Indentation	Normalizált behúzás
+Convert Indentation to Spaces	Behúzási átalakítása szóközökké
+Convert Indentation to Tabs	Behúzás átalakítása tabulátorokká
+Format Indentation	Behúzás formázása
+Align On...	Igazítás ehhez...
+Apply Word Wrap	Szótördelés alkalmazása
+Add Caret above Cursor	Kurzor hozzáadása a kurzor fölött
+Add Caret below Cursor	Kurzor hozzáadása a kurzor alatt
+Add Cursors to Line Ends	Kurzorok hozzáadása a sorvégekhez
+Find and Select Next Occurrence	Következő előfordulás keresése és kijelölése
+Find and Select All Occurrences	Összes előfordulás keresése és kijelölése
+Reset Font Size	Betűméret visszaállítása
+Word Wrap	Szótördelés
+Borders	Szegélyek
+Code Folding	Kódkibontás
+Auto Reload Document	A dokumentum automatikus újratöltése
+Show Non-Printable Spaces	Nem nyomtatható szóközök megjelenítése
+Force RTL Direction	RTL irány kényszerítése
+Go to Previous Editing Location	Ugrás az előző szerkesztési helyre
+Go to Next Editing Location	Ugrás a következő szerkesztési helyre
+Go to Previous Modified Line	Ugrás az előző módosított sorra
+Go to Next Modified Line	Ugrás a következő módosított sorra
+Go to Matching Bracket	Ugrás a zárójel párjához
+Select to Matching Bracket	Kijelölés a zárójel párjáig
+Mode	Mód
+Highlighting	Kiemelés
+Indentation	Behúzás
+Encoding	Kódolás
+Add Byte Order Mark (BOM)	Bájtsorrendjelölő (BOM) hozzáadása
+End of Line	A sor vége
+Scripts	Szkriptek
+Switch to Command Line	Váltás a parancssorra
+Invoke Code Completion	Kódkiegészítés
+Word Completion	Szókiegészítő bővítmény
+Spelling	Helyesírás
+Text to Speech	Szövegfelolvasás
+Editor Color Theme	Szerkesztő színtémája
+Export as HTML...	Exportálás HTML formátumban...
+Switch to Next Input Mode	Váltás a következő beviteli módra
+Normal	Normál
+Find Selected	A kijelölt szöveg keresése
+Find Selected Backwards	A kijelölt szöveg keresése visszafelé
+Uppercase	Nagybetűkké
+Lowercase	Kisbetűkké
+Capitalize	Nagy kezdőbetűs szavakká
+Dynamic Word Wrap Indicators	Dinamikus sortördelésjelzők
+Static Word Wrap	Statikus tördelés
+Show Static Word Wrap Marker	Sortördelésjelzők megjelenítése
+Show Icon Border	Ikonszegély megjelenítése
+Show Line Numbers	Sorszámok megjelenítése
+Show Scrollbar Marks	Gördítősávjelzők megjelenítése
+Show Folding Markers	Szegélyjelzők megjelenítése
+Toggle Current Node	Jelenlegi bejegyzés be-/kikapcsolása
+Toggle Contained Nodes	Tartalmazott bejegyzések be-/kikapcsolása
+Fold Toplevel Nodes	A legfelső szintű bejegyzések összecsukása
+Unfold Toplevel Nodes	A legfelső szintű bejegyzések kibontása
+Clear All Bookmarks	Az összes könyvjelző törlése
+Mode:	Mód:
+Plain text	Egyszerű szöveg
+Whole words	Egész szavak
+Escape sequences	Escape-szekvenciák
+Find All	Összes keresése
+Full Screen Mode	Teljes képernyős mód
+Application Style	Alkalmazásstílus
+Show Menubar	Menüsor
+Configure Language...	Nyelvbeállítás...
+Configure Keyboard Shortcuts...	Billentyűparancsok beállítása...
+Configure Toolbars...	Eszköztárak beállítása...
+Configure {}...	{} beállítása...
+{} Handbook	{} kézikönyve
+What's This?	Mi ez?
+Report Bug...	Hibabejelentés...
+Donate	Támogatás
+About {}	Névjegy: {}
+About KDE	Névjegy: KDE
+Print...	Nyomtatás...
+Print Preview	Nyomtatási előnézet
+Default	Alapértelmezés
+Toolbars Shown	Megjelenített eszköztárak
+Find Action...	Művelet keresése...
+Find in Files	Keresés fájlokban
+Find in Files Variants	Keresés fájlváltozatokban
+Go to Next Match	Ugrás a következő találatra
+Go to Previous Match	Ugrás az előző találatra
+Find in Files (in a New Tab)	Keresés fájlokban (új lapon)
+Cut Matching Lines	Illeszkedő sorok kivágása
+Copy Matching Lines	Illeszkedő sorok másolása
+Next	Következő
+Replace Checked	Kijelöltek cseréje
+In Open Files	A megnyitott fájlokban
+In Current File	Az aktuális fájlban
+In Folder	A mappában
+Close Project	Projekt bezárása
+Project TODOs	Projekt tennivalók
+Commit	Véglegesítés
+Staged	Kiválasztva
+Untracked	Nem követett
+Go to Definition	Ugrás a definícióra
+Go to Declaration	Ugrás a deklarációra
+Go to Type Definition	Ugrés a típusdefinícióra
+Find Implementations	Implementációk keresése
+Highlight	Kiemelés
+Symbol Info	Szimbóluminformáció
+Search and Go to Symbol	Keresés és ugrás szimbólumra
+Format	Formázás
+Expand Selection	Kijelölés kibővítése
+Shrink Selection	Kijelölés zsugorítása
+Close All Dynamic Reference Tabs	Összes dinamikus hivatkozási lap bezárása
+Restart LSP Server	LSP kiszolgáló újraindítása
+Restart All LSP Servers	Összes LSP kiszolgáló újraindítása
+More options	További beállítások
+Symbols	Szimbólumok
+Close Other	Többi bezárása
+Previous Document	Előző dokumentum
+Next Document	Következő dokumentum
+Show Active Document	Aktív dokumentum megjelenítése
+Show Terminal Panel	Terminál panel megjelenítése
+Focus Terminal Panel	Fókusz a terminál panelre
+Pipe to Terminal	Átirányítás a terminálba
+Synchronize Terminal with Current Document	Terminál szinkronizálása az aktuális dokumentummal
+Run Current Document	Aktuális dokumentum futtatása
+Filter Through Command...	Szűrés paranccsal...
+External Tools	Külső eszközök
+Last Used Views	Legutóbb használt nézetek
+Other Application...	Egyéb alkalmazás...
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Tab	Tab
+Ins	Ins
+Space	Szóköz
+Left	Bal
+Right	Jobb
+Up	Fel
+Down	Le
+Breeze Classic	Breeze Classic
+Breeze Dark	Breeze Dark
+Breeze Light	Breeze Light

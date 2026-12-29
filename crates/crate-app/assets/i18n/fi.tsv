@@ -1,0 +1,315 @@
+F&ind:	Etsi:
+Search...	Etsi...
+File	Tiedosto
+Edit	Muokkaa
+Selection	Valinta
+View	Näkymä
+Go	Siirry
+Projects	Projektit
+LSP Client	LSP-asiakas
+Sessions	Istunnot
+Tools	Työkalut
+Settings	Asetukset
+Help	Ohje
+New	Uusi
+Open...	Avaa...
+Open Recent	Avaa viimeaikainen
+Clear List	Tyhjennä luettelo
+Save	Tallenna
+Save As...	Tallenna nimellä...
+Save All	Tallenna kaikki
+Close	Sulje
+Close All	Sulje kaikki
+Quit	Lopeta
+Undo	Kumoa
+Redo	Tee uudelleen
+Cut	Leikkaa
+Copy	Kopioi
+Paste	Liitä
+Select All	Valitse kaikki
+Deselect	Poista valinta
+Find...	Etsi...
+Find Next	Etsi seuraava
+Find Previous	Etsi edellinen
+Replace...	Korvaa...
+Replace	Korvaa
+Replace All	Korvaa kaikki
+Find:	Etsi:
+Replace:	Korvaa:
+Match case	Erota pien- ja suuraakkoset
+Regular expression	Säännöllinen lauseke
+Search in Files	Etsi tiedostoista
+Split Vertical	Jaa pystysuunnassa
+Split Horizontal	Jaa vaakasuunnassa
+Close Current View	Sulje nykyinen näkymä
+Tool Views	Työkalunäkymät
+Documents	Tiedostot
+Project	Projekti
+Symbol Outline	Symbolijäsennys
+Output	Tuloste
+Diagnostics	Diagnostiikka
+Search	Etsi
+Enlarge Font	Suurenna fonttia
+Shrink Font	Pienennä fonttia
+Quick Open	Pika-avaus
+Go to Line...	Siirry riville...
+Previous Tab	Edellinen välilehti
+Next Tab	Seuraava välilehti
+Back	Takaisin
+Forward	Seuraava
+Bookmarks	Kirjanmerkit
+Toggle Bookmark	Aseta tai poista kirjanmerkki
+Open Folder...	Avaa kansio...
+Reload	Lataa uudelleen
+New Session	Uusi istunto
+Save Session As...	Tallenna istunto nimellä...
+Manage Sessions...	Istuntojen hallinta...
+Vi Input Mode	VI-syöttötila
+Show Statusbar	Näytä tilarivi
+Show Scrollbar Mini-Map	Näytä vierityspalkin sijaintinäkymä
+Plugins	Liitännäiset
+Welcome Page	Tervetulosivu
+Welcome	Tervetuloa
+Welcome to Crate	Crate – tervetuloa
+Crate - Advanced Text Editor	Crate – Kehittynyt tekstimuokkain
+New File	Uusi tiedosto
+Open File...	Avaa tiedosto...
+Recent Documents and Projects	Viimeaikaiset tiedostot ja projektit
+No recent documents or projects	Ei viimeaikaisia tiedostoja tai projekteja
+Saved Sessions	Tallennetut istunnot
+No saved sessions	Ei tallennettuja istuntoja
+Visit homepage	Käy kotisivulla
+Get involved	Osallistu
+Read handbook	Lue käsikirjaa
+Show the welcome page for new windows	Näytä tervetulosivu uudelle ikkunalle
+Untitled	Nimetön
+Line	Rivi
+Column	Sarake
+Modified	Muutettu
+Terminal	Pääte
+Clear	Tyhjennä
+Stop	Pysäytä
+Search text	Etsittävä teksti
+Replacement text	Teksti, jolla korvataan
+Unknown command: :{}	Ei komentoa: ”:{}”
+The document "{}" has been modified. Do you want to save your changes or discard them?	Tiedosto ”{}” on muuttunut. Haluatko tallentaa vai hylätä muutokset?
+Close Document	Sulje tiedosto
+Discard	Hylkää
+Cancel	Peru
+New Window	Uusi ikkuna
+Open With	Avaa ohjelmalla
+Reload All	Virkistä kaikki
+Close Other	Sulje muut
+Close Orphaned	Sulje orvot
+Close Window	Sulje ikkuna
+File Actions	Tiedostotoimenpiteet
+Split View	Jaa näkymä
+Sidebar Buttons	Sivupaneelin painikkeet
+Focus Toolview	Kohdista työkalunäkymään
+Windows	Ikkunat
+Go to Previous Location	Siirry edelliseen sijaintiin
+Go to Next Location	Siirry seuraavaan sijaintiin
+Recent Sessions	Viimeaikaiset istunnot
+All Sessions	Kaikki istunnot
+Save Session	Tallenna istunto
+Diagnostics View	Diagnostiikkanäkymä
+Window Color Scheme	Ikkunan väriteema
+Show Tabs	Näytä välilehdet
+Show Path in Titlebar	Näytä polku otsikkopalkissa
+Show Navigation Bar	Näytä navigointirivi
+Rename...	Muuta nimeä...
+Delete	Poista
+Compare	Vertaa
+Copy Location	Kopioi sijainti
+Copy Filename	Kopioi tiedostonimi
+Open Containing Folder	Avaa tiedostosijainti
+Properties	Ominaisuudet
+Previous Split View	Edellinen osanäkymä
+Next Split View	Seuraava osanäkymä
+Left Split View	Vasen jakonäkymä
+Right Split View	Oikea jakonäkymä
+Upward Split View	Ylempi jakonäkymä
+Downward Split View	Alempi jakonäkymä
+Move Document to New Vertical Split	Siirrä tiedosto uuteen pystyjakonäkymään
+Move Document to New Horizontal Split	Siirrä tiedosto uuteen vaakajakoon
+Toggle Orientation	Vaihda suuntaa
+Close Inactive Views	Sulje passiiviset näkymät
+Hide Inactive Views	Piilota passiiviset näkymät
+Toggle Scroll Synchronization	Käytä vieritystahdistusta tai poista se käytöstä
+Move Splitter Left	Siirrä jakopalkkia vasemmalle
+Move Splitter Right	Siirrä jakopalkkia oikealle
+Move Splitter Up	Siirrä jakopalkkia ylös
+Move Splitter Down	Siirrä jakopalkkia alas
+Show Sidebars	Näytä sivupalkit
+Hide All Tool Views	Piilota kaikki työkalunäkymät
+Show {}	Näytä {}
+Show {} Button	Näytä {}-painike
+Focus {}	Kohdista: {}
+Main Toolbar	Päätyökalurivi
+Hamburger Menu Toolbar	Valikkopainikkeen työkalurivi
+Quick Fix	Pikakorjaa
+Next Item	Seuraava kohta
+Previous Item	Edellinen kohta
+Clear Diagnostics Filter	Tyhjennä diagnostiikkasuodatin
+Show Hover Info	Näytä leijuntatieto
+All	Kaikki
+Errors	Virheet
+Warnings	Varoitukset
+Filter...	Suodata...
+Other Application...	Muu sovellus...
+Save As with Encoding...	Tallenna koodauksella...
+Save Copy As...	Tallenna kopio nimellä...
+Print/Export	Tulosta/vie
+Copy as HTML	Kopioi HTML:ksi
+Copy File Location	Kopioi tiedoston sijainti
+Paste From File	Liitä tiedostosta
+Swap with Clipboard Contents	Vaihda leikepöydän sisältöön
+Clipboard History Paste	Liitä leikepöytähistoriasta
+Input Modes	Syöttötilat
+Overwrite Mode	Korvaustila
+Read Only Mode	Vain luku -tila
+Find Variants	Etsi toisin
+Block Selection Mode	Lohkovalintatila
+Toggle Comment	Kommentoi tai poista kommentointi
+Join Lines	Yhdistä rivit
+Capitalization	Suuraakkostus
+Clean Indentation	Puhdista sisennys
+Convert Indentation to Spaces	Muunna sisennykset välilyönneiksi
+Convert Indentation to Tabs	Muunna sisennykset sarkaimiksi
+Format Indentation	Muotoile sisennys
+Align On...	Tasaa...
+Apply Word Wrap	Rivitä teksti
+Add Caret above Cursor	Lisää kohdistimen ylle kohdistusmerkki
+Add Caret below Cursor	Lisää kohdistimen alle kohdistusmerkki
+Add Cursors to Line Ends	Lisää rivien loppuun kohdistimet
+Find and Select Next Occurrence	Etsi ja valitse seuraava esiintymä
+Find and Select All Occurrences	Etsi ja valitse kaikki esiintymät
+Reset Font Size	Palauta fonttikoko
+Word Wrap	Rivitys
+Borders	Reunat
+Code Folding	Koodin laskostus
+Auto Reload Document	Lataa tiedosto automaattisesti uudelleen
+Show Non-Printable Spaces	Näytä tulostumattomat merkit
+Force RTL Direction	Pakota tekstin suunnaksi oikealta vasemmalle
+Go to Previous Editing Location	Siirry edelliseen muokkauskohtaan
+Go to Next Editing Location	Siirry seuraavaan muokkauskohtaan
+Go to Previous Modified Line	Siirry edelliselle muutetulle riville
+Go to Next Modified Line	Siirry seuraavalle muutetulle riville
+Go to Matching Bracket	Siirry vastaavan sulkeeseen
+Select to Matching Bracket	Valitse vastaavaan sulkeeseen
+Mode	Toimintatapa
+Highlighting	Korostus
+Indentation	Sisennys
+Encoding	Koodaus
+Add Byte Order Mark (BOM)	Lisää tavujärjestyksen merkki (BOM)
+End of Line	Rivin loppu (EOL)
+Scripts	Skriptit
+Switch to Command Line	Aktivoi komentorivi
+Invoke Code Completion	Avaa koodin täydennys
+Word Completion	Sanantäydennys
+Spelling	Oikoluku
+Text to Speech	Puhesynteesi
+Editor Color Theme	Muokkaimen väriteema
+Export as HTML...	Vie HTML:ksi...
+Switch to Next Input Mode	Vaihda seuraavaan syöttötapaan
+Normal	Tavallinen teksti
+Find Selected	Etsi valittu
+Find Selected Backwards	Etsi valittu taaksepäin
+Uppercase	Suuraakkosiksi
+Lowercase	Pienaakkosiksi
+Capitalize	Käytä isoa alkukirjainta
+Dynamic Word Wrap Indicators	Dynaamiset rivinvaihtoilmaisimet
+Static Word Wrap	Kiinteä rivitys
+Show Static Word Wrap Marker	Näytä pysyvän rivityksen merkki
+Show Icon Border	Näytä kuvakereunus
+Show Line Numbers	Näytä rivinumerot
+Show Scrollbar Marks	Näytä vierityspalkin merkit
+Show Folding Markers	Näytä laskostusmerkit
+Toggle Current Node	Laajenna tai supista nykyinen haara
+Toggle Contained Nodes	Laajenna tai supista haarat
+Fold Toplevel Nodes	Supista päätason haarat
+Unfold Toplevel Nodes	Laajenna päätason haarat
+Clear All Bookmarks	Poista kaikki kirjanmerkit
+Mode:	Tila:
+Plain text	Pelkkä teksti
+Whole words	Kokonaisia sanoja
+Escape sequences	Koodinvaihtosekvenssit
+Find All	Etsi kaikki
+Full Screen Mode	Koko näytön tila
+Application Style	Sovellustyyli
+Show Menubar	Näytä valikkorivi
+Configure Language...	Kieliasetukset...
+Configure Keyboard Shortcuts...	Pikanäppäinasetukset...
+Configure Toolbars...	Työkalurivien asetukset...
+What's This?	Mikä tämä on?
+Report Bug...	Ilmoita viasta...
+Donate	Lahjoita
+About KDE	Tietoa KDE:stä
+Print...	Tulosta...
+Print Preview	Tulostuksen esikatselu
+Default	Oletus
+Toolbars Shown	Näytetyt työkalurivit
+Find Action...	Etsi toiminto...
+Find in Files	Etsi tiedostoista
+Find in Files Variants	Etsi tiedostoista toisin
+Go to Next Match	Siirry seuraavaan osumaan
+Go to Previous Match	Siirry edelliseen osumaan
+Find in Files (in a New Tab)	Etsi tiedostoista (uudessa välilehdessä)
+Cut Matching Lines	Leikkaa täsmäävät rivit
+Copy Matching Lines	Kopioi täsmäävät rivit
+Next	Seuraava
+Replace Checked	Korvaa valitut
+In Open Files	Avoimista tiedostoista
+In Current File	nykyisestä tiedostosta
+In Folder	Kansiosta
+Activate Previous Project	Aktivoi edellinen projekti
+Activate Next Project	Aktivoi seuraava projekti
+Close Project	Sulje projekti
+Close All Projects	Sulje kaikki projektit
+Close Orphaned Projects	Sulje orvot projektit
+Project TODOs	Projektin tehtävät
+Commit	Toimita
+Staged	Vaiheistettu
+Untracked	Ei jäljitetty
+Go to Definition	Siirry määritelmään
+Go to Declaration	Siirry deklaraatioon
+Go to Type Definition	Siirry tyypin määritelmään
+Find Implementations	Etsi toteutukset
+Highlight	Korosta
+Symbol Info	Symbolitietoa
+Search and Go to Symbol	Etsi ja siirry symboliin
+Format	Muotoile
+Expand Selection	Laajenna valintaa
+Shrink Selection	Supista valintaa
+Close All Dynamic Reference Tabs	Sulje kaikki dynaamiset viitevälilehdet
+Restart LSP Server	Käynnistä LSP-palvelin uudelleen
+Restart All LSP Servers	Käynnistä kaikki LSP-palvelimet uudelleen
+More options	Enemmän valintoja
+Symbols	Symbolit
+Previous Document	Edellinen tiedosto
+Next Document	Seuraava tiedosto
+Show Active Document	Näytä aktiivinen tiedosto
+Show Terminal Panel	Näytä päätepaneeli
+Focus Terminal Panel	Kohdista päätepaneeliin
+Split Terminal Vertically	Jaa pääte pystysuuntaan
+Split Terminal Horizontally	Jaa pääte vaakasuuntaan
+New Terminal Tab	Uusi päätevälilehti
+Pipe to Terminal	Putkita päätteeseen
+Synchronize Terminal with Current Document	Synkronoi pääte nykyiseen tiedostoon
+Run Current Document	Suorita nykyinen tiedosto
+Filter Through Command...	Suodata komennolla...
+External Tools	Ulkoiset työkalut
+Last Used Views	Viimeksi käytetyt näkymät
+Ctrl	Ctrl
+Shift	Vaihto
+Alt	Alt
+Tab	Sarkain
+Ins	Ins
+Space	Välilyönti
+Left	Vasen nuoli
+Right	Oikea nuoli
+Up	Ylänuoli
+Down	Alanuoli
+Breeze Classic	Perinteinen Breeze
+Breeze Dark	Tumma Breeze
+Breeze Light	Vaalea Breeze

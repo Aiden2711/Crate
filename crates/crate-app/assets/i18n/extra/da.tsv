@@ -1,0 +1,52 @@
+LSP Client	LSP-klient
+Symbol Outline	Symboloversigt
+Toggle Bookmark	Slå bogmærke til/fra
+Start LSP Server	Start LSP-serveren
+Stop LSP Server	Stop LSP-serveren
+Load Plugins from ./plugins	Indlæs plugins fra ./plugins
+Breeze Dark Color Scheme	Farvetemaet Breeze mørk
+No diagnostics	Ingen diagnosticering
+No symbols	Ingen symboler
+No changes	Ingen ændringer
+Not a Git repository	Ikke et Git-arkiv
+No .kateproject in this folder	Ingen .kateproject i denne mappe
+File name, or :line	Filnavn eller :linje
+Run a shell command	Kør en skalkommando
+Regex error: {}	Fejl i regulært udtryk: {}
+Could not save settings: {}	Kunne ikke gemme indstillingerne: {}
+Save failed: {}	Kunne ikke gemme: {}
+Saved {}	Gemt: {}
+Opened {}	Åbnet: {}
+Open failed: {}	Kunne ikke åbne: {}
+Copied {} chars	Kopierede tegn: {}
+Line {}	Linje {}
+LSP connected: {}	LSP forbundet: {}
+LSP diagnostics: {}	LSP-diagnosticering: {}
+LSP exited: {}	LSP afsluttet: {}
+New document	Nyt dokument
+Saved {} file(s)	Gemte filer: {}
+Saved {} file(s). Not saved: {}	Gemte filer: {}. Ikke gemt: {}
+{}: no file name yet, use Save As	{}: intet filnavn endnu, brug “Gem som”
+{} document(s) with unsaved changes were kept open	Dokumenter med ikke-gemte ændringer, der forblev åbne: {}
+Saved session {}	Session gemt: {}
+Session save failed: {}	Kunne ikke gemme sessionen: {}
+Could not open {}: {}	Kunne ikke åbne {}: {}
+Replaced {} occurrence(s)	Foretagne erstatninger: {}
+Replace error: {}	Fejl ved erstatning: {}
+Found {} match(es)	Fundne match: {}
+Search error: {}	Søgefejl: {}
+Bookmark added at line {}	Bogmærke tilføjet på linje {}
+Bookmark removed at line {}	Bogmærke fjernet fra linje {}
+Vi Mode ON (NORMAL)	Vi-tilstand til (NORMAL)
+Vi Mode OFF	Vi-tilstand fra
+Plugin {}: {}	Plugin {}: {}
+enabled	aktiveret
+disabled	deaktiveret
+Loaded {} external plugin(s) from {}	Eksterne plugins indlæst: {} (fra {})
+Loaded {}; {} error(s): {}	Indlæst: {}; fejl: {}: {}
+LSP stopped	LSP stoppet
+Starting {}...	Starter {}...
+No default LSP configured for {}	Ingen LSP-server sat op for {}
+Stopped running shell command	Kommandoen blev stoppet
+Loaded session ({} file(s))	Session indlæst (filer: {})
+Session load failed: {}	Kunne ikke indlæse sessionen: {}

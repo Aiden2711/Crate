@@ -1,0 +1,49 @@
+Start LSP Server	Zaženi strežnik LSP
+Stop LSP Server	Ustavi strežnik LSP
+Load Plugins from ./plugins	Naloži vstavke iz ./plugins
+Breeze Dark Color Scheme	Temna barvna shema Sapica
+No diagnostics	Ni diagnostičnih sporočil
+No symbols	Ni simbolov
+No changes	Ni sprememb
+Not a Git repository	To ni skladišče Git
+No .kateproject in this folder	V tej mapi ni datoteke .kateproject
+File name, or :line	Ime datoteke ali :vrstica
+Run a shell command	Zaženi ukaz lupine
+Regex error: {}	Napaka v regularnem izrazu: {}
+Could not save settings: {}	Nastavitev ni bilo mogoče shraniti: {}
+Save failed: {}	Shranjevanje ni uspelo: {}
+Saved {}	Shranjeno: {}
+Opened {}	Odprto: {}
+Open failed: {}	Odpiranje ni uspelo: {}
+Copied {} chars	Kopirani znaki: {}
+Line {}	Vrstica {}
+LSP connected: {}	LSP povezan: {}
+LSP diagnostics: {}	Diagnostika LSP: {}
+LSP exited: {}	LSP se je končal: {}
+New document	Nov dokument
+Saved {} file(s)	Shranjene datoteke: {}
+Saved {} file(s). Not saved: {}	Shranjene datoteke: {}. Neshranjene: {}
+{}: no file name yet, use Save As	{}: datoteka še nima imena, uporabite »Shrani kot«
+{} document(s) with unsaved changes were kept open	Dokumenti z neshranjenimi spremembami, ki so ostali odprti: {}
+Saved session {}	Seja shranjena: {}
+Session save failed: {}	Shranjevanje seje ni uspelo: {}
+Could not open {}: {}	Ni bilo mogoče odpreti {}: {}
+Replaced {} occurrence(s)	Opravljene zamenjave: {}
+Replace error: {}	Napaka pri zamenjavi: {}
+Found {} match(es)	Najdena ujemanja: {}
+Search error: {}	Napaka pri iskanju: {}
+Bookmark added at line {}	Zaznamek dodan v vrstici {}
+Bookmark removed at line {}	Zaznamek odstranjen iz vrstice {}
+Vi Mode ON (NORMAL)	Način Vi vključen (NAVADNI)
+Vi Mode OFF	Način Vi izključen
+Plugin {}: {}	Vstavek {}: {}
+enabled	omogočen
+disabled	onemogočen
+Loaded {} external plugin(s) from {}	Naloženi zunanji vstavki: {} (iz {})
+Loaded {}; {} error(s): {}	Naloženo: {}; napake: {}: {}
+LSP stopped	LSP ustavljen
+Starting {}...	Zaganjanje {}...
+No default LSP configured for {}	Za {} ni nastavljen noben strežnik LSP
+Stopped running shell command	Ukaz ustavljen
+Loaded session ({} file(s))	Seja naložena (datoteke: {})
+Session load failed: {}	Nalaganje seje ni uspelo: {}

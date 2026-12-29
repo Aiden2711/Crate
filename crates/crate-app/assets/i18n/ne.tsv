@@ -1,0 +1,96 @@
+File	फाइल
+Edit	सम्पादन गर्नुहोस्
+View	दृश्य
+Go	जानुहोस्
+Sessions	सत्र
+Tools	उपकरण
+Settings	सेटिङ
+Help	मद्दत
+New	नयाँ
+Open...	खोल्नुहोस्...
+Open Recent	हालैको खोल्नुहोस्
+Save	बचत गर्नुहोस्
+Save As...	यस रुपमा बचत गर्नुहोस्...
+Close	बन्द गर्नुहोस्
+Close All	सबै बन्द गर्नुहोस्
+Quit	अन्त्य गर्नुहोस्
+Undo	पूर्वस्थितिमा फर्काउनुहोस्
+Redo	रिडू गर्नुहोस्
+Cut	काट्नुहोस्
+Copy	प्रतिलिपि बनाउनुहोस्
+Paste	टाँस्नुहोस्
+Select All	सबै चयन गर्नुहोस्
+Deselect	चयनबाट हटाउनुहोस्
+Find...	फेला पार्नुहोस्...
+Find Next	पछिल्लो फेला पार्नुहोस्
+Find Previous	अघिल्लो फेला पार्नुहोस्
+Replace...	बदल्नुहोस्...
+Replace	बदल्नुहोस्
+Find:	फेला पार्नुहोस्:
+Replace:	बदल्नुहोस्:
+Regular expression	नियमित अभिव्यक्ति
+Split Vertical	ठाडो विभाजन गर्नुहोस्
+Split Horizontal	तेर्सो विभाजन गर्नुहोस्
+Close Current View	हालको दृश्य बन्द गर्नुहोस्
+Tool Views	उपरकण दृश्य
+Documents	कागजात
+Enlarge Font	फन्ट ठूलो पार्नुहोस्
+Shrink Font	फन्ट सानो बनाउनुहोस्
+Quick Open	छिटो खोल्नुहोस्
+Back	पछाडि
+Forward	अगाडि
+Bookmarks	पुस्तकचिनो
+Reload	पुन: लोड गर्नुहोस्
+New Session	नयाँ सत्र
+Manage Sessions...	सत्र व्यवस्थापन गर्नुहोस्...
+Show Statusbar	स्थितिपट्टी देखाउनुहोस्
+Plugins	प्लगइन
+Open File...	फाइल खोल्नुहोस्...
+Untitled	शीर्षक नभएको
+Modified	परिमार्जित
+Clear	खाली गर्नुहोस्
+Search text	फेला पार्ने पाठ
+Replacement text	प्रतिस्थापन पाठ
+Unknown command: :{}	त्यस्तो आदेश छैन: ":{}"
+Close Document	कागजात बन्द गर्नुहोस्
+Open With	यससँग खोल्नुहोस्
+Rename...	पुन: नामकरण गर्नुहोस्...
+Show Sidebars	छेउपट्टी देखाउनुहोस्
+Show {}	{} देखाउनुहोस्
+Main Toolbar	मुख्य उपकरणपट्टी
+Copy as HTML	एचटीएमएलका रूपमा प्रतिलिपि गर्नुहोस्
+Overwrite Mode	अधिलेखन मोड
+Read Only Mode	पढ्ने मात्र मोड
+Block Selection Mode	खण्ड चयन मोड
+Join Lines	रेखा जडान गर्नुहोस्
+Clean Indentation	इन्डेन्टेसन खाली गर्नुहोस्
+Borders	किनारा
+Code Folding	सङ्केत फोल्डिङ
+Select to Matching Bracket	मिल्दो कोष्टकमा चयन गर्नुहोस्
+Mode	मोड
+Highlighting	हाइलाइटिङ
+Indentation	इन्डेन्टेसन
+Encoding	सङ्केतन
+End of Line	रेखाको अन्त्यमा
+Switch to Command Line	आदेश रेखालाई स्विच गर्नुहोस्
+Invoke Code Completion	सङ्केतन समापन आव्हान गर्नुहोस्
+Word Completion	शब्द समाप्ति
+Delete	मेट्नुहोस्
+Properties	गुण
+Uppercase	ठूलो वर्ण
+Lowercase	सानो वर्ण
+Capitalize	अक्षर ठूलो बनाउनुहोस्
+Dynamic Word Wrap Indicators	गतिशील शब्द बेराई सूचक
+Static Word Wrap	स्थिर शब्द बेराइ
+Show Static Word Wrap Marker	स्थीर शब्द बेर्ने मार्कर देखाउनुहोस्
+Show Icon Border	प्रतिमा किनारा देखाउनुहोस्
+Show Line Numbers	रेखा सङ्ख्या देखाउनुहोस्
+Show Scrollbar Marks	स्क्रोलपट्टी चिन्ह देखाउनुहोस्
+Show Folding Markers	फोल्डिङ मार्कर देखाउनुहोस्
+Clear All Bookmarks	सबै पुस्तकचिनो खाली गर्नुहोस्
+Full Screen Mode	पूरा पर्दा मोड
+Show Menubar	मेनुपट्टी देखाउनुहोस्
+{} Handbook	{} हातेपुस्तक
+What's This?	यो के हो ?
+About {}	{} का बारेमा
+About KDE	केडीईका बारेमा

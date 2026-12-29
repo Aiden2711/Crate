@@ -1,0 +1,70 @@
+Selection	Pilihan
+Save All	Simpan Semua
+Search in Files	Cari di Berkas
+Symbol Outline	Kerangka Simbol
+Diagnostics	Diagnostik
+Go to Line...	Ke Baris...
+Toggle Bookmark	Pasang/lepas markah
+Open Folder...	Buka Folder...
+Start LSP Server	Jalankan server LSP
+Stop LSP Server	Hentikan server LSP
+Load Plugins from ./plugins	Muat plugin dari ./plugins
+Breeze Dark Color Scheme	Skema warna Breeze gelap
+Welcome Page	Halaman Selamat Datang
+Welcome	Selamat Datang
+Welcome to Crate	Selamat Datang di Crate
+New File	Berkas Baru
+Recent Documents and Projects	Dokumen dan Proyek Terkini
+No recent documents or projects	Tidak ada dokumen atau proyek terkini
+Saved Sessions	Sesi Tersimpan
+No saved sessions	Tidak ada sesi tersimpan
+Visit homepage	Kunjungi beranda
+Get involved	Ikut terlibat
+Read handbook	Baca buku panduan
+Show the welcome page for new windows	Tampilkan halaman selamat datang di jendela baru
+No diagnostics	Tidak ada diagnostik
+No symbols	Tidak ada simbol
+No changes	Tidak ada perubahan
+Not a Git repository	Bukan repositori Git
+No .kateproject in this folder	Tidak ada .kateproject di folder ini
+File name, or :line	Nama berkas, atau :baris
+Run a shell command	Jalankan perintah shell
+Regex error: {}	Galat ekspresi reguler: {}
+Could not save settings: {}	Tidak dapat menyimpan pengaturan: {}
+Save failed: {}	Gagal menyimpan: {}
+Saved {}	Tersimpan: {}
+Opened {}	Dibuka: {}
+Open failed: {}	Gagal membuka: {}
+Copied {} chars	Karakter tersalin: {}
+Line {}	Baris {}
+LSP connected: {}	LSP tersambung: {}
+LSP diagnostics: {}	Diagnostik LSP: {}
+LSP exited: {}	LSP keluar: {}
+New document	Dokumen baru
+Saved {} file(s)	Berkas tersimpan: {}
+Saved {} file(s). Not saved: {}	Berkas tersimpan: {}. Tidak tersimpan: {}
+{}: no file name yet, use Save As	{}: belum ada nama berkas, gunakan "Simpan Sebagai"
+{} document(s) with unsaved changes were kept open	Dokumen dengan perubahan belum disimpan yang tetap terbuka: {}
+Saved session {}	Sesi tersimpan: {}
+Session save failed: {}	Gagal menyimpan sesi: {}
+Could not open {}: {}	Tidak dapat membuka {}: {}
+Replaced {} occurrence(s)	Penggantian dilakukan: {}
+Replace error: {}	Galat penggantian: {}
+Found {} match(es)	Kecocokan ditemukan: {}
+Search error: {}	Galat pencarian: {}
+Bookmark added at line {}	Markah ditambahkan di baris {}
+Bookmark removed at line {}	Markah dihapus dari baris {}
+Vi Mode ON (NORMAL)	Mode Vi aktif (NORMAL)
+Vi Mode OFF	Mode Vi nonaktif
+Plugin {}: {}	Plugin {}: {}
+enabled	diaktifkan
+disabled	dinonaktifkan
+Loaded {} external plugin(s) from {}	Plugin eksternal dimuat: {} (dari {})
+Loaded {}; {} error(s): {}	Dimuat: {}; galat: {}: {}
+LSP stopped	LSP dihentikan
+Starting {}...	Menjalankan {}...
+No default LSP configured for {}	Tidak ada server LSP yang dikonfigurasi untuk {}
+Stopped running shell command	Perintah dihentikan
+Loaded session ({} file(s))	Sesi dimuat (berkas: {})
+Session load failed: {}	Gagal memuat sesi: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	Dokumen "{}" telah diubah. Apakah Anda ingin menyimpan atau membuang perubahan?

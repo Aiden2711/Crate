@@ -1,0 +1,74 @@
+Selection	Žymėjimas
+LSP Client	LSP klientas
+Save All	Įrašyti viską
+Match case	Skirti raidžių dydį
+Search in Files	Ieškoti failuose
+Project	Projektas
+Symbol Outline	Simbolių apžvalga
+Output	Išvestis
+Diagnostics	Diagnostika
+Toggle Bookmark	Perjungti žymelę
+Open Folder...	Atverti aplanką...
+Start LSP Server	Paleisti LSP serverį
+Stop LSP Server	Stabdyti LSP serverį
+Load Plugins from ./plugins	Įkelti papildinius iš ./plugins
+Breeze Dark Color Scheme	Tamsus Breeze spalvų rinkinys
+Welcome Page	Pasisveikinimo puslapis
+Welcome	Sveiki
+Welcome to Crate	Sveiki, tai Crate
+New File	Naujas failas
+Recent Documents and Projects	Paskiausi dokumentai ir projektai
+No recent documents or projects	Paskiausių dokumentų ar projektų nėra
+Saved Sessions	Įrašyti seansai
+No saved sessions	Įrašytų seansų nėra
+Visit homepage	Aplankyti svetainę
+Get involved	Prisidėkite
+Read handbook	Skaityti vadovą
+Show the welcome page for new windows	Naujuose languose rodyti pasisveikinimo puslapį
+No diagnostics	Diagnostikos pranešimų nėra
+No symbols	Simbolių nėra
+No changes	Pakeitimų nėra
+Not a Git repository	Tai nėra Git saugykla
+No .kateproject in this folder	Šiame aplanke nėra .kateproject failo
+File name, or :line	Failo pavadinimas arba :eilutė
+Run a shell command	Vykdyti apvalkalo komandą
+Regex error: {}	Reguliariojo reiškinio klaida: {}
+Could not save settings: {}	Nepavyko įrašyti nuostatų: {}
+Save failed: {}	Nepavyko įrašyti: {}
+Saved {}	Įrašyta: {}
+Opened {}	Atverta: {}
+Open failed: {}	Nepavyko atverti: {}
+Copied {} chars	Nukopijuota simbolių: {}
+Line {}	Eilutė {}
+LSP connected: {}	LSP prijungtas: {}
+LSP diagnostics: {}	LSP diagnostika: {}
+LSP exited: {}	LSP baigė darbą: {}
+New document	Naujas dokumentas
+Saved {} file(s)	Įrašyta failų: {}
+Saved {} file(s). Not saved: {}	Įrašyta failų: {}. Neįrašyta: {}
+{}: no file name yet, use Save As	{}: failas dar neturi pavadinimo, naudokite „Įrašyti kaip“
+{} document(s) with unsaved changes were kept open	Atvertų dokumentų su neįrašytais pakeitimais: {}
+Saved session {}	Seansas įrašytas: {}
+Session save failed: {}	Nepavyko įrašyti seanso: {}
+Could not open {}: {}	Nepavyko atverti {}: {}
+Replaced {} occurrence(s)	Atlikta pakeitimų: {}
+Replace error: {}	Keitimo klaida: {}
+Found {} match(es)	Rasta atitikmenų: {}
+Search error: {}	Paieškos klaida: {}
+Bookmark added at line {}	Žymelė pridėta {} eilutėje
+Bookmark removed at line {}	Žymelė pašalinta iš {} eilutės
+Vi Mode ON (NORMAL)	Vi veiksena įjungta (ĮPRASTA)
+Vi Mode OFF	Vi veiksena išjungta
+Plugin {}: {}	Papildinys {}: {}
+enabled	įjungtas
+disabled	išjungtas
+Loaded {} external plugin(s) from {}	Įkelta išorinių papildinių: {} (iš {})
+Loaded {}; {} error(s): {}	Įkelta: {}; klaidų: {}: {}
+LSP stopped	LSP sustabdytas
+Starting {}...	Paleidžiama {}...
+No default LSP configured for {}	Kalbai {} LSP serveris nenustatytas
+Stopped running shell command	Komanda sustabdyta
+Loaded session ({} file(s))	Seansas įkeltas (failų: {})
+Session load failed: {}	Nepavyko įkelti seanso: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	Dokumentas „{}“ pakeistas. Ar norite įrašyti pakeitimus, ar jų atsisakyti?
+Cancel	Atsisakyti

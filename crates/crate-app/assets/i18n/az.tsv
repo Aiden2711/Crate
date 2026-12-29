@@ -1,0 +1,271 @@
+F&ind:	Tapın:
+Search...	Axtarış...
+File	Fayl
+Edit	Düzəliş etmək
+Selection	Seçim
+View	Baxış
+Go	İrəli
+Projects	Layihələr
+LSP Client	LSP müştəri
+Sessions	Sesiyalar
+Tools	Alətlər
+Settings	Ayarlar
+Help	Kömək
+New	Yeni
+Open...	Açmaq...
+Open Recent	Sonuncunu aç
+Clear List	Siyahını Təmizlə
+Save	Saxla
+Save As...	Belə Saxlayın...
+Close	Bağla
+Close All	Hamısını bağlamaq
+Quit	Çıx
+Undo	Geri qaytar
+Redo	Təkrarla
+Cut	Kəs
+Copy	Kopyala
+Paste	Yerləşdir
+Select All	Hamısını seç
+Deselect	Heçbirini Seçmə
+Find...	Axtarış...
+Find Next	Sonrakını Tap
+Find Previous	Əvvəlkini Tap
+Replace...	Əvəzləmək...
+Replace	Dəyişdirmək
+Replace All	Hamısını dəyişmək
+Find:	Tapın:
+Replace:	Əvəzləyin:
+Match case	Böyük kiçik hərfə uyğun
+Regular expression	Müntəzəm ifadə
+Search in Files	Fayllarda tapın
+Split Vertical	Şaquli bölmək
+Split Horizontal	Üfüqi bölmək
+Close Current View	Cari görünüşü bağlamaq
+Tool Views	Alətləri göstərir
+Documents	Sənədlər
+Project	Layihə
+Symbol Outline	Simvollar sxemi
+Output	Çıxarış
+Diagnostics	Diaqnostikalar
+Search	Axtarış
+Enlarge Font	Şriftin ölçüsünü böyütmək
+Shrink Font	Şrtiftin ölçüsünü azalmaq
+Quick Open	Tez açılış
+Previous Tab	Əvvəlki vərəq
+Next Tab	Növbəti vərəq
+Back	Geriyə
+Forward	İrəli
+Bookmarks	Əlfəcinlər
+Open Folder...	Qovluğu açın...
+Reload	Yenidən yükləmək
+New Session	Yeni Sesiya
+Save Session As...	Sesiyanı belə saxlamaq...
+Manage Sessions...	Sesiyaları idarə etmək...
+Vi Input Mode	Vi daxiletmə rejimi
+Show Statusbar	Vəziyyət Çubuğunu Göstər
+Show Scrollbar Mini-Map	Sürüşdürmə zolağında mini xəritə
+Plugins	Qoşmalar
+Welcome Page	Slamalama səhifəsi
+Welcome	Xoş Gəldiniz
+Welcome to Crate	Crate sizi salamlayır
+Crate - Advanced Text Editor	Crate - Təkmilləşdirilmiş Mətn Redaktoru
+New File	Yeni fayl
+Open File...	Faylı açın...
+Recent Documents and Projects	Sonuncu sənədlər və layihələr
+No recent documents or projects	Heç bir sonuncu sənəd və ya layihə tapılmadı
+Saved Sessions	Saxlanılmış sesiyalar
+No saved sessions	Saxlanılmış sesiyalar yoxdur
+Visit homepage	Ev səhifəsinə baxın
+Get involved	Iştirak edin
+Read handbook	Sorğu kitabını oxuyun
+Untitled	Adsız
+Line	Sətir
+Column	Sütun
+Modified	Dəyişdirilib
+Terminal	Terminal
+Clear	Təmizləmək
+Stop	Dayandırmaq
+Search text	Axtarış üçün mətn
+Replacement text	Dəyişmək üçün mətn
+Unknown command: :{}	":{}" əmri yoxdur
+The document "{}" has been modified. Do you want to save your changes or discard them?	"{}" sənədi dəyişdirilib. Dəyişiklikləri saxlamaq yoxsa ləğv etmək istəyirsiniz?
+Close Document	Sənədi bağlamaq
+Discard	Ləğv edin
+Cancel	İmtina
+Open With	Bununla açmaq
+Split View	Pəncərəni bölmək
+Sidebar Buttons	Yan panel düymələri
+Focus Toolview	Alətlər panelinə keçid
+Go to Previous Location	Əvvəlki yerə keçin
+Go to Next Location	Sonrakı yerə keçin
+Recent Sessions	Əvvəlki sessiyalar
+All Sessions	Bütün sessiyalar
+Save Session	Sesiyanı saxlamaq
+Window Color Scheme	Pəncərə rəng sxemi
+Show Tabs	Vərəqləri göstərmək
+Show Path in Titlebar	Yolu başlıq çubuğunda göstərmək
+Show Navigation Bar	Naviqasiya panelini göstərmək
+Rename...	Yenidən adlandırın...
+Delete	Silmək
+Compare	Tutuşdurmaq
+Copy Location	Ünvanı kopyalayın
+Open Containing Folder	Fayldan ibarət qovluğu açmaq
+Properties	Xüsusiyyətlər
+Previous Split View	Əvvəlki bölünmüş sahə
+Next Split View	Növbəti bölünmüş görünüş
+Left Split View	Sola bölün
+Right Split View	Sağa bölün
+Upward Split View	Yuxarıda bölün
+Downward Split View	Aşağıda bölün
+Move Document to New Vertical Split	Sənədi yeni şaquli bölünməyə köçürmək
+Move Document to New Horizontal Split	Sənədi yeni üfüqi bölünməyə köçürmək
+Toggle Orientation	İstiqamətlərini dəyişmək
+Close Inactive Views	Qeyri-aktiv baxış sahələrini bağlamaq
+Hide Inactive Views	Qeyri aktiv baxış sahələrini gizlətmək
+Move Splitter Left	Ayırıcını sola sürüşdürmək
+Move Splitter Right	Ayırıcını sağa sürüşdürmək
+Move Splitter Up	Ayırıcını yuxarı sürüşdürmək
+Move Splitter Down	Ayırıcını aşağı sürüşdürmək
+Show Sidebars	Yan panelləri göstərmək
+Hide All Tool Views	Bütün alətlər görünüşü gizlədilsin
+Show {}	{} göstərmək
+Show {} Button	{} düyməsi göstərilsin
+Focus {}	Keçin: {}
+Main Toolbar	Əsas Alətlər Paneli
+Hamburger Menu Toolbar	Qat-qat menyu alətlər paneli
+Quick Fix	Cəld düzəliş
+Next Item	Növbəti element
+Previous Item	Əvvəlki elemnt
+Clear Diagnostics Filter	Diaqnostika süzgəcini təmizləyin
+All	Hamısı
+Errors	Xətalar
+Warnings	Xəbərdarlıqlar
+Other Application...	Digər tətbiq...
+Copy as HTML	HTML kimi kopyala
+Swap with Clipboard Contents	Mübadilə yaddaşı tərkibləri ilə əvəz et
+Clipboard History Paste	Mübadilə yaddaşı jurnalından yerləşdir
+Input Modes	Daxiletmə rejimləri
+Overwrite Mode	Əvəzləmə Rejimi
+Read Only Mode	Ancaq oxu rejimi
+Find Variants	Variantları tapın
+Block Selection Mode	Blok seçimi rejimi
+Toggle Comment	Şərh etməni açmaq və ya bağlamaq
+Join Lines	Join Lines
+Capitalization	Böyük hərf ilə
+Clean Indentation	Abzası təmizlə
+Format Indentation	Abzas formatı
+Apply Word Wrap	Sətirdən sətirə keçməni tətbiq edin
+Add Caret above Cursor	Kursorun üstünə bir kare (^) əlavə edin
+Add Caret below Cursor	Kursorun altına bir kare (^) işarəsi əlavə edin
+Add Cursors to Line Ends	Kursoru sətrin sonuna əlavə edin
+Find and Select Next Occurrence	Növbəti uyğun gələni tapın və seçin
+Find and Select All Occurrences	Bütün uyğun gələnləri tapın və seçin
+Reset Font Size	Şriftin standart ölçüsünü bərpa etmək
+Word Wrap	Sətirdən sətirə keçmə
+Borders	Sərhədlər
+Code Folding	Kod bloklarını gizlətmək
+Auto Reload Document	Sənədi yenidən yüklə
+Show Non-Printable Spaces	Çap olunmayan boşluqları göstərmək
+Go to Previous Editing Location	Əvvəlki düzəliş yerinə keçin
+Go to Next Editing Location	Sonrakı düzəliş yerinə keçin
+Go to Previous Modified Line	Əvvəlki dəyişdirilmiş sətirə keçin
+Go to Next Modified Line	Sonrakı dəyişdirilmiş sətirə keçin
+Go to Matching Bracket	Oxşar mötərizələ keçin
+Select to Matching Bracket	Oxşar mötərizələrədək seç
+Mode	Sənədin növü
+Highlighting	İşıqlandırma
+Indentation	Abzas
+Encoding	Kodlaşdırma
+Add Byte Order Mark (BOM)	Bayt düzümü nişanını əlavə etmək (BOM)
+End of Line	Sətirin sonu
+Scripts	Skriptlər
+Switch to Command Line	Əmr sətrinə keçid
+Invoke Code Completion	Kodu tamamlayın
+Word Completion	Soz Tamamlama
+Spelling	Orfoqrafiya
+Editor Color Theme	Redaktorun rəng sxemi
+Switch to Next Input Mode	Növbəti daxiletmə rejiminə keçid
+Normal	Adi mətn
+Find Selected	Seçilmişləri tapın
+Find Selected Backwards	Seçilmiş mətnin əvvəlki təkrarlanmasını tapın
+Uppercase	BÖYÜK HƏRFLƏR -lə
+Lowercase	kiçik hərf
+Capitalize	Cümləni Böyük hərflə başladın
+Dynamic Word Wrap Indicators	Dinamik sətirə keçid nişanları
+Static Word Wrap	Statik sətirə keçmə
+Show Static Word Wrap Marker	Sabit sözü sətirə keçirmə nişanını göstərin
+Show Icon Border	İkon haşiyəsini göstər
+Show Line Numbers	Sətir nömrələrini gostər
+Show Scrollbar Marks	Sürüşdürmə zolağında nişanlar
+Show Folding Markers	Blokların gizlədilməsi markerləri
+Toggle Current Node	Cari bükümü yığın/açın
+Toggle Contained Nodes	Tərkibindəki bükümləri yığ/aç
+Fold Toplevel Nodes	Ən üst səviyyədəki bükümü yığın
+Unfold Toplevel Nodes	Ən üst səviyyədəki bükümü açın
+Clear All Bookmarks	Əlfəcinlərin hamısını silin
+Mode:	Rejim:
+Plain text	Adi mətn
+Whole words	Yalnız bütün sözlər
+Escape sequences	Ardıcıllıqla
+Find All	Hamısını tapmaq
+Full Screen Mode	Tam Ekran Rejimi
+Show Menubar	Menyu Çübüğunu Göstər
+{} Handbook	{} Sorğu Kitabı
+What's This?	Bu Nədir?
+Donate	Maddi Dəstək
+About {}	{} Haqqında
+About KDE	KDE haqqında
+Print Preview	Önbaxışı Göstər
+Default	İlkin göstərici
+Toolbars Shown	Görünən Alətlər paneli
+Find Action...	Fəaliyyəti tapın...
+Find in Files	Fayllarda tapın
+Find in Files Variants	Fayl variantlarında tapın
+Go to Next Match	Növbəni tapılana keçid
+Go to Previous Match	Əvvəlki tapılana keçid
+Find in Files (in a New Tab)	Fayllarda axtarın (Yeni vərəqdə)
+Cut Matching Lines	Uyğun sətirləri kəsin
+Copy Matching Lines	Uyğun sətirləri kopyalayın
+Next	Növbəti
+In Open Files	Açılmış fayllarda
+In Current File	Cari faylda
+In Folder	Qovluqda
+Activate Previous Project	Əvvəlki layihəni aktiv edin
+Activate Next Project	Sonrakı layihəni aktv edin
+Close Project	Layihəni bağlayın
+Close All Projects	Bütün layihələri bağlayın
+Close Orphaned Projects	Sahibsiz layihələri bağlayın
+Project TODOs	TODO'lar layihəsi
+Commit	Göndərmək
+Staged	Qeyd olundu
+Untracked	İzlənilmədən
+Go to Definition	Təyinata keçid
+Go to Declaration	Deklarasiyay keçid
+Go to Type Definition	Növün müəyyənləşdirilməsinə keçin
+Find Implementations	Tətbiq edilmələri tapın
+Highlight	Vurğulama
+Symbol Info	Simvol məlumatları
+Search and Go to Symbol	Axtarın və Simvola keçin
+Format	Format
+Expand Selection	Seçilmişi açın
+Shrink Selection	Seçilmişi sıxın
+Close All Dynamic Reference Tabs	Bütün dinamik istinad vərəqlərini bağlamaq
+Restart LSP Server	LSP serveri yenidən başladın
+Restart All LSP Servers	Bütün LSP serverlərini yenidən başladın
+More options	Digər Seçimlər
+Symbols	Simvollar
+Close Other	O birilərini bağlayın
+Previous Document	Əvvəlki sənəd
+Next Document	Növbəti sənəd
+Show Active Document	Aktiv sənədi göstərmək
+Show Terminal Panel	Terminal  panelini göstərmək
+Focus Terminal Panel	Terminal panelini fokuslamaq
+Pipe to Terminal	Terminala yönləndirin
+Synchronize Terminal with Current Document	Terminalı cari sənədlə eyniləşdirin
+Run Current Document	Cari sənədi işə salın
+Filter Through Command...	Əmr vasitəsi ilə süzgəcləyin...
+External Tools	Xarici alətlər
+Last Used Views	Son istifadə olunan görüntülər
+Breeze Classic	Breeze klassik
+Breeze Dark	Breeze - Tünd
+Breeze Light	Breeze - İşıqlı

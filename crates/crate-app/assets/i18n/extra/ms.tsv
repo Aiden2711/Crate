@@ -1,0 +1,89 @@
+Selection	Pemilihan
+Projects	Projek
+LSP Client	Klien LSP
+Open...	Buka...
+Save As...	Simpan Sebagai...
+Save All	Simpan Semua
+Replace All	Ganti Semua
+Match case	Padankan huruf besar/kecil
+Search in Files	Cari dalam Fail
+Project	Projek
+Symbol Outline	Rangka Simbol
+Output	Output
+Diagnostics	Diagnostik
+Search	Gelintar
+Go to Line...	Pergi ke Baris...
+Previous Tab	Tab Sebelumnya
+Next Tab	Tab Berikutnya
+Toggle Bookmark	Togol Tanda Buku
+Open Folder...	Buka Folder...
+Start LSP Server	Mulakan pelayan LSP
+Stop LSP Server	Hentikan pelayan LSP
+Save Session As...	Simpan Sesi Sebagai...
+Vi Input Mode	Mod Input Vi
+Load Plugins from ./plugins	Muatkan pemalam dari ./plugins
+Breeze Dark Color Scheme	Skema warna Breeze gelap
+Show Scrollbar Mini-Map	Tunjuk Peta Mini Bar Tatal
+Welcome Page	Halaman Alu-aluan
+Welcome	Selamat Datang
+Welcome to Crate	Selamat Datang ke Crate
+New File	Fail Baharu
+Recent Documents and Projects	Dokumen dan Projek Terkini
+No recent documents or projects	Tiada dokumen atau projek terkini
+Saved Sessions	Sesi Tersimpan
+No saved sessions	Tiada sesi tersimpan
+Visit homepage	Lawati laman utama
+Get involved	Libatkan diri
+Read handbook	Baca buku panduan
+Show the welcome page for new windows	Tunjuk halaman alu-aluan untuk tetingkap baharu
+Line	Baris
+Column	Lajur
+No diagnostics	Tiada diagnostik
+No symbols	Tiada simbol
+No changes	Tiada perubahan
+Not a Git repository	Bukan repositori Git
+No .kateproject in this folder	Tiada .kateproject dalam folder ini
+File name, or :line	Nama fail, atau :baris
+Run a shell command	Jalankan perintah shell
+Regex error: {}	Ralat ungkapan nalar: {}
+Could not save settings: {}	Tidak dapat menyimpan tetapan: {}
+Save failed: {}	Gagal menyimpan: {}
+Saved {}	Disimpan: {}
+Opened {}	Dibuka: {}
+Open failed: {}	Gagal membuka: {}
+Copied {} chars	Aksara disalin: {}
+Line {}	Baris {}
+LSP connected: {}	LSP disambungkan: {}
+LSP diagnostics: {}	Diagnostik LSP: {}
+LSP exited: {}	LSP keluar: {}
+New document	Dokumen baharu
+Saved {} file(s)	Fail disimpan: {}
+Saved {} file(s). Not saved: {}	Fail disimpan: {}. Tidak disimpan: {}
+{}: no file name yet, use Save As	{}: belum ada nama fail, guna "Simpan Sebagai"
+{} document(s) with unsaved changes were kept open	Dokumen dengan perubahan belum disimpan yang kekal dibuka: {}
+Saved session {}	Sesi disimpan: {}
+Session save failed: {}	Gagal menyimpan sesi: {}
+Could not open {}: {}	Tidak dapat membuka {}: {}
+Replaced {} occurrence(s)	Penggantian dibuat: {}
+Replace error: {}	Ralat penggantian: {}
+Found {} match(es)	Padanan ditemui: {}
+Search error: {}	Ralat gelintar: {}
+Bookmark added at line {}	Tanda buku ditambah pada baris {}
+Bookmark removed at line {}	Tanda buku dibuang dari baris {}
+Vi Mode ON (NORMAL)	Mod Vi dihidupkan (NORMAL)
+Vi Mode OFF	Mod Vi dimatikan
+Plugin {}: {}	Pemalam {}: {}
+enabled	dibenarkan
+disabled	dilumpuhkan
+Loaded {} external plugin(s) from {}	Pemalam luaran dimuatkan: {} (dari {})
+Loaded {}; {} error(s): {}	Dimuatkan: {}; ralat: {}: {}
+LSP stopped	LSP dihentikan
+Starting {}...	Memulakan {}...
+No default LSP configured for {}	Tiada pelayan LSP dikonfigurasi untuk {}
+Stopped running shell command	Perintah dihentikan
+Loaded session ({} file(s))	Sesi dimuatkan (fail: {})
+Session load failed: {}	Gagal memuatkan sesi: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	Dokumen "{}" telah diubah. Anda mahu menyimpan atau membuang perubahan tersebut?
+Discard	Buang
+Cancel	Batal
+Dynamic Word Wrap	Lilit Perkataan Dinamik

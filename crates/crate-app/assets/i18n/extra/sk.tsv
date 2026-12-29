@@ -1,0 +1,50 @@
+Toggle Bookmark	Prepnúť záložku
+Start LSP Server	Spustiť server LSP
+Stop LSP Server	Zastaviť server LSP
+Load Plugins from ./plugins	Načítať moduly z ./plugins
+Breeze Dark Color Scheme	Tmavá farebná schéma Breeze
+No diagnostics	Žiadna diagnostika
+No symbols	Žiadne symboly
+No changes	Žiadne zmeny
+Not a Git repository	Toto nie je repozitár Git
+No .kateproject in this folder	V tomto priečinku nie je súbor .kateproject
+File name, or :line	Názov súboru alebo :riadok
+Run a shell command	Spustiť príkaz shellu
+Regex error: {}	Chyba regulárneho výrazu: {}
+Could not save settings: {}	Nastavenia sa nepodarilo uložiť: {}
+Save failed: {}	Ukladanie zlyhalo: {}
+Saved {}	Uložené: {}
+Opened {}	Otvorené: {}
+Open failed: {}	Otvorenie zlyhalo: {}
+Copied {} chars	Skopírované znaky: {}
+Line {}	Riadok {}
+LSP connected: {}	LSP pripojený: {}
+LSP diagnostics: {}	Diagnostika LSP: {}
+LSP exited: {}	LSP skončil: {}
+New document	Nový dokument
+Saved {} file(s)	Uložené súbory: {}
+Saved {} file(s). Not saved: {}	Uložené súbory: {}. Neuložené: {}
+{}: no file name yet, use Save As	{}: súbor ešte nemá názov, použite „Uložiť ako“
+{} document(s) with unsaved changes were kept open	Ponechané otvorené dokumenty s neuloženými zmenami: {}
+Saved session {}	Relácia uložená: {}
+Session save failed: {}	Reláciu sa nepodarilo uložiť: {}
+Could not open {}: {}	Nepodarilo sa otvoriť {}: {}
+Replaced {} occurrence(s)	Vykonané nahradenia: {}
+Replace error: {}	Chyba pri nahrádzaní: {}
+Found {} match(es)	Nájdené zhody: {}
+Search error: {}	Chyba pri hľadaní: {}
+Bookmark added at line {}	Záložka pridaná na riadok {}
+Bookmark removed at line {}	Záložka odstránená z riadku {}
+Vi Mode ON (NORMAL)	Režim Vi zapnutý (NORMÁLNY)
+Vi Mode OFF	Režim Vi vypnutý
+Plugin {}: {}	Modul {}: {}
+enabled	povolený
+disabled	zakázaný
+Loaded {} external plugin(s) from {}	Načítané externé moduly: {} (z {})
+Loaded {}; {} error(s): {}	Načítané: {}; chyby: {}: {}
+LSP stopped	LSP zastavený
+Starting {}...	Spúšťa sa {}...
+No default LSP configured for {}	Pre {} nie je nastavený žiadny server LSP
+Stopped running shell command	Príkaz zastavený
+Loaded session ({} file(s))	Relácia načítaná (súbory: {})
+Session load failed: {}	Reláciu sa nepodarilo načítať: {}

@@ -1,0 +1,49 @@
+Start LSP Server	Abiarazi LSP zerbitzaria
+Stop LSP Server	Gelditu LSP zerbitzaria
+Load Plugins from ./plugins	Zamatu ./plugins karpetako pluginak
+Breeze Dark Color Scheme	Breeze iluna kolore-eskema
+No diagnostics	Diagnostikorik ez
+No symbols	Ikurrik ez
+No changes	Aldaketarik ez
+Not a Git repository	Ez da Git biltegi bat
+No .kateproject in this folder	Ez dago .kateproject fitxategirik karpeta honetan
+File name, or :line	Fitxategi-izena edo :lerroa
+Run a shell command	Exekutatu shell komando bat
+Regex error: {}	Adierazpen erregularraren errorea: {}
+Could not save settings: {}	Ezin izan dira ezarpenak gorde: {}
+Save failed: {}	Gordetzeak huts egin du: {}
+Saved {}	Gordeta: {}
+Opened {}	Irekita: {}
+Open failed: {}	Irekitzeak huts egin du: {}
+Copied {} chars	Kopiatutako karaktereak: {}
+Line {}	{}. lerroa
+LSP connected: {}	LSP konektatuta: {}
+LSP diagnostics: {}	LSP diagnostikoak: {}
+LSP exited: {}	LSP irten da: {}
+New document	Dokumentu berria
+Saved {} file(s)	Gordetako fitxategiak: {}
+Saved {} file(s). Not saved: {}	Gordetako fitxategiak: {}. Gorde gabeak: {}
+{}: no file name yet, use Save As	{}: ez du oraindik fitxategi-izenik, erabili «Gorde honela»
+{} document(s) with unsaved changes were kept open	Gorde gabeko aldaketak dituzten eta ireki utzi diren dokumentuak: {}
+Saved session {}	Saioa gordeta: {}
+Session save failed: {}	Saioa gordetzeak huts egin du: {}
+Could not open {}: {}	Ezin izan da {} ireki: {}
+Replaced {} occurrence(s)	Egindako ordezkapenak: {}
+Replace error: {}	Ordezkatze-errorea: {}
+Found {} match(es)	Aurkitutako bat-etortzeak: {}
+Search error: {}	Bilaketa-errorea: {}
+Bookmark added at line {}	Laster-marka erantsita {}. lerroan
+Bookmark removed at line {}	Laster-marka kenduta {}. lerrotik
+Vi Mode ON (NORMAL)	Vi modua aktibatuta (NORMALA)
+Vi Mode OFF	Vi modua desaktibatuta
+Plugin {}: {}	{} plugina: {}
+enabled	gaituta
+disabled	desgaituta
+Loaded {} external plugin(s) from {}	Kanpoko plugin zamatuak: {} (hemendik: {})
+Loaded {}; {} error(s): {}	Zamatuta: {}; erroreak: {}: {}
+LSP stopped	LSP geldituta
+Starting {}...	{} abiarazten...
+No default LSP configured for {}	Ez dago {} lengoaiarako LSP zerbitzaririk konfiguratuta
+Stopped running shell command	Komandoa geldituta
+Loaded session ({} file(s))	Saioa zamatuta (fitxategiak: {})
+Session load failed: {}	Saioa zamatzeak huts egin du: {}

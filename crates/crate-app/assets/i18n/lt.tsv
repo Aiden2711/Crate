@@ -1,0 +1,170 @@
+F&ind:	Ieškoti:
+File	Failas
+Edit	Keisti
+View	Rodymas
+Go	Eiti
+Projects	Projektai
+Sessions	Sesijos
+Tools	Įrankiai
+Settings	Nuostatos
+Help	Pagalba
+New	Naujas
+Open...	Atverti...
+Open Recent	Atverti paskiausiai naudotą
+Clear List	Išvalyti sąrašą
+Save	Įrašyti
+Save As...	Įrašyti kaip...
+Close	Užverti
+Close All	Uždaryti viską
+Quit	Išjungti
+Undo	Atšaukti
+Redo	Grąžinti
+Cut	Iškirpti
+Copy	Kopijuoti
+Paste	Įdėti
+Select All	Žymėti viską
+Deselect	Panaikinti žymėjimą
+Find...	Ieškoti...
+Find Next	Ieškoti kito
+Find Previous	Ieškoti ankstesnio
+Replace...	Pakeisti...
+Replace	Pakeisti
+Replace All	Pakeisti viską
+Find:	Ieškoti:
+Replace:	Pakeisti:
+Regular expression	Reguliarusis reiškinys
+Split Vertical	Dalinti vertikaliai
+Split Horizontal	Perskirti horizontaliai
+Close Current View	Užverti dabartinį vaizdą
+Tool Views	Rodyti įrankius
+Documents	Dokumentai
+Search	Ieškoti
+Enlarge Font	Padidinti šriftą
+Shrink Font	Sumažinti šriftą
+Quick Open	Greitai atverti
+Go to Line...	Eiti į eilutę...
+Previous Tab	Ankstesnė kortelė
+Next Tab	Kita kortelė
+Back	Atgal
+Forward	Pirmyn
+Bookmarks	Žymelės
+Reload	Įkelti iš naujo
+New Session	Nauja sesija
+Save Session As...	Įrašyti sesiją kaip...
+Manage Sessions...	Tvarkyti sesijas...
+Vi Input Mode	Vi įvesties veiksena
+Show Statusbar	Rodyti būsenos juostą
+Show Scrollbar Mini-Map	Rodyti slinkties juostos žymes
+Plugins	Įskiepiai
+Crate - Advanced Text Editor	Crate - sudėtingesnis tekstų redaktorius
+Open File...	Atverti failą...
+Untitled	Be pavadinimo
+Line	Linija
+Column	Stulpelis
+Modified	Pakeista
+Terminal	Terminalas
+Clear	Išvalyti
+Stop	stabdyti
+Search text	Tekstas paieškai
+Replacement text	Kuo pakeisti
+Unknown command: :{}	Nėra tokios komandos: „:{}“
+Close Document	Užverti dokumentą
+Discard	Išmesti
+Open With	Atverti su
+Split View	Suskaldytas vaizdas
+Save Session	Išsaugoti sesiją
+Show Tabs	Rodyti korteles
+Show Path in Titlebar	Rodyti kelią pavadinimo juostoje
+Rename...	Pervadinti...
+Open Containing Folder	Atverti aplanką, kuriame patalpinta
+Previous Split View	Ankstesnis perskirtas vaizdas
+Next Split View	Kitas perskirtas vaizdas
+Toggle Orientation	Perjungti orientaciją
+Close Inactive Views	Užverti neaktyvius rodymus
+Hide Inactive Views	Užverti neaktyvius rodymus
+Move Splitter Left	Perkelti skirtuką į kairę
+Move Splitter Right	Perkelti skirtuką į dešinę
+Move Splitter Up	Perkelti skirtuką į viršų
+Move Splitter Down	Perkelti skirtuką žemyn
+Show Sidebars	Rodyti šonines juostas
+Show {}	Rodyti: {}
+Main Toolbar	Pagrindinė įrankinė
+Copy as HTML	Kopijuoti kaip HTML
+Input Modes	Įvesties veiksenos
+Overwrite Mode	Perrašymo veiksena
+Read Only Mode	Tik skaitymo veiksena
+Find Variants	Rasti variantus
+Block Selection Mode	Žymėjimo blokais veiksena
+Toggle Comment	Perjungti komentarą
+Join Lines	Sujungti eilutes
+Clean Indentation	Išvalyti įtraukas
+Apply Word Wrap	Pritaikyti žodžių kėlimą
+Word Wrap	Žodžių laužymas
+Borders	Rėmeliai
+Code Folding	Kodo sulankstymas
+Select to Matching Bracket	Pažymėti iki atitinkančio skliaustelio
+Mode	Veiksena
+Highlighting	Paryškinimas
+Indentation	Įtrauka
+Encoding	Koduotė
+Add Byte Order Mark (BOM)	Įdėti baitų tvarkos žymeklį (BOM)
+End of Line	Eilutės galas
+Scripts	Scenarijai
+Switch to Command Line	Persijungti į komandų eilutę
+Invoke Code Completion	Įjungti kodo užbaigimą
+Word Completion	Žodžių užbaigimas
+Spelling	Rašyba
+Delete	Trinti
+Properties	Savybės
+Normal	Normalus
+Find Selected	Rasti pažymėtą
+Find Selected Backwards	Rasti ankstesnį pažymėtą
+Uppercase	Didžiosios raidės
+Lowercase	Mažosios raidės
+Capitalize	Iš didžiosios raidės
+Dynamic Word Wrap Indicators	Dinaminio žodžių kėlimo indikatoriai
+Static Word Wrap	Statinis žodžių kėlimas
+Show Static Word Wrap Marker	Rodyti statinio žodžių perkėlimo žymę
+Show Icon Border	Rodyti ženkliukų rėmelį
+Show Line Numbers	Rodyti eilučių numerius
+Show Scrollbar Marks	Rodyti slinkties juostos žymes
+Show Folding Markers	Rodyti sulankstymo žymes
+Fold Toplevel Nodes	Suskleisti aukščiausio lygmens mazgus
+Clear All Bookmarks	Išvalyti visas žymeles
+Mode:	Veiksena:
+Plain text	Paprastas tekstas
+Whole words	Pilni žodžiai
+Escape sequences	Kaitos sekos
+Find All	Rasti viską
+Full Screen Mode	Rodyti visame ekrane
+Application Style	Programų stilius
+Show Menubar	Rodyti meniu juostą
+Configure Language...	Konfigūruoti kalbą...
+Configure Keyboard Shortcuts...	Konfigūruoti sparčiuosius klavišus...
+Configure Toolbars...	Konfigūruoti įrankių juostas...
+Configure {}...	Konfigūruoti {}...
+{} Handbook	{} vadovas
+What's This?	Kas tai yra?
+Report Bug...	Pranešti apie programos klaidą...
+Donate	Paremti
+About {}	Apie {}
+About KDE	Apie KDE
+Print...	Spausdinti...
+Print Preview	Spaudinio peržiūra
+Default	Numatytasis
+Toolbars Shown	Rodomos įrankių juostos
+Find Action...	Rasti veiksmą...
+Go to Next Match	Eiti prie kito sutapimo
+Go to Previous Match	Eina prie ankstesnio sutapimo
+Next	Kitas
+Close Other	Užverti kitus
+Previous Document	Ankstesnis dokumentas
+Next Document	Kitas dokumentas
+Pipe to Terminal	Nukreipti į konsolę
+Synchronize Terminal with Current Document	Sinchronizuoti Terminalą su dabartiniu dokumentu
+Last Used Views	Paskiausiai naudoti rodmenys
+All	Visus
+Other Application...	Kita programa...
+Breeze Classic	Breeze klasikinis
+Breeze Dark	Breeze tamsus
+Breeze Light	Breeze šviesus

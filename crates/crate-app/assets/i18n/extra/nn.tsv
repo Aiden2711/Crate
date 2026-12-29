@@ -1,0 +1,51 @@
+Symbol Outline	Symboloversyn
+Toggle Bookmark	Veksle bokmerke
+Start LSP Server	Start LSP-tenaren
+Stop LSP Server	Stopp LSP-tenaren
+Load Plugins from ./plugins	Last inn programtillegg frå ./plugins
+Breeze Dark Color Scheme	Fargeoppsettet Breeze mørk
+No diagnostics	Ingen diagnostikk
+No symbols	Ingen symbol
+No changes	Ingen endringar
+Not a Git repository	Ikkje eit Git-lager
+No .kateproject in this folder	Inga .kateproject i denne mappa
+File name, or :line	Filnamn eller :linje
+Run a shell command	Køyr ein skalkommando
+Regex error: {}	Feil i regulært uttrykk: {}
+Could not save settings: {}	Klarte ikkje lagra innstillingane: {}
+Save failed: {}	Klarte ikkje lagra: {}
+Saved {}	Lagra: {}
+Opened {}	Opna: {}
+Open failed: {}	Klarte ikkje opna: {}
+Copied {} chars	Kopierte teikn: {}
+Line {}	Linje {}
+LSP connected: {}	LSP tilkopla: {}
+LSP diagnostics: {}	LSP-diagnostikk: {}
+LSP exited: {}	LSP avslutta: {}
+New document	Nytt dokument
+Saved {} file(s)	Lagra filer: {}
+Saved {} file(s). Not saved: {}	Lagra filer: {}. Ikkje lagra: {}
+{}: no file name yet, use Save As	{}: har ikkje filnamn enno, bruk «Lagra som»
+{} document(s) with unsaved changes were kept open	Dokument med ulagra endringar som vart haldne opne: {}
+Saved session {}	Økta er lagra: {}
+Session save failed: {}	Klarte ikkje lagra økta: {}
+Could not open {}: {}	Klarte ikkje opna {}: {}
+Replaced {} occurrence(s)	Utførte erstatningar: {}
+Replace error: {}	Feil ved erstatting: {}
+Found {} match(es)	Treff funne: {}
+Search error: {}	Søkjefeil: {}
+Bookmark added at line {}	Bokmerke lagt til på linje {}
+Bookmark removed at line {}	Bokmerke fjerna frå linje {}
+Vi Mode ON (NORMAL)	Vi-modus på (NORMAL)
+Vi Mode OFF	Vi-modus av
+Plugin {}: {}	Programtillegg {}: {}
+enabled	slått på
+disabled	slått av
+Loaded {} external plugin(s) from {}	Eksterne programtillegg lasta: {} (frå {})
+Loaded {}; {} error(s): {}	Lasta: {}; feil: {}: {}
+LSP stopped	LSP stoppa
+Starting {}...	Startar {}...
+No default LSP configured for {}	Ingen LSP-tenar sett opp for {}
+Stopped running shell command	Kommandoen vart stoppa
+Loaded session ({} file(s))	Økta er lasta (filer: {})
+Session load failed: {}	Klarte ikkje lasta økta: {}

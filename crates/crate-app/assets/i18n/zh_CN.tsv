@@ -1,0 +1,317 @@
+F&ind:	查找：
+Search...	搜索...
+File	文件
+Edit	编辑
+Selection	选择
+View	视图
+Go	转到
+Projects	项目
+LSP Client	LSP 客户端
+Sessions	会话
+Tools	工具
+Settings	设置
+Help	帮助
+New	新建
+Open...	打开...
+Open Recent	打开最近文件
+Clear List	清除列表
+Save	保存
+Save As...	另存为...
+Save All	保存所有文档
+Close	关闭
+Close All	关闭所有文档
+Quit	退出
+Undo	撤销
+Redo	重做
+Cut	剪切
+Copy	复制
+Paste	粘贴
+Select All	选择全部
+Deselect	取消选择
+Find...	查找...
+Find Next	查找下一个
+Find Previous	查找上一个
+Replace...	替换...
+Replace	替换
+Replace All	全部替换
+Find:	查找：
+Replace:	替换：
+Match case	区分大小写
+Regular expression	正则表达式
+Search in Files	在文件中查找
+Split Vertical	垂直拆分
+Split Horizontal	水平拆分
+Close Current View	关闭当前视图
+Tool Views	工具视图
+Documents	文档
+Project	项目
+Symbol Outline	符号摘要
+Output	输出
+Diagnostics	诊断
+Search	搜索
+Enlarge Font	增大字体
+Shrink Font	缩小字体
+Quick Open	快速打开
+Go to Line...	跳转到行...
+Previous Tab	上一个标签页
+Next Tab	下一个标签页
+Back	后退
+Forward	前进
+Bookmarks	书签
+Toggle Bookmark	打开/关闭书签
+Open Folder...	打开文件夹...
+Reload	重新加载
+New Session	新建会话
+Save Session As...	会话另存为...
+Manage Sessions...	管理会话...
+Vi Input Mode	Vi 输入模式
+Show Statusbar	显示状态栏
+Show Scrollbar Mini-Map	显示滚动条缩略图
+Plugins	插件
+Welcome Page	欢迎页面
+Welcome	欢迎使用
+Welcome to Crate	欢迎使用 Crate
+Crate - Advanced Text Editor	Crate - 多功能文本编辑器
+New File	新建文件
+Open File...	打开文件...
+Recent Documents and Projects	最近文档和项目
+No recent documents or projects	没有最近文档或项目
+Saved Sessions	已保存的会话
+No saved sessions	没有已保存的会话
+Visit homepage	访问主页
+Get involved	参与贡献
+Read handbook	使用手册
+Show the welcome page for new windows	新窗口显示欢迎页面
+Untitled	无标题
+Line	行
+Column	列
+Modified	已修改
+Terminal	终端
+Clear	清除
+Stop	停止
+Search text	搜索的文本
+Replacement text	替换文本为
+Unknown command: :{}	没有这样的命令：“:{}”
+Close Document	关闭文档
+Discard	丢弃
+Cancel	取消
+New Window	新建窗口
+Open With	打开方式
+Reload All	重新加载所有文档
+Close Other	关闭其他文档
+Close Orphaned	关闭孤立文档
+Close Window	关闭窗口
+File Actions	文件操作
+Split View	拆分视图
+Sidebar Buttons	侧边栏按钮
+Focus Toolview	聚焦工具视图
+Windows	窗口
+Go to Previous Location	跳转到上一个位置
+Go to Next Location	跳转到下一个位置
+Recent Sessions	最近会话
+All Sessions	所有会话
+Save Session	保存会话
+Diagnostics View	诊断视图
+Window Color Scheme	窗口配色方案
+Show Tabs	显示标签页
+Show Path in Titlebar	在标题栏显示路径
+Show Navigation Bar	显示导航栏
+Rename...	重命名...
+Delete	删除
+Compare	比较
+Copy Location	复制位置
+Copy Filename	复制文件名
+Open Containing Folder	打开所在文件夹
+Properties	属性
+Previous Split View	上一个拆分视图
+Next Split View	下一个拆分视图
+Left Split View	左侧拆分视图
+Right Split View	右侧拆分视图
+Upward Split View	上方拆分视图
+Downward Split View	下方拆分视图
+Move Document to New Vertical Split	移动文档到新的垂直拆分视图
+Move Document to New Horizontal Split	移动文档到新的水平拆分视图
+Toggle Orientation	切换方向
+Close Inactive Views	关闭不活动视图
+Hide Inactive Views	隐藏不活动视图
+Toggle Scroll Synchronization	打开/关闭滚动同步
+Move Splitter Left	左移拆分线
+Move Splitter Right	右移拆分线
+Move Splitter Up	上移拆分线
+Move Splitter Down	下移拆分线
+Show Sidebars	显示侧边栏
+Hide All Tool Views	隐藏所有工具视图
+Show {}	显示{}
+Show {} Button	显示 {} 按钮
+Focus {}	聚焦 {}
+Main Toolbar	主工具栏
+Hamburger Menu Toolbar	多层菜单工具栏
+Quick Fix	快速修复
+Next Item	下一项
+Previous Item	上一项
+Clear Diagnostics Filter	清除诊断信息过滤器
+Show Hover Info	显示悬停信息
+All	全部
+Errors	错误
+Warnings	警告
+Filter...	过滤...
+Other Application...	其他应用程序...
+Save As with Encoding...	另存为(指定编码)...
+Save Copy As...	另存副本为...
+Print/Export	打印/导出
+Copy as HTML	复制为 HTML
+Copy File Location	复制文件位置
+Paste From File	粘贴文件内容
+Swap with Clipboard Contents	交换剪贴板内容
+Clipboard History Paste	粘贴剪贴板历史
+Input Modes	输入模式
+Overwrite Mode	覆盖模式
+Read Only Mode	只读模式
+Find Variants	查找变体
+Block Selection Mode	块选择方式
+Toggle Comment	切换注释
+Join Lines	连接行
+Capitalization	大写
+Clean Indentation	清除缩进
+Convert Indentation to Spaces	将缩进转换为空格
+Convert Indentation to Tabs	将缩进转换为 Tab 空格
+Format Indentation	格式化缩进
+Align On...	对齐于...
+Apply Word Wrap	应用文字换行
+Add Caret above Cursor	添加插入符到光标上方
+Add Caret below Cursor	添加插入符到光标下方
+Add Cursors to Line Ends	添加光标到行尾
+Find and Select Next Occurrence	查找并选中下一个匹配项
+Find and Select All Occurrences	查找并选中所有匹配项
+Reset Font Size	重置字体大小
+Word Wrap	换行
+Borders	边框
+Code Folding	代码折叠
+Auto Reload Document	自动重新加载文档
+Show Non-Printable Spaces	显示不可打印空格
+Force RTL Direction	强制从右向左 (RTL) 方向
+Go to Previous Editing Location	转到上一个编辑位置
+Go to Next Editing Location	转到下一个编辑位置
+Go to Previous Modified Line	转到上一个已修改行
+Go to Next Modified Line	转到下一个已修改行
+Go to Matching Bracket	转到匹配的括号
+Select to Matching Bracket	选择到匹配的括号
+Mode	模式
+Highlighting	语法加亮
+Indentation	缩进
+Encoding	编码
+Add Byte Order Mark (BOM)	添加字节顺序标记 (BOM)
+End of Line	行尾
+Scripts	脚本
+Switch to Command Line	切换到命令行
+Invoke Code Completion	调用代码补全
+Word Completion	单词补全
+Spelling	拼写
+Text to Speech	文字转语音
+Editor Color Theme	编辑器配色主题
+Export as HTML...	导出为 HTML...
+Switch to Next Input Mode	切换到下个输入模式
+Normal	正常
+Find Selected	查找选中内容
+Find Selected Backwards	向前查找选中内容
+Uppercase	大写
+Lowercase	小写
+Capitalize	字首大写
+Dynamic Word Wrap Indicators	动态文字换行标识符
+Static Word Wrap	静态文字折行
+Show Static Word Wrap Marker	显示静态自动换行标记
+Show Icon Border	显示图标边框
+Show Line Numbers	显示行号
+Show Scrollbar Marks	显示滚动条标记
+Show Folding Markers	显示折叠标记
+Toggle Current Node	开关当前节点
+Toggle Contained Nodes	开关包含的节点
+Fold Toplevel Nodes	折叠顶层节点
+Unfold Toplevel Nodes	展开顶层节点
+Clear All Bookmarks	清除全部书签
+Mode:	模式：
+Plain text	纯文本
+Whole words	完整单词
+Escape sequences	转义符序列
+Find All	查找全部
+Full Screen Mode	全屏模式
+Application Style	应用程序外观样式
+Show Menubar	显示菜单栏
+Configure Language...	配置语言...
+Configure Keyboard Shortcuts...	配置键盘快捷键...
+Configure Toolbars...	配置工具栏...
+Configure {}...	配置 {}...
+{} Handbook	{} 使用手册
+What's This?	这是什么？
+Report Bug...	报告程序缺陷...
+Donate	捐款
+About {}	关于 {}
+About KDE	关于 KDE
+Print...	打印...
+Print Preview	打印预览
+Default	默认
+Toolbars Shown	显示工具栏
+Find Action...	查找操作...
+Find in Files	在文件中查找
+Find in Files Variants	在文件变体中查找
+Go to Next Match	跳到下一个匹配
+Go to Previous Match	跳到上一个匹配
+Find in Files (in a New Tab)	在文件中查找(在新标签页中)
+Cut Matching Lines	剪切匹配的行
+Copy Matching Lines	复制匹配的行
+Next	下一个
+Replace Checked	替换选中项
+In Open Files	在打开的文件中
+In Current File	当前文件
+In Folder	在文件夹中
+Activate Previous Project	激活上一个项目
+Activate Next Project	激活下一个项目
+Close Project	关闭项目
+Close All Projects	关闭所有项目
+Close Orphaned Projects	关闭孤立项目
+Project TODOs	项目任务列表
+External Tools	外部工具
+Commit	提交
+Staged	已暂存
+Untracked	未跟踪
+Go to Definition	跳转到定义
+Go to Declaration	跳转到声明
+Go to Type Definition	转到类型定义
+Find Implementations	查找实现
+Highlight	高亮
+Symbol Info	符号信息
+Search and Go to Symbol	搜索并转到符号
+Format	格式化
+Expand Selection	展开所选
+Shrink Selection	收缩所选
+Close All Dynamic Reference Tabs	关闭所有动态参考标签页
+Restart LSP Server	重启 LSP 服务器
+Restart All LSP Servers	重启所有 LSP 服务器
+More options	更多选项
+Symbols	符号
+Previous Document	上一个文档
+Next Document	下一个文档
+Show Active Document	显示活动文档
+Show Terminal Panel	显示终端面板
+Focus Terminal Panel	聚焦终端面板
+Split Terminal Vertically	垂直拆分终端
+Split Terminal Horizontally	水平拆分终端
+New Terminal Tab	新建终端标签页
+Pipe to Terminal	管道到终端
+Synchronize Terminal with Current Document	以当前文档同步终端
+Run Current Document	运行当前文档
+Filter Through Command...	通过命令过滤...
+Last Used Views	上次使用的视图
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Tab	Tab
+Ins	Ins
+Space	空格
+Left	左方向
+Right	右方向
+Up	上方向
+Down	下方向
+Breeze Classic	Breeze 微风经典
+Breeze Dark	Breeze 微风深色
+Breeze Light	Breeze 微风浅色

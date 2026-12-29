@@ -1,0 +1,54 @@
+Projects	Verkefni
+LSP Client	LSP-forrit
+Project	Verkefni
+Symbol Outline	Táknayfirlit
+Start LSP Server	Ræsa LSP-þjón
+Stop LSP Server	Stöðva LSP-þjón
+Load Plugins from ./plugins	Hlaða inn viðbótum úr ./plugins
+Breeze Dark Color Scheme	Breeze dökkt litastef
+No diagnostics	Engar greiningar
+No symbols	Engin tákn
+No changes	Engar breytingar
+Not a Git repository	Ekki Git-hugbúnaðarsafn
+No .kateproject in this folder	Engin .kateproject-skrá í þessari möppu
+File name, or :line	Skráarheiti eða :lína
+Run a shell command	Keyra skeljarskipun
+Regex error: {}	Villa í reglulegri segð: {}
+Could not save settings: {}	Ekki tókst að vista stillingar: {}
+Save failed: {}	Vistun mistókst: {}
+Saved {}	Vistað: {}
+Opened {}	Opnað: {}
+Open failed: {}	Ekki tókst að opna: {}
+Copied {} chars	Afritaðir stafir: {}
+Line {}	Lína {}
+LSP connected: {}	LSP tengt: {}
+LSP diagnostics: {}	LSP-greiningar: {}
+LSP exited: {}	LSP hætti: {}
+New document	Nýtt skjal
+Saved {} file(s)	Vistaðar skrár: {}
+Saved {} file(s). Not saved: {}	Vistaðar skrár: {}. Ekki vistaðar: {}
+{}: no file name yet, use Save As	{}: ekkert skráarheiti ennþá, notaðu „Vista sem“
+{} document(s) with unsaved changes were kept open	Skjöl með óvistaðar breytingar sem haldið var opnum: {}
+Saved session {}	Seta vistuð: {}
+Session save failed: {}	Ekki tókst að vista setu: {}
+Could not open {}: {}	Ekki tókst að opna {}: {}
+Replaced {} occurrence(s)	Útskiptingar: {}
+Replace error: {}	Villa við útskiptingu: {}
+Found {} match(es)	Samsvaranir: {}
+Search error: {}	Villa við leit: {}
+Bookmark added at line {}	Bókamerki bætt við í línu {}
+Bookmark removed at line {}	Bókamerki fjarlægt úr línu {}
+Vi Mode ON (NORMAL)	Vi-hamur virkur (VENJULEGUR)
+Vi Mode OFF	Vi-hamur óvirkur
+Plugin {}: {}	Viðbót {}: {}
+enabled	virk
+disabled	óvirk
+Loaded {} external plugin(s) from {}	Ytri viðbætur hlaðnar: {} (úr {})
+Loaded {}; {} error(s): {}	Hlaðið: {}; villur: {}: {}
+LSP stopped	LSP stöðvað
+Starting {}...	Ræsi {}...
+No default LSP configured for {}	Enginn LSP-þjónn stilltur fyrir {}
+Stopped running shell command	Skipun stöðvuð
+Loaded session ({} file(s))	Setu hlaðið inn (skrár: {})
+Session load failed: {}	Ekki tókst að hlaða inn setu: {}
+Cancel	Hætta við

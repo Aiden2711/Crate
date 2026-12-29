@@ -1,0 +1,318 @@
+F&ind:	Poszukaj:
+Search...	Poszukaj...
+File	Plik
+Edit	Edycja
+Selection	Zaznaczenie
+View	Widok
+Go	Przejdź
+Projects	Projekty
+LSP Client	Klient LSP
+Sessions	Posiedzenia
+Tools	Narzędzia
+Settings	Ustawienia
+Help	Pomoc
+New	Nowy
+Open...	Otwórz...
+Open Recent	Otwórz poprzedni
+Clear List	Wyczyść listę
+Save	Zapisz
+Save As...	Zapisz jako...
+Save All	Zapisz wszystkie
+Close	Zamknij
+Close All	Zamknij wszystkie
+Quit	Zakończ
+Undo	Cofnij
+Redo	Przywróć
+Cut	Wytnij
+Copy	Skopiuj
+Paste	Wklej
+Select All	Zaznacz wszystko
+Deselect	Odznacz wszystko
+Find...	Poszukaj...
+Find Next	Znajdź następne
+Find Previous	Znajdź poprzednie
+Replace...	Zastąp...
+Replace	Zastąp
+Replace All	Zastąp wszystkie
+Find:	Poszukaj:
+Replace:	Do zastąpienia:
+Match case	Rozróżniaj wielkość liter
+Regular expression	Wyrażenie regularne
+Search in Files	Poszukaj w plikach
+Split Vertical	Podziel w pionie
+Split Horizontal	Podziel w poziomie
+Close Current View	Zamknij bieżący widok
+Tool Views	Widoki narzędzi
+Documents	Dokumenty
+Project	Projekt
+Symbol Outline	Zarys symboli
+Output	Wynik
+Diagnostics	Diagnostyka
+Search	Szukanie
+Enlarge Font	Zwiększ czcionkę
+Shrink Font	Zmniejsz czcionkę
+Quick Open	Szybkie otwarcie
+Go to Line...	Przejdź do wiersza...
+Previous Tab	Poprzednia karta
+Next Tab	Następna karta
+Back	Do tyłu
+Forward	Do przodu
+Bookmarks	Zakładki
+Toggle Bookmark	Przełącz zakładkę
+Open Folder...	Otwórz katalog...
+Reload	Wczytaj ponownie
+New Session	Nowe posiedzenie
+Save Session As...	Zapisz posiedzenie jako...
+Manage Sessions...	Zarządzanie posiedzeniami...
+Vi Input Mode	Tryb wprowadzania Vi
+Show Statusbar	Pokaż pasek stanu
+Show Scrollbar Mini-Map	Pokaż przewijaną mini-mapę
+Plugins	Wtyczki
+Welcome Page	Strona powitalna
+Welcome	Strona powitalna
+Welcome to Crate	Witaj w Crate
+Crate - Advanced Text Editor	Crate - Rozbudowany edytor tekstu dla KDE
+New File	Nowy plik
+Open File...	Otwórz plik...
+Recent Documents and Projects	Ostatnie dokumenty i projekty
+No recent documents or projects	Nie ma żadnych ostatnich dokumentów, ani projektów
+Saved Sessions	Zapisane posiedzenia
+No saved sessions	Nie ma żadnych zapisanych posiedzeń
+Visit homepage	Odwiedź stronę domową
+Get involved	Zacznij współtworzyć
+Read handbook	Przeczytaj podręcznik
+Show the welcome page for new windows	Pokaż ekran powitalny dla nowo otwartych okien
+Untitled	Bez tytułu
+Line	Wiersz
+Column	Kolumna
+Modified	Zmieniony
+Terminal	Terminal
+Clear	Wyczyść
+Stop	Zatrzymaj
+Search text	Tekst do wyszukania
+Replacement text	Tekst do zastąpienia
+Unknown command: :{}	Brak polecenia: ":{}"
+The document "{}" has been modified. Do you want to save your changes or discard them?	Dokument "{}" uległ zmianie. Zapisać, czy porzucić te zmiany?
+Close Document	Zamykanie dokumentu
+Discard	Porzuć
+Cancel	Anuluj
+New Window	Nowe okno
+Open With	Otwórz za pomocą
+Reload All	Wczytaj ponownie wszystkie
+Close Other	Zamknij pozostałe
+Close Orphaned	Zamknij porzucone
+Close Window	Zamknij okno
+File Actions	Działania na plikach
+Split View	Widok podzielony
+Sidebar Buttons	Przyciski paska bocznego
+Focus Toolview	Przełącz się na widok narzędzia
+Windows	Okna
+Go to Previous Location	Przejdź do poprzedniego miejsca
+Go to Next Location	Przejdź do następnego miejsca
+Recent Sessions	Ostatnie posiedzenia
+All Sessions	Wszystkie posiedzenia
+Save Session	Zapisz posiedzenie
+Diagnostics View	Widok diagnostyczny
+Window Color Scheme	Zestaw barw okna
+Show Tabs	Pokaż karty
+Show Path in Titlebar	Pokaż ścieżkę na pasku tytułu
+Show Navigation Bar	Pokaż pasek przemieszczania się
+Rename...	Zmień nazwę...
+Delete	Usuń
+Compare	Porównaj
+Copy Location	Skopiuj położenie
+Copy Filename	Skopiuj nazwę pliku
+Open Containing Folder	Otwórz katalog zawierający
+Properties	Właściwości
+Previous Split View	Przejdź do poprzedniej części widoku
+Next Split View	Przejdź do następnej części widoku
+Left Split View	Przejdź do lewej części widoku
+Right Split View	Przejdź do prawej części widoku
+Upward Split View	Przejdź do górnej części widoku
+Downward Split View	Przejdź do dolnej części widoku
+Move Document to New Vertical Split	Przenieś dokument do nowej części widoku w pionie
+Move Document to New Horizontal Split	Przenieś dokument do nowej części widoku w poziomie
+Toggle Orientation	Przełącz kierunek
+Close Inactive Views	Zamknij pozostałe widoki
+Hide Inactive Views	Ukryj nieaktywne widoki
+Toggle Scroll Synchronization	Przełącz synchronizację przewijania
+Move Splitter Left	Przesuń podział w lewo
+Move Splitter Right	Przesuń podział w prawo
+Move Splitter Up	Przesuń podział do góry
+Move Splitter Down	Przesuń podział w dół
+Show Sidebars	Pokaż paski boczne
+Hide All Tool Views	Ukryj widoki wszystkich narzędzi
+Show {}	Pokaż {}
+Show {} Button	Pokaż przycisk {}
+Focus {}	Przełącz się na {}
+Main Toolbar	Główny pasek narzędzi
+Hamburger Menu Toolbar	Menu hamburger
+Quick Fix	Szybka poprawka
+Next Item	Następna rzecz
+Previous Item	Poprzednia rzecz
+Clear Diagnostics Filter	Wyczyść filtr diagnostyczny
+Show Hover Info	Pokaż szczegóły po najechaniu
+All	Wszystkie
+Errors	Błędy
+Warnings	Ostrzeżenia
+Filter...	Odfiltruj...
+Other Application...	Inny program...
+Save As with Encoding...	Zapisz jako z kodowaniem...
+Save Copy As...	Zapisz kopię jako...
+Print/Export	Wydrukuj/wyeksportuj
+Copy as HTML	Skopiuj jako HTML
+Copy File Location	Skopiuj położenie pliku
+Paste From File	Wklej z pliku
+Swap with Clipboard Contents	Zamień z zawartością w schowku
+Clipboard History Paste	Wklej historię schowka
+Input Modes	Tryby wprowadzania
+Overwrite Mode	Tryb zastępowania
+Read Only Mode	Tryb tylko do odczytu
+Find Variants	Warianty znajdywania
+Block Selection Mode	Tryb zaznaczania bloku
+Toggle Comment	Przełącz komentarz
+Join Lines	Połącz wiersze
+Capitalization	Zamień na wielkie litery
+Clean Indentation	Popraw wcięcia
+Convert Indentation to Spaces	Przekształć wcięcia na odstępy
+Convert Indentation to Tabs	Przekształć wcięcia na tabulatory
+Format Indentation	Sformatuj wcięcia
+Align On...	Wyrównaj na...
+Apply Word Wrap	Zawiń długie wiersze
+Add Caret above Cursor	Dodaj karetkę powyżej kursora
+Add Caret below Cursor	Dodaj karetkę poniżej kursora
+Add Cursors to Line Ends	Dodaj kursory na końcach wierszy
+Find and Select Next Occurrence	Poszukaj i zaznacz kolejne wystąpienie
+Find and Select All Occurrences	Poszukaj i zaznacz wszystkie wystąpienia
+Reset Font Size	Wyzeruj rozmiar czcionki
+Word Wrap	Zawijanie wierszy
+Borders	Obrzeża
+Code Folding	Zwijanie kodu
+Auto Reload Document	Sam wczytuj ponownie dokument
+Show Non-Printable Spaces	Pokaż niedrukowane odstępy
+Force RTL Direction	Wymuś kierunek od prawej do lewej
+Go to Previous Editing Location	Przejdź do poprzedniego edytowanego wiersza
+Go to Next Editing Location	Przejdź do następnego edytowanego wiersza
+Go to Previous Modified Line	Przejdź do poprzedniego zmienionego wiersza
+Go to Next Modified Line	Przejdź do następnego zmienionego wiersza
+Go to Matching Bracket	Przejdź do przeciwległego nawiasu
+Select to Matching Bracket	Zaznacz do przeciwległego nawiasu
+Mode	Tryb
+Highlighting	Podświetlanie
+Indentation	Wcięcia
+Encoding	Kodowanie
+Add Byte Order Mark (BOM)	Dodaj znacznik kolejności bajtów (BOM)
+End of Line	Zakończenia wierszy
+Scripts	Skrypty
+Switch to Command Line	Przełącz do wiersza poleceń
+Invoke Code Completion	Uzupełnij kod
+Word Completion	Uzupełnij słowo
+Spelling	Sprawdź pisownię
+Text to Speech	Tekst-na-mowę
+Editor Color Theme	Zestaw barw edytora
+Export as HTML...	Wyeksportuj jako HTML...
+Switch to Next Input Mode	Przełącz na następny tryb wprowadzania
+Normal	Tekst zwykły
+Find Selected	Poszukaj zaznaczonego
+Find Selected Backwards	Poszukaj zaznaczonego w tył
+Uppercase	Wielkie litery
+Lowercase	Małe litery
+Capitalize	Kapitaliki
+Dynamic Word Wrap Indicators	Znaczniki dynamicznego zawijania wierszy
+Static Word Wrap	Zawijaj wiersze statycznie
+Show Static Word Wrap Marker	Pokaż znacznik statycznego zawijania wierszy
+Show Icon Border	Pokaż pasek ikon
+Show Line Numbers	Pokaż numery wierszy
+Show Scrollbar Marks	Pokaż znaki paska przewijania
+Show Folding Markers	Pokaż znaczniki zwijania
+Toggle Current Node	Zwiń bieżący węzeł
+Toggle Contained Nodes	Przełącz węzły podległe
+Fold Toplevel Nodes	Zwiń szczytowe węzły
+Unfold Toplevel Nodes	Rozwiń szczytowe węzły
+Clear All Bookmarks	Usuń wszystkie zakładki
+Mode:	Tryb:
+Plain text	Zwykły tekst
+Whole words	Całe słowa
+Escape sequences	Ciągi sterujące
+Find All	Znajdź wszystkie
+Full Screen Mode	Tryb pełnoekranowy
+Application Style	Wygląd programu
+Show Menubar	Pokaż pasek menu
+Configure Language...	Ustawienia języka...
+Configure Keyboard Shortcuts...	Ustawienia skrótów klawiszowych...
+Configure Toolbars...	Ustawienia pasków narzędzi...
+Configure {}...	Ustawienia {}...
+{} Handbook	Podręcznik {}
+What's This?	Co to jest?
+Report Bug...	Zgłoś błąd...
+Donate	Darowizna
+About {}	O programie {}
+About KDE	O KDE
+Print...	Wydrukuj...
+Print Preview	Podejrzyj wydruk
+Default	Domyślne
+Toolbars Shown	Pokazywane paski narzędzi
+Find Action...	Znajdź działanie...
+Find in Files	Poszukaj w plikach
+Find in Files Variants	Warianty szukania w plikach
+Go to Next Match	Przejdź do następnego pasującego wyrażenia
+Go to Previous Match	Przejdź do poprzedniego pasującego wyrażenia
+Find in Files (in a New Tab)	Poszukaj w plikach (w nowej karcie)
+Cut Matching Lines	Wytnij pasujące wiersze
+Copy Matching Lines	Skopiuj pasujące wiersze
+Next	Następny
+Replace Checked	Zastąp zaznaczone
+In Open Files	W otwartych plikach
+In Current File	W bieżącym pliku
+In Folder	W katalogu
+Activate Previous Project	Włącz poprzedni projekt
+Activate Next Project	Włącz następny projekt
+Close Project	Zamknij projekt
+Close All Projects	Zamknij wszystkie projekty
+Close Orphaned Projects	Zamknij porzucone projekty
+Project TODOs	Zadania projektu
+Commit	Zmiana
+Staged	Dobrane
+Untracked	Niezarządzany
+Go to Definition	Przejdź do definicji
+Go to Declaration	Przejdź do deklaracji
+Go to Type Definition	Przejdź do definicji typu
+Find Implementations	Znajdź implementacje
+Highlight	Podświetlenie
+Symbol Info	Dane o symbolu
+Search and Go to Symbol	Wyszukaj i przejdź do symbolu
+Format	Format
+Expand Selection	Rozwiń zaznaczenie
+Shrink Selection	Zmniejszy zaznaczenie
+Close All Dynamic Reference Tabs	Zamknij wszystkie dynamiczne karty odniesień
+Restart LSP Server	Uruchom serwer LSP ponownie
+Restart All LSP Servers	Uruchom wszystkie serwery LSP ponownie
+More options	Więcej możliwości
+Symbols	Symbole
+Previous Document	Poprzedni dokument
+Next Document	Następny dokument
+Show Active Document	Pokaż bieżący dokument
+Show Terminal Panel	Pokaż okno terminala
+Focus Terminal Panel	Przejdź do okna terminala
+Split Terminal Vertically	Podziel terminal w pionie
+Split Terminal Horizontally	Podziel terminal w poziomie
+New Terminal Tab	Nowa karta terminala
+Pipe to Terminal	Potok do terminalu
+Synchronize Terminal with Current Document	Zsynchronizuj terminal z bieżącym dokumentem
+Run Current Document	Wykonaj bieżący dokument
+Filter Through Command...	Odfiltruj poprzez polecenie...
+External Tools	Narzędzia zewnętrzne
+Last Used Views	Ostatnio używane widoki
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Tab	Tabulator
+Ins	Ins
+Space	Spacja
+Left	Lewo
+Right	Prawo
+Up	Góra
+Down	Dół
+Breeze Classic	Klasyczna Bryza
+Breeze Dark	Ciemna Bryza
+Breeze Light	Jasna Bryza

@@ -1,0 +1,100 @@
+Selection	ఎంపిక
+Projects	ప్రాజెక్టులు
+LSP Client	LSP క్లయింట్
+Open...	తెరువు...
+Save As...	ఇలా భద్రపరచు...
+Save All	అన్నీ భద్రపరచు
+Replace All	అన్నీ మార్చు
+Match case	అక్షరాల పరిమాణం సరిపోల్చు
+Search in Files	ఫైళ్లలో వెతుకు
+Close Current View	ప్రస్తుత వీక్షణను మూసివేయి
+Tool Views	పరికర వీక్షణలు
+Project	ప్రాజెక్టు
+Symbol Outline	చిహ్నాల రూపురేఖ
+Output	ఫలితం
+Diagnostics	నిర్ధారణలు
+Search	వెతుకు
+Enlarge Font	అక్షరాలను పెద్దవి చేయి
+Shrink Font	అక్షరాలను చిన్నవి చేయి
+Quick Open	త్వరగా తెరువు
+Go to Line...	వరుసకు వెళ్లు...
+Previous Tab	మునుపటి ట్యాబ్
+Next Tab	తదుపరి ట్యాబ్
+Toggle Bookmark	బుక్‌మార్క్ పెట్టు/తీయి
+Open Folder...	ఫోల్డర్ తెరువు...
+Reload	మళ్లీ లోడ్ చేయి
+Start LSP Server	LSP సర్వర్‌ను ప్రారంభించు
+Stop LSP Server	LSP సర్వర్‌ను ఆపు
+Save Session As...	సెషన్‌ను ఇలా భద్రపరచు...
+Manage Sessions...	సెషన్‌లను నిర్వహించు...
+Vi Input Mode	Vi ఇన్‌పుట్ రీతి
+Load Plugins from ./plugins	./plugins నుండి ప్లగిన్‌లను లోడ్ చేయి
+Breeze Dark Color Scheme	బ్రీజ్ ముదురు రంగు పథకం
+Show Scrollbar Mini-Map	స్క్రోల్‌బార్ చిన్న-పటం చూపు
+Welcome Page	స్వాగత పుట
+Welcome	స్వాగతం
+Welcome to Crate	Crate కు స్వాగతం
+Crate - Advanced Text Editor	Crate - అధునాతన పాఠ్య కూర్పరి
+New File	కొత్త ఫైల్
+Open File...	ఫైల్ తెరువు...
+Recent Documents and Projects	ఇటీవలి పత్రాలు మరియు ప్రాజెక్టులు
+No recent documents or projects	ఇటీవలి పత్రాలు లేదా ప్రాజెక్టులు లేవు
+Saved Sessions	భద్రపరచిన సెషన్‌లు
+No saved sessions	భద్రపరచిన సెషన్‌లు లేవు
+Visit homepage	ముఖపుటను చూడండి
+Get involved	పాలుపంచుకోండి
+Read handbook	చేతిపుస్తకం చదవండి
+Show the welcome page for new windows	కొత్త విండోలలో స్వాగత పుటను చూపు
+Line	వరుస
+Column	నిలువ వరుస
+No diagnostics	నిర్ధారణ సందేశాలు లేవు
+No symbols	చిహ్నాలు లేవు
+No changes	మార్పులు లేవు
+Not a Git repository	ఇది Git రిపోజిటరీ కాదు
+No .kateproject in this folder	ఈ ఫోల్డర్‌లో .kateproject లేదు
+File name, or :line	ఫైల్ పేరు, లేదా :వరుస
+Run a shell command	షెల్ ఆదేశాన్ని నడుపు
+Regex error: {}	రెగ్యులర్ ఎక్స్‌ప్రెషన్ దోషం: {}
+Could not save settings: {}	అమరికలను భద్రపరచలేకపోయాము: {}
+Save failed: {}	భద్రపరచడం విఫలమైంది: {}
+Saved {}	భద్రపరచబడింది: {}
+Opened {}	తెరవబడింది: {}
+Open failed: {}	తెరవడం విఫలమైంది: {}
+Copied {} chars	కాపీ చేసిన అక్షరాలు: {}
+Line {}	వరుస {}
+Unknown command: :{}	తెలియని ఆదేశం: :{}
+LSP connected: {}	LSP అనుసంధానమైంది: {}
+LSP diagnostics: {}	LSP నిర్ధారణలు: {}
+LSP exited: {}	LSP నిష్క్రమించింది: {}
+New document	కొత్త పత్రం
+Saved {} file(s)	భద్రపరచిన ఫైళ్లు: {}
+Saved {} file(s). Not saved: {}	భద్రపరచిన ఫైళ్లు: {}. భద్రపరచనివి: {}
+{}: no file name yet, use Save As	{}: ఇంకా ఫైల్ పేరు లేదు, “ఇలా భద్రపరచు” వాడండి
+{} document(s) with unsaved changes were kept open	భద్రపరచని మార్పుల వల్ల తెరిచి ఉంచిన పత్రాలు: {}
+Saved session {}	సెషన్ భద్రపరచబడింది: {}
+Session save failed: {}	సెషన్ భద్రపరచడం విఫలమైంది: {}
+Could not open {}: {}	{} తెరవలేకపోయాము: {}
+Replaced {} occurrence(s)	చేసిన మార్పిడులు: {}
+Replace error: {}	మార్చడంలో దోషం: {}
+Found {} match(es)	దొరికిన సరిపోలికలు: {}
+Search error: {}	వెతకడంలో దోషం: {}
+Bookmark added at line {}	వరుస {} వద్ద బుక్‌మార్క్ చేర్చబడింది
+Bookmark removed at line {}	వరుస {} నుండి బుక్‌మార్క్ తీసివేయబడింది
+Vi Mode ON (NORMAL)	Vi రీతి ఆన్ (సాధారణ)
+Vi Mode OFF	Vi రీతి ఆఫ్
+Plugin {}: {}	ప్లగిన్ {}: {}
+enabled	చేతనం
+disabled	అచేతనం
+Loaded {} external plugin(s) from {}	లోడ్ చేసిన బాహ్య ప్లగిన్‌లు: {} ({} నుండి)
+Loaded {}; {} error(s): {}	లోడ్ చేసినవి: {}; దోషాలు: {}: {}
+LSP stopped	LSP ఆపబడింది
+Starting {}...	{} ప్రారంభమవుతోంది...
+No default LSP configured for {}	{} కోసం LSP సర్వర్ అమర్చలేదు
+Stopped running shell command	ఆదేశం ఆపబడింది
+Loaded session ({} file(s))	సెషన్ లోడ్ అయింది (ఫైళ్లు: {})
+Session load failed: {}	సెషన్ లోడ్ విఫలమైంది: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	పత్రం “{}” మార్చబడింది. మార్పులను భద్రపరచాలా, విస్మరించాలా?
+Discard	విస్మరించు
+Cancel	రద్దు చేయి
+Terminal	టెర్మినల్
+Dynamic Word Wrap	డైనమిక్ వర్డ్ ర్యాప్

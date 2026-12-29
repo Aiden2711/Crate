@@ -1,0 +1,49 @@
+Start LSP Server	Стартиране на LSP сървъра
+Stop LSP Server	Спиране на LSP сървъра
+Load Plugins from ./plugins	Зареждане на приставки от ./plugins
+Breeze Dark Color Scheme	Тъмна цветова схема Breeze
+No diagnostics	Няма диагностични съобщения
+No symbols	Няма символи
+No changes	Няма промени
+Not a Git repository	Не е хранилище на Git
+No .kateproject in this folder	В тази папка няма .kateproject
+File name, or :line	Име на файл или :ред
+Run a shell command	Изпълнение на команда на обвивката
+Regex error: {}	Грешка в регулярния израз: {}
+Could not save settings: {}	Настройките не можаха да бъдат запазени: {}
+Save failed: {}	Неуспешно записване: {}
+Saved {}	Записано: {}
+Opened {}	Отворено: {}
+Open failed: {}	Неуспешно отваряне: {}
+Copied {} chars	Копирани знаци: {}
+Line {}	Ред {}
+LSP connected: {}	LSP е свързан: {}
+LSP diagnostics: {}	Диагностика от LSP: {}
+LSP exited: {}	LSP приключи: {}
+New document	Нов документ
+Saved {} file(s)	Записани файлове: {}
+Saved {} file(s). Not saved: {}	Записани файлове: {}. Незаписани: {}
+{}: no file name yet, use Save As	{}: все още няма име на файл, използвайте „Запазване като“
+{} document(s) with unsaved changes were kept open	Оставени отворени документи с незаписани промени: {}
+Saved session {}	Сесията е записана: {}
+Session save failed: {}	Неуспешно записване на сесията: {}
+Could not open {}: {}	Неуспешно отваряне на {}: {}
+Replaced {} occurrence(s)	Направени замени: {}
+Replace error: {}	Грешка при замяна: {}
+Found {} match(es)	Намерени съвпадения: {}
+Search error: {}	Грешка при търсене: {}
+Bookmark added at line {}	Добавена отметка на ред {}
+Bookmark removed at line {}	Премахната отметка от ред {}
+Vi Mode ON (NORMAL)	Режим Vi е включен (НОРМАЛЕН)
+Vi Mode OFF	Режим Vi е изключен
+Plugin {}: {}	Приставка {}: {}
+enabled	включена
+disabled	изключена
+Loaded {} external plugin(s) from {}	Заредени външни приставки: {} (от {})
+Loaded {}; {} error(s): {}	Заредени: {}; грешки: {}: {}
+LSP stopped	LSP е спрян
+Starting {}...	Стартиране на {}...
+No default LSP configured for {}	Няма настроен LSP сървър за {}
+Stopped running shell command	Командата е спряна
+Loaded session ({} file(s))	Сесията е заредена (файлове: {})
+Session load failed: {}	Неуспешно зареждане на сесията: {}

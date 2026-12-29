@@ -1,0 +1,283 @@
+F&ind:	Procurar:
+Search...	Procurar...
+File	Ficheiro
+Edit	Editar
+Selection	Seleção
+View	Ver
+Go	Ir
+Projects	Projectos
+LSP Client	Cliente de LSP
+Sessions	Sessões
+Tools	Ferramentas
+Settings	Definições
+Help	Ajuda
+New	Novo
+Open...	Abrir...
+Open Recent	Abrir um Recente
+Clear List	Limpar a Lista
+Save	Gravar
+Save As...	Gravar Como...
+Save All	Guardar tudo
+Close	Fechar
+Close All	Fechar tudo
+Quit	Sair
+Undo	Desfazer
+Redo	Refazer
+Cut	Cortar
+Copy	Copiar
+Paste	Colar
+Select All	Seleccionar Tudo
+Deselect	Deseleccionar
+Find...	Procurar...
+Find Next	Procurar o Seguinte
+Find Previous	Procurar o Anterior
+Replace...	Substituir...
+Replace	Substituir
+Replace All	Substituir Tudo
+Find:	Procurar:
+Replace:	Substituir:
+Match case	Corresponder à capitalização
+Regular expression	Expressão regular
+Search in Files	Procurar nos Ficheiros
+Split Vertical	Dividir verticalmente
+Split Horizontal	Dividir horizontalmente
+Close Current View	Fechar vista atual
+Tool Views	Vistas de ferramentas
+Documents	Documentos
+Project	Projecto
+Symbol Outline	Destaque do Símbolo
+Output	Resultado
+Diagnostics	Diagnósticos
+Search	Procurar
+Enlarge Font	Aumentar o Tipo de Letra
+Shrink Font	Diminuir o Tipo de Letra
+Quick Open	Abertura rápida
+Previous Tab	Separador anterior
+Next Tab	Separador seguinte
+Back	Recuar
+Forward	Avançar
+Bookmarks	Favoritos
+Open Folder...	Abrir pasta...
+Reload	Recarregar
+New Session	Nova sessão
+Save Session As...	Guardar sessão como...
+Manage Sessions...	Gerir sessões...
+Vi Input Mode	Modo de Entrada do VI
+Show Statusbar	Mostrar a Barra de Estado
+Show Scrollbar Mini-Map	Mostrar o Mini-Mapa na Barra de Posicionamento
+Plugins	Suplementos
+Welcome Page	Página inicial
+Welcome	Bem-vindo
+Welcome to Crate	Bem-vindo ao Crate
+Crate - Advanced Text Editor	Crate - Editor de Texto Avançado
+New File	Novo ficheiro
+Open File...	Abrir ficheiro...
+Recent Documents and Projects	Documentos e projetos recentes
+No recent documents or projects	Sem documentos ou projetos recentes
+Saved Sessions	Sessões guardadas
+No saved sessions	Sem sessões guardadas
+Visit homepage	Visitar página web
+Get involved	Envolva-se
+Read handbook	Ler o manual
+Show the welcome page for new windows	Mostrar página inicial em novas janela
+Untitled	Sem Título
+Line	Linha
+Column	Coluna
+Modified	Modificado
+Terminal	Terminal
+Clear	Limpar
+Stop	Parar
+Search text	Texto a pesquisar
+Replacement text	O texto de substituição
+Unknown command: :{}	Não existe o comando: ":{}"
+The document "{}" has been modified. Do you want to save your changes or discard them?	O documento "{}" foi modificado. Deseja guardar as alterações ou ignorá-las?
+Close Document	Fechar documento
+Discard	Apagar
+Cancel	Cancelar
+New Window	Nova janela
+Open With	Abrir com
+Reload All	Recarregar tudo
+Close Other	Fechar outros
+Close Orphaned	Fechar ficheiros órfãos
+Close Window	Fechar janela
+File Actions	Ações de ficheiro
+Split View	Vista dividida
+Sidebar Buttons	Botões da barra lateral
+Focus Toolview	Janela de ferramentas em primeiro plano
+Windows	Janelas
+Go to Previous Location	Ir para a localização anterior
+Go to Next Location	Ir para a localização seguinte
+Recent Sessions	Sessões recentes
+All Sessions	Todas as sessões
+Save Session	Guardar sessão
+Diagnostics View	Vista de diagnóstico
+Window Color Scheme	Esquema de cores da janela
+Show Tabs	Mostrar Separadores
+Show Path in Titlebar	Mostrar caminho na barra de título
+Show Navigation Bar	Mostrar barra de navegação
+Rename...	Mudar o nome...
+Delete	Eliminar
+Compare	Comparar
+Copy Location	Copiar localização
+Copy Filename	Copiar nome do ficheiro
+Open Containing Folder	Abrir localização do ficheiro
+Properties	Propriedades
+Previous Split View	Vista dividida anterior
+Next Split View	Vista dividida seguinte
+Left Split View	Vista dividida esquerda
+Right Split View	Vista dividida direita
+Upward Split View	Vista Dividida superior
+Downward Split View	Vista Dividida inferior
+Move Document to New Vertical Split	Mover documento para novo painel vertical
+Move Document to New Horizontal Split	Mover documento para novo painel horizontal
+Toggle Orientation	Alternar orientação
+Close Inactive Views	Fechar vistas inativas
+Hide Inactive Views	Ocultar vistas inativas
+Toggle Scroll Synchronization	Alternar sincronização de deslocamento
+Move Splitter Left	Mover barra divisória para a esquerda
+Move Splitter Right	Mover barra divisória para a direita
+Move Splitter Up	Mover barra divisória para cima
+Move Splitter Down	Mover barra divisória para baixo
+Show Sidebars	Mostrar as barras laterais
+Hide All Tool Views	Ocultar todas as vistas de ferramentas
+Show {}	Mostrar o {}
+Show {} Button	Mostrar o botão {}
+Focus {}	{} em primeiro plano
+Main Toolbar	Barra de ferramentas principal
+Hamburger Menu Toolbar	Barra de ferramentas do menu de hambúrguer
+Quick Fix	Correção rápida
+Next Item	Item seguinte
+Previous Item	Item anterior
+Clear Diagnostics Filter	Limpar o filtro de diagnósticos
+Show Hover Info	Mostrar informação ao passar o cursor
+All	Tudo
+Errors	Erros
+Warnings	Avisos
+Filter...	Filtro...
+Other Application...	Outra aplicação...
+Copy as HTML	Copiar como HTML
+Swap with Clipboard Contents	Trocar com o Conteúdo da Área de Transferência
+Clipboard History Paste	Histórico da Área de Transferência
+Input Modes	Modos de Entrada
+Overwrite Mode	Modo de Sobreposição
+Read Only Mode	Modo Apenas de Leitura
+Find Variants	Procurar Variantes
+Block Selection Mode	Modo de Selecção em Bloco
+Toggle Comment	Comutar o Comentário
+Join Lines	Juntar as Linhas
+Capitalization	Capitalização
+Clean Indentation	Limpar a Indentação
+Format Indentation	Formatar a Indentação
+Apply Word Wrap	Aplicar a Mudança de Linha Dinâmica
+Add Caret above Cursor	Adicionar um cursor de edição acima do cursor
+Add Caret below Cursor	Adicionar um cursor de edição abaixo do cursor
+Add Cursors to Line Ends	Adicionar Cursores aos Fins das Linhas
+Find and Select Next Occurrence	Procurar e Seleccionar a Ocorrência Seguinte
+Find and Select All Occurrences	Procurar e Seleccionar Todas as Ocorrências
+Reset Font Size	Repor o Tamanho da Letra
+Word Wrap	Mudança de Linha
+Borders	Contornos
+Code Folding	Dobragem do Código
+Auto Reload Document	Auto-Recarregar o Documento
+Show Non-Printable Spaces	Mostrar os Espaços Invisíveis
+Go to Previous Editing Location	Ir para a Localização de Edição Anterior
+Go to Next Editing Location	Ir para a Localização de Edição Seguinte
+Go to Previous Modified Line	Ir para a Linha Modificada Anterior
+Go to Next Modified Line	Ir para a Linha Modificada Seguinte
+Go to Matching Bracket	Ir para o Parêntesis Correspondente
+Select to Matching Bracket	Seleccionar até ao Parêntesis Correspondente
+Mode	Modo
+Highlighting	Realce
+Indentation	Indentação
+Encoding	Codificação
+Add Byte Order Mark (BOM)	Adicionar um Marcador da Ordem de 'Bytes' (BOM)
+End of Line	Fim da Linha
+Scripts	Programas
+Switch to Command Line	Mudar para a Linha de Comandos
+Invoke Code Completion	Invocar a Completação de Código
+Word Completion	Completação de Palavras
+Spelling	Ortografia
+Editor Color Theme	Tema de Cores do Editor
+Switch to Next Input Mode	Mudar para o Modo de Entrada Seguinte
+Normal	Normal
+Find Selected	Procurar o Seleccionado
+Find Selected Backwards	Procurar o Seleccionado para Trás
+Uppercase	Maiúsculas
+Lowercase	Minúsculas
+Capitalize	Capitalização
+Dynamic Word Wrap Indicators	Indicadores de Mudança de Linha Dinâmica
+Static Word Wrap	Mudança de Linha Estática
+Show Static Word Wrap Marker	Mostrar o Marcador Estático de Mudança de Linha
+Show Icon Border	Mostrar o Contorno dos Ícones
+Show Line Numbers	Mostrar os Números de Linha
+Show Scrollbar Marks	Mostrar as Marcações de Barra de Posicionamento
+Show Folding Markers	Mostrar as Marcações de Dobragem
+Toggle Current Node	Comutar o Nó Actual
+Toggle Contained Nodes	Comutar os Nós Incluídos
+Fold Toplevel Nodes	Dobrar os Nós de Topo
+Unfold Toplevel Nodes	Desdobrar os Nós de Topo
+Clear All Bookmarks	Limpar Todos os Favoritos
+Mode:	Modo:
+Plain text	Texto simples
+Whole words	Palavras inteiras
+Escape sequences	Sequências de escape
+Find All	Procurar Tudo
+Full Screen Mode	Modo de Ecrã Completo
+Show Menubar	Mostrar o Menu
+{} Handbook	Manual do {}
+What's This?	O Que é Isto?
+Donate	Doar
+About {}	Acerca do {}
+About KDE	Acerca do KDE
+Print Preview	Antevisão da Impressão
+Default	Predefinição
+Toolbars Shown	Barras de Ferramentas Visíveis
+Find in Files	Procurar nos Ficheiros
+Find in Files Variants	Variantes da Pesquisa nos Ficheiros
+Go to Next Match	Ir para a Ocorrência Seguinte
+Go to Previous Match	Ir para a Ocorrência Anterior
+Find in Files (in a New Tab)	Procurar nos Ficheiros (numa página nova)
+Cut Matching Lines	Cortar as Linhas Correspondentes
+Copy Matching Lines	Copiar as Linhas Correspondentes
+Next	Seguinte
+In Open Files	Nos Ficheiros Abertos
+In Current File	No Ficheiro Actual
+In Folder	Na Pasta
+Activate Previous Project	Activar o Projecto Anterior
+Activate Next Project	Activar o Projecto Seguinte
+Close Project	Fechar o Projecto
+Close All Projects	Fechar Todos os Projectos
+Close Orphaned Projects	Fechar os Projectos Órfãos
+Project TODOs	POR-FAZER'es dos Projectos
+Commit	Enviar
+Staged	Preparado
+Untracked	Fora do controlo de versões
+Go to Definition	Ir para a Definição
+Go to Declaration	Ir para a Declaração
+Go to Type Definition	Ir para a Definição do Tipo
+Find Implementations	Procurar as Implementações
+Highlight	Realce
+Symbol Info	Informação do Símbolo
+Search and Go to Symbol	Procurar e Ir para o Símbolo
+Format	Formato
+Expand Selection	Expandir a Selecção
+Shrink Selection	Encolher a Selecção
+Close All Dynamic Reference Tabs	Fechar Todas as Páginas de Referência Dinâmica
+Restart LSP Server	Reiniciar o Servidor de LSP
+Restart All LSP Servers	Reiniciar Todos os Servidores de LSP
+More options	Mais opções
+Symbols	Símbolos
+Previous Document	Documento anterior
+Next Document	Documento seguinte
+Show Active Document	Mostrar documento ativo
+Show Terminal Panel	Mostrar o Painel do Terminal
+Focus Terminal Panel	Focar o Painel do Terminal
+Pipe to Terminal	Encaminhar para o Terminal
+Synchronize Terminal with Current Document	Sincronizar o Terminal com o Documento Actual
+Run Current Document	Executar o Documento Actual
+Filter Through Command...	Filtrar pelo Comando...
+External Tools	Ferramentas externas
+Last Used Views	Últimas Janelas Usadas
+Breeze Classic	Brisa Clássica
+Breeze Dark	Brisa Escura
+Breeze Light	Brisa Clara

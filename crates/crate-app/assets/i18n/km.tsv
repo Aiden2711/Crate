@@ -1,0 +1,136 @@
+F&ind:	រក ៖
+File	ឯកសារ​
+Edit	កែសម្រួល​
+View	មើល
+Go	ទៅ
+Sessions	សម័យ
+Tools	ឧបករណ៍
+Settings	ការ​កំណត់
+Help	ជំនួយ
+New	ថ្មី
+Open...	បើក...
+Open Recent	បើក​ថ្មី​ៗ​នេះ
+Clear List	ជម្រះបញ្ជី
+Save	រក្សាទុក
+Save As...	រក្សាទុកជា...
+Close	បិទ
+Close All	បិទ​ទាំងអស់
+Quit	ចេញ
+Undo	មិន​ធ្វើ​វិញ
+Redo	ធ្វើ​វិញ
+Cut	​កាត់
+Copy	​ចម្លង
+Paste	បិទភ្ជាប់
+Select All	ជ្រើស​ទាំងអស់
+Deselect	ដោះ​ជ្រើស
+Find...	រក...
+Find Next	រក​បន្ទាប់
+Find Previous	រក​មុន
+Replace...	ជំនួស...
+Replace	ជំនួស
+Replace All	ជំនួស​ទាំងអស់
+Find:	រក ៖
+Replace:	ជំនួស ៖
+Regular expression	កន្សោម​ធម្មតា
+Split Vertical	ពុះ​បញ្ឈរ
+Split Horizontal	ពុះ​ផ្ដេក
+Close Current View	បិទ​ទិដ្ឋភាព​បច្ចុប្បន្ន
+Tool Views	ទិដ្ឋភាព​របស់​របារ​ឧបករណ៍
+Documents	ឯកសារ
+Search	ស្វែងរក
+Enlarge Font	ពង្រីក​ពុម្ពអក្សរ
+Shrink Font	បង្រួញ​ពុម្ពអក្សរ
+Back	ថយ​ក្រោយ
+Forward	ទៅ​មុខ
+Bookmarks	ចំណាំ
+Reload	ផ្ទុក​ឡើងវិញ
+New Session	សម័យ​ថ្មី
+Save Session As...	រក្សាទុក​សម័យ​ជា...
+Manage Sessions...	គ្រប់គ្រង​សម័យ...
+Vi Input Mode	របៀប​បញ្ចូល VI
+Show Statusbar	បង្ហាញ​របារ​ស្ថានភាព
+Show Scrollbar Mini-Map	បង្ហាញ​​របារ​រមូរ​ផែនទី​តូច
+Plugins	កម្មវិធី​ជំនួយ​
+Crate - Advanced Text Editor	Crate - កម្មវិធី​វាយ​អត្ថបទ​កម្រិត​ខ្ពស់
+Open File...	បើក​ឯកសារ...
+Untitled	គ្មាន​ចំណង​ជើង
+Modified	បាន​កែប្រែ
+Terminal	ស្ថានីយ
+Clear	ជម្រះ
+Stop	បញ្ឈប់
+Search text	អត្ថបទ​ដែល​ត្រូវ​ស្វែងរក​សម្រាប់
+Replacement text	អត្ថបទ​ដែល​ត្រូវ​ជំនួស​ដោយ
+Unknown command: :{}	គ្មាន​ពាក្យ​បញ្ជា​បែប​នេះទេ ៖ ":{}"
+Close Document	បិទ​ឯកសារ
+Discard	បោះបង់
+Open With	បើក​ជាមួយ
+Split View	ពុះ​ទិដ្ឋភាព
+Save Session	រក្សាទុក​សម័យ
+Rename...	ប្តូរឈ្មោះ...
+Previous Split View	ទិដ្ឋភាព​​ពុះ​ពី​មុន
+Next Split View	ទិដ្ឋភាព​ពុះ​បន្ទាប់
+Move Splitter Left	ផ្លាស់​ទី​​កម្មវិធី​ពុះ​ខាង​ឆ្វេង​
+Move Splitter Right	ផ្លាស់​ទី​កម្មវិធី​ពុះ​ខាង​ស្ដាំ
+Move Splitter Up	ផ្លាស់ទី​កម្មវិធី​ពុះ​ឡើង​លើ
+Move Splitter Down	ផ្លាស់ទី​កម្មវិធី​ពុះ​ចុះក្រោម​
+Show Sidebars	បង្ហាញ​របារ​ចំហៀង
+Show {}	បង្ហាញ {}
+Main Toolbar	របារ​ឧបករណ៍​មេ
+Overwrite Mode	របៀប​សរសេរ​ជាន់​លើ
+Read Only Mode	របៀប​បាន​តែ​អាន
+Find Variants	រក​ផ្សេងៗ​គ្នា
+Block Selection Mode	របៀប​ជ្រើស​រើស​បណ្តុំ
+Toggle Comment	បិទ/បើក​មតិយោបល់
+Join Lines	ត​បន្ទាត់
+Clean Indentation	សម្អាត​ការ​ចូល​បន្ទាត់
+Apply Word Wrap	អនុវត្ត​ការ​រុំពាក្យ
+Borders	ស៊ុម
+Code Folding	ផ្នត់​កូដ
+Select to Matching Bracket	ជ្រើស​ទៅ​តង្កៀប​ដែល​ដូច
+Mode	របៀប
+Highlighting	ការ​​រំលេច
+Indentation	ការ​ចូល​បន្ទាត់
+Encoding	ការ​អ៊ិនកូដ
+Add Byte Order Mark (BOM)	បន្ថែម​ការ​សម្គាល់​លំដាប់​បៃ (BOM)
+End of Line	ចុង​បន្ទាត់
+Scripts	ស្គ្រីប
+Switch to Command Line	ប្ដូរ​ទៅ​បន្ទាត់​ពាក្យបញ្ជា
+Invoke Code Completion	ហៅ​ការ​បំពេញ​កូដ
+Word Completion	ការ​បំពេញ​ពាក្យ
+Spelling	អក្ខរាវិរុទ្ធ
+Delete	លុប
+Properties	លក្ខណៈ​សម្បត្តិ
+Normal	ធម្មតា
+Find Selected	រក​អ្វី​ដែល​បាន​ជ្រើស
+Find Selected Backwards	រក​អ្វី​ដែល​បាន​ជ្រើស​ថយក្រោយ
+Uppercase	អក្សរធំ
+Lowercase	អក្សរ​តូច
+Capitalize	សរសេរ​ជា​អក្សរ​ធំ
+Dynamic Word Wrap Indicators	ទ្រនិច​បង្ហាញ​រុំ​ពាក្យ​ថាមវន្ត​
+Static Word Wrap	ការ​រុំ​ពាក្យឋិតិវន្ត
+Show Static Word Wrap Marker	បង្ហាញសញ្ញា​សម្គាល់​រុំពាក្យ​ឋិតិវន្ត
+Show Icon Border	បង្ហាញ​ស៊ុម​រូប​តំណាង
+Show Line Numbers	បង្ហាញ​លេខ​បន្ទាត់
+Show Scrollbar Marks	បង្ហាញ​សញ្ញា​សម្គាល់​របារ​រមូរ
+Show Folding Markers	បង្ហាញ​សញ្ញា​​សម្គាល់​ការ​បត់
+Fold Toplevel Nodes	វេញ​ថ្នាំង​កម្រិត​កំពូល
+Unfold Toplevel Nodes	ត្រដាង​ថ្នាំង​កម្រិត​កំពូល
+Clear All Bookmarks	សម្អាត​ចំណាំ​ទាំងអស់
+Plain text	អត្ថបទ​ធម្មតា
+Whole words	ពាក្យ​ទាំងមូល
+Escape sequences	លំដាប់​គេច
+Find All	រក​ទាំងអស់
+Full Screen Mode	​របៀប​ពេញ​អេក្រង់
+Show Menubar	បង្ហាញ​របារ​ម៉ឺនុយ
+{} Handbook	សៀវភៅ​ដៃ {}
+What's This?	នេះ​ជា​អ្វី ?
+About {}	អំពី {}
+About KDE	អំពី KDE
+Print Preview	មើល​មុន​បោះពុម្ព
+Default	លំនាំដើម
+Toolbars Shown	បានបង្ហាញ​របារ​ឧបករណ៍
+Go to Next Match	ទៅកាន់​ការ​ផ្គូផ្គង​បន្ទាប់
+Go to Previous Match	ទៅកាន់​ការ​ផ្គូផ្គង​មុន
+Pipe to Terminal	បង្ហូរ​ទៅ​ស្ថានីយ
+Synchronize Terminal with Current Document	ធ្វើ​សម​កាល​​កម្ម​ស្ថានីយ​ជាមួយ​នឹង​​ឯកសារ​បច្ចុប្បន្ន
+All	ទាំងអស់

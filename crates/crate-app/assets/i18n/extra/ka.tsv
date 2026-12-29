@@ -1,0 +1,49 @@
+Start LSP Server	LSP სერვერის გაშვება
+Stop LSP Server	LSP სერვერის გაჩერება
+Load Plugins from ./plugins	დამატებების ჩატვირთვა ./plugins-დან
+Breeze Dark Color Scheme	Breeze-ის მუქი ფერთა სქემა
+No diagnostics	დიაგნოსტიკა არ არის
+No symbols	სიმბოლოები არ არის
+No changes	ცვლილებები არ არის
+Not a Git repository	არ არის Git რეპოზიტორი
+No .kateproject in this folder	ამ საქაღალდეში .kateproject არ არის
+File name, or :line	ფაილის სახელი ან :ხაზი
+Run a shell command	გარსის ბრძანების შესრულება
+Regex error: {}	რეგულარული გამოსახულების შეცდომა: {}
+Could not save settings: {}	პარამეტრები ვერ შეინახა: {}
+Save failed: {}	შენახვა ვერ მოხერხდა: {}
+Saved {}	შენახულია: {}
+Opened {}	გაიხსნა: {}
+Open failed: {}	გახსნა ვერ მოხერხდა: {}
+Copied {} chars	დაკოპირებული სიმბოლოები: {}
+Line {}	ხაზი {}
+LSP connected: {}	LSP დაკავშირდა: {}
+LSP diagnostics: {}	LSP დიაგნოსტიკა: {}
+LSP exited: {}	LSP დასრულდა: {}
+New document	ახალი დოკუმენტი
+Saved {} file(s)	შენახული ფაილები: {}
+Saved {} file(s). Not saved: {}	შენახული ფაილები: {}. ვერ შეინახა: {}
+{}: no file name yet, use Save As	{}: ფაილს სახელი ჯერ არ აქვს, გამოიყენეთ „შენახვა როგორც“
+{} document(s) with unsaved changes were kept open	შეუნახავი ცვლილებების გამო ღიად დარჩენილი დოკუმენტები: {}
+Saved session {}	სესია შენახულია: {}
+Session save failed: {}	სესიის შენახვა ვერ მოხერხდა: {}
+Could not open {}: {}	ვერ გაიხსნა {}: {}
+Replaced {} occurrence(s)	შესრულებული ჩანაცვლებები: {}
+Replace error: {}	ჩანაცვლების შეცდომა: {}
+Found {} match(es)	ნაპოვნი დამთხვევები: {}
+Search error: {}	ძებნის შეცდომა: {}
+Bookmark added at line {}	სანიშნი დაემატა ხაზზე {}
+Bookmark removed at line {}	სანიშნი წაიშალა ხაზიდან {}
+Vi Mode ON (NORMAL)	Vi რეჟიმი ჩართულია (ჩვეულებრივი)
+Vi Mode OFF	Vi რეჟიმი გამორთულია
+Plugin {}: {}	დამატება {}: {}
+enabled	ჩართულია
+disabled	გამორთულია
+Loaded {} external plugin(s) from {}	ჩატვირთული გარე დამატებები: {} ({}-დან)
+Loaded {}; {} error(s): {}	ჩაიტვირთა: {}; შეცდომები: {}: {}
+LSP stopped	LSP გაჩერდა
+Starting {}...	ეშვება {}...
+No default LSP configured for {}	{}-სთვის LSP სერვერი არ არის გამართული
+Stopped running shell command	ბრძანება გაჩერდა
+Loaded session ({} file(s))	სესია ჩაიტვირთა (ფაილები: {})
+Session load failed: {}	სესიის ჩატვირთვა ვერ მოხერხდა: {}

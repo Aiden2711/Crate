@@ -1,0 +1,263 @@
+F&ind:	Tìm:
+Search...	Tìm kiếm...
+File	Tệp
+Edit	Sửa
+Selection	Chọn
+View	Xem
+Go	Đi
+Projects	Dự án
+LSP Client	Trình khách LSP
+Sessions	Phiên
+Tools	Công cụ
+Settings	Thiết lập
+Help	Trợ giúp
+New	Tạo
+Open...	Mở...
+Open Recent	Mở gần đây
+Clear List	Làm trống danh sách
+Save	Lưu
+Save As...	Lưu thành...
+Close	Đóng
+Close All	Đóng hết
+Quit	Thoát
+Undo	Đảo ngược
+Redo	Làm lại
+Cut	Cắt
+Copy	Chép
+Paste	Dán
+Select All	Chọn tất cả
+Deselect	Bỏ chọn
+Find...	Tìm...
+Find Next	Tìm về sau
+Find Previous	Tìm về trước
+Replace...	Thay thế...
+Replace	Thay thế
+Replace All	Thay thế hết
+Find:	Tìm:
+Replace:	Thay thế:
+Match case	Phân biệt hoa/thường
+Regular expression	Biểu thức chính quy
+Search in Files	Tìm trong các tệp
+Split Vertical	Chia dọc
+Split Horizontal	Chia ngang
+Close Current View	Đóng khung xem hiện tại
+Tool Views	Khung xem công cụ
+Documents	Tài liệu
+Project	Dự án
+Symbol Outline	Biên dạng kí hiệu
+Output	Đầu ra
+Diagnostics	Chẩn đoán
+Search	Tìm kiếm
+Enlarge Font	Tăng cỡ phông chữ
+Shrink Font	Giảm cỡ phông chữ
+Quick Open	Mở nhanh
+Previous Tab	Thẻ trước
+Next Tab	Thẻ sau
+Back	Lùi
+Forward	Tiến
+Bookmarks	Dấu nhớ
+Open Folder...	Mở thư mục...
+Reload	Tải lại
+New Session	Phiên mới
+Save Session As...	Lưu phiên thành...
+Manage Sessions...	Quản lí phiên...
+Vi Input Mode	Chế độ nhập Vi
+Show Statusbar	Hiện thanh trạng thái
+Show Scrollbar Mini-Map	Hiện bản đồ nhỏ ở thanh cuộn
+Plugins	Phần cài cắm
+Welcome Page	Trang chào mừng
+Welcome	Chào mừng
+Welcome to Crate	Chào mừng đến với Crate
+Crate - Advanced Text Editor	Crate - Trình biên tập văn bản nâng cao
+New File	Tệp mới
+Open File...	Mở tệp...
+Recent Documents and Projects	Tài liệu và dự án gần đây
+No recent documents or projects	Không có tài liệu hay dự án nào gần đây
+Saved Sessions	Phiên đã lưu
+No saved sessions	Không có phiên nào đã lưu
+Visit homepage	Xem trang nhà
+Get involved	Tham gia
+Read handbook	Đọc sổ tay
+Untitled	Không tên
+Line	Dòng
+Column	Cột
+Modified	Đã chỉnh sửa
+Terminal	Dòng lệnh
+Clear	Làm trống
+Stop	Dừng
+Search text	Văn bản để tìm kiếm
+Replacement text	Văn bản dùng để thay thế
+Unknown command: :{}	Không có lệnh: ":{}"
+The document "{}" has been modified. Do you want to save your changes or discard them?	Tài liệu "{}" đã bị chỉnh sửa. Bạn muốn lưu các thay đổi hay loại bỏ chúng?
+Close Document	Đóng tài liệu
+Discard	Loại bỏ
+Cancel	Huỷ
+Open With	Mở bằng
+Split View	Khung xem chia
+Sidebar Buttons	Nút thanh bên
+Focus Toolview	Nhắm vào khung xem công cụ
+Go to Previous Location	Đi đến vị trí trước
+Go to Next Location	Đi đến vị trí sau
+Recent Sessions	Phiên gần đây
+All Sessions	Tất cả các phiên
+Save Session	Lưu phiên
+Window Color Scheme	Quy hoạch màu của cửa sổ
+Show Tabs	Hiện các thẻ
+Show Path in Titlebar	Hiện đường dẫn ở thanh tiêu đề
+Show Navigation Bar	Hiện thanh điều hướng
+Rename...	Đổi tên...
+Delete	Xoá
+Compare	So sánh
+Copy Location	Chép địa điểm
+Open Containing Folder	Mở thư mục chứa
+Properties	Thuộc tính
+Previous Split View	Khung xem chia trước
+Next Split View	Khung xem chia sau
+Left Split View	Khung xem chia trái
+Right Split View	Khung xem chia phải
+Upward Split View	Khung xem chia trên
+Downward Split View	Khung xem chia dưới
+Move Document to New Vertical Split	Di chuyển tài liệu đến khung xem chia dọc mới
+Move Document to New Horizontal Split	Di chuyển tài liệu đến khung xem chia ngang mới
+Toggle Orientation	Đổi hướng chia
+Close Inactive Views	Đóng các khung xem bất hoạt
+Hide Inactive Views	Ẩn các khung xem bất hoạt
+Move Splitter Left	Di chuyển phần chia sang trái
+Move Splitter Right	Di chuyển phần chia sang phải
+Move Splitter Up	Di chuyển phần chia lên trên
+Move Splitter Down	Di chuyển phần chia xuống dưới
+Show Sidebars	Hiện các thanh bên
+Hide All Tool Views	Ẩn tất cả các khung xem công cụ
+Show {}	Hiện {}
+Show {} Button	Hiện nút {}
+Focus {}	Nhắm vào {}
+Main Toolbar	Thanh công cụ chính
+Hamburger Menu Toolbar	Thanh công cụ trình đơn bánh thịt băm
+Quick Fix	Sửa nhanh
+Other Application...	Ứng dụng khác...
+Copy as HTML	Chép thành HTML
+Swap with Clipboard Contents	Hoán đổi với nội dung bảng nháp
+Clipboard History Paste	Dán lịch sử bảng nháp
+Input Modes	Chế độ nhập
+Overwrite Mode	Chế độ ghi đè
+Read Only Mode	Chế độ chỉ đọc
+Find Variants	Tìm khác
+Block Selection Mode	Chế độ bôi đen khối
+Toggle Comment	Bật/tắt chú thích
+Join Lines	Nối dòng
+Capitalization	Viết hoa
+Clean Indentation	Xoá hết thụt lề
+Format Indentation	Định dạng thụt lề
+Apply Word Wrap	Áp dụng bọc từ
+Add Caret above Cursor	Thêm dấu nháy ở trên con trỏ
+Add Caret below Cursor	Thêm dấu nháy ở dưới con trỏ
+Add Cursors to Line Ends	Thêm các con trỏ vào cuối các dòng
+Find and Select Next Occurrence	Tìm và bôi đen lần xuất hiện tiếp theo
+Find and Select All Occurrences	Tìm và bôi đen tất cả các lần xuất hiện
+Reset Font Size	Đặt lại cỡ phông chữ
+Word Wrap	Bọc từ
+Borders	Viền
+Code Folding	Gập mã
+Auto Reload Document	Tự động tải lại tài liệu
+Show Non-Printable Spaces	Hiện các dấu cách không in được
+Go to Previous Editing Location	Đi đến vị trí sửa trước
+Go to Next Editing Location	Đi đến vị trí sửa sau
+Go to Previous Modified Line	Đi đến dòng bị chỉnh sửa, trước
+Go to Next Modified Line	Đi đến dòng bị chỉnh sửa, sau
+Go to Matching Bracket	Đi đến dấu ngoặc cùng cặp
+Select to Matching Bracket	Bôi đen đến dấu ngoặc cùng cặp
+Mode	Chế độ
+Highlighting	Tô sáng
+Indentation	Thụt lề
+Encoding	Mã hoá
+Add Byte Order Mark (BOM)	Thêm chỉ dấu thứ tự byte (BOM)
+End of Line	Cuối dòng
+Scripts	Kịch bản
+Switch to Command Line	Chuyển sang Dòng lệnh
+Invoke Code Completion	Gọi hoàn tất mã
+Word Completion	Hoàn tất từ
+Spelling	Đánh vần
+Editor Color Theme	Chủ đề màu trình biên tập
+Switch to Next Input Mode	Chuyển sang chế độ nhập sau
+Normal	Thường
+Find Selected	Tìm phần bôi đen
+Find Selected Backwards	Tìm phần bôi đen, ngược lại
+Uppercase	Viết hoa
+Lowercase	Viết thường
+Capitalize	Viết hoa đầu
+Dynamic Word Wrap Indicators	Chỉ dấu bọc từ động
+Static Word Wrap	Bọc từ tĩnh
+Show Static Word Wrap Marker	Hiện chỉ dấu bọc từ tĩnh
+Show Icon Border	Hiện viền biểu tượng
+Show Line Numbers	Hiện số thứ tự dòng
+Show Scrollbar Marks	Hiện chỉ dấu ở thanh cuộn
+Show Folding Markers	Hiện chỉ dấu gập
+Toggle Current Node	Gập/mở nút hiện tại
+Toggle Contained Nodes	Gập/mở các nút bên trong
+Fold Toplevel Nodes	Gập các nút ở cấp đầu
+Unfold Toplevel Nodes	Mở các nút ở cấp đầu
+Clear All Bookmarks	Xoá hết các dấu nhớ
+Mode:	Chế độ:
+Plain text	Văn bản thuần
+Whole words	Cả từ
+Escape sequences	Chuỗi chuyển dịch
+Find All	Tìm tất cả
+Full Screen Mode	Chế độ toàn màn hình
+Show Menubar	Hiện thanh trình đơn
+{} Handbook	Sổ tay {}
+What's This?	Đây là cái gì?
+Donate	Quyên góp
+About {}	Về {}
+About KDE	Về KDE
+Print Preview	Xem thử bản in
+Default	Mặc định
+Toolbars Shown	Hiện thanh công cụ
+Find Action...	Tìm hành động...
+Find in Files	Tìm trong các tệp
+Find in Files Variants	Tìm khác trong các tệp
+Go to Next Match	Đi đến phần khớp sau
+Go to Previous Match	Đi đến phần khớp trước
+Find in Files (in a New Tab)	Tìm trong các tệp (trong thẻ mới)
+Cut Matching Lines	Cắt các dòng khớp
+Copy Matching Lines	Chép các dòng khớp
+Next	Tiếp
+In Open Files	Trong các tệp đang mở
+In Current File	Trong tệp hiện tại
+In Folder	Trong thư mục
+Activate Previous Project	Kích hoạt dự án trước
+Activate Next Project	Kích hoạt dự án sau
+Close Project	Đóng dự án
+Close All Projects	Đóng tất cả các dự án
+Close Orphaned Projects	Đóng các dự án mồ côi
+Project TODOs	TODO của dự án
+Commit	Chuyển giao
+Staged	Được chấp nhận
+Untracked	Chưa theo dõi
+Go to Definition	Đi đến định nghĩa
+Go to Declaration	Đi đến khai báo
+Go to Type Definition	Đi đến định nghĩa kiểu
+Find Implementations	Tìm phần thi hành
+Highlight	Tô sáng
+Symbol Info	Thông tin kí hiệu
+Search and Go to Symbol	Tìm và đi đến kí hiệu
+Format	Định dạng
+Expand Selection	Mở rộng phần chọn
+Shrink Selection	Thu gọn phần chọn
+Close All Dynamic Reference Tabs	Đóng tất cả các thẻ tham chiếu động
+Restart LSP Server	Khởi động lại trình chủ LSP
+Restart All LSP Servers	Khởi động lại tất cả các trình chủ LSP
+More options	Lựa chọn thêm
+Symbols	Kí hiệu
+Close Other	Đóng các tài liệu khác
+Previous Document	Tài liệu trước
+Next Document	Tài liệu sau
+Show Active Document	Hiện tài liệu hoạt động
+Show Terminal Panel	Hiện bảng "Dòng lệnh"
+Focus Terminal Panel	Nhắm vào bảng "Dòng lệnh"
+Pipe to Terminal	Gửi qua dòng lệnh
+Synchronize Terminal with Current Document	Đồng bộ hoá dòng lệnh với tài liệu hiện tại
+Run Current Document	Chạy tài liệu hiện tại
+Filter Through Command...	Lọc lệnh...
+External Tools	Công cụ bên ngoài
+Last Used Views	Khung xem dùng gần nhất
+All	Tất cả

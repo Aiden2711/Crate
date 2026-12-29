@@ -1,0 +1,52 @@
+Go to Line...	Téigh go Líne...
+Toggle Bookmark	Scoránaigh an leabharmharc
+Start LSP Server	Tosaigh an freastalaí LSP
+Stop LSP Server	Stop an freastalaí LSP
+Load Plugins from ./plugins	Luchtaigh breiseáin ó ./plugins
+Breeze Dark Color Scheme	Scéim dhathanna dhorcha Breeze
+Show Scrollbar Mini-Map	Taispeáin mionléarscáil ar an scrollbharra
+No diagnostics	Gan diagnóisic
+No symbols	Gan siombailí
+No changes	Gan athruithe
+Not a Git repository	Ní stór Git é
+No .kateproject in this folder	Níl .kateproject san fhillteán seo
+File name, or :line	Ainm comhaid, nó :líne
+Run a shell command	Rith ordú blaoisce
+Regex error: {}	Earráid i slonn ionadaíochta: {}
+Could not save settings: {}	Níorbh fhéidir na socruithe a shábháil: {}
+Save failed: {}	Theip ar shábháil: {}
+Saved {}	Sábháilte: {}
+Opened {}	Oscailte: {}
+Open failed: {}	Theip ar oscailt: {}
+Copied {} chars	Carachtair chóipeáilte: {}
+Line {}	Líne {}
+LSP connected: {}	LSP ceangailte: {}
+LSP diagnostics: {}	Diagnóisic LSP: {}
+LSP exited: {}	Scoir LSP: {}
+New document	Cáipéis nua
+Saved {} file(s)	Comhaid sábháilte: {}
+Saved {} file(s). Not saved: {}	Comhaid sábháilte: {}. Gan sábháil: {}
+{}: no file name yet, use Save As	{}: gan ainm comhaid fós, úsáid "Sábháil Mar"
+{} document(s) with unsaved changes were kept open	Cáipéisí le hathruithe gan sábháil a fágadh ar oscailt: {}
+Saved session {}	Seisiún sábháilte: {}
+Session save failed: {}	Theip ar shábháil an tseisiúin: {}
+Could not open {}: {}	Níorbh fhéidir {} a oscailt: {}
+Replaced {} occurrence(s)	Ionadaíochtaí déanta: {}
+Replace error: {}	Earráid ionadaíochta: {}
+Found {} match(es)	Meaitseálacha aimsithe: {}
+Search error: {}	Earráid chuardaigh: {}
+Bookmark added at line {}	Leabharmharc curtha ag líne {}
+Bookmark removed at line {}	Leabharmharc bainte de líne {}
+Vi Mode ON (NORMAL)	Mód Vi ar siúl (GNÁTH)
+Vi Mode OFF	Mód Vi múchta
+Plugin {}: {}	Breiseán {}: {}
+enabled	cumasaithe
+disabled	díchumasaithe
+Loaded {} external plugin(s) from {}	Breiseáin sheachtracha luchtaithe: {} (ó {})
+Loaded {}; {} error(s): {}	Luchtaithe: {}; earráidí: {}: {}
+LSP stopped	LSP stoptha
+Starting {}...	{} á thosú...
+No default LSP configured for {}	Níl freastalaí LSP cumraithe do {}
+Stopped running shell command	Ordú stoptha
+Loaded session ({} file(s))	Seisiún luchtaithe (comhaid: {})
+Session load failed: {}	Theip ar luchtú an tseisiúin: {}

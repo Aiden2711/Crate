@@ -1,0 +1,318 @@
+F&ind:	Meklēt:
+Search...	Meklēt...
+File	Datne
+Edit	Rediģēt
+Selection	Atlase
+View	Skats
+Go	Iet
+Projects	Projekti
+LSP Client	LSP klients
+Sessions	Sesijas
+Tools	Rīki
+Settings	Iestatījumi
+Help	Palīdzība
+New	Jauns
+Open...	Atvērt...
+Open Recent	Atvērt nesenu
+Clear List	Notīrīt sarakstu
+Save	Saglabāt
+Save As...	Saglabāt kā...
+Save All	Saglabāt visu
+Close	Aizvērt
+Close All	Aizvērt visus
+Quit	Iziet
+Undo	Atsaukt
+Redo	Atatsaukt
+Cut	Izgriezt
+Copy	Kopēt
+Paste	Ielīmēt
+Select All	Atlasīt visu
+Deselect	Noņemt atlasi
+Find...	Meklēt...
+Find Next	Meklēt nākamo
+Find Previous	Meklēt iepriekšējo
+Replace...	Aizvietot...
+Replace	Aizvietot
+Replace All	Aizvietot visus
+Find:	Meklēt:
+Replace:	Aizvietot:
+Match case	Reģistrjutīgs
+Regular expression	Regulārā izteiksme
+Search in Files	Meklēt datnēs
+Split Vertical	Dalīt vertikāli
+Split Horizontal	Dalīt horizontāli
+Close Current View	Aizvērt aktīvo skatu
+Tool Views	Rīku skati
+Documents	Dokumenti
+Project	Projekts
+Symbol Outline	Simbolu kopskats
+Output	Izvade
+Diagnostics	Diagnostika
+Search	Meklēt
+Enlarge Font	Palielināt fontu
+Shrink Font	Samazināt fontu
+Quick Open	Ātrā atvēršana
+Go to Line...	Iet uz rindu...
+Previous Tab	Iepriekšējā cilne
+Next Tab	Nākamā cilne
+Back	Atpakaļ
+Forward	Uz priekšu
+Bookmarks	Grāmatzīmes
+Toggle Bookmark	Ievietot/izņemt grāmatzīmi
+Open Folder...	Atvērt mapi...
+Reload	Pārlādēt
+New Session	Jauna sesija
+Save Session As...	Saglabāt sesiju kā...
+Manage Sessions...	Pārvaldīt sesijas...
+Vi Input Mode	„Vi“ ievades režīms
+Show Statusbar	Rādīt statusa joslu
+Show Scrollbar Mini-Map	Rādīt ritjoslas minikarti
+Plugins	Spraudņi
+Welcome Page	Sākuma lapa
+Welcome	Laipni lūdzam!
+Welcome to Crate	Laipni lūdzam „Crate“!
+Crate - Advanced Text Editor	„Crate“ — jaudīgs teksta redaktors
+New File	Jauna datne
+Open File...	Atvērt datni...
+Recent Documents and Projects	Nesenie dokumenti un projekti
+No recent documents or projects	Nav neseno dokumentu un projektu
+Saved Sessions	Saglabātās sesijas
+No saved sessions	Nav saglabātu sesiju
+Visit homepage	Apmeklēt mājaslapu
+Get involved	Iesaistīties
+Read handbook	Lasīt rokasgrāmatu
+Show the welcome page for new windows	Jaunajiem logiem rādīt sākuma lapu
+Untitled	Nenosaukts
+Line	Rinda
+Column	Kolonna
+Modified	Mainīts
+Terminal	Terminālis
+Clear	Notīrīt
+Stop	Apturēt
+Search text	Meklējamais teksts
+Replacement text	Aizvietošanas teksts
+Unknown command: :{}	Nav tādas komandas: „:{}“
+The document "{}" has been modified. Do you want to save your changes or discard them?	Dokuments „{}“ ir mainīts. Vai vēlaties izmaiņas saglabāt vai tās atmest?
+Close Document	Aizvērt dokumentu
+Discard	Atmest
+Cancel	Atcelt
+New Window	Jauns logs
+Open With	Atvērt ar
+Reload All	Pārlādēt visu
+Close Other	Aizvērt pārējos
+Close Orphaned	Aizvērt bāreņus
+Close Window	Aizvērt logu
+File Actions	Datnes darbības
+Split View	Dalīt skatu
+Sidebar Buttons	Sānu joslas pogas
+Focus Toolview	Fokusēties uz rīku skatu
+Windows	Logi
+Go to Previous Location	Iet uz iepriekšējo vietu
+Go to Next Location	Iet uz nākamo vietu
+Recent Sessions	Nesenās sesijas
+All Sessions	Visas sesijas
+Save Session	Saglabāt sesiju
+Diagnostics View	Diagnostikas skats
+Window Color Scheme	Loga krāsu shēma
+Show Tabs	Rādīt cilnes
+Show Path in Titlebar	Virsrakstjoslā rādīt ceļu
+Show Navigation Bar	Rādīt navigācijas joslu
+Rename...	Pārdēvēt...
+Delete	Dzēst
+Compare	Salīdzināt
+Copy Location	Kopēt atrašanās vietu
+Copy Filename	Kopēt datnes nosaukumu
+Open Containing Folder	Atvērt saturošu mapi
+Properties	Īpašības
+Previous Split View	Iepriekšējais dalītais skats
+Next Split View	Nākamais dalītais skats
+Left Split View	Kreisais dalītais skats
+Right Split View	Labais dalītais skats
+Upward Split View	Augšējais dalītais skats
+Downward Split View	Apakšējais dalītais skats
+Move Document to New Vertical Split	Pārvietot dokumentu uz jaunu vertikālo dalījumu
+Move Document to New Horizontal Split	Pārvietot dokumentu uz jaunu horizontālo dalījumu
+Toggle Orientation	Pārslēgt orientāciju
+Close Inactive Views	Aizvērt neaktīvos skatus
+Hide Inactive Views	Paslēpt neaktīvos skatus
+Toggle Scroll Synchronization	Pārslēgt ritināšanas sinhronizāciju
+Move Splitter Left	Pārvietot sadalītāju pa kreisi
+Move Splitter Right	Pārvietot sadalītāju pa labi
+Move Splitter Up	Pārvietot sadalītāju augšup
+Move Splitter Down	Pārvietot sadalītāju lejup
+Show Sidebars	Rādīt sānu joslas
+Hide All Tool Views	Slēpt visus rīku skatus
+Show {}	Rādīt „{}“
+Show {} Button	Rādīt „{}“ pogu
+Focus {}	Fokusēties uz „{}“
+Main Toolbar	Galvenā rīkjosla
+Hamburger Menu Toolbar	Hamburgera izvēlnes rīkjosla
+Quick Fix	Ātrais labojums
+Next Item	Nākamais vienums
+Previous Item	Iepriekšējais vienums
+Clear Diagnostics Filter	Notīrīt diagnostikas filtru
+Show Hover Info	Rādīt informāciju zem peles rādītāja
+All	Viss
+Errors	Kļūdas
+Warnings	Brīdinājumi
+Filter...	Filtrēt...
+Other Application...	Cita lietotne...
+Save As with Encoding...	Saglabāt kā ar kodējumu...
+Save Copy As...	Saglabāt kopiju kā...
+Print/Export	Drukāt/eksportēt
+Copy as HTML	Kopēt kā HTML
+Copy File Location	Kopēt datnes atrašanās vietu
+Paste From File	Ielīmēt no datnes
+Swap with Clipboard Contents	Nomainīt pret starpliktuves saturu
+Clipboard History Paste	Starpliktuves vēstures ielīmēšana
+Input Modes	Ievades režīmi
+Overwrite Mode	Pārrakstīšanas režīms
+Read Only Mode	Tikai lasīšanas režīms
+Find Variants	Atrast variantus
+Block Selection Mode	Bloka atlasīšanas režīms
+Toggle Comment	Pārslēgt komentāru
+Join Lines	Savienot rindas
+Capitalization	Lielie un mazie burti
+Clean Indentation	Izņemt atkāpi
+Convert Indentation to Spaces	Atkāpes pārveidot par atstarpēm
+Convert Indentation to Tabs	Atkāpes pārveidot par tabulatoriem
+Format Indentation	Formatēt atkāpes
+Align On...	Līdzināt pie...
+Apply Word Wrap	Pielietot teksta aplaušanu
+Add Caret above Cursor	Pievienot navigācijas kursoru virs kursora
+Add Caret below Cursor	Pievienot navigācijas kursoru zem kursora
+Add Cursors to Line Ends	Rindu beigām pievienot kursoru
+Find and Select Next Occurrence	Atrast un atlasīt nākamo atkārtošanas vietu
+Find and Select All Occurrences	Atrast un atlasīt visu atrasto tekstu
+Reset Font Size	Atstatīt fonta izmēru
+Word Wrap	Vārdu aplaušana
+Borders	Malas
+Code Folding	Koda sakļaušana
+Auto Reload Document	Automātiski pārlādēt dokumentu
+Show Non-Printable Spaces	Rādīt nedrukājamās atstarpes
+Force RTL Direction	Piespiest virzienu no labās uz kreiso
+Go to Previous Editing Location	Iet uz iepriekšējo rediģēšanas vietu
+Go to Next Editing Location	Iet uz nākamo rediģēšanas vietu
+Go to Previous Modified Line	Iet uz iepriekšējo mainīto rindu
+Go to Next Modified Line	Iet uz nākamo mainīto rindu
+Go to Matching Bracket	Iet uz atbilstošo iekavu
+Select to Matching Bracket	Atlasīt līdz atbilstošajai iekavai
+Mode	Režīms
+Highlighting	Izcelšana
+Indentation	Atkāpes
+Encoding	Kodējums
+Add Byte Order Mark (BOM)	Pievienot baitu secības marķieri (BOM)
+End of Line	Rindas beigas
+Scripts	Skripti
+Switch to Command Line	Pārslēgties uz komandrindu
+Invoke Code Completion	Pielietot koda pabeigšanu
+Word Completion	Vārdu pabeigšana
+Spelling	Pareizrakstība
+Text to Speech	Teksta izrunāšana
+Editor Color Theme	Redaktora krāsu motīvs
+Export as HTML...	Eksportēt kā HTML...
+Switch to Next Input Mode	Pārslēgties uz nākamo ievades režīmu
+Normal	Normāls
+Find Selected	Meklēt izvēlēto
+Find Selected Backwards	Meklēt izvēlēto pretējā virzienā
+Uppercase	Lielie burti
+Lowercase	Mazie burti
+Capitalize	Lielais sākumburts
+Dynamic Word Wrap Indicators	Dinamiskās teksta aplaušanas indikatori
+Static Word Wrap	Statiskā teksta aplaušana
+Show Static Word Wrap Marker	Rādīt statiskās teksta aplaušanas marķierus
+Show Icon Border	Rādīt ikonu joslu
+Show Line Numbers	Rādīt rindu numurus
+Show Scrollbar Marks	Rādīt ritjoslas iezīmes
+Show Folding Markers	Rādīt sakļaušanas marķierus
+Toggle Current Node	Pārslēgties starp pašreizējiem mezgliem
+Toggle Contained Nodes	Pārslēgties starp saturošajiem mezgliem
+Fold Toplevel Nodes	Sakļaut augšējā līmeņa mezglus
+Unfold Toplevel Nodes	Izvērst augšējā līmeņa mezglus
+Clear All Bookmarks	Attīrīt visas grāmatzīmes
+Mode:	Režīms:
+Plain text	Vienkāršs teksts
+Whole words	Veseli vārdi
+Escape sequences	Atsoļa virknes
+Find All	Meklēt visu
+Full Screen Mode	Pilnekrāna režīms
+Application Style	Programmas stils
+Show Menubar	Rādīt izvēļņu joslu
+Configure Language...	Konfigurēt valodu...
+Configure Keyboard Shortcuts...	Konfigurēt tastatūras saīsnes...
+Configure Toolbars...	Konfigurēt rīkjoslas...
+Configure {}...	Konfigurēt {}...
+{} Handbook	„{}“ rokasgrāmata
+What's This?	Kas tas ir?
+Report Bug...	Ziņot par kļūdu...
+Donate	Ziedot
+About {}	Par „{}“
+About KDE	Par KDE
+Print...	Drukāt...
+Print Preview	Drukas priekšskatījums
+Default	Noklusētais
+Toolbars Shown	Parādītās rīkjoslas
+Find Action...	Atrast darbību...
+Find in Files	Meklēt datnēs
+Find in Files Variants	Meklēšanas datnēs varianti
+Go to Next Match	Iet uz nākamo atbilsmi
+Go to Previous Match	Iet uz iepriekšējo atbilsmi
+Find in Files (in a New Tab)	Meklēt datnēs (jaunā cilnē)
+Cut Matching Lines	Griezt atbilstošās rindas
+Copy Matching Lines	Kopēt atrastās rindas
+Next	Nākamais
+Replace Checked	Aizstāt atzīmētos
+In Open Files	Atvērtajās datnēs
+In Current File	Pašreizējā datnē
+In Folder	Mapē
+Activate Previous Project	Aktivizēt iepriekšējo projektu
+Activate Next Project	Aktivizēt nākamo projektu
+Close Project	Aizvērt projektu
+Close All Projects	Aizvērt visus projektus
+Close Orphaned Projects	Aizvērt projektus, kas vairs nav diskā
+Project TODOs	Projekta uzdevumi
+External Tools	Ārējie rīki
+Commit	Iesniegt
+Staged	Sagatavots
+Untracked	Neizsekots
+Go to Definition	Iet uz definīciju
+Go to Declaration	Iet uz deklarāciju
+Go to Type Definition	Iet uz tipa definīciju
+Find Implementations	Meklēt implementācijas
+Highlight	Izcelt
+Symbol Info	Simbola informācija
+Search and Go to Symbol	Meklēt un iet uz simbolu
+Format	Formatēt
+Expand Selection	Izvērst atlasīto
+Shrink Selection	Samazināt atlasīto
+Close All Dynamic Reference Tabs	Aizvērt visas dinamiskās atsauces cilnes
+Restart LSP Server	Pārstartēt LSP serveri
+Restart All LSP Servers	Pārstartēt visus LSP serverus
+More options	Vairāk opciju
+Symbols	Simboli
+Previous Document	Iepriekšējais dokuments
+Next Document	Nākamais dokuments
+Show Active Document	Rādīt aktīvo dokumentu
+Show Terminal Panel	Rādīt termināļa paneli
+Focus Terminal Panel	Fokusēt termināļa paneli
+Split Terminal Vertically	Sadalīt termināli vertikāli
+Split Terminal Horizontally	Sadalīt termināli horizontāli
+New Terminal Tab	Jauna termināļa cilne
+Pipe to Terminal	Novadīt uz termināli
+Synchronize Terminal with Current Document	Sinhronizēt termināli ar aktīvo dokumentu
+Run Current Document	Palaist pašreizējo dokumentu
+Filter Through Command...	Filtrēt caur komandu...
+Last Used Views	Pēdējie izmantotie skati
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Tab	Tab
+Ins	Ins
+Space	Atstarpe
+Left	Pa kreisi
+Right	Pa labi
+Up	Uz augšu
+Down	Uz leju
+Breeze Classic	„Breeze“ klasiskais
+Breeze Dark	„Breeze“ tumšais
+Breeze Light	„Breeze“ gaišais

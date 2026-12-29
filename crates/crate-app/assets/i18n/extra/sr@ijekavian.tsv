@@ -1,0 +1,52 @@
+Go to Line...	Иди на ред...
+Toggle Bookmark	Постави/уклони обиљеживач
+Start LSP Server	Покрени ЛСП сервер
+Stop LSP Server	Заустави ЛСП сервер
+Load Plugins from ./plugins	Учитај прикључке из ./plugins
+Breeze Dark Color Scheme	Тамна шема боја Поветарац
+Crate - Advanced Text Editor	Crate - напредни уређивач текста
+No diagnostics	Нема дијагностичких порука
+No symbols	Нема симбола
+No changes	Нема измјена
+Not a Git repository	Није Git ризница
+No .kateproject in this folder	У овој фасцикли нема .kateproject
+File name, or :line	Име фајла или :ред
+Run a shell command	Изврши наредбу шкољке
+Regex error: {}	Грешка у регуларном изразу: {}
+Could not save settings: {}	Не могу да сачувам поставке: {}
+Save failed: {}	Уписивање није успјело: {}
+Saved {}	Сачувано: {}
+Opened {}	Отворено: {}
+Open failed: {}	Отварање није успјело: {}
+Copied {} chars	Копираних знакова: {}
+Line {}	Ред {}
+LSP connected: {}	ЛСП повезан: {}
+LSP diagnostics: {}	ЛСП дијагностика: {}
+LSP exited: {}	ЛСП је завршио: {}
+New document	Нови документ
+Saved {} file(s)	Сачуваних фајлова: {}
+Saved {} file(s). Not saved: {}	Сачуваних фајлова: {}. Несачувани: {}
+{}: no file name yet, use Save As	{}: фајл још нема име, употребите „Сачувај као“
+{} document(s) with unsaved changes were kept open	Отворени документи са несачуваним измјенама: {}
+Saved session {}	Сесија сачувана: {}
+Session save failed: {}	Чување сесије није успјело: {}
+Could not open {}: {}	Не могу да отворим {}: {}
+Replaced {} occurrence(s)	Извршених замјена: {}
+Replace error: {}	Грешка замјене: {}
+Found {} match(es)	Нађених поклапања: {}
+Search error: {}	Грешка претраге: {}
+Bookmark added at line {}	Обиљеживач додат у реду {}
+Bookmark removed at line {}	Обиљеживач уклоњен из реда {}
+Vi Mode ON (NORMAL)	Режим Vi укључен (НОРМАЛНИ)
+Vi Mode OFF	Режим Vi искључен
+Plugin {}: {}	Прикључак {}: {}
+enabled	укључен
+disabled	искључен
+Loaded {} external plugin(s) from {}	Учитаних спољних прикључака: {} (из {})
+Loaded {}; {} error(s): {}	Учитано: {}; грешака: {}: {}
+LSP stopped	ЛСП заустављен
+Starting {}...	Покрећем {}...
+No default LSP configured for {}	ЛСП сервер за {} није подешен
+Stopped running shell command	Наредба заустављена
+Loaded session ({} file(s))	Сесија учитана (фајлова: {})
+Session load failed: {}	Учитавање сесије није успјело: {}

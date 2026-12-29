@@ -1,0 +1,129 @@
+F&ind:	සොයන්න: (~i)
+File	ගොනුව
+Edit	සැකසුම
+View	දසුන්
+Go	යන්න
+Sessions	වාර
+Tools	මෙවලම්
+Settings	සැකසුම්
+Help	උදව්
+New	නව
+Open...	විවෘත කරන්න...
+Open Recent	මෑතකදි භාවිතා කළ දැ විවෘත කරන්න
+Clear List	ලැයිස්තුව මකන්න
+Save	සුරකින්න
+Save As...	සුරකින අයුර...
+Close	වසන්න
+Close All	සියල්ල වසන්න
+Quit	ඉවත් වන්න
+Undo	අහෝසි කරන්න
+Redo	යළි කරන්න
+Cut	කපන්න
+Copy	පිටපත් කරන්න
+Paste	අලවන්න
+Select All	සියල්ල තෝරන්න
+Deselect	තෝරන්න ඒපා
+Find...	සොයන්න...
+Find Next	මීළඟ සෙවුම
+Find Previous	පෙර සෙවුම
+Replace...	ආදේශ කරන්න...
+Replace	ප්‍රතිස්ථාපනය කරන්න (~R)
+Replace All	සියල්ල ප්‍රතිස්ථාපනය කරන්න (~A)
+Find:	සොයන්න: (~i)
+Replace:	ප්‍රතිස්ථාපනය කරන්න: (~l)
+Regular expression	සාමාන්‍ය ප්‍රකාශනය
+Split Vertical	සිරස්ව බෙදන්න
+Split Horizontal	තිරස්ව බෙදන්න
+Close Current View	වත්මන් දසුන වසන්න
+Tool Views	මෙවලම් දසුන්
+Documents	ලේඛනය
+Search	සෙවුම
+Enlarge Font	ෆොන්ට විශාල කරන්න
+Shrink Font	ෆොන්ටය හකුලන්න
+Back	පසුපසට
+Forward	ඉදිරියට
+Bookmarks	පිටු සළකුණු (~B)
+Reload	ප්‍රතිපූර්ණය
+New Session	නව සැසිය
+Save Session As...	ලෙස වාරය සුරකින්න...
+Manage Sessions...	වාර පරිපාලනය...
+Vi Input Mode	Vi ආදාන ආකාරය
+Show Statusbar	තත්ත්ව තීරුව පෙන්වන්න
+Plugins	ප්ලගීන
+Crate - Advanced Text Editor	Crate - උසස් පෙළ සකසනය
+Open File...	ගොනුව විවෘත කරන්න...
+Untitled	තේමා රහිත
+Modified	වෙනස් කළ
+Terminal	ටර්මිනලය
+Clear	පැහැදිලි කරන්න
+Stop	නවතන්න
+Search text	සෙවීමට පෙළ
+Replacement text	ප්‍රතිස්ථාපනය කිරීමට පෙළ
+Unknown command: :{}	එවැනි විධානයක් නැත: ":{}"
+Close Document	ලේඛනය වසන්න
+Discard	ඉවත් කරන්න
+Open With	සමඟ විවෘත කරන්න
+Split View	බෙදුන දසුන
+Save Session	සැසිය සුරකින්න
+Rename...	නම වෙනස් කරන්න...
+Previous Split View	පෙර බෙදීම් දසුන
+Next Split View	ඊලඟ බෙදූ දසුන
+Move Splitter Left	බෙදීම වමට ගෙනයන්න
+Move Splitter Right	බෙදීම දකුණට ගෙනයන්න
+Move Splitter Up	බෙදීම ඉහළට ගෙනයන්න
+Move Splitter Down	බෙදීම පහළට ගෙනයන්න
+Show Sidebars	පැතිතීරු පෙන්වන්න
+Show {}	{} පෙන්වන්න
+Main Toolbar	ප්‍රධාන මෙවලම් තීරුව
+Overwrite Mode	මත ලිවීමේ ආකාරය (~i)
+Read Only Mode	කියවීමට පමණයි ආකාරය (~R)
+Block Selection Mode	කුට්ටි තේරීමේ ආකාරය (~o)
+Toggle Comment	අදහස් මාරු කරන්න
+Join Lines	රේඛා සම්බන්ධ කරන්න
+Clean Indentation	අනුච්ඡේදනය ඉවත් කරන්න (~C)
+Apply Word Wrap	වචන එතීම යොදන්න (~W)
+Borders	මායිම්
+Code Folding	කේතය හැකිලීම (~C)
+Select to Matching Bracket	ගැළපෙන වරහනට තෝරන්න
+Mode	ආකාරය (~M)
+Highlighting	ඉස්මතු කිරීම (~H)
+Indentation	අනුච්ඡේදනය (~I)
+Encoding	කේතීකරණය (~n)
+Add Byte Order Mark (BOM)	බයිට පිළිවෙළ ලකුණ (BOM) එක් කරන්න (~B)
+End of Line	පේළියේ අවසානය (~E)
+Scripts	ස්ක්‍රිප්ට් (~S)
+Switch to Command Line	විධාන රේඛාවට මාරු වෙන්න
+Invoke Code Completion	කේත සම්පූර්ණකරණය ඉල්ලා සිටින්න
+Word Completion	වචන සම්පූර්ණ කිරීම
+Spelling	අක්ෂර වින්‍යාසය
+Delete	මකන්න (~D)
+Properties	ගුණ
+Normal	සාමාන්‍යය
+Find Selected	තෝරාගත් ඒවා සොයන්න
+Find Selected Backwards	තෝරාගත් ඒවා පසුපසට සොයන්න
+Uppercase	විශාලකුරු
+Lowercase	කුඩාකුරු
+Capitalize	කැපිටල් කරන්න
+Dynamic Word Wrap Indicators	ගතික වචන එතුම් හඟවන
+Static Word Wrap	ස්ථිතික වචන එතීම
+Show Static Word Wrap Marker	ස්ථිතික වචන එතුම් ලකුණුකරණය පෙන්වන්න (~W)
+Show Icon Border	අයිකන මායිම පෙන්වන්න (~I)
+Show Line Numbers	පේළි අංක පෙන්වන්න (~L)
+Show Scrollbar Marks	අනුචලන තීරු ලකුණු පෙන්වන්න (~b)
+Show Folding Markers	හැකිලීම් සහ ලකුණුකරණ පෙන්වන්න (~M)
+Clear All Bookmarks	පොත්සලකුණු සියල්ල හිස් කරන්න (~A)
+Plain text	සරල පෙළ
+Whole words	සම්පූර්ණ වදන්
+Escape sequences	බැහැර කිරීමේ අනුක්‍රමය
+Find All	සියල්ල සොයන්න (~F)
+Full Screen Mode	පූර්‍ණතිර ආකාරය
+Show Menubar	මෙනුතීරුව පෙන්වන්න
+{} Handbook	{} අත්පොත
+What's This?	මේ කුමක්ඳ?
+About {}	{} පිළිබඳ
+About KDE	KDE පිළිබඳ
+Print Preview	මුද්‍රණ පූර්‍වදසුන
+Default	ප්‍රකෘතිය
+Pipe to Terminal	අග්‍රය වෙත පොම්ප කරන්න
+Synchronize Terminal with Current Document	වත්මන් ලේඛනය සමඟ අග්‍රය සම්මුහුර්ත කරන්න
+All	සියලු

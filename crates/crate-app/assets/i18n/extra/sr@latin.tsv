@@ -1,0 +1,51 @@
+Go to Line...	Idi na red...
+Toggle Bookmark	Postavi/ukloni obeleživač
+Start LSP Server	Pokreni LSP server
+Stop LSP Server	Zaustavi LSP server
+Load Plugins from ./plugins	Učitaj priključke iz ./plugins
+Breeze Dark Color Scheme	Tamna šema boja Povetarac
+No diagnostics	Nema dijagnostičkih poruka
+No symbols	Nema simbola
+No changes	Nema izmena
+Not a Git repository	Nije Git riznica
+No .kateproject in this folder	U ovoj fascikli nema .kateproject
+File name, or :line	Ime fajla ili :red
+Run a shell command	Izvrši naredbu školjke
+Regex error: {}	Greška u regularnom izrazu: {}
+Could not save settings: {}	Ne mogu da sačuvam postavke: {}
+Save failed: {}	Upisivanje nije uspelo: {}
+Saved {}	Sačuvano: {}
+Opened {}	Otvoreno: {}
+Open failed: {}	Otvaranje nije uspelo: {}
+Copied {} chars	Kopiranih znakova: {}
+Line {}	Red {}
+LSP connected: {}	LSP povezan: {}
+LSP diagnostics: {}	LSP dijagnostika: {}
+LSP exited: {}	LSP je završio: {}
+New document	Novi dokument
+Saved {} file(s)	Sačuvanih fajlova: {}
+Saved {} file(s). Not saved: {}	Sačuvanih fajlova: {}. Nesačuvani: {}
+{}: no file name yet, use Save As	{}: fajl još nema ime, upotrebite „Sačuvaj kao“
+{} document(s) with unsaved changes were kept open	Otvoreni dokumenti sa nesačuvanim izmenama: {}
+Saved session {}	Sesija sačuvana: {}
+Session save failed: {}	Čuvanje sesije nije uspelo: {}
+Could not open {}: {}	Ne mogu da otvorim {}: {}
+Replaced {} occurrence(s)	Izvršenih zamena: {}
+Replace error: {}	Greška zamene: {}
+Found {} match(es)	Nađenih poklapanja: {}
+Search error: {}	Greška pretrage: {}
+Bookmark added at line {}	Obeleživač dodat u redu {}
+Bookmark removed at line {}	Obeleživač uklonjen iz reda {}
+Vi Mode ON (NORMAL)	Režim Vi uključen (NORMALNI)
+Vi Mode OFF	Režim Vi isključen
+Plugin {}: {}	Priključak {}: {}
+enabled	uključen
+disabled	isključen
+Loaded {} external plugin(s) from {}	Učitanih spoljnih priključaka: {} (iz {})
+Loaded {}; {} error(s): {}	Učitano: {}; grešaka: {}: {}
+LSP stopped	LSP zaustavljen
+Starting {}...	Pokrećem {}...
+No default LSP configured for {}	LSP server za {} nije podešen
+Stopped running shell command	Naredba zaustavljena
+Loaded session ({} file(s))	Sesija učitana (fajlova: {})
+Session load failed: {}	Učitavanje sesije nije uspelo: {}

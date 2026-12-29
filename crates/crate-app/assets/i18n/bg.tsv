@@ -1,0 +1,318 @@
+F&ind:	Търсене:
+Search...	Търсене...
+File	Файл
+Edit	Редактиране
+Selection	Селекция
+View	Изглед
+Go	Навигация
+Projects	Проекти
+LSP Client	Клиент на LSP
+Sessions	Сесии
+Tools	Инструменти
+Settings	Настройки
+Help	Помощ
+New	Нов
+Open...	Отваряне...
+Open Recent	Последно използвани
+Clear List	Изчистване на списъка
+Save	Запис
+Save As...	Запис като...
+Save All	Запазване на всичко
+Close	Затваряне
+Close All	Затваряне на всичко
+Quit	Изход
+Undo	Отмяна
+Redo	Възстановяване
+Cut	Изрязване
+Copy	Копиране
+Paste	Поставяне
+Select All	Маркиране на всичко
+Deselect	Размаркиране
+Find...	Търсене...
+Find Next	Търсене на следващ
+Find Previous	Търсене на предишен
+Replace...	Замяна...
+Replace	Замяна
+Replace All	Замяна на всички
+Find:	Търсене:
+Replace:	Замяна:
+Match case	Зачитане на регистъра
+Regular expression	Регулярен израз
+Search in Files	Търсене във файлове
+Split Vertical	Вертикално разделяне
+Split Horizontal	Хоризонтално разделяне
+Close Current View	Затваряне на текущия изглед
+Tool Views	Инструменти
+Documents	Документи
+Project	Проект
+Symbol Outline	Очертаване на символа
+Output	Изходни данни
+Diagnostics	Диагностика
+Search	Търсене
+Enlarge Font	Увеличаване на шрифта
+Shrink Font	Намаляване на шрифта
+Quick Open	Бързо отваряне
+Go to Line...	Отиване на ред...
+Previous Tab	Предишен раздел
+Next Tab	Следващ раздел
+Back	Назад
+Forward	Напред
+Bookmarks	Отметки
+Toggle Bookmark	Превключване на отметките
+Open Folder...	Отваряне на папка...
+Reload	Презареждане
+New Session	Нова сесия
+Save Session As...	Запазване на сесията като...
+Manage Sessions...	Управление на сесиите...
+Vi Input Mode	Режим на въвеждане Vi
+Show Statusbar	Показване на лентата за състоянието
+Show Scrollbar Mini-Map	Показване на мини-карта на лентата за превъртане
+Plugins	Приставки
+Welcome Page	Приветствена страница
+Welcome	Добре дошли
+Welcome to Crate	Добре дошли в Crate
+Crate - Advanced Text Editor	Разширен текстов редактор Crate
+New File	Нов файл
+Open File...	Отваряне на файл...
+Recent Documents and Projects	Скорошни документи и проекти
+No recent documents or projects	Няма скорошни документи и проекти
+Saved Sessions	Запазени сесии
+No saved sessions	Няма записани сесии
+Visit homepage	Посещаване на домашна страница
+Get involved	Включете се
+Read handbook	Прочетете наръчника
+Show the welcome page for new windows	Показване на приветствената страница за нови прозорци
+Untitled	Неозаглавено
+Line	Ред
+Column	Колона
+Modified	Променен
+Terminal	Терминал
+Clear	Изчистване
+Stop	Спиране
+Search text	Търсен текст
+Replacement text	Текст, с който да се замени
+Unknown command: :{}	Няма такава команда: „:{}“
+The document "{}" has been modified. Do you want to save your changes or discard them?	Документът „{}“ е променен. Искате ли промените да бъдат записани или да се отхвърлят?
+Close Document	Затваряне на документ
+Discard	Отхвърляне
+Cancel	Отказ
+New Window	Нов прозорец
+Open With	Отваряне с
+Reload All	Презареждане на всички
+Close Other	Затваряне на другите
+Close Orphaned	Затваряне на осиротелите
+Close Window	Затваряне на прозореца
+File Actions	Файлови операции
+Split View	Разделен изглед
+Sidebar Buttons	Бутони на страничната лента
+Focus Toolview	Фокусиране на изгледа с инструменти
+Windows	Прозорци
+Go to Previous Location	Предишно място
+Go to Next Location	Следващо място
+Recent Sessions	Скорошни сесии
+All Sessions	Всички сесии
+Save Session	Запазване на сесията
+Diagnostics View	Изглед Диагностика
+Window Color Scheme	Цветова схема на прозорец
+Show Tabs	Показване на разделите
+Show Path in Titlebar	Показване на пътя в заглавната лента
+Show Navigation Bar	Показване на лентата за навигация
+Rename...	Преименуване ...
+Delete	Изтриване
+Compare	Сравняване
+Copy Location	Копиране на местоположението
+Copy Filename	Копиране на името на файла
+Open Containing Folder	Отваряне на съдържащата папка
+Properties	Настройки
+Previous Split View	Предишен разделен изглед
+Next Split View	Следващ разделен изглед
+Left Split View	Ляв разделен изглед
+Right Split View	Десен разделен изглед
+Upward Split View	Горен разделен изглед
+Downward Split View	Долен разделен изглед
+Move Document to New Vertical Split	Преместване на документа в новия вертикален изглед
+Move Document to New Horizontal Split	Преместване на документа в новия хоризонтален изглед
+Toggle Orientation	Превключване на ориентацията
+Close Inactive Views	Затваряне на неактивния изглед
+Hide Inactive Views	Затваряне на неактивния изглед
+Toggle Scroll Synchronization	Превключване на синхронизация на превъртане
+Move Splitter Left	Разделител наляво
+Move Splitter Right	Разделител надясно
+Move Splitter Up	Разделител нагоре
+Move Splitter Down	Разделител надолу
+Show Sidebars	Показване на страничния панел
+Hide All Tool Views	Скриване на всички инструменти
+Show {}	Показване на {}
+Show {} Button	Показване на {} бутон
+Focus {}	Фокусиране на {}
+Main Toolbar	Главна лента с инструменти
+Hamburger Menu Toolbar	Лента с инструменти на менюто
+Quick Fix	Бърза корекция
+Next Item	Следващ елемент
+Previous Item	Предишен елемент
+Clear Diagnostics Filter	Изчистване на диагностичния филтър
+Show Hover Info	Показване на информация при задържане
+All	Всички
+Errors	Грешки
+Warnings	Предупреждение
+Filter...	Филтър...
+Other Application...	Друго приложение...
+Save As with Encoding...	Запазване с кодирането като...
+Save Copy As...	Запазване на копие като...
+Print/Export	Отпечатване/Експортиране
+Copy as HTML	Копиране като HTML
+Copy File Location	Копиране на местоположението на файла
+Paste From File	Поставяне от файл
+Swap with Clipboard Contents	Размяна със съдържанието на клипборда
+Clipboard History Paste	Поставяне на история на клипборда
+Input Modes	Режими на въвеждане
+Overwrite Mode	Режим на припокриване
+Read Only Mode	Режим само за четене
+Find Variants	Намиране на варианти
+Block Selection Mode	Блоково маркиране
+Toggle Comment	Превключване на коментар
+Join Lines	Обединение на редове
+Capitalization	Големи букви
+Clean Indentation	Конвертиране на отстъпа
+Convert Indentation to Spaces	Преобразуване на отстъп в интервали
+Convert Indentation to Tabs	Преобразуване на отстъп в табулация
+Format Indentation	Форматиране на отстъп
+Align On...	Подравняване...
+Apply Word Wrap	Прилагане на пренасяне
+Add Caret above Cursor	Добавяне на знак "^" над текущия курсор
+Add Caret below Cursor	Добавяне на знак "^" под текущия курсор
+Add Cursors to Line Ends	Добавяне на курсор в края на реда
+Find and Select Next Occurrence	Намиране и селектиране на следващата поява
+Find and Select All Occurrences	Намиране и селектиране на всички появи
+Reset Font Size	Връщане на стандартния размер на шрифта
+Word Wrap	Пренасяне на думи
+Borders	Граници
+Code Folding	Структура на кода
+Auto Reload Document	Автоматично презареждане на документ
+Show Non-Printable Spaces	Показване на непечатаеми пространства
+Force RTL Direction	Налагане на посока на текста отдясно наляво
+Go to Previous Editing Location	Отиване на предишната позиция за редактиране
+Go to Next Editing Location	Отиване на следващата позиция за редактиране
+Go to Previous Modified Line	Придвижване към предишния модифициран ред
+Go to Next Modified Line	Придвижване към следващия модифициран ред
+Go to Matching Bracket	Преминаване към съвпадаща скоба
+Select to Matching Bracket	Маркиране до съвпадаща скоба
+Mode	Режим
+Highlighting	Открояване
+Indentation	Отстъп
+Encoding	Кодова таблица
+Add Byte Order Mark (BOM)	Добавяне на маркер на байтов последователност
+End of Line	Край на ред
+Scripts	Скриптове
+Switch to Command Line	Превключване в команден режим
+Invoke Code Completion	Завършване на думи
+Word Completion	Завършване на думи
+Spelling	Правопис
+Text to Speech	Преобразуване на текст в реч
+Editor Color Theme	Цветна тема
+Export as HTML...	Експортиране като HTML...
+Switch to Next Input Mode	Превключване към следващия режим на въвеждане
+Normal	Нормално
+Find Selected	Намиране на избраното
+Find Selected Backwards	Намиране на избраното назад
+Uppercase	Главни букви
+Lowercase	Малки букви
+Capitalize	Първа главна буква
+Dynamic Word Wrap Indicators	Индикатор за динамичен пренос
+Static Word Wrap	Статичен пренос на думи
+Show Static Word Wrap Marker	Показване маркера за статичен пренос
+Show Icon Border	Показване зоната за икони
+Show Line Numbers	Показване номерата на редовете
+Show Scrollbar Marks	Показване отметките на плъзгача
+Show Folding Markers	Показване структурата на кода
+Toggle Current Node	Превключване на текущия възел
+Toggle Contained Nodes	Превключване на съдържащите се възли
+Fold Toplevel Nodes	Свиване на възли от високо ниво
+Unfold Toplevel Nodes	Разгъване на възли от високо ниво
+Clear All Bookmarks	Изтриване на всички отметки
+Mode:	Режим:
+Plain text	Обикновен текст
+Whole words	Цели думи
+Escape sequences	Изходни последователности
+Find All	Намиране на всички
+Full Screen Mode	Цял екран
+Application Style	Стил на приложение
+Show Menubar	Показване на главното меню
+Configure Language...	Конфигуриране на език...
+Configure Keyboard Shortcuts...	Конфигуриране на клавишни комбинации...
+Configure Toolbars...	Настройване на лентата с инструменти...
+Configure {}...	Настройване на {}...
+{} Handbook	Ръководство за {}
+What's This?	Какво е това?
+Report Bug...	Съобщаване за грешка...
+Donate	Дарение
+About {}	Относно {}
+About KDE	Относно KDE
+Print...	Печат...
+Print Preview	Предпечатен преглед
+Default	Стандартни
+Toolbars Shown	Видими ленти с инструменти
+Find Action...	Намиране на действие...
+Find in Files	Търсене във файлове
+Find in Files Variants	Търсене във файлове на варианти
+Go to Next Match	Отиване до следващото съвпадение
+Go to Previous Match	Отиване до предишното съвпадение
+Find in Files (in a New Tab)	Търсене във файлове (в нов раздел)
+Cut Matching Lines	Изрязване на съвпадащите редове
+Copy Matching Lines	Копиране на съвпадащите редове
+Next	Следващо
+Replace Checked	Заместване на маркираните
+In Open Files	В отворените файлове
+In Current File	В текущия файл
+In Folder	В папка
+Activate Previous Project	Активиране на предишния проект
+Activate Next Project	Активиране на следващия проект
+Close Project	Затваряне на проект
+Close All Projects	Затваряне на всички проекти
+Close Orphaned Projects	Затваряне на осиротелите проекти
+Project TODOs	Задачи на проекта
+External Tools	Външни инструменти
+Commit	Коммит
+Staged	Индексирани (Staged)
+Untracked	Непроследени
+Go to Definition	Отиване до дефиниция
+Go to Declaration	Отиване до декларация
+Go to Type Definition	Отиване до Дефиниция на типа
+Find Implementations	Намиране на реализации
+Highlight	Акцентиране
+Symbol Info	Информация за символа
+Search and Go to Symbol	Търсене и отиване да символ
+Format	Формат
+Expand Selection	Разгъване на селекцията
+Shrink Selection	Свиване на селекцията
+Close All Dynamic Reference Tabs	Затваряне на всички раздели за динамични справки
+Restart LSP Server	Рестартиране на LSP сървъра
+Restart All LSP Servers	Рестартиране на всички LSP сървъри
+More options	Повече опции
+Symbols	Символи
+Previous Document	Предишен документ
+Next Document	Следващ документ
+Show Active Document	Показване на активния документ
+Show Terminal Panel	Показване на панела на терминала
+Focus Terminal Panel	Фокусиране на терминален панел
+Split Terminal Vertically	Вертикално разделяне
+Split Terminal Horizontally	Хоризонтално разделяне
+New Terminal Tab	Стартиране на терминал в нов раздел
+Pipe to Terminal	Пренасочване към терминала
+Synchronize Terminal with Current Document	Синхронизиране на терминала с текущия документ
+Run Current Document	Изпълняване на текущия документ
+Filter Through Command...	Филтриране чрез команда...
+Last Used Views	Последно използвани изгледи
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Tab	Tab
+Ins	Ins
+Space	Интервал
+Left	Наляво
+Right	Надясно
+Up	Нагоре
+Down	Надолу
+Breeze Classic	Breeze Класически
+Breeze Dark	Breeze Тъмен
+Breeze Light	Breeze Светъл

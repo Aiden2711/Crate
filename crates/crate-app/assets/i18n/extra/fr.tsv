@@ -1,0 +1,49 @@
+Start LSP Server	Démarrer le serveur LSP
+Stop LSP Server	Arrêter le serveur LSP
+Load Plugins from ./plugins	Charger les modules depuis ./plugins
+Breeze Dark Color Scheme	Thème de couleurs Breeze sombre
+No diagnostics	Aucun diagnostic
+No symbols	Aucun symbole
+No changes	Aucune modification
+Not a Git repository	Ce n'est pas un dépôt Git
+No .kateproject in this folder	Aucun fichier .kateproject dans ce dossier
+File name, or :line	Nom de fichier ou :ligne
+Run a shell command	Exécuter une commande shell
+Regex error: {}	Erreur d'expression rationnelle : {}
+Could not save settings: {}	Impossible d'enregistrer la configuration : {}
+Save failed: {}	Échec de l'enregistrement : {}
+Saved {}	Enregistré : {}
+Opened {}	Ouvert : {}
+Open failed: {}	Échec de l'ouverture : {}
+Copied {} chars	Caractères copiés : {}
+Line {}	Ligne {}
+LSP connected: {}	LSP connecté : {}
+LSP diagnostics: {}	Diagnostics LSP : {}
+LSP exited: {}	LSP terminé : {}
+New document	Nouveau document
+Saved {} file(s)	Fichiers enregistrés : {}
+Saved {} file(s). Not saved: {}	Fichiers enregistrés : {}. Non enregistrés : {}
+{}: no file name yet, use Save As	{} : pas encore de nom de fichier, utilisez « Enregistrer sous »
+{} document(s) with unsaved changes were kept open	Documents non enregistrés laissés ouverts : {}
+Saved session {}	Session enregistrée : {}
+Session save failed: {}	Échec de l'enregistrement de la session : {}
+Could not open {}: {}	Impossible d'ouvrir {} : {}
+Replaced {} occurrence(s)	Remplacements effectués : {}
+Replace error: {}	Erreur de remplacement : {}
+Found {} match(es)	Correspondances trouvées : {}
+Search error: {}	Erreur de recherche : {}
+Bookmark added at line {}	Signet ajouté à la ligne {}
+Bookmark removed at line {}	Signet supprimé à la ligne {}
+Vi Mode ON (NORMAL)	Mode Vi activé (NORMAL)
+Vi Mode OFF	Mode Vi désactivé
+Plugin {}: {}	Module {} : {}
+enabled	activé
+disabled	désactivé
+Loaded {} external plugin(s) from {}	Modules externes chargés : {} (depuis {})
+Loaded {}; {} error(s): {}	Chargés : {} ; erreurs : {} : {}
+LSP stopped	LSP arrêté
+Starting {}...	Démarrage de {}...
+No default LSP configured for {}	Aucun serveur LSP configuré pour {}
+Stopped running shell command	Commande arrêtée
+Loaded session ({} file(s))	Session chargée (fichiers : {})
+Session load failed: {}	Échec du chargement de la session : {}

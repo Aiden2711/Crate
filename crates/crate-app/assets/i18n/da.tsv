@@ -1,0 +1,273 @@
+F&ind:	Find:
+Search...	Søg...
+File	Fil
+Edit	Redigér
+Selection	Markering
+View	Vis
+Go	Kør
+Projects	Projekter
+Sessions	Sessioner
+Tools	Værktøjer
+Settings	Indstillinger
+Help	Hjælp
+New	Ny
+Open...	Åbn...
+Open Recent	Åbn nylige
+Clear List	Ryd liste
+Save	Gem
+Save As...	Gem som...
+Save All	Gem alle
+Close	Luk
+Close All	Luk alle
+Quit	Afslut
+Undo	Fortryd
+Redo	Gendan
+Cut	Klip
+Copy	Kopiér
+Paste	Indsæt
+Select All	Markér alt
+Deselect	Afmarkér
+Find...	Find...
+Find Next	Find næste
+Find Previous	Find forrige
+Replace...	Erstat...
+Replace	Erstat
+Replace All	Erstat alle
+Find:	Find:
+Replace:	Erstat:
+Match case	Find versal
+Regular expression	Regulært udtryk
+Search in Files	Søg i filer
+Split Vertical	Opdel lodret
+Split Horizontal	Opdel vandret
+Close Current View	Luk nuværende tekstvindue
+Tool Views	Værktøjsvisninger
+Documents	Dokumenter
+Project	Projekt
+Output	Output
+Diagnostics	Diagnostik
+Search	Søg
+Enlarge Font	Forstør skrift
+Shrink Font	Formindsk skrift
+Quick Open	Kvikåbn
+Go to Line...	Gå til linje...
+Previous Tab	Forrige faneblad
+Next Tab	Næste faneblad
+Back	Tilbage
+Forward	Frem
+Bookmarks	Bogmærker
+Open Folder...	Åbn mappe...
+Reload	Genindlæs
+New Session	Ny session
+Save Session As...	Gem session som...
+Manage Sessions...	Håndtér sessioner...
+Vi Input Mode	VI-input-tilstand
+Show Statusbar	Vis statuslinje
+Show Scrollbar Mini-Map	Vis minikort på rullebjælken
+Plugins	Plugins
+Welcome Page	Velkomstside
+Welcome	Velkommen
+Welcome to Crate	Velkommen til Crate
+Crate - Advanced Text Editor	Crate - Avanceret Teksteditor
+New File	Ny fil
+Open File...	Åbn fil...
+Recent Documents and Projects	Nylige dokumenter og projekter
+No recent documents or projects	Ingen nylige dokumenter eller projekter
+Saved Sessions	Gemte sessioner
+No saved sessions	Ingen gemte sessioner
+Visit homepage	Besøg hjemmesiden
+Get involved	Bliv involveret
+Read handbook	Læs håndbogen
+Show the welcome page for new windows	Vis velkomstside for nyt vindue
+Untitled	Unavngivet
+Line	Linje
+Column	Kolonne
+Modified	Ændret
+Terminal	Terminal
+Clear	Ryd
+Stop	Stop
+Search text	Tekst at søge efter
+Replacement text	Tekst der skal erstattes med
+Unknown command: :{}	Kommandoen ":{}" findes ikke
+The document "{}" has been modified. Do you want to save your changes or discard them?	Dokumentet "{}" er blevet ændret. Vil du gemme dine ændringer eller kassere dem?
+Close Document	Luk dokument
+Discard	Kassér
+Cancel	Annullér
+New Window	Nyt vindue
+Open With	Åbn med
+Reload All	Genindlæs alle
+Close Other	Luk andre
+Close Orphaned	Luk forældreløse
+Close Window	Luk vindue
+File Actions	Filhandlinger
+Split View	Opdel tekstvindue
+Sidebar Buttons	Sidepanelsknapper
+Focus Toolview	Fokusér værktøjsvisning
+Windows	Vinduer
+Go to Previous Location	Gå til forrige placering
+Go to Next Location	Gå til næste placering
+Recent Sessions	Nylige sessioner
+All Sessions	Alle sessioner
+Save Session	Gem session
+Diagnostics View	Diagnostikvisning
+Window Color Scheme	Farvetema for vindue
+Show Tabs	Vis faneblade
+Show Path in Titlebar	Vis sti i titellinje
+Show Navigation Bar	Vis navigationslinje
+Rename...	Omdøb...
+Delete	Slet
+Compare	Sammenlign
+Copy Location	Kopiér placering
+Copy Filename	Kopiér filnavn
+Open Containing Folder	Åbn indeholdende mappe
+Properties	Egenskaber
+Previous Split View	Forrige opdelte tekstvindue
+Next Split View	Næste opdelte tekstvindue
+Left Split View	Venstre opdelte visning
+Right Split View	Højre opdelte visning
+Upward Split View	Øvre opdelte visning
+Downward Split View	Nedre opdelte visning
+Move Document to New Vertical Split	Flyt dokument til ny lodret opdeling
+Move Document to New Horizontal Split	Flyt dokument til ny vandret opdeling
+Toggle Orientation	Skift orientering
+Close Inactive Views	Luk inaktive tekstvinduer
+Hide Inactive Views	Skjul inaktive tekstvinduer
+Toggle Scroll Synchronization	Slå rullesynkronisering til/fra
+Move Splitter Left	Flyt opdeleren til venstre
+Move Splitter Right	Flyt opdeleren til højre
+Move Splitter Up	Flyt opdeleren opad
+Move Splitter Down	Flyt opdeleren nedad
+Show Sidebars	Vis sidepaneler
+Hide All Tool Views	Skjul alle værktøjsvisninger
+Show {}	Vis {}
+Show {} Button	Vis knappen {}
+Focus {}	Fokusér {}
+Main Toolbar	Hovedværktøjslinje
+Hamburger Menu Toolbar	Værktøjslinje til hamburgermenu
+Quick Fix	Hurtig rettelse
+Next Item	Næste element
+Previous Item	Forrige element
+Clear Diagnostics Filter	Ryd diagnostikfilter
+Show Hover Info	Vis svæveinfo
+All	Alle
+Errors	Fejl
+Warnings	Advarsler
+Filter...	Filtrér...
+Other Application...	Andet program...
+Copy as HTML	Kopiér som HTML
+Input Modes	Input-tilstande
+Overwrite Mode	Overskrivningstilstand
+Read Only Mode	Skrivebeskyttet
+Find Variants	Find varianter
+Block Selection Mode	Blokmarkeringstilstand
+Toggle Comment	Slå kommentar til/fra
+Join Lines	Slå linjer sammen
+Clean Indentation	Ryd op i indrykning
+Apply Word Wrap	Anvend ordombrydning
+Reset Font Size	Nulstil skriftstørrelse
+Word Wrap	Tekstombrydning
+Borders	Kanter
+Code Folding	tekstfoldning
+Auto Reload Document	Genindlæs dokument automatisk
+Show Non-Printable Spaces	Vis mellemrum som ikke kan udskrives
+Select to Matching Bracket	Markér til modsvarende klamme
+Mode	Tilstand
+Highlighting	Syntaksfremhævning
+Indentation	Indrykning
+Encoding	Tegnsæt
+Add Byte Order Mark (BOM)	Tilføj byterækkefølge-markør (BOM)
+End of Line	Linjeafslutning
+Scripts	Scripts
+Switch to Command Line	Skift til kommandolinjen
+Invoke Code Completion	Start kodefuldførelse
+Word Completion	Tekstfuldførelse
+Spelling	Stavekontrol
+Normal	Normal
+Find Selected	Find det markerede
+Find Selected Backwards	Find det markerede baglæns
+Uppercase	Til store bogstaver
+Lowercase	Til små bogstaver
+Capitalize	Store begyndelsesbogstaver
+Dynamic Word Wrap Indicators	Dynamiske tekstombrydningsindikatorer
+Static Word Wrap	Statisk linjeombrydning
+Show Static Word Wrap Marker	Vis statisk tekstombrydningsmærker
+Show Icon Border	Vis ikonpanel
+Show Line Numbers	Vis linjenumre
+Show Scrollbar Marks	Vis mærker på rullebjælken
+Show Folding Markers	Vis tekstfoldningsmærker
+Toggle Current Node	Skift aktuel knude
+Toggle Contained Nodes	Skift indeholdte knuder
+Fold Toplevel Nodes	Fold topniveauknuder
+Unfold Toplevel Nodes	Udfold topniveauknuder
+Clear All Bookmarks	Ryd alle bogmærker
+Mode:	Tilstand:
+Plain text	Klartekst
+Whole words	Hele ord
+Escape sequences	Undvigesekvenser
+Find All	Find alle
+Full Screen Mode	Fuldskærmstilstand
+Application Style	Programstil
+Show Menubar	Vis menulinje
+Configure Language...	Indstil sprog...
+Configure Keyboard Shortcuts...	Indstil tastaturgenveje...
+Configure Toolbars...	Indstil værktøjslinjer...
+Configure {}...	Indstil {}...
+{} Handbook	{}-håndbogen
+What's This?	Hvad er dette?
+Report Bug...	Rapportér programfejl...
+Donate	Donér
+About {}	Om {}
+About KDE	Om KDE
+Print...	Udskriv...
+Print Preview	Forhåndsvis udskrift
+Default	Standard
+Toolbars Shown	Viste værktøjslinjer
+Find Action...	Find handling...
+Find in Files	Søg i filer
+Find in Files Variants	Varianter af søg i filer
+Go to Next Match	Gå til næste fund
+Go to Previous Match	Gå til forrige fund
+Find in Files (in a New Tab)	Søg i filer (i nyt faneblad)
+Cut Matching Lines	Klip matchende linjer
+Copy Matching Lines	Kopiér matchende linjer
+Next	Næste
+Replace Checked	Erstat afkrydsede
+In Open Files	I åbne filer
+In Current File	I den aktuelle fil
+In Folder	I mappe
+Activate Previous Project	Aktivér forrige projekt
+Activate Next Project	Aktivér næste projekt
+Close Project	Luk projekt
+Close All Projects	Luk alle projekter
+Close Orphaned Projects	Luk forældreløse projekter
+Project TODOs	Projektets TODOs
+Commit	Commit
+Staged	Staged
+Untracked	Ikke sporet
+Previous Document	Forrige dokument
+Next Document	Næste dokument
+Show Active Document	Vis aktive dokumenter
+Show Terminal Panel	Vis terminal-panel
+Focus Terminal Panel	Fokusér terminal-panel
+Split Terminal Vertically	Del terminal lodret
+Split Terminal Horizontally	Del Terminal vandret
+New Terminal Tab	Nyt terminal-faneblad
+Pipe to Terminal	Pipe til terminal
+Synchronize Terminal with Current Document	Synkronisér terminal med nuværende dokument
+Run Current Document	Kør aktuelt dokument
+Filter Through Command...	Filter gennem kommando...
+External Tools	Eksterne værktøjer
+Last Used Views	Senest brugte visninger
+Ctrl	Ctrl
+Shift	Skift
+Alt	Alt
+Tab	Tabulator
+Ins	Ins
+Space	Mellemrum
+Left	Venstre
+Right	Højre
+Up	Op
+Down	Ned
+Breeze Classic	Breeze Classic
+Breeze Dark	Breeze Dark
+Breeze Light	Breeze Light

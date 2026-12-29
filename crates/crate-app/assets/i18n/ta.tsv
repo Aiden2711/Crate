@@ -1,0 +1,254 @@
+F&ind:	தேடு:
+Search...	தேடு...
+File	கோப்பு
+Edit	திருத்து
+Selection	தேர்வு
+View	பார்வை
+Go	செல்
+Sessions	அமர்வுகள்
+Tools	கருவிகள்
+Settings	அமைப்புகள்
+Help	உதவி
+New	புதியது
+Open...	திற...
+Open Recent	சமீபமானவற்றை திற
+Clear List	பட்டியலை காலியாக்கு
+Save	சேமி
+Save As...	இப்படி சேமி...
+Save All	அனைத்தையும் சேமி
+Close	மூடு
+Close All	அனைத்தையும் மூடு
+Quit	வெளியேறு
+Undo	செயல்நீக்கு
+Redo	மீளச்செய்
+Cut	வெட்டு
+Copy	நகலெடு
+Paste	ஒட்டு
+Select All	அனைத்தையும் தேர்வு செய்
+Deselect	தேர்வை நிராகரி
+Find...	தேடு...
+Find Next	அடுத்ததை கண்டுபிடி
+Find Previous	முந்தையதை கண்டுபிடி
+Replace...	மாற்று...
+Replace	மாற்று
+Replace All	அனைத்தையும் மாற்று
+Find:	தேடு:
+Replace:	மாற்று:
+Match case	பெரிய/சிறிய எழுத்தை பொருட்படுத்து
+Regular expression	சுருங்குறித் தொடர்
+Search in Files	கோப்புகளில் கண்டுபிடி
+Split Vertical	நெடுக்காக பிரி
+Split Horizontal	கிடைமட்டமாக பிரி
+Close Current View	தற்போதைய காட்சிப்பகுதியை மூடு
+Tool Views	கருவி காட்சிப்பகுதிகள்
+Documents	ஆவணங்கள்
+Project	திட்டப்பணி
+Output	வெளியீடு
+Diagnostics	பிழைநீக்க விவரங்கள்
+Search	தேடு
+Enlarge Font	மின்னெழுத்தை பெரிதாக்குக
+Shrink Font	மின்னெழுத்தை சுருக்குக
+Quick Open	விரைவாக திறத்தல்
+Go to Line...	வரிக்கு செல்...
+Previous Tab	முந்தைய கீற்று
+Next Tab	அடுத்த கீற்று
+Back	பின்னே
+Forward	முன்னே
+Bookmarks	நினைவுக்குறிகள்
+Open Folder...	அடைவை திற...
+Reload	மீளேற்று
+New Session	புதிய அமர்வு
+Save Session As...	அமர்வை இவ்வாறு சேமி...
+Manage Sessions...	அமர்வுகளை நிர்வகி...
+Vi Input Mode	Vi பயன்முறை
+Show Statusbar	நிலைப்பட்டியை காட்டு
+Show Scrollbar Mini-Map	உருள்பட்டையில் சிறுபடத்தை காட்டு
+Plugins	செருகுநிரல்கள்
+Welcome Page	வரவேற்புப் பக்கம்
+Welcome	நல்வரவு
+Welcome to Crate	Crate-க்கு நல்வரவு
+New File	புதிய கோப்பு
+Open File...	கோப்பை திற...
+Recent Documents and Projects	சமீப ஆவணங்களும் திட்டப்பணிகளும்
+No recent documents or projects	சமீப ஆவணங்களோ திட்டப்பணிகளோ இல்லை
+Saved Sessions	சேமித்துள்ள அமர்வுகள்
+No saved sessions	எந்த அமர்வும் சேமிக்கப்படவில்லை
+Visit homepage	முகப்புப்பக்கத்திற்கு செல்
+Get involved	பங்களியுங்கள்
+Read handbook	கையேட்டை படியுங்கள்
+Show the welcome page for new windows	புதிய சாளரத்தில் வரவேற்புப்பக்கத்தை காட்டு
+Untitled	தலைப்பில்லாதது
+Line	வரி
+Column	நெடுவரிசை
+Modified	மாற்றப்பட்டது
+Terminal	முனையம்
+Clear	காலியாக்கு
+Stop	நிறுத்து
+Search text	கண்டுபிடிக்க வேண்டிய சொற்றொடர்
+Replacement text	மாறாக இட வேண்டிய உரை
+Unknown command: :{}	இதுபோல் எந்த ஆணையும் இல்லை: ":{}"
+The document "{}" has been modified. Do you want to save your changes or discard them?	'{}' என்ற ஆவணம் மாற்றப்பட்டுள்ளது. மாற்றங்களை சேமிக்க வேண்டுமா அல்லது கைவிட வேண்டுமா?
+Close Document	ஆவணத்தை மூடு
+Discard	கைவிடு
+Cancel	ரத்து செய்
+New Window	புதிய சாளரம்
+Open With	இதனால் திற
+Reload All	அனைத்தையும் மீளேற்று
+Close Other	மற்றவற்றை மூடு
+Close Orphaned	அனாதைகளை மூடு
+Close Window	சாளரத்தை மூடு
+File Actions	கோப்புக்கான செயல்கள்
+Split View	பிரிந்த காட்சிமுறை
+Sidebar Buttons	ஓரப்பட்டையிலுள்ள பட்டன்கள்
+Focus Toolview	கருவிப்பகுதியை குவியப்படுத்து
+Windows	சாளரங்கள்
+Go to Previous Location	முந்தைய இடத்திற்கு செல்
+Go to Next Location	அடுத்த இடத்திற்கு செல்
+Recent Sessions	சமீபத்திய அமர்வுகள்
+All Sessions	அனைத்து அமர்வுகள்
+Save Session	அமர்வை சேமி
+Diagnostics View	பிழைநீக்க காட்சிப்பகுதி
+Window Color Scheme	சாளரத்தின் நிறத்திட்டம்
+Show Tabs	கீற்றுகளை காட்டு
+Show Path in Titlebar	தலைப்புப்பட்டையில் பாதையை காட்டு
+Show Navigation Bar	உலாவல் பட்டையை காட்டு
+Rename...	மறுபெயரிடு...
+Delete	அகற்று
+Compare	ஒப்பிடு
+Copy Location	இருப்பிடத்தை நகலெடு
+Copy Filename	கோப்புப்பெயரை நகலெடு
+Open Containing Folder	கொண்டுள்ள அடைவை திற
+Properties	பண்புகள்
+Previous Split View	முந்தைய பிரிக்கப்பட்ட காட்சிப்பகுதி
+Next Split View	அடுத்த பிரிக்கப்பட்ட காட்சிப்பகுதி
+Left Split View	இடதிலுள்ள பிரிக்கப்பட்ட காட்சிப்பகுதி
+Right Split View	வலதிலுள்ள பிரிக்கப்பட்ட காட்சிப்பகுதி
+Upward Split View	மேலுள்ள பிரிக்கப்பட்ட காட்சிப்பகுதி
+Downward Split View	கீழுள்ள பிரிக்கப்பட்ட காட்சிப்பகுதி
+Move Document to New Vertical Split	ஆவணத்தை புதிய நெடுக்கான துண்டாக்கப்பட்ட காட்சிப்பகுதிக்கு நகர்த்து
+Move Document to New Horizontal Split	ஆவணத்தை புதிய கிடைமட்டமாக துண்டாக்கப்பட்ட காட்சிப்பகுதிக்கு நகர்த்து
+Toggle Orientation	நோக்குநிலையை மாற்று
+Close Inactive Views	செயலிலில்லாத காட்சிப்பகுதிகளை மூடு
+Hide Inactive Views	செயலிலில்லாத காட்சிப்பகுதிகளை மறை
+Toggle Scroll Synchronization	உருளல் ஒத்திசைவை நிலைமாற்று
+Move Splitter Left	பிரிப்பானை இடதுபக்கமாக நகர்த்து
+Move Splitter Right	பிரிப்பானை வலதுபக்கமாக நகர்த்து
+Move Splitter Up	பிரிப்பானை மேலே நகர்த்து
+Move Splitter Down	பிரிப்பானை கீழே நகர்த்து
+Show Sidebars	ஓரப்பட்டைகளை காட்டு
+Hide All Tool Views	அனைத்து கருவிக்காட்சிகளையும் மறை
+Show {}	{} தனை காட்டு
+Show {} Button	{} பட்டனை காட்டு
+Focus {}	{} தனை குவியப்படுத்து
+Main Toolbar	பிரதான கருவிப்பட்டை
+Hamburger Menu Toolbar	ஹாம்பர்கர் பட்டி கருவிப்பட்டை
+Quick Fix	விரைவில் திருத்தக்கூடியவை
+Next Item	அடுத்த உருப்படி
+Previous Item	முந்தைய உருப்படி
+Clear Diagnostics Filter	பிழைநீக்க விவர வடிகட்டியை காலியாக்கு
+Show Hover Info	சுட்டியை மேல்வைக்கும்போது விவரங்களைக் காட்டு
+All	அனைத்தும்
+Errors	பிழைகள்
+Warnings	எச்சரிக்கைகள்
+Filter...	வடிகட்டு...
+Other Application...	வேறு செயலி...
+Print/Export	ஏற்றுமதி/அச்சிடு
+Copy as HTML	HTML ஆக நகலெடுக்க
+Overwrite Mode	மேலெழுதும் முறை
+Read Only Mode	படித்தல் மட்டும் பயன்முறை
+Find Variants	திரிபுகளை கண்டுபிடி
+Block Selection Mode	பாளம் பாளமாக தேர்ந்தெடு
+Toggle Comment	குறிப்புரை நிலைமாற்று
+Join Lines	கோடுகளை இணை
+Capitalization	பெரிய/சிறிய எழுத்து
+Clean Indentation	உள்ளமைவை துடை
+Align On...	இதில் சீரமை...
+Word Wrap	வரிமடிப்பு
+Borders	விளிம்புகள்
+Code Folding	நிரல்தொடர் மடிப்பு
+Auto Reload Document	ஆவணத்தைத் தானாக மீளேற்று
+Select to Matching Bracket	பொருந்தும் அடைப்புக்குறிக்கு தேர்ந்தெடு
+Mode	முறை
+Highlighting	முன்னிலைபடுத்தல்
+Indentation	உள்தள்ளுதல்
+Encoding	குறிமுறையாக்கு
+End of Line	வரி முடிவு
+Switch to Command Line	கட்டளை வரிக்கு நகர்த்து
+Invoke Code Completion	நிரல் பூர்தியைத் தூண்டுக
+Word Completion	சொல் நிறைவு
+Spelling	எழுத்தாக்கம்
+Text to Speech	உரையை பேச்சாக்குவது
+Export as HTML...	HTMLஆக ஏற்றுமதி செய்...
+Normal	சாதாரணம்
+Find Selected	தேர்வினைத் தேடுக
+Find Selected Backwards	தேர்வினைப் பின்புறமாக தேடுக
+Uppercase	பெரிய எழுத்து
+Lowercase	சின்ன எழுத்து
+Capitalize	பெரிய எழுதாக்கு
+Dynamic Word Wrap Indicators	மாறும் வார்த்தை மடிப்பு சுட்டிகள்
+Static Word Wrap	நிலையான வார்த்தை மடிப்பு
+Show Static Word Wrap Marker	நிலையான வார்த்தை மடிப்புக் குறிகளை காட்டு
+Show Icon Border	சின்னங்களைக்கொண்ட விளிம்பைக் காட்டு
+Show Line Numbers	வரி எண்ணைக் காட்டு
+Show Scrollbar Marks	உருள்பட்டை குறிகளை காட்டு
+Show Folding Markers	மடிப்புக்குறிகளைக் காட்டு
+Clear All Bookmarks	அனைத்து புத்தக‍க்குறிகளையும் நீக்கு
+Mode:	பயன்முறை:
+Plain text	வெறும் உரை
+Whole words	முழு சொற்கள்
+Find All	அனைத்தையும் கண்டுபிடி
+Full Screen Mode	முழுத்திரை பயன்முறை
+Application Style	செயலி தோற்றம்
+Show Menubar	பட்டிப்பட்டையை காட்டு
+Configure Language...	மொழியை அமை...
+Configure Keyboard Shortcuts...	விசை சுருக்குவழிகளை அமை...
+Configure Toolbars...	கருவிப்பட்டைகளை அமை...
+Configure {}...	{} தனை அமை...
+{} Handbook	{} கையேடு
+What's This?	இது என்ன?
+Report Bug...	பிழையை தெரிவி...
+Donate	நன்கொடை அளியுங்கள்
+About {}	{} பற்றி
+About KDE	கே.டீ.யீ. பற்றி
+Print...	அச்சிடு...
+Print Preview	அச்சு முன்னோட்டம்
+Default	இயல்பிருப்பு
+Toolbars Shown	காட்டப்படும் கருவிப்பட்டைகள்
+Find Action...	செயலை கண்டுபிடி...
+Find in Files	கோப்புகளில் கண்டுபிடி
+Find in Files Variants	மேம்பட்ட கோப்புக்குள்தேடல்
+Go to Next Match	அடுத்த பொருத்த‍த்துக்குச் செல்
+Go to Previous Match	முந்தைய பொருத்த‍த்திற்குச் செல்
+Find in Files (in a New Tab)	கோப்புகளில் கண்டுபிடி (புதிய கீற்றில்)
+Cut Matching Lines	பொருந்தும் வரிகளை வெட்டு
+Copy Matching Lines	பொருந்தும் வரிகளை நகலெடு
+Next	அடுத்தது
+Replace Checked	குறித்தவற்றை மாற்று
+In Open Files	திறந்துள்ள கோப்புகளில்
+In Current File	தற்போதைய கோப்பில்
+In Folder	அடைவில்
+Commit	பதிவிடு
+Staged	ஏற்றரங்கில் உள்ளது
+Highlight	முன்னிலைப்படுத்து
+Format	வடிவமை
+Expand Selection	தேர்வை விரிவுபடுத்து
+Shrink Selection	தேர்வைச் சுருக்கு
+Restart LSP Server	LSP சேவையகத்தை மீள்துவக்கு
+Restart All LSP Servers	அனைத்து LSP சேவையகங்களையும் மீள்துவக்கு
+More options	மேலும் விருப்பங்கள்
+Previous Document	முந்தைய ஆவணம்
+Next Document	அடுத்த ஆவணம்
+Show Active Document	செயலிலுள்ள ஆவணத்தைக் காட்டு
+Show Terminal Panel	முனையப்பலகையைக் காட்டு
+Focus Terminal Panel	முனையப் பலகையில் குவியத்தை வை
+Split Terminal Vertically	முனையத்தை நெடுக்காக பிரி
+Split Terminal Horizontally	முனையத்தை கிடைமட்டமாக பிரி
+New Terminal Tab	புதிய முனையக்கீற்று
+Pipe to Terminal	முனையத்துக்கு அனுப்பு (pipe)
+Synchronize Terminal with Current Document	தற்போதைய ஆவணத்துடன் முனையத்தை ஒத்திசையச்செய்
+Run Current Document	தற்போதைய ஆவணத்தை இயக்கு
+External Tools	வெளியமை கருவிகள்
+Last Used Views	கடைசியாக பயன்படுத்திய காட்சிப்பகுதிகள்
+Breeze Classic	செந்தர பிரீஸ்
+Breeze Dark	கரும் பிரீஸ்
+Breeze Light	வெளிர் பிரீஸ்

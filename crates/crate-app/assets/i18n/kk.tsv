@@ -1,0 +1,143 @@
+F&ind:	Іздейтіні:
+File	Файл
+Edit	Өңдеу
+View	Көрініс
+Go	Өту
+Projects	Жобалар
+Sessions	Сеанс
+Tools	Құралдар
+Settings	Баптау
+Help	Анықтама
+New	Жаңа
+Open...	Ашу...
+Open Recent	Жуырда ашылған
+Clear List	Тізімді тазалау
+Save	Сақтау
+Save As...	Былай сақтау...
+Close	Жабу
+Close All	Бүкілін жабу
+Quit	Шығу
+Undo	Қайту
+Redo	Қайтудан айну
+Cut	Қиып алу
+Copy	Көшіріп алу
+Paste	Орналастыру
+Select All	Барлығын таңдау
+Deselect	Таңдаудан қайту
+Find...	Табу...
+Find Next	Келесіні табу
+Find Previous	Алдыңғыны табу
+Replace...	Алмастыру...
+Replace	Алмастыру
+Replace All	Барлығын алмастыру
+Find:	Іздейтіні:
+Replace:	Алмастыратыны:
+Regular expression	Үлгі өрнегі
+Split Vertical	Тік бөлу
+Split Horizontal	Көлденең бөлу
+Close Current View	Назардағы көріністі жабу
+Tool Views	Құралдар
+Documents	Құжаттар
+Search	Іздеу
+Enlarge Font	Қаріпін үлкейту
+Shrink Font	Қаріпін кішірейту
+Quick Open	Тез ашу
+Back	Шегіну
+Forward	Алға
+Bookmarks	Бетбелгі
+Reload	Қайта жүктеп алу
+New Session	Жаңа сеанс
+Save Session As...	Сеансты былай сақтау...
+Manage Sessions...	Сеанстарды басқару
+Vi Input Mode	Vi енгізу режімі
+Show Statusbar	Күй жолағын көрсету
+Show Scrollbar Mini-Map	Жүгірту жолағы сұлбасы көрсетілсін
+Plugins	Плагиндері
+Crate - Advanced Text Editor	Crate - үздік мәтін редакторы
+Open File...	Файлды ашу...
+Untitled	Аталмаған
+Line	Жолы
+Modified	Өзгертілген
+Terminal	Терминал
+Clear	Тазалау
+Stop	Тоқтау
+Search text	Іздейтін мәтіні
+Replacement text	Немен алмастыру:
+Unknown command: :{}	Бұндай команда жоқ: ":{}"
+Close Document	Құжатты жабу
+Discard	Қалпында қалтыру
+Open With	Мынамен ашу
+Split View	Көрінсті бөлу
+Save Session	Сеансты сақтау
+Show Path in Titlebar	Айдарында жолын көрсету
+Rename...	Қайта атау...
+Previous Split View	Алдыңғы бөлінген көрініске
+Next Split View	Келесі бөлінген көрініске
+Close Inactive Views	Белсенді емес көріністерді жабу
+Move Splitter Left	Бөлгішті солға жылжыту
+Move Splitter Right	Бөлгішті оңға жылжыту
+Move Splitter Up	Бөлгішті жоғарлату
+Move Splitter Down	Бөлгішті төмендету
+Show Sidebars	Бүйір панельдер
+Show {}	{} дегенді көрсету
+Main Toolbar	Негізгі құралдар
+Copy as HTML	HTML ретінде көшірмелеу
+Overwrite Mode	Үстінен жазу режімі
+Read Only Mode	Тек оқу режімі
+Find Variants	Варианттарын табу
+Block Selection Mode	Блокті таңдау режімі
+Toggle Comment	Түсініктеме қылу/қылмау
+Join Lines	Жолдарды біріктіру
+Clean Indentation	Шегіністерді тазалау
+Apply Word Wrap	Сөздерді тасымалдауын жасау
+Borders	Шектері
+Code Folding	Код жолдарын бүктеу
+Select to Matching Bracket	Сыңары жақшаға дейін таңдау
+Mode	Режімі
+Highlighting	Талдап бояулау
+Indentation	Шегініс
+Encoding	Кодтама
+Add Byte Order Mark (BOM)	Байт реті маркерін (БРМ) қосу
+End of Line	Жол аяқтауы
+Scripts	Скрипттер
+Switch to Command Line	Команда жолы
+Invoke Code Completion	Кодты толықтыруды қосу
+Word Completion	Сөздерді толықтыру
+Spelling	Емлесі
+Delete	Өшіру
+Properties	Қасиеттері
+Normal	Кәдімгі
+Find Selected	Таңдалғанды іздеу
+Find Selected Backwards	Таңдалғанды кері бағдарда іздеу
+Uppercase	Үлкен әріп
+Lowercase	Кіші әріп
+Capitalize	Бас әріптен
+Dynamic Word Wrap Indicators	Динамикалық тасымалдаудың индикаторлары
+Static Word Wrap	Статикалық тасымалдау
+Show Static Word Wrap Marker	Статикалық тасымалдау маркері көрсетілсін
+Show Icon Border	Таңбаша жиегін көрсету
+Show Line Numbers	Жолдар нөмірлерін көрсету
+Show Scrollbar Marks	Жүгірту жолағында маркерлерді көрсету
+Show Folding Markers	Бүктеу маркерлерді көрсету
+Fold Toplevel Nodes	Ең жоғарғы түйіндерді бүктеу
+Unfold Toplevel Nodes	Ең жоғарғы түйіндерді жаю
+Clear All Bookmarks	Барлық бетбелгілер өшірілсін
+Plain text	Кәдімгі мәтін
+Whole words	Тұтас сөздер
+Escape sequences	Escape тізбектері
+Find All	Барлығын іздеу
+Full Screen Mode	Толық экран күйі
+Show Menubar	Мәзірді көрсету
+{} Handbook	{} анықтамасы
+What's This?	Бұл не?
+About {}	{} туралы
+About KDE	KDE туралы
+Print Preview	Нобайын басып шығару
+Default	Әдетті
+Toolbars Shown	Панельдері көрсетілген
+Go to Next Match	Келесі табылғанға
+Go to Previous Match	Алдыңғы табылғанға
+Next	Келесі
+Pipe to Terminal	Терминалға тізбектеу
+Synchronize Terminal with Current Document	Терминалды назардағы құжатпен қадамдастыру
+All	Бәрін

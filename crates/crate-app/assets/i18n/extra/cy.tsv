@@ -1,0 +1,95 @@
+Selection	Dewisiad
+Projects	Prosiectau
+LSP Client	Cleient LSP
+Open...	Agor...
+Clear List	Clirio'r Rhestr
+Save As...	Cadw Fel...
+Save All	Cadw'r Cwbl
+Replace All	Amnewid y Cwbl
+Match case	Cydweddu llythrennau bach a mawr
+Search in Files	Chwilio mewn Ffeiliau
+Project	Prosiect
+Symbol Outline	Amlinell Symbolau
+Output	Allbwn
+Diagnostics	Diagnosteg
+Search	Chwilio
+Quick Open	Agor Cyflym
+Go to Line...	Mynd i Linell...
+Previous Tab	Tab Blaenorol
+Next Tab	Tab Nesaf
+Toggle Bookmark	Toglo Nod Tudalen
+Open Folder...	Agor Plygell...
+Start LSP Server	Cychwyn y gweinydd LSP
+Stop LSP Server	Atal y gweinydd LSP
+Save Session As...	Cadw'r Sesiwn Fel...
+Manage Sessions...	Rheoli Sesiynau...
+Vi Input Mode	Modd Mewnbwn Vi
+Load Plugins from ./plugins	Llwytho ategion o ./plugins
+Breeze Dark Color Scheme	Cynllun lliw tywyll Breeze
+Show Scrollbar Mini-Map	Dangos Map Bach y Bar Sgrolio
+Welcome Page	Tudalen Groeso
+Welcome	Croeso
+Welcome to Crate	Croeso i Crate
+New File	Ffeil Newydd
+Recent Documents and Projects	Dogfennau a Phrosiectau Diweddar
+No recent documents or projects	Dim dogfennau na phrosiectau diweddar
+Saved Sessions	Sesiynau a Gadwyd
+No saved sessions	Dim sesiynau wedi'u cadw
+Visit homepage	Ymweld â'r hafan
+Get involved	Cymryd rhan
+Read handbook	Darllen y llawlyfr
+Show the welcome page for new windows	Dangos y dudalen groeso mewn ffenestri newydd
+Line	Llinell
+Column	Colofn
+Stop	Atal
+No diagnostics	Dim diagnosteg
+No symbols	Dim symbolau
+No changes	Dim newidiadau
+Not a Git repository	Nid storfa Git mohoni
+No .kateproject in this folder	Dim .kateproject yn y plygell hon
+File name, or :line	Enw ffeil, neu :linell
+Run a shell command	Rhedeg gorchymyn plisgyn
+Regex error: {}	Gwall mynegiad rheolaidd: {}
+Could not save settings: {}	Methwyd cadw'r gosodiadau: {}
+Save failed: {}	Methodd y cadw: {}
+Saved {}	Cadwyd: {}
+Opened {}	Agorwyd: {}
+Open failed: {}	Methodd yr agor: {}
+Copied {} chars	Nodau a gopïwyd: {}
+Line {}	Llinell {}
+Unknown command: :{}	Gorchymyn anhysbys: :{}
+LSP connected: {}	LSP wedi cysylltu: {}
+LSP diagnostics: {}	Diagnosteg LSP: {}
+LSP exited: {}	LSP wedi gorffen: {}
+New document	Dogfen newydd
+Saved {} file(s)	Ffeiliau a gadwyd: {}
+Saved {} file(s). Not saved: {}	Ffeiliau a gadwyd: {}. Heb eu cadw: {}
+{}: no file name yet, use Save As	{}: dim enw ffeil eto, defnyddiwch "Cadw Fel"
+{} document(s) with unsaved changes were kept open	Dogfennau â newidiadau heb eu cadw a adawyd ar agor: {}
+Saved session {}	Cadwyd y sesiwn: {}
+Session save failed: {}	Methwyd cadw'r sesiwn: {}
+Could not open {}: {}	Methwyd agor {}: {}
+Replaced {} occurrence(s)	Amnewidiadau a wnaed: {}
+Replace error: {}	Gwall amnewid: {}
+Found {} match(es)	Cydweddiadau a gafwyd: {}
+Search error: {}	Gwall chwilio: {}
+Bookmark added at line {}	Ychwanegwyd nod tudalen ar linell {}
+Bookmark removed at line {}	Tynnwyd nod tudalen o linell {}
+Vi Mode ON (NORMAL)	Modd Vi ymlaen (ARFEROL)
+Vi Mode OFF	Modd Vi i ffwrdd
+Plugin {}: {}	Ategyn {}: {}
+enabled	galluogwyd
+disabled	analluogwyd
+Loaded {} external plugin(s) from {}	Ategion allanol a lwythwyd: {} (o {})
+Loaded {}; {} error(s): {}	Llwythwyd: {}; gwallau: {}: {}
+LSP stopped	LSP wedi'i atal
+Starting {}...	Yn cychwyn {}...
+No default LSP configured for {}	Dim gweinydd LSP wedi'i ffurfweddu ar gyfer {}
+Stopped running shell command	Ataliwyd y gorchymyn
+Loaded session ({} file(s))	Llwythwyd y sesiwn (ffeiliau: {})
+Session load failed: {}	Methwyd llwytho'r sesiwn: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	Mae'r ddogfen "{}" wedi'i newid. Ydych chi am gadw'r newidiadau neu eu taflu?
+Discard	Taflu
+Cancel	Diddymu
+Terminal	Terfynell
+Dynamic Word Wrap	Lapio Geiriau Deinamig

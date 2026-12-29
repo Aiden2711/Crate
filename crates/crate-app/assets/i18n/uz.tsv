@@ -1,0 +1,220 @@
+Search...	Qidiriş...
+File	Fayl
+Edit	Tahrirlaş
+Selection	Tanlaş
+View	Köriniş
+Go	Ötiş
+Projects	Loyihalar
+LSP Client	LSP mijozi
+Sessions	Seanslar
+Tools	Asboblar
+Settings	Moslamalar
+Help	Yordam
+New	Yangi
+Open...	Oçiş...
+Open Recent	Yaqinda foydalanilganni ochish
+Save	Saqlash
+Save As...	Boşqaça saqlaş...
+Save All	Barçasini saqlaş
+Close	Yopish
+Close All	Barçasini yopiş
+Quit	Chiqish
+Undo	Bekor qilish
+Redo	Qaytarish
+Cut	Kesish
+Copy	Nusxa olish
+Paste	Qoʻyish
+Select All	Hammasini tanlash
+Deselect	Tanlashni bekor qilish
+Find...	Qidirish...
+Find Next	Keyingini qidirish
+Find Previous	Oldingini qidirish
+Replace...	Almashtirish...
+Replace	Almashtirish
+Find:	Qidirish:
+Replace:	Almashtirish:
+Match case	Katta-kiçik harfni inobatga oliş
+Regular expression	Doimiy ifoda
+Search in Files	Fayllardan qidiriş
+Split Vertical	Vertikal böliş
+Split Horizontal	Gorizontal böliş
+Close Current View	Joriy körinişni yopiş
+Tool Views	Vosita panellari
+Documents	Hujjatlar
+Project	Loyiha
+Symbol Outline	Belgilar tuzilmasi
+Output	Çiqiş
+Diagnostics	Diagnostika
+Search	Qidiriş
+Enlarge Font	Shriftni kattalashtirish
+Shrink Font	Shriftni kichiklashtirish
+Quick Open	Tezkor oçiş
+Previous Tab	Oldingi varaqa
+Next Tab	Keyingi varaqa
+Back	Orqaga
+Forward	Oldinga
+Bookmarks	Xatchoʻplar
+Open Folder...	Jildni oçiş...
+Reload	Qayta yuklaş
+New Session	Yangi seans
+Save Session As...	Seansni ...sifatida saqlaş...
+Manage Sessions...	Seanslarni boşqariş...
+Show Statusbar	Holat panelini koʻrsatish
+Plugins	Plaginlar
+Welcome Page	Xuş kelibsiz sahifasi
+Welcome	Xuş kelibsiz
+Welcome to Crate	Crate dasturiga xuş kelibsiz
+Crate - Advanced Text Editor	Crate - Ilğor matn tahrirçisi
+New File	Yangi fayl
+Open File...	Faylni oçiş...
+Recent Documents and Projects	Yaqindagi hujjatlar va loyihalar
+No recent documents or projects	Yaqinda oçilgan hujjatlar yoki loyihalar yöq
+Saved Sessions	Saqlangan seanslar
+No saved sessions	Saqlangan seanslar yöq
+Visit homepage	Boş sahifaga ötiş
+Get involved	Iştirok etiş
+Read handbook	Qöllanmani öqiş
+Show the welcome page for new windows	Yangi oyna uçun xuş kelibsiz sahifasini körsatiş
+Untitled	Sarlavhasiz
+Line	Qator
+Column	Ustun
+Modified	Özgargan
+Terminal	Terminal
+Clear	Tozalaş
+Stop	Töxtatiş
+Search text	Qidirish uchun matn
+Replacement text	Almashtirish uchun matn
+Unknown command: :{}	Bunday buyruq mavjud emas: ":{}"
+The document "{}" has been modified. Do you want to save your changes or discard them?	"{}" hujjati özgartirildi. Özgarişlarni saqlaşni xohlaysizmi yoki ularni rad etasizmi?
+Close Document	Hujjatni yopiş
+Discard	Rad etiş
+Cancel	Bekor qiliş
+New Window	Yangi oyna
+Open With	...bilan oçiş
+Reload All	Barçasini qayta yuklaş
+Close Other	Boşqalarini yopiş
+Close Orphaned	Yetim qolganlarini yopiş
+Close Window	Oynani yopiş
+File Actions	Fayl amallari
+Split View	Oynani böliş
+Sidebar Buttons	Yon panel tugmalari
+Focus Toolview	Vosita paneliga fokuslaş
+Windows	Oynalar
+Go to Previous Location	Oldingi joylaşuvga ötiş
+Go to Next Location	Keyingi joylaşuvga ötiş
+Recent Sessions	Yaqindagi seanslar
+All Sessions	Barça seanslar
+Save Session	Seansni saqlaş
+Diagnostics View	Diagnostika körinişi
+Window Color Scheme	Oyna rang sxemasi
+Show Tabs	Varaqalarni körsatiş
+Show Path in Titlebar	Sarlavha panelida yölni körsatiş
+Show Navigation Bar	Navigatsiya panelini körsatiş
+Rename...	Nomini özgartiriş...
+Delete	Öçiriş
+Compare	Soliştiriş
+Copy Location	Manzilni nusxalaş
+Copy Filename	Fayl nomidan nusxa oliş
+Open Containing Folder	Joylaşgan jildini oçiş
+Properties	Xususiyatlar
+Previous Split View	Oldingi bölingan köriniş
+Next Split View	Keyingi bölingan köriniş
+Left Split View	Çap bölingan köriniş
+Right Split View	Öng bölingan köriniş
+Upward Split View	Yuqoridagi bölingan köriniş
+Downward Split View	Pastdagi bölingan köriniş
+Move Document to New Vertical Split	Hujjatni yangi vertikal bölinmaga köçiriş
+Move Document to New Horizontal Split	Hujjatni yangi gorizontal bölinmaga köçiriş
+Toggle Orientation	Yönalişni almaştiriş
+Close Inactive Views	Nofaol körinişlarni yopiş
+Hide Inactive Views	Nofaol körinişlarni yaşiriş
+Toggle Scroll Synchronization	Aylantiriş sinxronizatsiyasini yoqiş/öçiriş
+Move Splitter Left	Ajratgiçni çapga suriş
+Move Splitter Right	Ajratgiçni öngga suriş
+Move Splitter Up	Ajratgiçni yuqoriga suriş
+Move Splitter Down	Ajratgiçni pastga suriş
+Show Sidebars	Yon panellarni körsatiş
+Hide All Tool Views	Barça vosita panellarini yaşiriş
+Show {}	{} panelini körsatiş
+Show {} Button	{} tugmasini körsatiş
+Focus {}	{} paneliga fokuslaş
+Main Toolbar	Asosiy asboblar paneli
+Hamburger Menu Toolbar	Gamburger menyusi asboblar paneli
+Quick Fix	Tezkor tuzatiş
+Next Item	Keyingi element
+Previous Item	Oldingi element
+Clear Diagnostics Filter	Diagnostika filtrini tozalaş
+Show Hover Info	Kursor olib borilganda maʼlumotni körsatiş
+All	Hammasi
+Errors	Xatolar
+Warnings	Ogohlantirişlar
+Filter...	Filtrlaş...
+Other Application...	Boşqa ilova...
+Read Only Mode	Faqat oʻqishga usuli
+Join Lines	Satrlarni birlashtirish
+Select to Matching Bracket	Mos keladigan qavsgacha tanlash
+Encoding	Kodlash usuli
+End of Line	Satrning oxiri
+Uppercase	Katta harf
+Lowercase	Kichik harf
+Capitalize	Bosh harf
+Show Line Numbers	Satr tartib raqamlarini koʻrsatish
+Clear All Bookmarks	Xatchoʻplarni tozalash
+Full Screen Mode	Butun ekranga
+Show Menubar	Menyular panelini koʻrsatish
+{} Handbook	{} uchun qoʻllanma
+What's This?	Bu nima?
+About {}	{} haqida
+About KDE	KDE haqida
+Default	Andoza
+Find in Files	Fayllardan qidiriş
+Find in Files Variants	Fayllardan qidiriş variantlari
+Go to Next Match	Keyingi moslikka ötiş
+Go to Previous Match	Oldingi moslikka ötiş
+Find in Files (in a New Tab)	Fayllardan qidiriş (yangi varaqda)
+Cut Matching Lines	Mos keluvçi qatorlarni qirqib oliş
+Copy Matching Lines	Mos keluvçi qatorlardan nusxa oliş
+Next	Keyingi
+Replace Checked	Belgilanganlarni almaştiriş
+In Open Files	Oçiq fayllarda
+In Current File	Joriy faylda
+In Folder	Jildda
+Activate Previous Project	Oldingi loyihani faollaştiriş
+Activate Next Project	Keyingi loyihani faollaştiriş
+Close Project	Loyihani yopiş
+Close All Projects	Barça loyihalarni yopiş
+Close Orphaned Projects	Yetim (mavjud bölmagan) loyihalarni yopiş
+Project TODOs	Loyiha vazifalari (TODO)
+External Tools	Taşqi vositalar
+Commit	Kommit qiliş
+Staged	Tayyorlangan (Staged)
+Untracked	Kuzatilmaydigan
+Go to Definition	Taʼrifga (definition) ötiş
+Go to Declaration	Deklaratsiyaga ötiş
+Go to Type Definition	Tur taʼrifiga ötiş
+Find Implementations	Amalga oşirişlarni (implementations) topiş
+Highlight	Ajratib körsatiş
+Symbol Info	Belgi maʼlumoti
+Search and Go to Symbol	Qidiriş va belgiga ötiş
+Format	Format qiliş
+Expand Selection	Tanlovni kengaytiriş
+Shrink Selection	Tanlovni qisqartiriş
+Close All Dynamic Reference Tabs	Barça dinamik havolalar varaqlarini yopiş
+Restart LSP Server	LSP serverini qayta işga tuşiriş
+Restart All LSP Servers	Barça LSP serverlarini qayta işga tuşiriş
+More options	Köproq parametrlar
+Symbols	Belgilar
+Previous Document	Oldingi hujjat
+Next Document	Keyingi hujjat
+Show Active Document	Faol hujjatni körsatiş
+Print Preview	Çop etişdan oldin köriş
+Show Terminal Panel	Terminal panelini körsatiş
+Focus Terminal Panel	Terminal paneliga fokus beriş
+Split Terminal Vertically	Terminalni vertikal böliş
+Split Terminal Horizontally	Terminalni gorizontal böliş
+New Terminal Tab	Yangi terminal varaği
+Pipe to Terminal	Terminalga ötkaziş (pipe)
+Synchronize Terminal with Current Document	Terminalni joriy hujjat bilan sinxronlaş
+Run Current Document	Joriy hujjatni işga tuşiriş
+Filter Through Command...	Buyruq orqali filtrlaş...
+Last Used Views	Oxirgi işlatilgan körinişlar

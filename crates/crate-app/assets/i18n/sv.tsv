@@ -1,0 +1,318 @@
+F&ind:	Sök:
+Search...	Sök...
+File	Arkiv
+Edit	Redigera
+Selection	Markering
+View	Visa
+Go	Gå
+Projects	Projekt
+LSP Client	LSP-klient
+Sessions	Sessioner
+Tools	Verktyg
+Settings	Inställningar
+Help	Hjälp
+New	Ny
+Open...	Öppna...
+Open Recent	Öppna senaste
+Clear List	Rensa lista
+Save	Spara
+Save As...	Spara som...
+Save All	Spara alla
+Close	Stäng
+Close All	Stäng alla
+Quit	Avsluta
+Undo	Ångra
+Redo	Gör om
+Cut	Klipp ut
+Copy	Kopiera
+Paste	Klistra in
+Select All	Markera alla
+Deselect	Avmarkera
+Find...	Sök...
+Find Next	Sök igen
+Find Previous	Sök föregående
+Replace...	Ersätt...
+Replace	Ersätt
+Replace All	Ersätt alla
+Find:	Sök:
+Replace:	Ersätt:
+Match case	Matcha skiftläge
+Regular expression	Reguljärt uttryck
+Search in Files	Sök i filer
+Split Vertical	Dela vertikalt
+Split Horizontal	Dela horisontellt
+Close Current View	Stäng aktuell vy
+Tool Views	Verktygsvyer
+Documents	Dokument
+Project	Projekt
+Symbol Outline	Symbolöversikt
+Output	Utmatning
+Diagnostics	Diagnostik
+Search	Sök
+Enlarge Font	Öka teckensnitt
+Shrink Font	Minska teckensnitt
+Quick Open	Snabböppna
+Go to Line...	Gå till rad...
+Previous Tab	Föregående flik
+Next Tab	Nästa flik
+Back	Bakåt
+Forward	Framåt
+Bookmarks	Bokmärken
+Toggle Bookmark	Växla bokmärke
+Open Folder...	Öppna katalog...
+Reload	Uppdatera
+New Session	Ny session
+Save Session As...	Spara session som...
+Manage Sessions...	Hantera sessioner...
+Vi Input Mode	VI-inmatningsläge
+Show Statusbar	Visa statusrad
+Show Scrollbar Mini-Map	Visa rullningslistens miniavbildning
+Plugins	Insticksprogram
+Welcome Page	Välkomstsida
+Welcome	Välkommen
+Welcome to Crate	Välkommen till Crate
+Crate - Advanced Text Editor	Crate - Avancerad texteditor
+New File	Ny fil
+Open File...	Öppna fil...
+Recent Documents and Projects	Senaste dokument och projekt
+No recent documents or projects	Inga senaste dokument eller projekt
+Saved Sessions	Sparade sessioner
+No saved sessions	Inga sparade sessioner
+Visit homepage	Besök hemsida
+Get involved	Engagera dig
+Read handbook	Läs handbok
+Show the welcome page for new windows	Visa välkomstsida för nya fönster
+Untitled	Namnlös
+Line	Rad
+Column	Kolumn
+Modified	Ändrad
+Terminal	Terminal
+Clear	Rensa
+Stop	Stoppa
+Search text	Text att söka efter
+Replacement text	Text att ersätta med
+Unknown command: :{}	Hittar inte kommandot: ":{}"
+The document "{}" has been modified. Do you want to save your changes or discard them?	Dokumentet '{}' har ändrats. Vill du spara dina ändringar eller kasta dem?
+Close Document	Stäng dokument
+Discard	Kasta
+Cancel	Avbryt
+New Window	Nytt fönster
+Open With	Öppna med
+Reload All	Uppdatera alla
+Close Other	Stäng övriga
+Close Orphaned	Stäng övergivna
+Close Window	Stäng fönster
+File Actions	Filåtgärder
+Split View	Delad vy
+Sidebar Buttons	Sidoradens knappar
+Focus Toolview	Fokusera verktygsvy
+Windows	Fönster
+Go to Previous Location	Gå till föregående position
+Go to Next Location	Gå till nästa position
+Recent Sessions	Senaste sessioner
+All Sessions	Alla sessioner
+Save Session	Spara session
+Diagnostics View	Diagnostikvy
+Window Color Scheme	Fönsterfärgschema
+Show Tabs	Visa flikar
+Show Path in Titlebar	Visa sökväg i namnlist
+Show Navigation Bar	Visa navigeringsrad
+Rename...	Byt namn...
+Delete	Ta bort
+Compare	Jämför
+Copy Location	Kopiera plats
+Copy Filename	Kopiera filnamn
+Open Containing Folder	Öppna katalog med innehåll
+Properties	Egenskaper
+Previous Split View	Föregående delade vy
+Next Split View	Nästa delade vy
+Left Split View	Dela vy åt vänster
+Right Split View	Dela vy åt höger
+Upward Split View	Dela vy uppåt
+Downward Split View	Dela vy neråt
+Move Document to New Vertical Split	Flytta dokument till ny vertikal delning
+Move Document to New Horizontal Split	Flytta dokument till ny horisontell delning
+Toggle Orientation	Ändra orientering
+Close Inactive Views	Stäng inaktiva vyer
+Hide Inactive Views	Dölj inaktiva vyer
+Toggle Scroll Synchronization	Ändra rullningssynkronisering
+Move Splitter Left	Flytta delning åt vänster
+Move Splitter Right	Flytta delning åt höger
+Move Splitter Up	Flytta delning uppåt
+Move Splitter Down	Flytta delning neråt
+Show Sidebars	Visa sidorader
+Hide All Tool Views	Dölj alla verktygsvyer
+Show {}	Visa {}
+Show {} Button	Visa knappen {}
+Focus {}	Fokusera {}
+Main Toolbar	Huvudverktygsrad
+Hamburger Menu Toolbar	Hamburgarmenyverktygsrad
+Quick Fix	Snabbrättning
+Next Item	Nästa objekt
+Previous Item	Föregående objekt
+Clear Diagnostics Filter	Rensa diagnostikfilter
+Show Hover Info	Visa när muspekaren hålls över
+All	Alla
+Errors	Fel
+Warnings	Varningar
+Filter...	Filter...
+Other Application...	Annat program...
+Save As with Encoding...	Spara som med kodning...
+Save Copy As...	Spara kopia som...
+Print/Export	Skriv ut eller exportera
+Copy as HTML	Kopiera som HTML
+Copy File Location	Kopiera filplats
+Paste From File	Klistra in från fil
+Swap with Clipboard Contents	Byt mot klippbordets innehåll
+Clipboard History Paste	Klistra in klippbordshistorik
+Input Modes	Inmatningslägen
+Overwrite Mode	Överskrivningsläge
+Read Only Mode	Skrivskyddat läge
+Find Variants	Sök varianter
+Block Selection Mode	Blockmarkeringsläge
+Toggle Comment	Byt kommentar
+Join Lines	Kombinera rader
+Capitalization	Stora eller små bokstäver
+Clean Indentation	Rensa indentering
+Convert Indentation to Spaces	Konvertera indentering till mellanslag
+Convert Indentation to Tabs	Konvertera indentering till tabulatortecken
+Format Indentation	Formatera indentering
+Align On...	Justera till...
+Apply Word Wrap	Utför radbrytning
+Add Caret above Cursor	Lägg till insättningstecken över markör
+Add Caret below Cursor	Lägg insättningstecken under markör
+Add Cursors to Line Ends	Lägg till markörer vid radslut
+Find and Select Next Occurrence	Sök och markera nästa förekomst
+Find and Select All Occurrences	Sök och markera alla förekomster
+Reset Font Size	Återställ teckenstorlek
+Word Wrap	Radbrytning
+Borders	Kanter
+Code Folding	Kodvikning
+Auto Reload Document	Läs in dokument igen automatiskt
+Show Non-Printable Spaces	Visa ej utskrivningsbara mellanslag
+Force RTL Direction	Tvinga höger-till-vänster riktning
+Go to Previous Editing Location	Gå till föregående redigeringsplats
+Go to Next Editing Location	Gå till nästa redigeringsplats
+Go to Previous Modified Line	Gå till föregående ändrade rad
+Go to Next Modified Line	Gå till nästa ändrade rad
+Go to Matching Bracket	Gå till motsvarande parentes
+Select to Matching Bracket	Markera till matchande parentes
+Mode	Läge
+Highlighting	Färgläggning
+Indentation	Indentering
+Encoding	Kodning
+Add Byte Order Mark (BOM)	Lägg till byte-ordningsmarkering (BOM)
+End of Line	Radslut
+Scripts	Skript
+Switch to Command Line	Byt till kommandorad
+Invoke Code Completion	Utför kodkomplettering
+Word Completion	Ordkomplettering
+Spelling	Stavning
+Text to Speech	Text till tal
+Editor Color Theme	Editorns färgtema
+Export as HTML...	Exportera som HTML...
+Switch to Next Input Mode	Byt till nästa inmatningsläge
+Normal	Normal
+Find Selected	Sök markering
+Find Selected Backwards	Sök markering bakåt
+Uppercase	Stora bokstäver
+Lowercase	Små bokstäver
+Capitalize	Inledande stor bokstav
+Dynamic Word Wrap Indicators	Dynamiska radbrytningsmarkörer
+Static Word Wrap	Statisk radbrytning
+Show Static Word Wrap Marker	Visa statisk radbrytningsmarkör
+Show Icon Border	Visa ikonkant
+Show Line Numbers	Visa radnummer
+Show Scrollbar Marks	Visa rullningslistmarkeringar
+Show Folding Markers	Visa vikmarkörer
+Toggle Current Node	Byt aktuell nod
+Toggle Contained Nodes	Byt underliggande noder
+Fold Toplevel Nodes	Fäll ihop toppnivånoder
+Unfold Toplevel Nodes	Expandera toppnivånoder
+Clear All Bookmarks	Rensa alla bokmärken
+Mode:	Läge:
+Plain text	Enkel text
+Whole words	Hela ord
+Escape sequences	Escape-sekvenser
+Find All	Sök alla
+Full Screen Mode	Fullskärmsläge
+Application Style	Programstil
+Show Menubar	Visa menyrad
+Configure Language...	Anpassa språk...
+Configure Keyboard Shortcuts...	Anpassa snabbtangenter...
+Configure Toolbars...	Anpassa verktygsrader...
+Configure {}...	Anpassa {}...
+{} Handbook	Handbok {}
+What's This?	Vad är det här?
+Report Bug...	Rapportera fel...
+Donate	Ge bidrag
+About {}	Om {}
+About KDE	Om KDE
+Print...	Skriv ut...
+Print Preview	Förhandsgranskning av utskrift
+Default	Förval
+Toolbars Shown	Visade verktygsrader
+Find Action...	Sök efter åtgärd...
+Find in Files	Sök i filer
+Find in Files Variants	Sök i varianter av filer
+Go to Next Match	Gå till nästa träff
+Go to Previous Match	Gå till föregående träff
+Find in Files (in a New Tab)	Sök i filer (under ny flik)
+Cut Matching Lines	Klipp ut matchande rader
+Copy Matching Lines	Kopiera matchande rader
+Next	Nästa
+Replace Checked	Ersätt markerade
+In Open Files	I öppna filer
+In Current File	I aktuell fil
+In Folder	I katalog
+Activate Previous Project	Aktivera föregående projekt
+Activate Next Project	Aktivera nästa projekt
+Close Project	Stäng projekt
+Close All Projects	Stäng alla projekt
+Close Orphaned Projects	Stäng övergivna projekt
+Project TODOs	Projekt ATT GÖRA
+Commit	Arkivera
+Staged	Förberedd
+Untracked	Ospårad
+Go to Definition	Gå till definition
+Go to Declaration	Gå till deklaration
+Go to Type Definition	Gå till typdefinition
+Find Implementations	Sök efter implementeringar
+Highlight	Färglägg
+Symbol Info	Symbolinformation
+Search and Go to Symbol	Sök och gå till symbol
+Format	Format
+Expand Selection	Expandera markering
+Shrink Selection	Minska markering
+Close All Dynamic Reference Tabs	Stäng alla dynamiska referensflikar
+Restart LSP Server	Starta om LSP-server
+Restart All LSP Servers	Starta om alla LSP-servrar
+More options	Fler alternativ
+Symbols	Symboler
+Previous Document	Föregående dokument
+Next Document	Nästa dokument
+Show Active Document	Visa aktivt dokument
+Show Terminal Panel	Visa terminalpanel
+Focus Terminal Panel	Ge fokus till terminalpanel
+Split Terminal Vertically	Dela terminal vertikalt
+Split Terminal Horizontally	Dela terminal horisontellt
+New Terminal Tab	Ny terminalflik
+Pipe to Terminal	Skicka till terminal
+Synchronize Terminal with Current Document	Synkronisera terminal med nuvarande dokument
+Run Current Document	Kör aktuellt dokument
+Filter Through Command...	Filtera via kommando...
+External Tools	Externa verktyg
+Last Used Views	Senast använda vyer
+Ctrl	Ctrl
+Shift	Skift
+Alt	Alt
+Tab	Tab
+Ins	Ins
+Space	Mellanslag
+Left	Vänster
+Right	Höger
+Up	Upp
+Down	Ned
+Breeze Classic	Breeze klassisk
+Breeze Dark	Breeze mörk
+Breeze Light	Breeze ljus

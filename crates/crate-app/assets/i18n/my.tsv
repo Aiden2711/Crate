@@ -1,0 +1,171 @@
+Search...	ရှာရန်...
+File	ဖိုင်
+Edit	တည်းဖြတ်
+Selection	ရွေးချယ်မှု
+View	မြင်ကွင်း
+Go	သို့သွား
+Projects	Pပရောဂျက်များ
+LSP Client	LSPပရိုဂရမ်ငယ်
+Sessions	ဆက်ရှင်များ
+Tools	ကိရိယာများ
+Settings	သတ်မှတ်ချက်များ
+Help	အကူအညီ
+Open...	ဖွင့်...
+Save As...	အဖြစ်သိမ်းမည်...
+Save All	အားလုံးသိမ်းဆည်းမည်
+Close	ပိတ်
+Close All	အားလုံးပိတ်
+Undo	ချေ
+Redo	ပြန်လုပ်
+Select All	အားလုံးရွေး
+Replace	အစားထိုး
+Match case	စာလုံးအကြီးအသေးကိုက်ညီမှသာ
+Search in Files	ဖိုင်မန်နေဂျာတွင်ရှာမည်
+Split Vertical	ဒေါင်လိုက်အခွဲ
+Split Horizontal	ရေပြင်ညီအခွဲ
+Close Current View	လက်ရှိမြင်ကွင်းပိတ်မည်
+Tool Views	ကိရိယာမြင်ကွင်းများ
+Documents	မှတ်တမ်းစာအုပ်များ
+Project	ပရောဂျက်
+Symbol Outline	သင်္ကေတ ထုတ်နုတ်ချက်
+Output	ရလဒ်
+Diagnostics	စစ်ဆေး
+Search	ရှာမည်
+Quick Open	အမြန်ဖွင့်
+Previous Tab	ယခင်တပ်ဘ်
+Next Tab	နောက်တပ်ဘ်
+Back	နောက်
+Bookmarks	Bစာမျက်နှာမှတ်သားချက်များ
+Open Folder...	ဖိုင်တွဲဖွင့်...
+Reload	ပြန်တွန်းတင်
+New Session	ဆက်ရှင်အသစ်
+Save Session As...	ဆက်ရှင်ကို အဖြစ်သိမ်းဆည်း
+Manage Sessions...	ဆက်ရှင်များ စီမံမည်...
+Plugins	ပလပ်ဂင်များ
+Welcome Page	ကြိုဆိုစာမျက်နှာ
+Welcome	ကြိုဆိုပါ၏
+Welcome to Crate	Crateသို့ကြိုဆိုပါ၏
+New File	ဖိုင်အသစ်
+Open File...	ဖိုင်ဖွင့်...
+Recent Documents and Projects	လတ်တလောမှတ်တမ်းစာအုပ်နှင့်ပရောဂျက်များ
+No recent documents or projects	လတ်တလောမှတ်တမ်းစာအုပ်များ သို့ ပရောဂျက်များ မရှိပါ
+Saved Sessions	သိမ်းထားသောဆက်ရှင်များ
+No saved sessions	သိမ်းထားသောဆက်ရှင်မရှိပါ
+Visit homepage	အိမ်စာမျက်နှာသို့
+Get involved	ပါဝင်ကူညီမည်
+Read handbook	လက်စွဲစာအုပ်ဖတ်မည်
+Show the welcome page for new windows	ဝင်းဒိုးအသစ်တွင် ကြိုဆိုစာမျက်နှာပြမည်
+Untitled	ခေါင်းစဥ်မဲ့
+Line	စာကြောင်း
+Column	တိုင်
+Modified	မွမ်းမံခဲ့သည်
+Terminal	တာမီနယ်
+Clear	ရှင်း
+Stop	ရပ်မည်
+The document "{}" has been modified. Do you want to save your changes or discard them?	"{}"မှတ်တမ်းစာအုပ်၏ပြောင်းလဲမှုများကို သိမ်းမှာလား၊ ပစ်မှာလား။
+Close Document	ပိတ်မည်
+Discard	ပစ်ပယ်မည်
+Cancel	ပယ်ဖျက်မည်
+New Window	ဝင်းဒိုးအသစ်
+Open With	ဖြင့်ဖွင့်မည်
+Reload All	အကုန်ပြန်တွန်းတင်
+Close Other	အခြားဟာများပိတ်မည်
+Close Window	ဝင်းဒိုးပိတ်ရန်
+File Actions	ဖိုင်ဆိုင်ရာ လုပ်ဆောင်ချက်များ
+Split View	မြင်ကွင်းအခွဲ
+Sidebar Buttons	ဘေးတန်းခလုတ်များ
+Focus Toolview	ကိရိယာမြင်ကွင်း အာရုံစိုက်မည်
+Windows	ဝင်းဒိုးများ
+Go to Previous Location	ယခင်နေရာသို့သွား
+Go to Next Location	နောက်နေရာသို့သွား
+Recent Sessions	လတ်တလောဆက်ရှင်များ
+All Sessions	ဆက်ရှင်အားလုံး
+Save Session	ဆက်ရှင်သိမ်းဆည်း
+Diagnostics View	စစ်ဆေးမှုမြင်ကွင်း
+Window Color Scheme	ဝင်းဒိုးအရောင်ချယ်ပုံစံ
+Show Tabs	တပ်ဘ်ကိုပြ
+Show Path in Titlebar	ခေါင်းစဉ်တန်းတွင် လမ်းကြောင်းကို ပြမည်
+Show Navigation Bar	လမ်းညွှန်တန်းပြမည်
+Rename...	အမည်ပြောင်း
+Delete	ဖျက်
+Compare	နှိုင်းယှဉ်
+Copy Location	တည်နေရာကူးယူ
+Copy Filename	ဖိုင်အမည်ကူး
+Open Containing Folder	ဖိုင်ရှိသောဖိုင်တွဲဖွင့်မည်
+Properties	အချက်အလက်များ
+Previous Split View	ယခင်မြင်ကွင်းအခွဲ
+Next Split View	နောက်မြင်ကွင်းအခွဲ
+Left Split View	ဘယ်မြင်ကွင်းအခွဲ
+Right Split View	ညာမြင်ကွင်းအခွဲ
+Upward Split View	အပေါ်မြင်ကွင်းအခွဲ
+Downward Split View	အောက်မြင်ကွင်းအခွဲ
+Move Document to New Vertical Split	မှတ်တမ်းစာအုပ်ကို ဒေါင်လိုက်အခွဲမြင်ကွင်းသို့ရွှေ့
+Move Document to New Horizontal Split	မှတ်တမ်းစာအုပ်ကို ရေပြင်ညီအခွဲမြင်ကွင်းသို့ရွှေ့
+Toggle Orientation	ရုပ်ပြပုံစံခလုတ်
+Close Inactive Views	သက်ဝင်မနေသောမြင်ကွင်းများပိတ်
+Hide Inactive Views	သက်ဝင်မနေသောမြင်ကွင်းများဖျောက်
+Toggle Scroll Synchronization	လှိမ့်ဆွဲမှုစည်းချက်ညီစေမည် ပိတ်/ဖွင့်
+Move Splitter Left	ခွဲတန်း ဘယ်ရွှေ့
+Move Splitter Right	ခွဲတန်း ညာရွှေ့
+Move Splitter Up	ခွဲတန်း အပေါ်တင်
+Move Splitter Down	ခွဲတန်း အောက်ချ
+Show Sidebars	ဘေးတန်းများပြ
+Hide All Tool Views	ကိရိယာမြင်ကွင်းများအားလုံးဖျောက်
+Show {}	{} ပြမည်
+Show {} Button	{}ခလုတ်ပြမည်
+Focus {}	{}အာရုံစိုက်
+Main Toolbar	ပင်မကိရိယာတန်း
+Hamburger Menu Toolbar	ဟမ်ဘာဂါမီနူးကိရိယာတန်း
+Quick Fix	အလျင်အမြန်ပြင်
+Next Item	နောက်အိုင်တမ်
+Previous Item	ယခင်အိုင်တမ်
+Clear Diagnostics Filter	စစ်ဆေးချက်-စစ်ထုတ်မှုရှင်းမည်
+Show Hover Info	ကာဆာဝဲနေစဉ်အချက်အလက် ပြ
+All	အားလုံး
+Errors	အမှား
+Warnings	သတိ
+Filter...	စီစစ်...
+Other Application...	အခြားအပ္ပလီကေးရှင်း...
+Toolbars Shown	ကရိယာဘားများပြထားသည်
+About {}	{} အကြောင်း
+About KDE	ကေဒီအီး အကြောင်း
+Default	မူလသတ်မှတ်ချက်
+Find in Files	ဖိုင်မန်နေဂျာတွင်ရှာမည်
+Go to Next Match	နောက်ကိုက်ညီမှုသို့သွား
+Go to Previous Match	ယခင်ကိုက်ညီမှုသို့သွား
+Find in Files (in a New Tab)	ဖိုင်မန်နေဂျာတွင်ရှာမည်(တပ်ဘ်အသစ်တွင်)
+Next	နောက်
+Replace Checked	အစားထိုးမှုစစ်ဆေးမှုအမှတ်အသား
+In Open Files	ဖွင့်ထားသောဖိုင်များတွင်
+In Current File	လက်ရှိဖိုင်တွင်
+In Folder	ဖိုင်တွဲထဲတွင်
+Close Project	ပရောဂျက် ပိတ်မည်
+Close All Projects	ပရောဂျက်အားလုံးပိတ်
+Close Orphaned Projects	မိဘမဲ့ပရောဂျက်ပိတ်မည်
+Project TODOs	ပရောဂျက်-လုပ်ဆောင်ရန်
+Commit	ပေးပို့မည်
+Staged	ခြေတစ်လှမ်းတိုးပြီး
+Untracked	စာရင်းမသွင်းထားပါ
+Go to Definition	အဓိပ္ပါယ်ဖွင့်ဆိုချက်သို့ သွားမည်
+Go to Declaration	ကျေညာချက်သို့သွားမည်
+Go to Type Definition	အမျိုးအစားအဓိပ္ပါယ်ဖွင့်ဆိုချက်သို့ သွားမည်
+Find Implementations	အကောင်အထည်ဖော်ချက်များရှာဖွမည်
+Highlight	အရောင်ချယ်
+Symbol Info	သင်္ကေတ အချက်အလက်
+Search and Go to Symbol	ရှာ၍သင်္ကေတသို့သွားမည်
+Format	ပုံစံချ
+Expand Selection	ရွေးထားသည်များဖြန့်ပြမည်
+Restart LSP Server	LSPဆာဗာ ပြန်စတင်မည်
+Restart All LSP Servers	LSPဆာဗာအားလုံးပြန်စတင်မည်
+More options	နောက်ထပ်ရွေးချယ်စရာများ...
+Symbols	သင်္ကေတများ
+Previous Document	ရှေ့မှတ်တမ်းပုံနှိပ်မူ
+Next Document	နောက်မှတ်တမ်းပုံနှိပ်မူ
+Show Terminal Panel	တာမီနယ်ပန်နယ်ပြမည်
+Focus Terminal Panel	တာမီနယ်ပန်နယ် အာရုံစိုက်မည်
+Split Terminal Vertically	တာမီနယ် ဒေါင်လိုက်ခွဲမည်
+New Terminal Tab	တာမီနယ်တပ်ဘ်အသစ်
+Pipe to Terminal	တာမီနယ်သို့ပိုက်ချိတ်
+Run Current Document	လက်ရှိဖိုင်ကို မောင်းနှင်မည်
+External Tools	ပြင်ပကိရိယာများ
+Last Used Views	နောက်ဆုံးသုံးခဲ့သော မြင်ကွင်းများ

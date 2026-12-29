@@ -1,0 +1,252 @@
+F&ind:	Aimsigh:
+Search...	Cuardaigh...
+File	Comhad
+Edit	Eagar
+Selection	Roghnú
+View	Amharc
+Go	Téigh
+Projects	Tionscadail
+LSP Client	Cliant LSP
+Sessions	Seisiúin
+Tools	Uirlisí
+Settings	Socruithe
+Help	Cabhair
+New	Nua
+Open...	Oscail...
+Open Recent	Oscail Rudaí Deireanacha
+Clear List	Glan an Liosta
+Save	Sábháil
+Save As...	Sábháil Mar...
+Save All	Sábháil Gach Rud
+Close	Dún
+Close All	Dún Uile
+Quit	Scoir
+Undo	Cealaigh
+Redo	Athdhéan
+Cut	Gearr
+Copy	Cóipeáil
+Paste	Greamaigh
+Select All	Roghnaigh Uile
+Deselect	Díroghnaigh
+Find...	Aimsigh...
+Find Next	An Chéad Cheann Eile
+Find Previous	Roimhe Seo
+Replace...	Ionadaigh...
+Replace	Ionadaigh
+Replace All	Ionadaigh Uile
+Find:	Aimsigh:
+Replace:	Ionadaigh:
+Match case	Cás meaitseála
+Regular expression	Slonn ionadaíochta
+Search in Files	Aimsigh i gComhaid
+Split Vertical	Roinn go hIngearach
+Split Horizontal	Roinn go Cothrománach
+Close Current View	Dún an tAmharc Reatha
+Tool Views	Amhairc Uirlisí
+Documents	Cáipéisí
+Project	Tionscadal
+Symbol Outline	Imlíne Siombail
+Output	Aschur
+Diagnostics	Diagnóisic
+Search	Cuardaigh
+Enlarge Font	Méadaigh an Cló
+Shrink Font	Laghdaigh an Cló
+Quick Open	Oscail go Tapa
+Previous Tab	Cluaisín Roimhe Seo
+Next Tab	An Chéad Chluaisín Eile
+Back	Siar
+Forward	Ar Aghaidh
+Bookmarks	Leabharmharcanna
+Open Folder...	Oscail Fillteán...
+Reload	Athluchtaigh
+New Session	Seisiún Nua
+Save Session As...	Sábháil an Seisiún Mar...
+Manage Sessions...	Bainistigh Seisiúin...
+Vi Input Mode	Mód Ionchurtha Vi
+Show Statusbar	Taispeáin an Barra Stádais
+Plugins	Breiseáin
+Welcome Page	Leathanach Fáilte
+Welcome	Fáilte
+Welcome to Crate	Fáilte go Crate
+Crate - Advanced Text Editor	Crate - Ard-eagarthóir
+New File	Comhad Nua
+Open File...	Oscail Comhad...
+Recent Documents and Projects	Doiciméid agus Tionscadail Le Déanaí
+No recent documents or projects	Gan aon doiciméid ná tionscadail le déanaí
+Saved Sessions	Seisiúin Shábháilte
+No saved sessions	Gan aon seisiúin shábháilte
+Visit homepage	Tabhair cuairt ar an leathanach baile
+Get involved	Bí páirteach
+Read handbook	Léigh an lámhleabhar
+Show the welcome page for new windows	Taispeáin leathanach fáilte don fhuinneog nua
+Untitled	Gan Teideal
+Line	Líne
+Column	Colún
+Modified	Athraithe
+Terminal	Teirminéal
+Clear	Glan
+Stop	Stad
+Search text	Téacs le lorg
+Replacement text	Téacs le cur ina ionad
+Unknown command: :{}	Níl a leithéid d'ordú: ":{}"
+The document "{}" has been modified. Do you want to save your changes or discard them?	Tá an doiciméad "{}" athraithe. Ar mhaith leat do chuid athruithe a shábháil nó iad a chaitheamh amach?
+Close Document	Dún an Cháipéis
+Discard	Scrios
+Cancel	Cealaigh
+New Window	Fuinneog Nua
+Open With	Oscail le
+Reload All	Athlódáil Gach Rud
+Close Other	Dún Eile
+Close Orphaned	Dún Orphanded
+Close Window	Dún Fuinneog
+File Actions	Gníomhartha Comhaíid
+Split View	Amharc Roinnte
+Sidebar Buttons	Cnaipí Barra Taoibh
+Focus Toolview	Radharc Uirlisí Fócas
+Windows	Fuinneoga
+Go to Previous Location	Téigh go dtí an Suíomh Roimhe Seo
+Go to Next Location	Téigh go dtí an chéad suíomh eile
+Recent Sessions	Seisiúin Le Déanaí
+All Sessions	Gach Seisiún
+Save Session	Sábháil an Seisiún
+Diagnostics View	Radharc Diagnóisic
+Window Color Scheme	Scéim Dathanna Fuinneoige
+Show Tabs	Taispeáin Cluaisíní
+Show Path in Titlebar	Taispeáin an Cosán sa Bharra Teidil
+Show Navigation Bar	Taispeáin Barra Nascleanúna
+Rename...	Athainmnigh...
+Delete	Scrios
+Compare	Déan comparáid
+Copy Location	Cóipeáil Suíomh
+Copy Filename	Cóipeáil Ainm Comhaid
+Open Containing Folder	Oscail an Fillteán ina bhfuil
+Properties	Airíonna
+Previous Split View	Radharc Scoilte Roimhe Seo
+Next Split View	An Chéad Radharc Scoilte Eile
+Left Split View	Radharc Scoilte Ar Chlé
+Right Split View	Radharc Scoilte Ar Dheis
+Upward Split View	Radharc Scoilte Suas
+Downward Split View	Radharc Scoilte Anuas
+Move Document to New Vertical Split	Bog Doiciméad go Scoilt Ingearach Nua
+Move Document to New Horizontal Split	Bog Doiciméad go Scoilt Chothrománach Nua
+Toggle Orientation	Treoshuíomh a Athrú
+Close Inactive Views	Dún Radharcanna Neamhghníomhacha
+Hide Inactive Views	Folaigh Radharcanna Neamhghníomhacha
+Toggle Scroll Synchronization	Sioncrónú Scrollaigh a Athrú
+Move Splitter Left	Bog an Scoilteoir ar Chlé
+Move Splitter Right	Bog an Scoilteoir ar Dheis
+Move Splitter Up	Bog an Scoilteoir Suas
+Move Splitter Down	Bog an Scoilteoir Síos
+Show Sidebars	Taispeáin Barraí Taoibh
+Hide All Tool Views	Folaigh Gach Radharc Uirlis
+Show {}	Taispeáin {}
+Show {} Button	Taispeáin Cnaipe {}
+Focus {}	Fócas {}
+Main Toolbar	Príomhbharra Uirlisí
+Hamburger Menu Toolbar	Barra Uirlisí Roghchláir Hamburger
+Quick Fix	Réiteach Tapa
+Next Item	An Chéad Mhír Eile
+Previous Item	Mír Roimhe Seo
+Clear Diagnostics Filter	Glan an Scagaire Diagnóisic
+Show Hover Info	Taispeáin Eolas Luiche
+All	Gach
+Errors	Earráidí
+Warnings	Rabhaidh
+Filter...	Scagaire...
+Other Application...	Feidhmchlár Eile...
+Copy as HTML	Cóipeáil mar HTML
+Overwrite Mode	Mód Forscríofa
+Read Only Mode	Mód Inléite Amháin
+Block Selection Mode	Mód Roghnú Bloic
+Toggle Comment	Scoránaigh Nóta
+Join Lines	Ceangail Línte
+Clean Indentation	Glan Eangú
+Apply Word Wrap	Cuir Timfhilleadh Focal i bhFeidhm
+Borders	Teorainneacha
+Code Folding	Filleadh Cóid
+Select to Matching Bracket	Roghnaigh téacs go dtí an Lúibín Comhoiriúnach
+Mode	Mód
+Highlighting	Aibhsiú
+Indentation	Eangú
+Encoding	Ionchódú
+End of Line	Deireadh na Líne
+Scripts	Scripteanna
+Switch to Command Line	Bog go Líne Ordaithe
+Word Completion	Comhlánú Focal
+Spelling	Litriú
+Normal	Gnách
+Find Selected	Aimsigh an Roghnúchán
+Find Selected Backwards	Aimsigh an Roghnúchán Siar
+Uppercase	Cás Uachtair
+Lowercase	Cás Íochtair
+Capitalize	Cás Uachtair
+Dynamic Word Wrap Indicators	Táscairí Timfhillte Dinimiciúil
+Static Word Wrap	Timfhilleadh Focal Statach
+Show Static Word Wrap Marker	Taispeáin Marcóir Thimfhilleadh Focal Statach
+Show Icon Border	Taispeáin Teorainn an Deilbhín
+Show Line Numbers	Taispeáin Uimhreacha na Línte
+Clear All Bookmarks	Glan Gach Leabharmharc
+Plain text	Gnáth-théacs
+Whole words	Focail iomlána
+Escape sequences	Seichimh éalúcháin
+Find All	Aimsigh Uile
+Full Screen Mode	Mód Lánscáileáin
+Show Menubar	Taispeáin an Barra Roghchláir
+{} Handbook	Lámhleabhar {}
+What's This?	Cad É Seo?
+About {}	Maidir le {}
+About KDE	Maidir le KDE
+Print Preview	Réamhamharc Priontála
+Default	Réamhshocrú
+Toolbars Shown	Barraí Uirlisí Ar Taispeáint
+Find Action...	Aimsigh Gníomh...
+Find in Files	Aimsigh i gComhaid
+Find in Files Variants	Aimsigh i gComhaid Malartacha
+Go to Next Match	Téigh go dtí an Chéad Chluiche Eile
+Go to Previous Match	Téigh go dtí an Cluiche Roimhe Seo
+Find in Files (in a New Tab)	Aimsigh i gComhaid (i gCluaisín Nua)
+Cut Matching Lines	Gearr Línte Meaitseála
+Copy Matching Lines	Cóipeáil Línte Meaitseála
+Next	Ar Aghaidh
+Replace Checked	Athsholáthar Seiceáilte
+In Open Files	I gComhaid Oscailte
+In Current File	Sa Chomhad Reatha
+In Folder	I bhFillteán
+Activate Previous Project	Gníomhachtaigh an Tionscadal Roimhe Seo
+Activate Next Project	Gníomhachtaigh an Chéad Tionscadal Eile
+Close Project	Close Project
+Close All Projects	Dún Gach Tionscadal
+Close Orphaned Projects	Dún Tionscadail Dílleachta
+Project TODOs	Tionscadail Na nObair Le Déanamh
+Commit	Tiomantas
+Staged	Ar stáitse
+Untracked	Gan Rianú
+Go to Definition	Téigh go dtí an Sainmhíniú
+Go to Declaration	Téigh go dtí an Dearbhú
+Go to Type Definition	Téigh go dtí Sainmhíniú Cineál
+Find Implementations	Aimsigh Cur i bhFeidhm
+Highlight	Aibhsigh
+Symbol Info	Eolas Siombail
+Search and Go to Symbol	Cuardaigh agus Téigh go Siombail
+Format	Formáid
+Expand Selection	Leathnaigh an Roghnú
+Shrink Selection	Laghdaigh an Roghnú
+Close All Dynamic Reference Tabs	Dún Gach Cluaisín Tagartha Dinimiciúil
+Restart LSP Server	Atosaigh Freastalaí LSP
+Restart All LSP Servers	Atosaigh Gach Freastalaí LSP
+More options	Tuilleadh roghanna
+Symbols	Siombailí
+Previous Document	Doiciméad Roimhe Seo
+Next Document	An Chéad Doiciméad Eile
+Show Active Document	Taispeáin an Doiciméad Gníomhach
+Show Terminal Panel	Taispeáin Painéal Teirminéal
+Focus Terminal Panel	Painéal Teirminéal Fócais
+Split Terminal Vertically	Scoilt an Teirminéal go hIngearach
+Split Terminal Horizontally	Scoilt an Teirminéal go Cothrománach
+New Terminal Tab	Cluaisín Teirminéal Nua
+Pipe to Terminal	Píopáil go Teirminéal
+Synchronize Terminal with Current Document	Sioncrónaigh an Teirminéal leis an gCáipéis Reatha
+Run Current Document	Rith an Doiciméad Reatha
+Filter Through Command...	Scag Trí Ordú...
+External Tools	Uirlisí Seachtracha
+Last Used Views	Last Used Views

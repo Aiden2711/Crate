@@ -1,0 +1,303 @@
+F&ind:	Find:
+Search...	Search...
+File	File
+Edit	Edit
+Selection	Selection
+View	View
+Go	Go
+Projects	Projects
+LSP Client	LSP Client
+Sessions	Sessions
+Tools	Tools
+Settings	Settings
+Help	Help
+New	New
+Open...	Open...
+Open Recent	Open Recent
+Clear List	Clear List
+Save	Save
+Save As...	Save As...
+Save All	Save All
+Close	Close
+Close All	Close All
+Quit	Quit
+Undo	Undo
+Redo	Redo
+Cut	Cut
+Copy	Copy
+Paste	Paste
+Select All	Select All
+Deselect	Deselect
+Find...	Find...
+Find Next	Find Next
+Find Previous	Find Previous
+Replace...	Replace...
+Replace	Replace
+Replace All	Replace All
+Find:	Find:
+Replace:	Replace:
+Match case	Match case
+Regular expression	Regular expression
+Search in Files	Find in Files
+Split Vertical	Split Vertical
+Split Horizontal	Split Horizontal
+Close Current View	Close Current View
+Tool Views	Tool Views
+Documents	Documents
+Project	Project
+Symbol Outline	Symbol Outline
+Output	Output
+Diagnostics	Diagnostics
+Search	Search
+Enlarge Font	Enlarge Font
+Shrink Font	Shrink Font
+Quick Open	Quick Open
+Go to Line...	Go to Line...
+Previous Tab	Previous Tab
+Next Tab	Next Tab
+Back	Back
+Forward	Forwards
+Bookmarks	Bookmarks
+Open Folder...	Open Folder...
+Reload	Reload
+New Session	New Session
+Save Session As...	Save Session As...
+Manage Sessions...	Manage Sessions...
+Vi Input Mode	Vi Input Mode
+Show Statusbar	Show Statusbar
+Show Scrollbar Mini-Map	Show Scrollbar Mini-Map
+Plugins	Plugins
+Welcome Page	Welcome Page
+Welcome	Welcome
+Welcome to Crate	Welcome to Crate
+Crate - Advanced Text Editor	Crate - Advanced Text Editor
+New File	New File
+Open File...	Open File...
+Recent Documents and Projects	Recent Documents and Projects
+No recent documents or projects	No recent documents or projects
+Saved Sessions	Saved Sessions
+No saved sessions	No saved sessions
+Visit homepage	Visit homepage
+Get involved	Get involved
+Read handbook	Read handbook
+Show the welcome page for new windows	Show welcome page for new window
+Untitled	Untitled
+Line	Line
+Column	Column
+Modified	Modified
+Terminal	Terminal
+Clear	Clear
+Stop	Stop
+Search text	Text to search for
+Replacement text	Text to replace with
+Unknown command: :{}	No such command: ":{}"
+The document "{}" has been modified. Do you want to save your changes or discard them?	The document "{}" has been modified. Do you want to save your changes or discard them?
+Close Document	Close Document
+Discard	Discard
+Cancel	Cancel
+New Window	New Window
+Open With	Open With
+Reload All	Reload All
+Close Other	Close Other
+Close Orphaned	Close Orphaned
+File Actions	File Actions
+Split View	Split View
+Sidebar Buttons	Sidebar Buttons
+Focus Toolview	Focus Toolview
+Go to Previous Location	Go to Previous Location
+Go to Next Location	Go to Next Location
+Recent Sessions	Recent Sessions
+All Sessions	All Sessions
+Save Session	Save Session
+Diagnostics View	Diagnostics View
+Window Color Scheme	Window Colour Scheme
+Show Tabs	Show Tabs
+Show Path in Titlebar	Show Path in Titlebar
+Show Navigation Bar	Show Navigation Bar
+Rename...	Rename...
+Delete	Delete
+Compare	Compare
+Copy Location	Copy Location
+Copy Filename	Copy Filename
+Open Containing Folder	Open Containing Folder
+Properties	Properties
+Previous Split View	Previous Split View
+Next Split View	Next Split View
+Left Split View	Left Split View
+Right Split View	Right Split View
+Upward Split View	Upward Split View
+Downward Split View	Downward Split View
+Move Document to New Vertical Split	Move Document to New Vertical Split
+Move Document to New Horizontal Split	Move Document to New Horizontal Split
+Toggle Orientation	Toggle Orientation
+Close Inactive Views	Close Inactive Views
+Hide Inactive Views	Hide Inactive Views
+Toggle Scroll Synchronization	Toggle Scroll Synchronisation
+Move Splitter Left	Move Splitter Left
+Move Splitter Right	Move Splitter Right
+Move Splitter Up	Move Splitter Up
+Move Splitter Down	Move Splitter Down
+Show Sidebars	Show Sidebars
+Hide All Tool Views	Hide All Tool Views
+Show {}	Show {}
+Show {} Button	Show {} Button
+Focus {}	Focus {}
+Main Toolbar	Main Toolbar
+Hamburger Menu Toolbar	Hamburger Menu Toolbar
+Quick Fix	Quick Fix
+Next Item	Next Item
+Previous Item	Previous Item
+Clear Diagnostics Filter	Clear Diagnostics Filter
+Show Hover Info	Show Hover Info
+All	All
+Errors	Errors
+Warnings	Warnings
+Other Application...	Other Application...
+Save As with Encoding...	Save As with Encoding...
+Save Copy As...	Save Copy As...
+Print/Export	Print/Export
+Copy as HTML	Copy as HTML
+Copy File Location	Copy File Location
+Swap with Clipboard Contents	Swap with Clipboard Contents
+Clipboard History Paste	Clipboard History Paste
+Input Modes	Input Modes
+Overwrite Mode	Overwrite Mode
+Read Only Mode	Read Only Mode
+Find Variants	Find Variants
+Block Selection Mode	Block Selection Mode
+Toggle Comment	Toggle Comment
+Join Lines	Join Lines
+Capitalization	Capitalisation
+Clean Indentation	Clean Indentation
+Convert Indentation to Spaces	Convert Indentation to Spaces
+Convert Indentation to Tabs	Convert Indentation to Tabs
+Format Indentation	Format Indentation
+Align On...	Align On...
+Apply Word Wrap	Apply Word Wrap
+Add Caret above Cursor	Add Caret above Cursor
+Add Caret below Cursor	Add Caret below Cursor
+Add Cursors to Line Ends	Add Cursors to Line Ends
+Find and Select Next Occurrence	Find and Select Next Occurrence
+Find and Select All Occurrences	Find and Select All Occurrences
+Reset Font Size	Reset Font Size
+Word Wrap	Word Wrap
+Borders	Borders
+Code Folding	Code Folding
+Auto Reload Document	Auto Reload Document
+Show Non-Printable Spaces	Show Non-Printable Spaces
+Force RTL Direction	Force RTL Direction
+Go to Previous Editing Location	Go to Previous Editing Location
+Go to Next Editing Location	Go to Next Editing Location
+Go to Previous Modified Line	Go to Previous Modified Line
+Go to Next Modified Line	Go to Next Modified Line
+Go to Matching Bracket	Go to Matching Bracket
+Select to Matching Bracket	Select to Matching Bracket
+Mode	Mode
+Highlighting	Highlighting
+Indentation	Indentation
+Encoding	Encoding
+Add Byte Order Mark (BOM)	Add Byte Order Mark (BOM)
+End of Line	End of Line
+Scripts	Scripts
+Switch to Command Line	Switch to Command Line
+Invoke Code Completion	Invoke Code Completion
+Word Completion	Word Completion
+Spelling	Spelling
+Text to Speech	Text to Speech
+Editor Color Theme	Editor Colour Theme
+Export as HTML...	Export as HTML...
+Switch to Next Input Mode	Switch to Next Input Mode
+Normal	Normal
+Find Selected	Find Selected
+Find Selected Backwards	Find Selected Backwards
+Uppercase	Uppercase
+Lowercase	Lowercase
+Capitalize	Capitalise
+Dynamic Word Wrap Indicators	Dynamic Word Wrap Indicators
+Static Word Wrap	Static Word Wrap
+Show Static Word Wrap Marker	Show Static Word Wrap Marker
+Show Icon Border	Show Icon Border
+Show Line Numbers	Show Line Numbers
+Show Scrollbar Marks	Show Scrollbar Marks
+Show Folding Markers	Show Folding Markers
+Toggle Current Node	Toggle Current Node
+Toggle Contained Nodes	Toggle Contained Nodes
+Fold Toplevel Nodes	Fold Toplevel Nodes
+Unfold Toplevel Nodes	Unfold Toplevel Nodes
+Clear All Bookmarks	Clear All Bookmarks
+Mode:	Mode:
+Plain text	Plain text
+Whole words	Whole words
+Escape sequences	Escape sequences
+Find All	Find All
+Full Screen Mode	Full Screen Mode
+Application Style	Application Style
+Show Menubar	Show Menubar
+Configure Language...	Configure Language...
+Configure Keyboard Shortcuts...	Configure Keyboard Shortcuts...
+Configure Toolbars...	Configure Toolbars...
+Configure {}...	Configure {}...
+{} Handbook	{} Handbook
+What's This?	What's This?
+Report Bug...	Report Bug...
+Donate	Donate
+About {}	About {}
+About KDE	About KDE
+Print...	Print...
+Print Preview	Print Preview
+Default	Default
+Toolbars Shown	Toolbars Shown
+Find Action...	Find Action...
+Find in Files	Find in Files
+Find in Files Variants	Find in Files Variants
+Go to Next Match	Go to Next Match
+Go to Previous Match	Go to Previous Match
+Find in Files (in a New Tab)	Find in Files (in a New Tab)
+Cut Matching Lines	Cut Matching Lines
+Copy Matching Lines	Copy Matching Lines
+Next	Next
+Replace Checked	Replace Ticked
+In Open Files	In Open Files
+In Current File	In Current File
+In Folder	In Folder
+Activate Previous Project	Activate Previous Project
+Activate Next Project	Activate Next Project
+Close Project	Close Project
+Close All Projects	Close All Projects
+Close Orphaned Projects	Close Orphaned Projects
+Project TODOs	Project TODOs
+Commit	Commit
+Staged	Staged
+Untracked	Untracked
+Go to Definition	Go to Definition
+Go to Declaration	Go to Declaration
+Go to Type Definition	Go to Type Definition
+Find Implementations	Find Implementations
+Highlight	Highlight
+Symbol Info	Symbol Info
+Search and Go to Symbol	Search and Go to Symbol
+Format	Format
+Expand Selection	Expand Selection
+Shrink Selection	Shrink Selection
+Close All Dynamic Reference Tabs	Close All Dynamic Reference Tabs
+Restart LSP Server	Restart LSP Server
+Restart All LSP Servers	Restart All LSP Servers
+More options	More options
+Symbols	Symbols
+Previous Document	Previous Document
+Next Document	Next Document
+Show Active Document	Show Active Document
+Show Terminal Panel	Show Terminal Panel
+Focus Terminal Panel	Focus Terminal Panel
+Split Terminal Vertically	Split Terminal Vertically
+Split Terminal Horizontally	Split Terminal Horizontally
+New Terminal Tab	New Terminal Tab
+Pipe to Terminal	Pipe to Terminal
+Synchronize Terminal with Current Document	Synchronise Terminal with Current Document
+Run Current Document	Run Current Document
+Filter Through Command...	Filter Through Command...
+External Tools	External Tools
+Last Used Views	Last Used Views
+Breeze Classic	Breeze Classic
+Breeze Dark	Breeze Dark
+Breeze Light	Breeze Light

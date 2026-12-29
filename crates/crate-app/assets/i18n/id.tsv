@@ -1,0 +1,186 @@
+F&ind:	Temukan:
+File	File
+Edit	Edit
+View	Tampilan
+Go	Menuju
+Projects	Projek
+LSP Client	Klien LSP
+Sessions	Sesi
+Tools	Peralatan
+Settings	Pengaturan
+Help	Bantuan
+New	Baru
+Open...	Buka...
+Open Recent	Buka Baru-baru ini
+Clear List	Hapus Daftar
+Save	Simpan
+Save As...	Simpan Sebagai...
+Close	Tutup
+Close All	Tutup Semua
+Quit	Berhenti
+Undo	Urung
+Redo	Ulang
+Cut	Potong
+Copy	Salin
+Paste	Tempel
+Select All	Pilih Semua
+Deselect	Tidak Pilih
+Find...	Temukan...
+Find Next	Temukan Selanjutnya
+Find Previous	Temukan Sebelumnya
+Replace...	Ganti...
+Replace	Ganti
+Replace All	Ganti Semua
+Find:	Temukan:
+Replace:	Ganti:
+Match case	Huruf cocok
+Regular expression	Ekspresi reguler
+Split Vertical	Belah Tegak
+Split Horizontal	Belah Mendatar
+Close Current View	Tutup Tampilan Saat Ini
+Tool Views	Tampilan Alat
+Documents	Dokumen
+Project	Projek
+Output	Output
+Search	Pencarian
+Enlarge Font	Besarkan Font
+Shrink Font	Kecilkan Font
+Quick Open	Buka Cepat
+Previous Tab	Tab Sebelumnya
+Next Tab	Tab Selanjutnya
+Back	Mundur
+Forward	Maju
+Bookmarks	Markah
+Reload	Muat Ulang
+New Session	Sesi Baru
+Save Session As...	Simpan Sesi Sebagai...
+Manage Sessions...	Mengelola Sesi...
+Vi Input Mode	Mode Input Vi
+Show Statusbar	Tampilkan Bilah Status
+Show Scrollbar Mini-Map	Tampilkan Peta-Mini BilahGulir
+Plugins	Pengaya
+Crate - Advanced Text Editor	Crate - Editor Teks Tingkat Lanjut
+Open File...	Buka File...
+Untitled	Takberjudul
+Line	Baris
+Column	Kolom
+Modified	Telah dimodifikasi
+Terminal	Terminal
+Clear	Hapus
+Stop	Hentikan
+Search text	Teks untuk pencarian
+Replacement text	Teks untuk penggantian
+Unknown command: :{}	Tidak ada perintah seperti: ":{}"
+Close Document	Tutup Dokumen
+Discard	Buang
+Cancel	Batal
+Open With	Buka Dengan
+Split View	Tampilan Belah
+Save Session	Simpan Sesi
+Show Tabs	Tampilkan Tab
+Show Path in Titlebar	Tampilkan Alur di Bilah Judul
+Rename...	Ubah nama...
+Delete	Hapus
+Compare	Bandingkan
+Open Containing Folder	Buka Folder Konten
+Properties	Properti
+Previous Split View	Tampilan Belah Sebelumnya
+Next Split View	Tampilan Belah Selanjutnya
+Toggle Orientation	Ubah Orientasi
+Close Inactive Views	Tutup Tampilan Yang Tidak Aktif
+Hide Inactive Views	Sembunyikan Tampilan Yang Tidak Aktif
+Move Splitter Left	Pindahkan Pembelah ke Kiri
+Move Splitter Right	Pindahkan Pembelah ke Kanan
+Move Splitter Up	Pindahkan Pembelah ke Atas
+Move Splitter Down	Pindahkan Pembelah ke Bawah
+Show Sidebars	Tampilkan Bilah Sisi
+Show {}	Tampilkan {}
+Main Toolbar	Bilah Alat Utama
+Copy as HTML	Salin sebagai HTML
+Input Modes	Mode Input
+Overwrite Mode	Mode Timpa
+Read Only Mode	Mode Hanya Baca
+Find Variants	Temukan Varian
+Block Selection Mode	Mode Pemilihan Blok
+Toggle Comment	Jungkit Komentar
+Join Lines	Baris Sambung
+Clean Indentation	Bersihkan Lekukan
+Apply Word Wrap	Terapkan Kemas Kata
+Reset Font Size	Set ulang Ukuran Font
+Word Wrap	Kemas Kata
+Borders	Bingkai
+Code Folding	Kode Lipat
+Auto Reload Document	Auto Muat Dokumen
+Show Non-Printable Spaces	Tampilkan Spasi Non-Dapat-dicetak
+Select to Matching Bracket	Pilih ke Tandakurungsiku yang Cocok
+Mode	Mode
+Highlighting	Penyorotan
+Indentation	Lekukan
+Encoding	Pengenkodean
+Add Byte Order Mark (BOM)	Tambahkan Byte Order Mark (BOM)
+End of Line	Akhir Baris
+Scripts	Skrip
+Switch to Command Line	Beralih ke Baris Perintah
+Invoke Code Completion	Memohon Penyelesaian Kode
+Word Completion	Penyelesaian Kata
+Spelling	Ejaan
+Normal	Normal
+Find Selected	Temukan Yang Dicari
+Find Selected Backwards	Temukan Mundur Terpilih
+Uppercase	Hurufbesar
+Lowercase	Hurufkecil
+Capitalize	Kapital
+Dynamic Word Wrap Indicators	Indikator Kemas Kata Dinamis
+Static Word Wrap	Kemas Kata Statik
+Show Static Word Wrap Marker	Tampilkan Penanda Kemas Kata Statik
+Show Icon Border	Tampilkan Bingkai Ikon
+Show Line Numbers	Tampilkan Baris Nomor
+Show Scrollbar Marks	Tampilkan Markah BilahGulir
+Show Folding Markers	Tampilkan Penanda Pelipatan
+Toggle Current Node	Jungkitan Node Saat Ini
+Toggle Contained Nodes	Jungkitan Node yang Terkandung
+Fold Toplevel Nodes	Lipatkan Node Toplevel
+Unfold Toplevel Nodes	Taklipatkan Node Toplevel
+Clear All Bookmarks	Bersihkan Semua Markah
+Mode:	Mode:
+Plain text	Teks polos
+Whole words	Seluruh kata
+Escape sequences	Urutan escape
+Find All	Temukan Semua
+Full Screen Mode	Mode Layar Penuh
+Show Menubar	Tampilkan Bilah Menu
+{} Handbook	Buku Petunjuk {}
+What's This?	Apakah Ini?
+Donate	Donasi
+About {}	Tentang {}
+About KDE	Tentang KDE
+Print Preview	Pratinjau Cetak
+Default	Baku
+Toolbars Shown	Bilah Alat yang Ditampilkan
+Go to Next Match	Menuju ke Kecocokan Selanjutnya
+Go to Previous Match	Menuju ke Kecocokan Sebelumnya
+Next	Selanjutnya
+In Current File	di dalam File Saat Ini
+Project TODOs	Kegiatan Projek
+Commit	Commit
+Staged	Di-stage
+Untracked	Tak terlacak
+Go to Definition	Menuju ke Definisi
+Go to Declaration	Menuju ke Deklarasi
+Highlight	Soroti
+Format	Format
+Restart LSP Server	Nyalakan Ulang Server LSP
+Restart All LSP Servers	Nyalakan Ulang Semua Server LSP
+Symbols	Simbol
+Close Other	Tutup Lainnya
+Previous Document	Dokumen Sebelumnya
+Next Document	Dokumen Sesudahnya
+Pipe to Terminal	Pipa ke Terminal
+Synchronize Terminal with Current Document	Sinkronkan Terminal dengan Dokumen Sekarang
+Filter Through Command...	Filter Melalui Perintah...
+External Tools	Alat Eksternal
+Last Used Views	Tampilan Terakhir yang digunakan
+All	Semua
+Breeze Classic	Breeze Klasik
+Breeze Dark	Breeze Gelap
+Breeze Light	Breeze Terang

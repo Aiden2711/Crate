@@ -1,0 +1,49 @@
+Start LSP Server	Palaist LSP serveri
+Stop LSP Server	Apturēt LSP serveri
+Load Plugins from ./plugins	Ielādēt spraudņus no ./plugins
+Breeze Dark Color Scheme	Tumšā Breeze krāsu shēma
+No diagnostics	Nav diagnostikas ziņojumu
+No symbols	Nav simbolu
+No changes	Nav izmaiņu
+Not a Git repository	Tā nav Git krātuve
+No .kateproject in this folder	Šajā mapē nav .kateproject faila
+File name, or :line	Faila nosaukums vai :rinda
+Run a shell command	Izpildīt čaulas komandu
+Regex error: {}	Regulārās izteiksmes kļūda: {}
+Could not save settings: {}	Neizdevās saglabāt iestatījumus: {}
+Save failed: {}	Saglabāšana neizdevās: {}
+Saved {}	Saglabāts: {}
+Opened {}	Atvērts: {}
+Open failed: {}	Atvēršana neizdevās: {}
+Copied {} chars	Nokopētās rakstzīmes: {}
+Line {}	Rinda {}
+LSP connected: {}	LSP savienots: {}
+LSP diagnostics: {}	LSP diagnostika: {}
+LSP exited: {}	LSP beidza darbu: {}
+New document	Jauns dokuments
+Saved {} file(s)	Saglabātie faili: {}
+Saved {} file(s). Not saved: {}	Saglabātie faili: {}. Nesaglabātie: {}
+{}: no file name yet, use Save As	{}: failam vēl nav nosaukuma, izmantojiet “Saglabāt kā”
+{} document(s) with unsaved changes were kept open	Atvērti atstātie dokumenti ar nesaglabātām izmaiņām: {}
+Saved session {}	Sesija saglabāta: {}
+Session save failed: {}	Neizdevās saglabāt sesiju: {}
+Could not open {}: {}	Neizdevās atvērt {}: {}
+Replaced {} occurrence(s)	Veiktās aizvietošanas: {}
+Replace error: {}	Aizvietošanas kļūda: {}
+Found {} match(es)	Atrastās atbilstības: {}
+Search error: {}	Meklēšanas kļūda: {}
+Bookmark added at line {}	Grāmatzīme pievienota rindā {}
+Bookmark removed at line {}	Grāmatzīme noņemta no rindas {}
+Vi Mode ON (NORMAL)	Vi režīms ieslēgts (PARASTAIS)
+Vi Mode OFF	Vi režīms izslēgts
+Plugin {}: {}	Spraudnis {}: {}
+enabled	ieslēgts
+disabled	izslēgts
+Loaded {} external plugin(s) from {}	Ielādētie ārējie spraudņi: {} (no {})
+Loaded {}; {} error(s): {}	Ielādēti: {}; kļūdas: {}: {}
+LSP stopped	LSP apturēts
+Starting {}...	Palaiž {}...
+No default LSP configured for {}	Valodai {} nav iestatīts LSP serveris
+Stopped running shell command	Komanda apturēta
+Loaded session ({} file(s))	Sesija ielādēta (faili: {})
+Session load failed: {}	Neizdevās ielādēt sesiju: {}

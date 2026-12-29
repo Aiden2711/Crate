@@ -1,0 +1,50 @@
+Toggle Bookmark	Toggle Bookmark
+Start LSP Server	Start LSP Server
+Stop LSP Server	Stop LSP Server
+Load Plugins from ./plugins	Load Plugins from ./plugins
+Breeze Dark Color Scheme	Breeze Dark Colour Scheme
+No diagnostics	No diagnostics
+No symbols	No symbols
+No changes	No changes
+Not a Git repository	Not a Git repository
+No .kateproject in this folder	No .kateproject in this folder
+File name, or :line	File name, or :line
+Run a shell command	Run a shell command
+Regex error: {}	Regex error: {}
+Could not save settings: {}	Could not save settings: {}
+Save failed: {}	Save failed: {}
+Saved {}	Saved {}
+Opened {}	Opened {}
+Open failed: {}	Open failed: {}
+Copied {} chars	Copied {} chars
+Line {}	Line {}
+LSP connected: {}	LSP connected: {}
+LSP diagnostics: {}	LSP diagnostics: {}
+LSP exited: {}	LSP exited: {}
+New document	New document
+Saved {} file(s)	Saved {} file(s)
+Saved {} file(s). Not saved: {}	Saved {} file(s). Not saved: {}
+{}: no file name yet, use Save As	{}: no file name yet, use Save As
+{} document(s) with unsaved changes were kept open	{} document(s) with unsaved changes were kept open
+Saved session {}	Saved session {}
+Session save failed: {}	Session save failed: {}
+Could not open {}: {}	Could not open {}: {}
+Replaced {} occurrence(s)	Replaced {} occurrence(s)
+Replace error: {}	Replace error: {}
+Found {} match(es)	Found {} match(es)
+Search error: {}	Search error: {}
+Bookmark added at line {}	Bookmark added at line {}
+Bookmark removed at line {}	Bookmark removed at line {}
+Vi Mode ON (NORMAL)	Vi Mode ON (NORMAL)
+Vi Mode OFF	Vi Mode OFF
+Plugin {}: {}	Plugin {}: {}
+enabled	enabled
+disabled	disabled
+Loaded {} external plugin(s) from {}	Loaded {} external plugin(s) from {}
+Loaded {}; {} error(s): {}	Loaded {}; {} error(s): {}
+LSP stopped	LSP stopped
+Starting {}...	Starting {}...
+No default LSP configured for {}	No default LSP configured for {}
+Stopped running shell command	Stopped running shell command
+Loaded session ({} file(s))	Loaded session ({} file(s))
+Session load failed: {}	Session load failed: {}

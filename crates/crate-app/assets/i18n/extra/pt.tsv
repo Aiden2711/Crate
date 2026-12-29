@@ -1,0 +1,51 @@
+Go to Line...	Ir para a linha...
+Toggle Bookmark	Alternar favorito
+Start LSP Server	Iniciar o servidor LSP
+Stop LSP Server	Parar o servidor LSP
+Load Plugins from ./plugins	Carregar plugins de ./plugins
+Breeze Dark Color Scheme	Esquema de cores Breeze escuro
+No diagnostics	Nenhum diagnóstico
+No symbols	Nenhum símbolo
+No changes	Nenhuma alteração
+Not a Git repository	Não é um repositório Git
+No .kateproject in this folder	Não há ficheiro .kateproject nesta pasta
+File name, or :line	Nome do ficheiro ou :linha
+Run a shell command	Executar um comando do shell
+Regex error: {}	Erro na expressão regular: {}
+Could not save settings: {}	Não foi possível guardar as definições: {}
+Save failed: {}	Falha ao guardar: {}
+Saved {}	Guardado: {}
+Opened {}	Aberto: {}
+Open failed: {}	Falha ao abrir: {}
+Copied {} chars	Caracteres copiados: {}
+Line {}	Linha {}
+LSP connected: {}	LSP conectado: {}
+LSP diagnostics: {}	Diagnósticos do LSP: {}
+LSP exited: {}	LSP encerrado: {}
+New document	Novo documento
+Saved {} file(s)	Ficheiros guardados: {}
+Saved {} file(s). Not saved: {}	Ficheiros guardados: {}. Não guardados: {}
+{}: no file name yet, use Save As	{}: ainda sem nome de ficheiro, use "Guardar como"
+{} document(s) with unsaved changes were kept open	Documentos com alterações não guardadas mantidos abertos: {}
+Saved session {}	Sessão guardada: {}
+Session save failed: {}	Falha ao guardar a sessão: {}
+Could not open {}: {}	Não foi possível abrir {}: {}
+Replaced {} occurrence(s)	Substituições feitas: {}
+Replace error: {}	Erro na substituição: {}
+Found {} match(es)	Ocorrências encontradas: {}
+Search error: {}	Erro na pesquisa: {}
+Bookmark added at line {}	Marcador adicionado na linha {}
+Bookmark removed at line {}	Marcador removido da linha {}
+Vi Mode ON (NORMAL)	Modo Vi ativado (NORMAL)
+Vi Mode OFF	Modo Vi desativado
+Plugin {}: {}	Plugin {}: {}
+enabled	ativado
+disabled	desativado
+Loaded {} external plugin(s) from {}	Plugins externos carregados: {} (de {})
+Loaded {}; {} error(s): {}	Carregados: {}; erros: {}: {}
+LSP stopped	LSP parado
+Starting {}...	A iniciar {}...
+No default LSP configured for {}	Nenhum servidor LSP configurado para {}
+Stopped running shell command	Comando interrompido
+Loaded session ({} file(s))	Sessão carregada (ficheiros: {})
+Session load failed: {}	Falha ao carregar a sessão: {}

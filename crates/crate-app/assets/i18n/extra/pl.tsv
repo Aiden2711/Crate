@@ -1,0 +1,49 @@
+Start LSP Server	Uruchom serwer LSP
+Stop LSP Server	Zatrzymaj serwer LSP
+Load Plugins from ./plugins	Wczytaj wtyczki z ./plugins
+Breeze Dark Color Scheme	Zestaw kolorów Bryza (ciemny)
+No diagnostics	Brak diagnostyki
+No symbols	Brak symboli
+No changes	Brak zmian
+Not a Git repository	To nie jest repozytorium Git
+No .kateproject in this folder	Brak pliku .kateproject w tym katalogu
+File name, or :line	Nazwa pliku lub :wiersz
+Run a shell command	Wykonaj polecenie powłoki
+Regex error: {}	Błąd wyrażenia regularnego: {}
+Could not save settings: {}	Nie można zapisać ustawień: {}
+Save failed: {}	Nie udało się zapisać: {}
+Saved {}	Zapisano: {}
+Opened {}	Otwarto: {}
+Open failed: {}	Nie udało się otworzyć: {}
+Copied {} chars	Skopiowane znaki: {}
+Line {}	Wiersz {}
+LSP connected: {}	Połączono z LSP: {}
+LSP diagnostics: {}	Diagnostyka LSP: {}
+LSP exited: {}	LSP zakończył działanie: {}
+New document	Nowy dokument
+Saved {} file(s)	Zapisane pliki: {}
+Saved {} file(s). Not saved: {}	Zapisane pliki: {}. Niezapisane: {}
+{}: no file name yet, use Save As	{}: brak nazwy pliku, użyj „Zapisz jako”
+{} document(s) with unsaved changes were kept open	Dokumenty z niezapisanymi zmianami pozostawione otwarte: {}
+Saved session {}	Zapisano sesję: {}
+Session save failed: {}	Nie udało się zapisać sesji: {}
+Could not open {}: {}	Nie można otworzyć {}: {}
+Replaced {} occurrence(s)	Wykonane zastąpienia: {}
+Replace error: {}	Błąd zastępowania: {}
+Found {} match(es)	Znalezione dopasowania: {}
+Search error: {}	Błąd wyszukiwania: {}
+Bookmark added at line {}	Dodano zakładkę w wierszu {}
+Bookmark removed at line {}	Usunięto zakładkę z wiersza {}
+Vi Mode ON (NORMAL)	Tryb Vi włączony (NORMALNY)
+Vi Mode OFF	Tryb Vi wyłączony
+Plugin {}: {}	Wtyczka {}: {}
+enabled	włączona
+disabled	wyłączona
+Loaded {} external plugin(s) from {}	Wczytane wtyczki zewnętrzne: {} (z {})
+Loaded {}; {} error(s): {}	Wczytano: {}; błędy: {}: {}
+LSP stopped	LSP zatrzymany
+Starting {}...	Uruchamianie {}...
+No default LSP configured for {}	Brak skonfigurowanego serwera LSP dla {}
+Stopped running shell command	Zatrzymano polecenie
+Loaded session ({} file(s))	Wczytano sesję (pliki: {})
+Session load failed: {}	Nie udało się wczytać sesji: {}

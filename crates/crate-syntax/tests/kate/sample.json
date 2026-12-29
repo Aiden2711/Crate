@@ -1,0 +1,6 @@
+{
+  "name": "crate",
+  "n": 42, "f": -1.5e3,
+  "ok": true, "no": null,
+  "list": [1, "a\n"]
+}

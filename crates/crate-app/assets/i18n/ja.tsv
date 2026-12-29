@@ -1,0 +1,250 @@
+F&ind:	検索:
+Search...	検索...
+File	ファイル
+Edit	編集
+Selection	選択
+View	表示
+Go	移動
+Projects	プロジェクト
+Sessions	セッション
+Tools	ツール
+Settings	設定
+Help	ヘルプ
+New	新規
+Open...	開く...
+Open Recent	最近のファイルを開く
+Clear List	リストをクリア
+Save	保存
+Save As...	名前を付けて保存...
+Save All	すべて保存
+Close	閉じる
+Close All	すべて閉じる
+Quit	終了
+Undo	元に戻す
+Redo	やり直す
+Cut	切り取り
+Copy	コピー
+Paste	貼り付け
+Select All	すべて選択
+Deselect	選択を解除
+Find...	検索...
+Find Next	次を検索
+Find Previous	前を検索
+Replace...	置換...
+Replace	置換
+Replace All	すべて置換
+Find:	検索:
+Replace:	置換:
+Match case	大文字と小文字を区別
+Regular expression	正規表現
+Search in Files	ファイル内検索
+Split Vertical	左右に分割
+Split Horizontal	上下に分割
+Close Current View	現在のビューを閉じる
+Tool Views	ツールビュー
+Documents	ドキュメント
+Project	プロジェクト
+Output	出力
+Diagnostics	診断
+Search	検索
+Enlarge Font	フォントサイズを大きく
+Shrink Font	フォントサイズを小さく
+Quick Open	素早く開く
+Go to Line...	行に移動...
+Previous Tab	前のタブ
+Next Tab	次のタブ
+Back	戻る
+Forward	進む
+Bookmarks	ブックマーク
+Open Folder...	フォルダを開く...
+Reload	再読み込み
+New Session	新しいセッション
+Save Session As...	セッションに名前を付けて保存...
+Manage Sessions...	セッションを管理...
+Vi Input Mode	VI 入力モード
+Show Statusbar	ステータスバーを表示
+Plugins	プラグイン
+Welcome Page	ようこそページ
+Welcome	ようこそ
+Welcome to Crate	Crate へようこそ
+Crate - Advanced Text Editor	Crate - 高機能なテキストエディタ
+New File	新しいファイル
+Open File...	ファイルを開く...
+Recent Documents and Projects	最近のドキュメントとプロジェクト
+No recent documents or projects	最近のドキュメントやプロジェクトはありません
+Saved Sessions	保存されたセッション
+No saved sessions	保存されたセッションはありません
+Visit homepage	ホームページを開く
+Get involved	参加する
+Read handbook	ハンドブックを読む
+Show the welcome page for new windows	新しいウィンドウでようこそページを表示
+Untitled	タイトルなし
+Line	行
+Column	列
+Modified	変更済
+Terminal	ターミナル
+Clear	クリア
+Stop	停止
+Search text	検索するテキスト
+Replacement text	マッチしたものを置き換えるテキスト
+Unknown command: :{}	:{} というコマンドはありません
+The document "{}" has been modified. Do you want to save your changes or discard them?	ドキュメント “{}” は変更されています。変更を保存しますか？それとも破棄しますか？
+Close Document	ドキュメントを閉じる
+Discard	破棄
+Cancel	キャンセル
+New Window	新しいウィンドウ
+Open With	アプリケーションで開く
+Reload All	すべて再読み込み
+Close Other	他を閉じる
+Close Orphaned	孤立したドキュメントを閉じる
+Close Window	ウィンドウを閉じる
+File Actions	ファイル操作
+Split View	ビューを分割
+Sidebar Buttons	サイドバーのボタン
+Focus Toolview	ツールビューをフォーカス
+Windows	ウィンドウ
+Go to Previous Location	前の位置に移動
+Go to Next Location	次の位置に移動
+Recent Sessions	最近のセッション
+All Sessions	すべてのセッション
+Save Session	セッションを保存する
+Diagnostics View	診断ビュー
+Window Color Scheme	ウィンドウのカラースキーム
+Show Tabs	タブを表示
+Show Path in Titlebar	パスをタイトルバーに表示
+Show Navigation Bar	ナビゲーションバーを表示
+Rename...	名前変更...
+Delete	削除
+Compare	比較
+Copy Location	場所をコピー
+Copy Filename	ファイル名をコピー
+Open Containing Folder	保存フォルダを開く
+Properties	プロパティ
+Previous Split View	前の分割ビュー
+Next Split View	次の分割ビュー
+Left Split View	左の分割ビュー
+Right Split View	右の分割ビュー
+Upward Split View	上の分割ビュー
+Downward Split View	下の分割ビュー
+Move Document to New Vertical Split	ドキュメントを新しい垂直分割ビューに移動
+Move Document to New Horizontal Split	ドキュメントを新しい水平分割ビューに移動
+Toggle Orientation	分割方向を切り替え
+Close Inactive Views	非アクティブなビューを閉じる
+Hide Inactive Views	非アクティブなビューを非表示
+Toggle Scroll Synchronization	スクロール同期の切り替え
+Move Splitter Left	境界を左へ移動
+Move Splitter Right	境界を右へ移動
+Move Splitter Up	境界を上へ移動
+Move Splitter Down	境界を下へ移動
+Show Sidebars	サイドバーを表示
+Hide All Tool Views	すべてのツールビューを非表示にする
+Show {}	{}を表示
+Show {} Button	{}ボタンを表示
+Focus {}	{}をフォーカス
+Main Toolbar	メインツールバー
+Hamburger Menu Toolbar	ハンバーガーメニューバー
+Quick Fix	素早く修復
+Next Item	次のアイテム
+Previous Item	前のアイテム
+Clear Diagnostics Filter	診断フィルタをクリア
+Show Hover Info	ホバー時の情報を表示
+All	すべて
+Errors	エラー
+Warnings	警告
+Filter...	フィルタ...
+Other Application...	その他のアプリケーション...
+Copy as HTML	HTML としてコピー
+Overwrite Mode	上書きモード
+Read Only Mode	読み取り専用モード
+Block Selection Mode	矩形選択モード
+Toggle Comment	コメントのオン/オフ
+Join Lines	行を結合
+Clean Indentation	字下げを整理
+Apply Word Wrap	行の折り返しを適用
+Borders	境界
+Code Folding	コード折りたたみ
+Select to Matching Bracket	マッチする括弧を選択
+Mode	モード
+Highlighting	強調
+Indentation	字下げモード
+Encoding	エンコーディング
+Add Byte Order Mark (BOM)	Byte Order Mark を追加 (BOM)
+End of Line	行末
+Scripts	スクリプト
+Switch to Command Line	コマンドラインに切り替え
+Invoke Code Completion	コード補完を開始
+Word Completion	単語補完
+Spelling	スペル
+Normal	通常
+Find Selected	選択テキストを検索
+Find Selected Backwards	選択テキストを後ろ向きに検索
+Uppercase	大文字に
+Lowercase	小文字に
+Capitalize	先頭を大文字に
+Dynamic Word Wrap Indicators	動的な行の折り返しマーカー
+Static Word Wrap	固定的な行の折り返し
+Show Static Word Wrap Marker	固定的な行の折り返しマーカーを表示
+Show Icon Border	アイコンバーを表示
+Show Line Numbers	行番号を表示
+Show Scrollbar Marks	スクロールバーのマークを表示
+Show Folding Markers	折りたたみマーカーを表示
+Clear All Bookmarks	すべてのブックマークをクリア
+Plain text	普通の文字列
+Whole words	完全な単語
+Escape sequences	エスケープシーケンス
+Find All	すべて検索
+Full Screen Mode	フルスクリーンモード|/|$[~setProps ~label 'フルスクリーン']
+Application Style	アプリケーションのスタイル
+Show Menubar	メニューバーを表示
+Configure Language...	言語を設定...
+Configure Keyboard Shortcuts...	キーボードショートカットを設定...
+Configure Toolbars...	ツールバーを設定...
+Configure {}...	{} を設定...
+{} Handbook	{} ハンドブック
+What's This?	これは何？
+Report Bug...	バグを報告...
+Donate	寄付する
+About {}	{} について
+About KDE	KDE について
+Print...	印刷...
+Print Preview	印刷プレビュー
+Default	デフォルト
+Toolbars Shown	ツールバーを表示
+Find Action...	アクションを見つける...
+Find in Files	ファイル内検索
+Find in Files Variants	ファイル内検索の操作
+Go to Next Match	次のマッチへ移動
+Go to Previous Match	前のマッチへ移動
+Find in Files (in a New Tab)	ファイル内検索 (新しいタブ)
+Cut Matching Lines	マッチする行を切り取り
+Copy Matching Lines	マッチする行をコピー
+Next	次へ
+Replace Checked	チェック済みを置換
+In Open Files	開いているファイル内
+In Current File	現在のファイル内
+In Folder	フォルダ内
+Activate Previous Project	前のプロジェクトをアクティブ化
+Activate Next Project	次のプロジェクトをアクティブ化
+Close Project	プロジェクトを閉じる
+Close All Projects	すべてのプロジェクトを閉じる
+Close Orphaned Projects	孤立したプロジェクトを閉じる
+Project TODOs	プロジェクトの TODO
+Commit	コミット
+Staged	ステージ済み
+Untracked	未追跡
+Pipe to Terminal	ターミナルに送る
+Synchronize Terminal with Current Document	ターミナルを現在の文書と同期
+Last Used Views	最後に使用したビュー
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Tab	Tab
+Ins	Ins
+Space	Space
+Left	←
+Right	→
+Up	↑
+Down	↓
+Breeze Classic	Breeze クラシック
+Breeze Dark	Breeze ダーク
+Breeze Light	Breeze ライト

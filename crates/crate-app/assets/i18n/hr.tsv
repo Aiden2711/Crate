@@ -1,0 +1,129 @@
+F&ind:	Nađi:
+File	Datoteka
+Edit	Uredi
+View	Prikaz
+Go	Kreni
+Sessions	Sesije
+Tools	Alati
+Settings	Postavke
+Help	Pomoć
+New	Novi
+Open...	Otvori...
+Open Recent	Otvori nedavno
+Clear List	Isprazni listu
+Save	Spremi
+Close	Zatvori
+Close All	Zatvori sve
+Quit	Izlaz
+Undo	Poništi
+Redo	Ponovi
+Cut	Izreži
+Copy	Kopiraj
+Paste	Zalijepi
+Select All	Označi sve
+Deselect	Odznači
+Find...	Traži...
+Find Next	Nađi sljedeći
+Find Previous	Nađi prethodni
+Replace...	Zamijeni...
+Replace	Zamijeni
+Replace All	Zamijeni sve
+Find:	Nađi:
+Replace:	Zamijeni:
+Regular expression	Regularni izraz
+Split Vertical	Podjeli uspravno
+Split Horizontal	Podjeli vodoravno
+Close Current View	Zatvori trenutan prikaz
+Tool Views	Prikaz alata
+Documents	Dokumenti
+Enlarge Font	Povećaj Pismo
+Shrink Font	Smanji pismo
+Quick Open	Brzo otvori
+Back	Natrag
+Forward	Naprijed
+Bookmarks	Oznake
+Reload	Ponovno učitaj
+New Session	Nova sesija
+Save Session As...	Spremi sesiju kao...
+Manage Sessions...	Upravljanje sesijama...
+Vi Input Mode	VI način unošenja
+Show Statusbar	Prikaži traku stanja
+Plugins	Dodaci
+Crate - Advanced Text Editor	Crate – napredan uređivač teksta
+Open File...	Otvori datoteku...
+Untitled	Bez naslova
+Modified	Izmijenjeno
+Clear	Očisti
+Stop	Zaustavi
+Search text	Tekst
+Replacement text	Zamijeni tekst sa
+Unknown command: :{}	Nema takve naredbe: ":{}"
+Close Document	Zatvori dokument
+Open With	Otvori s
+Split View	Razdvojeni prikaz
+Save Session	Spremi sesiju
+Rename...	Preimenuj ...
+Show Sidebars	Prikaži bočne trake
+Show {}	Prikaži {}
+Main Toolbar	Glavna alatna traka
+Copy as HTML	Kopiraj kao HTML
+Overwrite Mode	Režim prepisivanja
+Read Only Mode	Režim „samo za čitanje“
+Block Selection Mode	Uključi/isključi režim blokovskog označavanja
+Join Lines	Spoji retke
+Clean Indentation	Poništi sva uvlačenja
+Apply Word Wrap	Promijeni omatanje teksta
+Borders	Rubovi
+Code Folding	Preklapanje koda
+Select to Matching Bracket	Označi do pripadajuće zagrade
+Mode	Način
+Highlighting	Osvjetljavanje
+Indentation	Uvlačenje
+Encoding	Kodiranje:
+Add Byte Order Mark (BOM)	Dodaj oznake za redosljed bitova (BOM)
+End of Line	Idi na kraj retka
+Switch to Command Line	Prebaci se na komandnu liniju
+Invoke Code Completion	Prizovi dovršavanje koda
+Word Completion	Dovršavanje riječi
+Spelling	Pravopis
+Delete	Obriši
+Properties	Svojstva
+Normal	Normalno
+Find Selected	Traži Odabrano
+Find Selected Backwards	Traži odabrano unatrag
+Uppercase	Velika slova
+Lowercase	Mala slova
+Capitalize	Pretvori u velika slova
+Dynamic Word Wrap Indicators	Dinamički indikatori omatanja riječi
+Static Word Wrap	Statičko prijelom
+Show Static Word Wrap Marker	Prikazuj marker statičkog prijeloma
+Show Icon Border	Pokaži okvir ikona
+Show Line Numbers	Prikaži brojeve redaka
+Show Scrollbar Marks	Prikaži oznake klizača
+Show Folding Markers	Pokaži oznake preklapanja
+Clear All Bookmarks	Očisti sve oznake
+Plain text	Čisti tekst
+Whole words	Cijele riječi
+Escape sequences	Isključujući niz
+Full Screen Mode	Preko punog zaslona
+Show Menubar	Prikaži traku s izbornikom
+What's This?	Što je ovo?
+About {}	O programu {}
+About KDE	O okruženju KDE
+Print Preview	Pregled prije ispisa...
+Default	Uuobičajeno
+Toolbars Shown	Prikazane alatne trake
+Find Action...	Pronađi akciju...
+All	Sve
+Open Containing Folder	Otvori mapu koja sadrži
+Other Application...	Ostale aplikacije...
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Tab	Tab
+Ins	Umetni
+Space	Razmaknica
+Left	Lijevo
+Right	Desno
+Up	Gore
+Down	Dolje

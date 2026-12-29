@@ -1,0 +1,81 @@
+Selection	निवड
+LSP Client	LSP क्लाएंट
+Save All	सर्व साठवा
+Match case	अक्षरांचा प्रकार जुळवा
+Search in Files	फाइलमध्ये शोधा
+Project	प्रकल्प
+Symbol Outline	चिन्ह रूपरेषा
+Output	आउटपुट
+Diagnostics	निदान
+Go to Line...	ओळीवर जा...
+Previous Tab	मागील टॅब
+Next Tab	पुढील टॅब
+Toggle Bookmark	खूणपताका लावा/काढा
+Open Folder...	फोल्डर उघडा...
+Start LSP Server	LSP सर्व्हर सुरू करा
+Stop LSP Server	LSP सर्व्हर थांबवा
+Load Plugins from ./plugins	./plugins मधून प्लगइन लोड करा
+Breeze Dark Color Scheme	ब्रीझ गडद रंगसंगती
+Welcome Page	स्वागत पान
+Welcome	स्वागत
+Welcome to Crate	Crate मध्ये आपले स्वागत आहे
+Crate - Advanced Text Editor	Crate - प्रगत मजकूर संपादक
+New File	नवीन फाइल
+Recent Documents and Projects	अलीकडील दस्तऐवज व प्रकल्प
+No recent documents or projects	अलीकडील दस्तऐवज किंवा प्रकल्प नाहीत
+Saved Sessions	साठवलेली सत्रे
+No saved sessions	साठवलेली सत्रे नाहीत
+Visit homepage	मुख्यपान पाहा
+Get involved	सहभागी व्हा
+Read handbook	पुस्तिका वाचा
+Show the welcome page for new windows	नवीन पटलामध्ये स्वागत पान दाखवा
+Line	ओळ
+Column	स्तंभ
+No diagnostics	कोणतेही निदान संदेश नाहीत
+No symbols	कोणतीही चिन्हे नाहीत
+No changes	कोणतेही बदल नाहीत
+Not a Git repository	हे Git भांडार नाही
+No .kateproject in this folder	या फोल्डरमध्ये .kateproject नाही
+File name, or :line	फाइलचे नाव, किंवा :ओळ
+Run a shell command	शेल आदेश चालवा
+Regex error: {}	रेग्युलर एक्सप्रेशन त्रुटी: {}
+Could not save settings: {}	संयोजना साठवता आल्या नाहीत: {}
+Save failed: {}	साठवणे अयशस्वी: {}
+Saved {}	साठवले: {}
+Opened {}	उघडले: {}
+Open failed: {}	उघडणे अयशस्वी: {}
+Copied {} chars	प्रत केलेली अक्षरे: {}
+Line {}	ओळ {}
+Unknown command: :{}	अपरिचित आदेश: :{}
+LSP connected: {}	LSP जोडले: {}
+LSP diagnostics: {}	LSP निदान: {}
+LSP exited: {}	LSP बंद झाले: {}
+New document	नवीन दस्तऐवज
+Saved {} file(s)	साठवलेल्या फाइल: {}
+Saved {} file(s). Not saved: {}	साठवलेल्या फाइल: {}. न साठवलेल्या: {}
+{}: no file name yet, use Save As	{}: अजून फाइलचे नाव नाही, “असे साठवा” वापरा
+{} document(s) with unsaved changes were kept open	न साठवलेल्या बदलांमुळे उघडे ठेवलेले दस्तऐवज: {}
+Saved session {}	सत्र साठवले: {}
+Session save failed: {}	सत्र साठवणे अयशस्वी: {}
+Could not open {}: {}	{} उघडता आले नाही: {}
+Replaced {} occurrence(s)	केलेले बदल: {}
+Replace error: {}	बदलताना त्रुटी: {}
+Found {} match(es)	सापडलेल्या जुळण्या: {}
+Search error: {}	शोध त्रुटी: {}
+Bookmark added at line {}	ओळ {} वर खूणपताका जोडली
+Bookmark removed at line {}	ओळ {} वरील खूणपताका काढली
+Vi Mode ON (NORMAL)	Vi पद्धत सुरू (सामान्य)
+Vi Mode OFF	Vi पद्धत बंद
+Plugin {}: {}	प्लगइन {}: {}
+enabled	कार्यान्वित
+disabled	अकार्यान्वित
+Loaded {} external plugin(s) from {}	लोड केलेली बाह्य प्लगइन: {} ({} मधून)
+Loaded {}; {} error(s): {}	लोड केलेली: {}; त्रुटी: {}: {}
+LSP stopped	LSP थांबवले
+Starting {}...	{} सुरू होत आहे...
+No default LSP configured for {}	{} साठी कोणताही LSP सर्व्हर संरचित नाही
+Stopped running shell command	आदेश थांबवला
+Loaded session ({} file(s))	सत्र लोड झाले (फाइल: {})
+Session load failed: {}	सत्र लोड करणे अयशस्वी: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	दस्तऐवज “{}” बदलला आहे. तुम्हाला बदल साठवायचे आहेत की टाकून द्यायचे आहेत?
+Cancel	रद्द करा

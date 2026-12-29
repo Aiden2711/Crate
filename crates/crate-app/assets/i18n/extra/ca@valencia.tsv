@@ -1,0 +1,49 @@
+Start LSP Server	Inicia el servidor LSP
+Stop LSP Server	Detén el servidor LSP
+Load Plugins from ./plugins	Carrega connectors des de ./plugins
+Breeze Dark Color Scheme	Esquema de color Brisa fosc
+No diagnostics	Cap diagnòstic
+No symbols	Cap símbol
+No changes	Cap canvi
+Not a Git repository	No és un repositori Git
+No .kateproject in this folder	No hi ha cap .kateproject en aquesta carpeta
+File name, or :line	Nom de fitxer o :línia
+Run a shell command	Executa una ordre de l'intèrpret
+Regex error: {}	Error d'expressió regular: {}
+Could not save settings: {}	No s'han pogut guardar els paràmetres: {}
+Save failed: {}	Ha fallat en guardar: {}
+Saved {}	S'ha guardat: {}
+Opened {}	S'ha obert: {}
+Open failed: {}	Ha fallat en obrir: {}
+Copied {} chars	Caràcters copiats: {}
+Line {}	Línia {}
+LSP connected: {}	LSP connectat: {}
+LSP diagnostics: {}	Diagnòstics LSP: {}
+LSP exited: {}	L'LSP ha sortit: {}
+New document	Document nou
+Saved {} file(s)	Fitxers guardats: {}
+Saved {} file(s). Not saved: {}	Fitxers guardats: {}. No guardats: {}
+{}: no file name yet, use Save As	{}: encara no té nom de fitxer, useu «Guarda com a»
+{} document(s) with unsaved changes were kept open	Documents amb canvis sense guardar que s'han mantingut oberts: {}
+Saved session {}	S'ha guardat la sessió: {}
+Session save failed: {}	Ha fallat en guardar la sessió: {}
+Could not open {}: {}	No s'ha pogut obrir {}: {}
+Replaced {} occurrence(s)	Substitucions fetes: {}
+Replace error: {}	Error de substitució: {}
+Found {} match(es)	Coincidències trobades: {}
+Search error: {}	Error de cerca: {}
+Bookmark added at line {}	S'ha afegit un punt a la línia {}
+Bookmark removed at line {}	S'ha eliminat el punt de la línia {}
+Vi Mode ON (NORMAL)	Mode Vi activat (NORMAL)
+Vi Mode OFF	Mode Vi desactivat
+Plugin {}: {}	Connector {}: {}
+enabled	activat
+disabled	desactivat
+Loaded {} external plugin(s) from {}	Connectors externs carregats: {} (de {})
+Loaded {}; {} error(s): {}	Carregats: {}; errors: {}: {}
+LSP stopped	LSP detingut
+Starting {}...	S'està iniciant {}...
+No default LSP configured for {}	No hi ha cap servidor LSP configurat per a {}
+Stopped running shell command	S'ha detingut l'ordre
+Loaded session ({} file(s))	S'ha carregat la sessió (fitxers: {})
+Session load failed: {}	Ha fallat en carregar la sessió: {}

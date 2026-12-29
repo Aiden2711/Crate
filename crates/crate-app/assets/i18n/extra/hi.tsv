@@ -1,0 +1,85 @@
+Selection	चयन
+Projects	परियोजनाएँ
+LSP Client	LSP क्लाइंट
+Save All	सभी सहेजें
+Replace All	सभी बदलें
+Match case	अक्षरों के आकार का मिलान करें
+Search in Files	फ़ाइलों में खोजें
+Project	परियोजना
+Symbol Outline	प्रतीक रूपरेखा
+Output	आउटपुट
+Diagnostics	निदान
+Search	खोजें
+Go to Line...	पंक्ति पर जाएँ...
+Toggle Bookmark	पुस्तचिह्न लगाएँ/हटाएँ
+Open Folder...	फ़ोल्डर खोलें...
+Start LSP Server	LSP सर्वर शुरू करें
+Stop LSP Server	LSP सर्वर रोकें
+Save Session As...	सत्र को ऐसे सहेजें...
+Vi Input Mode	Vi इनपुट मोड
+Load Plugins from ./plugins	./plugins से प्लगइन लोड करें
+Breeze Dark Color Scheme	ब्रीज़ गहरी रंग योजना
+Show Scrollbar Mini-Map	स्क्रॉलबार लघु-मानचित्र दिखाएँ
+Welcome Page	स्वागत पृष्ठ
+Welcome	स्वागत है
+Welcome to Crate	Crate में आपका स्वागत है
+Crate - Advanced Text Editor	Crate - उन्नत पाठ संपादक
+New File	नई फ़ाइल
+Recent Documents and Projects	हाल के दस्तावेज़ और परियोजनाएँ
+No recent documents or projects	हाल का कोई दस्तावेज़ या परियोजना नहीं
+Saved Sessions	सहेजे गए सत्र
+No saved sessions	कोई सहेजा गया सत्र नहीं
+Visit homepage	मुखपृष्ठ देखें
+Get involved	योगदान करें
+Read handbook	पुस्तिका पढ़ें
+Show the welcome page for new windows	नई विंडो में स्वागत पृष्ठ दिखाएँ
+Line	पंक्ति
+Column	स्तंभ
+No diagnostics	कोई निदान संदेश नहीं
+No symbols	कोई प्रतीक नहीं
+No changes	कोई बदलाव नहीं
+Not a Git repository	यह Git भंडार नहीं है
+No .kateproject in this folder	इस फ़ोल्डर में कोई .kateproject नहीं है
+File name, or :line	फ़ाइल का नाम, या :पंक्ति
+Run a shell command	शेल कमांड चलाएँ
+Regex error: {}	रेगुलर एक्सप्रेशन त्रुटि: {}
+Could not save settings: {}	सेटिंग सहेजी नहीं जा सकीं: {}
+Save failed: {}	सहेजना विफल: {}
+Saved {}	सहेजा गया: {}
+Opened {}	खोला गया: {}
+Open failed: {}	खोलना विफल: {}
+Copied {} chars	कॉपी किए गए अक्षर: {}
+Line {}	पंक्ति {}
+LSP connected: {}	LSP जुड़ गया: {}
+LSP diagnostics: {}	LSP निदान: {}
+LSP exited: {}	LSP बंद हो गया: {}
+New document	नया दस्तावेज़
+Saved {} file(s)	सहेजी गई फ़ाइलें: {}
+Saved {} file(s). Not saved: {}	सहेजी गई फ़ाइलें: {}. नहीं सहेजी गईं: {}
+{}: no file name yet, use Save As	{}: अभी कोई फ़ाइल नाम नहीं है, “ऐसे सहेजें” का उपयोग करें
+{} document(s) with unsaved changes were kept open	बिना सहेजे बदलावों के कारण खुले रखे गए दस्तावेज़: {}
+Saved session {}	सत्र सहेजा गया: {}
+Session save failed: {}	सत्र सहेजना विफल: {}
+Could not open {}: {}	{} नहीं खोला जा सका: {}
+Replaced {} occurrence(s)	किए गए बदलाव: {}
+Replace error: {}	बदलने में त्रुटि: {}
+Found {} match(es)	मिले परिणाम: {}
+Search error: {}	खोज त्रुटि: {}
+Bookmark added at line {}	पंक्ति {} पर पुस्तचिह्न जोड़ा गया
+Bookmark removed at line {}	पंक्ति {} से पुस्तचिह्न हटाया गया
+Vi Mode ON (NORMAL)	Vi मोड चालू (सामान्य)
+Vi Mode OFF	Vi मोड बंद
+Plugin {}: {}	प्लगइन {}: {}
+enabled	सक्षम
+disabled	अक्षम
+Loaded {} external plugin(s) from {}	लोड किए गए बाहरी प्लगइन: {} ({} से)
+Loaded {}; {} error(s): {}	लोड किए गए: {}; त्रुटियाँ: {}: {}
+LSP stopped	LSP रोका गया
+Starting {}...	{} शुरू हो रहा है...
+No default LSP configured for {}	{} के लिए कोई LSP सर्वर कॉन्फ़िगर नहीं है
+Stopped running shell command	कमांड रोकी गई
+Loaded session ({} file(s))	सत्र लोड हुआ (फ़ाइलें: {})
+Session load failed: {}	सत्र लोड करना विफल: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	दस्तावेज़ “{}” बदला गया है। क्या आप बदलाव सहेजना चाहते हैं या छोड़ना चाहते हैं?
+Discard	छोड़ें
+Cancel	रद्द करें

@@ -1,0 +1,92 @@
+Selection	Танлаş
+Projects	Лойиҳалар
+LSP Client	LSP мижози
+Open...	Оçиş...
+Clear List	Рўйхатни тозалаш
+Save As...	Боşқаçа сақлаş...
+Save All	Барçасини сақлаş
+Replace All	Ҳаммасини алмаштириш
+Match case	Катта-киçик ҳарфни инобатга олиş
+Search in Files	Файллардан қидириş
+Tool Views	Восита панеллари
+Project	Лойиҳа
+Symbol Outline	Белгилар тузилмаси
+Output	Çиқиş
+Diagnostics	Диагностика
+Search	Қидириş
+Go to Line...	Сатрга ўтиш...
+Previous Tab	Олдинги варақа
+Next Tab	Кейинги варақа
+Toggle Bookmark	Хатчўпни қўйиш/олиб ташлаш
+Open Folder...	Жилдни оçиş...
+Start LSP Server	LSP серверини ишга тушириш
+Stop LSP Server	LSP серверини тўхтатиш
+Save Session As...	Сеансни ...сифатида сақлаş...
+Vi Input Mode	Vi киритиш режими
+Load Plugins from ./plugins	./plugins жилдидан плагинларни юклаш
+Breeze Dark Color Scheme	Breeze қоронғи ранг схемаси
+Show Scrollbar Mini-Map	Айлантириш панелидаги мини-харитани кўрсатиш
+Welcome Page	Хуş келибсиз саҳифаси
+Welcome	Хуş келибсиз
+Welcome to Crate	Crate дастурига хуş келибсиз
+New File	Янги файл
+Recent Documents and Projects	Яқиндаги ҳужжатлар ва лойиҳалар
+No recent documents or projects	Яқинда оçилган ҳужжатлар ёки лойиҳалар йöқ
+Saved Sessions	Сақланган сеанслар
+No saved sessions	Сақланган сеанслар йöқ
+Visit homepage	Боş саҳифага öтиş
+Get involved	Иşтирок этиş
+Read handbook	Қöлланмани öқиş
+Show the welcome page for new windows	Янги ойна уçун хуş келибсиз саҳифасини кöрсатиş
+Line	Қатор
+Column	Устун
+No diagnostics	Диагностика хабарлари йўқ
+No symbols	Белгилар йўқ
+No changes	Ўзгаришлар йўқ
+Not a Git repository	Git омбори эмас
+No .kateproject in this folder	Бу жилдда .kateproject йўқ
+File name, or :line	Файл номи ёки :сатр
+Run a shell command	Қобиқ буйруғини бажариш
+Regex error: {}	Мунтазам ифодада хато: {}
+Could not save settings: {}	Мосламаларни сақлаб бўлмади: {}
+Save failed: {}	Сақлаб бўлмади: {}
+Saved {}	Сақланди: {}
+Opened {}	Очилди: {}
+Open failed: {}	Очиб бўлмади: {}
+Copied {} chars	Нусхаланган белгилар: {}
+Line {}	{}-сатр
+LSP connected: {}	LSP уланди: {}
+LSP diagnostics: {}	LSP диагностикаси: {}
+LSP exited: {}	LSP якунланди: {}
+New document	Янги ҳужжат
+Saved {} file(s)	Сақланган файллар: {}
+Saved {} file(s). Not saved: {}	Сақланган файллар: {}. Сақланмаган: {}
+{}: no file name yet, use Save As	{}: ҳали файл номи йўқ, “Бошқача сақлаш”дан фойдаланинг
+{} document(s) with unsaved changes were kept open	Сақланмаган ўзгаришлар туфайли очиқ қолган ҳужжатлар: {}
+Saved session {}	Сеанс сақланди: {}
+Session save failed: {}	Сеансни сақлаб бўлмади: {}
+Could not open {}: {}	{} очилмади: {}
+Replaced {} occurrence(s)	Бажарилган алмаштиришлар: {}
+Replace error: {}	Алмаштиришда хато: {}
+Found {} match(es)	Топилган мосликлар: {}
+Search error: {}	Қидиришда хато: {}
+Bookmark added at line {}	{}-сатрга хатчўп қўшилди
+Bookmark removed at line {}	{}-сатрдан хатчўп олиб ташланди
+Vi Mode ON (NORMAL)	Vi режими ёқилган (ОДДИЙ)
+Vi Mode OFF	Vi режими ўчирилган
+Plugin {}: {}	Плагин {}: {}
+enabled	ёқилган
+disabled	ўчирилган
+Loaded {} external plugin(s) from {}	Юкланган ташқи плагинлар: {} (жойи: {})
+Loaded {}; {} error(s): {}	Юкланди: {}; хатолар: {}: {}
+LSP stopped	LSP тўхтатилди
+Starting {}...	{} ишга туширилмоқда...
+No default LSP configured for {}	{} учун LSP сервери созланмаган
+Stopped running shell command	Буйруқ тўхтатилди
+Loaded session ({} file(s))	Сеанс юкланди (файллар: {})
+Session load failed: {}	Сеансни юклаб бўлмади: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	"{}" ҳужжати öзгартирилди. Öзгариşларни сақлаşни хоҳлайсизми ёки уларни рад этасизми?
+Discard	Рад этиş
+Cancel	Бекор қилиş
+Terminal	Терминал
+Dynamic Word Wrap	Сўзларни динамик кўчириш

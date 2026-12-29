@@ -1,0 +1,318 @@
+F&ind:	尋找：
+Search...	搜尋...
+File	檔案
+Edit	編輯
+Selection	選取區域
+View	檢視
+Go	跳至
+Projects	專案
+LSP Client	LSP 用戶端
+Sessions	工作階段
+Tools	工具
+Settings	設定
+Help	說明
+New	開新檔案
+Open...	開啟...
+Open Recent	開啟最近的
+Clear List	清除清單
+Save	儲存
+Save As...	另存新檔...
+Save All	全部儲存
+Close	關閉
+Close All	全部關閉
+Quit	離開
+Undo	復原
+Redo	重做
+Cut	剪下
+Copy	複製
+Paste	貼上
+Select All	全選
+Deselect	取消選擇
+Find...	尋找...
+Find Next	尋找下一個
+Find Previous	尋找上一個
+Replace...	取代...
+Replace	取代
+Replace All	全部取代
+Find:	尋找：
+Replace:	取代：
+Match case	符合大小寫
+Regular expression	正則表達式
+Search in Files	在檔案中尋找
+Split Vertical	垂直分割
+Split Horizontal	水平分割視窗
+Close Current View	關閉目前檢視
+Tool Views	工具檢視
+Documents	文件
+Project	專案
+Symbol Outline	符號大綱
+Output	輸出
+Diagnostics	診斷
+Search	搜尋
+Enlarge Font	加大字型
+Shrink Font	收縮字型
+Quick Open	快速開啟
+Go to Line...	跳至行數...
+Previous Tab	上一個分頁
+Next Tab	下一個分頁
+Back	往回
+Forward	往前
+Bookmarks	書籤
+Toggle Bookmark	切換書籤
+Open Folder...	開啟資料夾...
+Reload	重新載入
+New Session	新增工作階段
+Save Session As...	另存工作階段...
+Manage Sessions...	管理工作階段...
+Vi Input Mode	VI 輸入模式
+Show Statusbar	顯示狀態列
+Show Scrollbar Mini-Map	顯示捲軸列小地圖
+Plugins	外掛
+Welcome Page	歡迎頁面
+Welcome	歡迎
+Welcome to Crate	歡迎來到 Crate
+Crate - Advanced Text Editor	Crate - 進階的文字編輯器
+New File	建立檔案
+Open File...	開啟舊檔...
+Recent Documents and Projects	最近的文件與專案
+No recent documents or projects	沒有最近的文件或專案
+Saved Sessions	已儲存的工作階段
+No saved sessions	沒有已儲存的工作階段
+Visit homepage	造訪首頁
+Get involved	參與
+Read handbook	閱讀手冊
+Show the welcome page for new windows	為新視窗顯示歡迎頁面
+Untitled	未命名
+Line	行
+Column	欄
+Modified	已修改
+Terminal	終端機
+Clear	清除
+Stop	停止
+Search text	要搜尋的文字
+Replacement text	要取代的文字
+Unknown command: :{}	沒有這樣的指令：「:{}」
+The document "{}" has been modified. Do you want to save your changes or discard them?	文件「{}」已被修改。您想要儲存變更還是放棄變更？
+Close Document	關閉文件
+Discard	捨棄
+Cancel	取消
+New Window	新視窗
+Open With	以..開啟
+Reload All	全部重新載入
+Close Other	關閉其他分頁
+Close Orphaned	關閉遺棄項目
+Close Window	關閉視窗
+File Actions	檔案動作
+Split View	分割檢視
+Sidebar Buttons	邊列按鈕
+Focus Toolview	聚焦工具檢視
+Windows	視窗
+Go to Previous Location	前往上一個位置
+Go to Next Location	前往下一個位置
+Recent Sessions	最近的工作階段
+All Sessions	所有工作階段
+Save Session	儲存工作階段
+Diagnostics View	診斷檢視
+Window Color Scheme	視窗配色
+Show Tabs	顯示分頁
+Show Path in Titlebar	在標題列顯示路徑
+Show Navigation Bar	顯示導覽列
+Rename...	重新命名...
+Delete	刪除
+Compare	比較
+Copy Location	複製位置
+Copy Filename	複製檔案名稱
+Open Containing Folder	開啟存放資料夾
+Properties	屬性
+Previous Split View	前個分割檢視
+Next Split View	下個分割檢視
+Left Split View	左方分割檢視
+Right Split View	右方分割檢視
+Upward Split View	上方分割檢視
+Downward Split View	下方分割檢視
+Move Document to New Vertical Split	移動文件到新的垂直分割
+Move Document to New Horizontal Split	移動文件到新的水平分割
+Toggle Orientation	切換方向
+Close Inactive Views	關閉未作用中的檢視
+Hide Inactive Views	隱藏未作用中的檢視
+Toggle Scroll Synchronization	切換捲動同步
+Move Splitter Left	將分割器左移
+Move Splitter Right	將分割器右移
+Move Splitter Up	將分割器上移
+Move Splitter Down	將分割器下移
+Show Sidebars	顯示邊列
+Hide All Tool Views	顯示所有工具檢視
+Show {}	顯示 {}
+Show {} Button	顯示 {} 按鈕
+Focus {}	聚焦 {}
+Main Toolbar	主工具列
+Hamburger Menu Toolbar	三點選單工具列
+Quick Fix	快速修正
+Next Item	下一個項目
+Previous Item	上一個項目
+Clear Diagnostics Filter	清除診斷過濾器
+Show Hover Info	滑鼠停駐時顯示資訊
+All	全部
+Errors	錯誤
+Warnings	警告
+Filter...	過濾...
+Other Application...	其他應用程式...
+Save As with Encoding...	以另一編碼另存新檔...
+Save Copy As...	儲存副本為...
+Print/Export	列印/匯出
+Copy as HTML	複製為 HTML
+Copy File Location	複製檔案位置
+Paste From File	由檔案貼上
+Swap with Clipboard Contents	與剪貼簿內容交換
+Clipboard History Paste	剪貼簿歷史紀錄貼上
+Input Modes	輸入模式
+Overwrite Mode	覆寫模式
+Read Only Mode	唯讀模式
+Find Variants	尋找變異
+Block Selection Mode	區塊選擇模式
+Toggle Comment	切換註解
+Join Lines	連接線段
+Capitalization	大小寫
+Clean Indentation	清除縮排
+Convert Indentation to Spaces	將縮排轉為空格
+Convert Indentation to Tabs	將縮排轉為 Tab 字元
+Format Indentation	格式化縮排
+Align On...	對齊於...
+Apply Word Wrap	套用文字折行
+Add Caret above Cursor	在游標上方新增文字游標
+Add Caret below Cursor	在游標下方新增文字游標
+Add Cursors to Line Ends	新增游標於各行尾
+Find and Select Next Occurrence	尋找並選取下一個相符處
+Find and Select All Occurrences	尋找並選取所有相符處
+Reset Font Size	重設字型大小
+Word Wrap	文字折行
+Borders	邊框
+Code Folding	程式碼折疊
+Auto Reload Document	自動重新載入文件
+Show Non-Printable Spaces	顯示不可列印空白
+Force RTL Direction	強制右到左方向
+Go to Previous Editing Location	前往上一個編輯位置
+Go to Next Editing Location	前往下一個編輯位置
+Go to Previous Modified Line	前往上一個變更過的行
+Go to Next Modified Line	前往下一個變更過的行
+Go to Matching Bracket	前往對應括號
+Select to Matching Bracket	選擇至對應括號
+Mode	模式
+Highlighting	突顯
+Indentation	縮排
+Encoding	編碼
+Add Byte Order Mark (BOM)	新增位元順序標記（BOM）
+End of Line	行的結尾
+Scripts	文稿
+Switch to Command Line	切換至命令列
+Invoke Code Completion	啟動程式碼自動補完
+Word Completion	文字補完
+Spelling	拼字
+Text to Speech	文字轉語音
+Editor Color Theme	編輯器顏色主題
+Export as HTML...	匯出為 HTML...
+Switch to Next Input Mode	切換到下一個輸入模式
+Normal	一般
+Find Selected	找尋選取文字
+Find Selected Backwards	往回找尋選取的文字
+Uppercase	大寫
+Lowercase	小寫
+Capitalize	保持大寫字
+Dynamic Word Wrap Indicators	動態文字折行指示器
+Static Word Wrap	靜態文字折行
+Show Static Word Wrap Marker	顯示靜態文字折行標記
+Show Icon Border	顯示圖示邊框
+Show Line Numbers	顯示行號
+Show Scrollbar Marks	顯示捲軸列標記
+Show Folding Markers	顯示折疊標記
+Toggle Current Node	切換目前節點
+Toggle Contained Nodes	切換包含節點
+Fold Toplevel Nodes	收起頂層節點
+Unfold Toplevel Nodes	展開頂層節點
+Clear All Bookmarks	清除所有的書籤
+Mode:	模式：
+Plain text	純文字
+Whole words	整個字
+Escape sequences	跳脫序列
+Find All	全部尋找
+Full Screen Mode	全螢幕模式
+Application Style	應用程式風格
+Show Menubar	顯示選單列
+Configure Language...	設定語言...
+Configure Keyboard Shortcuts...	設定鍵盤快捷鍵...
+Configure Toolbars...	設定工具列...
+Configure {}...	設定 {}...
+{} Handbook	{} 手冊
+What's This?	這是什麼？
+Report Bug...	回報問題...
+Donate	贊助
+About {}	關於 {}
+About KDE	關於 KDE
+Print...	列印...
+Print Preview	預覽列印
+Default	預設
+Toolbars Shown	顯示工具列
+Find Action...	搜尋動作...
+Find in Files	在檔案中尋找
+Find in Files Variants	在檔案中尋找的變種
+Go to Next Match	跳到下一筆符合
+Go to Previous Match	跳到上一筆符合
+Find in Files (in a New Tab)	在檔案中尋找（新分頁）
+Cut Matching Lines	剪下符合的行
+Copy Matching Lines	複製符合的行
+Next	下一個
+Replace Checked	取代已勾選的
+In Open Files	在開啟的檔案中
+In Current File	在目前的檔案中
+In Folder	在資料夾
+Activate Previous Project	啟用前一個專案
+Activate Next Project	啟用下一個專案
+Close Project	關閉專案
+Close All Projects	關閉所有專案
+Close Orphaned Projects	關閉沒有開啟文件的專案
+Project TODOs	專案待辦事項
+External Tools	外部工具
+Commit	提交
+Staged	已暫存
+Untracked	未追蹤
+Go to Definition	前往定義
+Go to Declaration	前往宣告
+Go to Type Definition	前往類型定義
+Find Implementations	尋找實作
+Highlight	突顯
+Symbol Info	符號資訊
+Search and Go to Symbol	搜尋並前往符號
+Format	格式
+Expand Selection	擴大選取區域
+Shrink Selection	縮小選取區域
+Close All Dynamic Reference Tabs	關閉所有動態參考分頁
+Restart LSP Server	重新啟動 LSP 伺服器
+Restart All LSP Servers	重新啟動所有 LSP 伺服器
+More options	更多選項
+Symbols	符號
+Previous Document	前一份文件
+Next Document	下一份文件
+Show Active Document	顯示作用中文件
+Show Terminal Panel	顯示終端機面板
+Focus Terminal Panel	聚焦於終端機面板
+Split Terminal Vertically	垂直分割終端機
+Split Terminal Horizontally	水平分割終端機
+New Terminal Tab	新終端機分頁
+Pipe to Terminal	送至終端機
+Synchronize Terminal with Current Document	將終端機與目前文件同步
+Run Current Document	執行目前的檔案
+Filter Through Command...	透過指令篩選...
+Last Used Views	上次使用檢視
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Tab	Tab
+Ins	插入鍵 (Ins)
+Space	空白鍵
+Left	左鍵
+Right	右鍵
+Up	上鍵
+Down	下鍵
+Breeze Classic	Breeze Classic
+Breeze Dark	Breeze Dark
+Breeze Light	Breeze Light

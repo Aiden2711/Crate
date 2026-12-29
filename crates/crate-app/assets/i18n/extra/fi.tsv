@@ -1,0 +1,49 @@
+Start LSP Server	Käynnistä LSP-palvelin
+Stop LSP Server	Pysäytä LSP-palvelin
+Load Plugins from ./plugins	Lataa liitännäiset kansiosta ./plugins
+Breeze Dark Color Scheme	Tumma Breeze-väriteema
+No diagnostics	Ei diagnostiikkaa
+No symbols	Ei symboleita
+No changes	Ei muutoksia
+Not a Git repository	Ei ole Git-tietovarasto
+No .kateproject in this folder	Tässä kansiossa ei ole .kateproject-tiedostoa
+File name, or :line	Tiedostonimi tai :rivi
+Run a shell command	Suorita komentotulkin komento
+Regex error: {}	Säännöllisen lausekkeen virhe: {}
+Could not save settings: {}	Asetuksia ei voitu tallentaa: {}
+Save failed: {}	Tallennus epäonnistui: {}
+Saved {}	Tallennettu: {}
+Opened {}	Avattu: {}
+Open failed: {}	Avaaminen epäonnistui: {}
+Copied {} chars	Kopioituja merkkejä: {}
+Line {}	Rivi {}
+LSP connected: {}	LSP yhdistetty: {}
+LSP diagnostics: {}	LSP-diagnostiikka: {}
+LSP exited: {}	LSP lopetti: {}
+New document	Uusi asiakirja
+Saved {} file(s)	Tallennettuja tiedostoja: {}
+Saved {} file(s). Not saved: {}	Tallennettuja tiedostoja: {}. Tallentamatta: {}
+{}: no file name yet, use Save As	{}: tiedostolla ei ole vielä nimeä, käytä ”Tallenna nimellä”
+{} document(s) with unsaved changes were kept open	Auki jätettyjä tallentamattomia asiakirjoja: {}
+Saved session {}	Istunto tallennettu: {}
+Session save failed: {}	Istunnon tallennus epäonnistui: {}
+Could not open {}: {}	Ei voitu avata kohdetta {}: {}
+Replaced {} occurrence(s)	Tehtyjä korvauksia: {}
+Replace error: {}	Korvausvirhe: {}
+Found {} match(es)	Löydettyjä osumia: {}
+Search error: {}	Hakuvirhe: {}
+Bookmark added at line {}	Kirjanmerkki lisätty riville {}
+Bookmark removed at line {}	Kirjanmerkki poistettu riviltä {}
+Vi Mode ON (NORMAL)	Vi-tila käytössä (NORMAALI)
+Vi Mode OFF	Vi-tila poissa käytöstä
+Plugin {}: {}	Liitännäinen {}: {}
+enabled	käytössä
+disabled	pois käytöstä
+Loaded {} external plugin(s) from {}	Ulkoisia liitännäisiä ladattu: {} (kohteesta {})
+Loaded {}; {} error(s): {}	Ladattu: {}; virheitä: {}: {}
+LSP stopped	LSP pysäytetty
+Starting {}...	Käynnistetään {}...
+No default LSP configured for {}	LSP-palvelinta ei ole määritetty kielelle {}
+Stopped running shell command	Komento pysäytetty
+Loaded session ({} file(s))	Istunto ladattu (tiedostoja: {})
+Session load failed: {}	Istunnon lataus epäonnistui: {}

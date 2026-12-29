@@ -1,0 +1,71 @@
+Selection	Valik
+Save All	Salvesta kõik
+Search in Files	Otsi failidest
+Symbol Outline	Sümbolite ülevaade
+Diagnostics	Diagnostika
+Go to Line...	Mine reale...
+Toggle Bookmark	Lülita järjehoidja
+Open Folder...	Ava kataloog...
+Start LSP Server	Käivita LSP-server
+Stop LSP Server	Peata LSP-server
+Load Plugins from ./plugins	Laadi pluginad kataloogist ./plugins
+Breeze Dark Color Scheme	Tume Breeze'i värviskeem
+Welcome Page	Tervitusleht
+Welcome	Tere tulemast
+Welcome to Crate	Tere tulemast Cratesse
+New File	Uus fail
+Recent Documents and Projects	Viimati kasutatud dokumendid ja projektid
+No recent documents or projects	Hiljutisi dokumente ega projekte pole
+Saved Sessions	Salvestatud seansid
+No saved sessions	Salvestatud seansse pole
+Visit homepage	Külasta kodulehte
+Get involved	Löö kaasa
+Read handbook	Loe käsiraamatut
+Show the welcome page for new windows	Näita uutes akendes tervituslehte
+No diagnostics	Diagnostika puudub
+No symbols	Sümboleid pole
+No changes	Muudatusi pole
+Not a Git repository	Pole Giti hoidla
+No .kateproject in this folder	Selles kataloogis pole .kateproject-faili
+File name, or :line	Failinimi või :rida
+Run a shell command	Käivita kestakäsk
+Regex error: {}	Regulaaravaldise viga: {}
+Could not save settings: {}	Seadistuste salvestamine nurjus: {}
+Save failed: {}	Salvestamine nurjus: {}
+Saved {}	Salvestatud: {}
+Opened {}	Avatud: {}
+Open failed: {}	Avamine nurjus: {}
+Copied {} chars	Kopeeritud märke: {}
+Line {}	Rida {}
+LSP connected: {}	LSP ühendatud: {}
+LSP diagnostics: {}	LSP diagnostika: {}
+LSP exited: {}	LSP lõpetas töö: {}
+New document	Uus dokument
+Saved {} file(s)	Salvestatud faile: {}
+Saved {} file(s). Not saved: {}	Salvestatud faile: {}. Salvestamata: {}
+{}: no file name yet, use Save As	{}: failinimi puudub, kasuta käsku „Salvesta kui“
+{} document(s) with unsaved changes were kept open	Avatuks jäänud salvestamata dokumente: {}
+Saved session {}	Seanss salvestatud: {}
+Session save failed: {}	Seansi salvestamine nurjus: {}
+Could not open {}: {}	{} avamine nurjus: {}
+Replaced {} occurrence(s)	Tehtud asendusi: {}
+Replace error: {}	Asendamise viga: {}
+Found {} match(es)	Leitud vasteid: {}
+Search error: {}	Otsingu viga: {}
+Bookmark added at line {}	Järjehoidja lisatud reale {}
+Bookmark removed at line {}	Järjehoidja eemaldatud realt {}
+Vi Mode ON (NORMAL)	Vi-režiim sees (TAVALINE)
+Vi Mode OFF	Vi-režiim väljas
+Plugin {}: {}	Plugin {}: {}
+enabled	lubatud
+disabled	keelatud
+Loaded {} external plugin(s) from {}	Laaditud väliseid pluginaid: {} (asukohast {})
+Loaded {}; {} error(s): {}	Laaditud: {}; vigu: {}: {}
+LSP stopped	LSP peatatud
+Starting {}...	{} käivitamine...
+No default LSP configured for {}	Keele {} jaoks pole LSP-serverit määratud
+Stopped running shell command	Käsk peatatud
+Loaded session ({} file(s))	Seanss laaditud (faile: {})
+Session load failed: {}	Seansi laadimine nurjus: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	Dokumenti „{}“ on muudetud. Kas salvestada muudatused või neist loobuda?
+Cancel	Loobu

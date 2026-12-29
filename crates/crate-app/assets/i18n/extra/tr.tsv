@@ -1,0 +1,49 @@
+Start LSP Server	LSP sunucusunu başlat
+Stop LSP Server	LSP sunucusunu durdur
+Load Plugins from ./plugins	./plugins klasöründen eklenti yükle
+Breeze Dark Color Scheme	Breeze koyu renk şeması
+No diagnostics	Tanılama yok
+No symbols	Simge yok
+No changes	Değişiklik yok
+Not a Git repository	Bir Git deposu değil
+No .kateproject in this folder	Bu klasörde .kateproject yok
+File name, or :line	Dosya adı veya :satır
+Run a shell command	Bir kabuk komutu çalıştır
+Regex error: {}	Düzenli ifade hatası: {}
+Could not save settings: {}	Ayarlar kaydedilemedi: {}
+Save failed: {}	Kaydedilemedi: {}
+Saved {}	Kaydedildi: {}
+Opened {}	Açıldı: {}
+Open failed: {}	Açılamadı: {}
+Copied {} chars	Kopyalanan karakter: {}
+Line {}	Satır {}
+LSP connected: {}	LSP bağlandı: {}
+LSP diagnostics: {}	LSP tanılamaları: {}
+LSP exited: {}	LSP sonlandı: {}
+New document	Yeni belge
+Saved {} file(s)	Kaydedilen dosya: {}
+Saved {} file(s). Not saved: {}	Kaydedilen dosya: {}. Kaydedilmeyen: {}
+{}: no file name yet, use Save As	{}: henüz dosya adı yok, “Farklı Kaydet” seçeneğini kullanın
+{} document(s) with unsaved changes were kept open	Kaydedilmemiş değişiklikleri olduğu için açık bırakılan belge: {}
+Saved session {}	Oturum kaydedildi: {}
+Session save failed: {}	Oturum kaydedilemedi: {}
+Could not open {}: {}	{} açılamadı: {}
+Replaced {} occurrence(s)	Yapılan değiştirme: {}
+Replace error: {}	Değiştirme hatası: {}
+Found {} match(es)	Bulunan eşleşme: {}
+Search error: {}	Arama hatası: {}
+Bookmark added at line {}	{}. satıra yer imi eklendi
+Bookmark removed at line {}	{}. satırdan yer imi kaldırıldı
+Vi Mode ON (NORMAL)	Vi kipi açık (NORMAL)
+Vi Mode OFF	Vi kipi kapalı
+Plugin {}: {}	Eklenti {}: {}
+enabled	etkin
+disabled	devre dışı
+Loaded {} external plugin(s) from {}	Yüklenen dış eklenti: {} (konum: {})
+Loaded {}; {} error(s): {}	Yüklenen: {}; hata: {}: {}
+LSP stopped	LSP durduruldu
+Starting {}...	{} başlatılıyor...
+No default LSP configured for {}	{} için yapılandırılmış LSP sunucusu yok
+Stopped running shell command	Komut durduruldu
+Loaded session ({} file(s))	Oturum yüklendi (dosya: {})
+Session load failed: {}	Oturum yüklenemedi: {}

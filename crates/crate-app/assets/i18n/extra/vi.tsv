@@ -1,0 +1,53 @@
+Save All	Lưu tất cả
+Go to Line...	Đi đến dòng...
+Toggle Bookmark	Bật/tắt dấu trang
+Start LSP Server	Khởi động máy chủ LSP
+Stop LSP Server	Dừng máy chủ LSP
+Load Plugins from ./plugins	Nạp phần cài cắm từ ./plugins
+Breeze Dark Color Scheme	Bảng màu Breeze tối
+Show the welcome page for new windows	Hiện trang chào mừng ở cửa sổ mới
+No diagnostics	Không có chẩn đoán
+No symbols	Không có ký hiệu
+No changes	Không có thay đổi
+Not a Git repository	Không phải kho Git
+No .kateproject in this folder	Không có .kateproject trong thư mục này
+File name, or :line	Tên tệp, hoặc :dòng
+Run a shell command	Chạy một lệnh shell
+Regex error: {}	Lỗi biểu thức chính quy: {}
+Could not save settings: {}	Không lưu được thiết lập: {}
+Save failed: {}	Lưu thất bại: {}
+Saved {}	Đã lưu: {}
+Opened {}	Đã mở: {}
+Open failed: {}	Mở thất bại: {}
+Copied {} chars	Số ký tự đã chép: {}
+Line {}	Dòng {}
+LSP connected: {}	Đã kết nối LSP: {}
+LSP diagnostics: {}	Chẩn đoán LSP: {}
+LSP exited: {}	LSP đã thoát: {}
+New document	Tài liệu mới
+Saved {} file(s)	Số tệp đã lưu: {}
+Saved {} file(s). Not saved: {}	Số tệp đã lưu: {}. Chưa lưu: {}
+{}: no file name yet, use Save As	{}: chưa có tên tệp, hãy dùng "Lưu thành"
+{} document(s) with unsaved changes were kept open	Số tài liệu chưa lưu được giữ mở: {}
+Saved session {}	Đã lưu phiên: {}
+Session save failed: {}	Lưu phiên thất bại: {}
+Could not open {}: {}	Không mở được {}: {}
+Replaced {} occurrence(s)	Số chỗ đã thay: {}
+Replace error: {}	Lỗi thay thế: {}
+Found {} match(es)	Số kết quả tìm thấy: {}
+Search error: {}	Lỗi tìm kiếm: {}
+Bookmark added at line {}	Đã thêm dấu trang ở dòng {}
+Bookmark removed at line {}	Đã xoá dấu trang ở dòng {}
+Vi Mode ON (NORMAL)	Đã bật chế độ Vi (THƯỜNG)
+Vi Mode OFF	Đã tắt chế độ Vi
+Plugin {}: {}	Phần cài cắm {}: {}
+enabled	đã bật
+disabled	đã tắt
+Loaded {} external plugin(s) from {}	Số phần cài cắm ngoài đã nạp: {} (từ {})
+Loaded {}; {} error(s): {}	Đã nạp: {}; số lỗi: {}: {}
+LSP stopped	Đã dừng LSP
+Starting {}...	Đang khởi động {}...
+No default LSP configured for {}	Chưa cấu hình máy chủ LSP cho {}
+Stopped running shell command	Đã dừng lệnh
+Loaded session ({} file(s))	Đã nạp phiên (số tệp: {})
+Session load failed: {}	Nạp phiên thất bại: {}

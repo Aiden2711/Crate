@@ -1,0 +1,49 @@
+Start LSP Server	Запустить сервер LSP
+Stop LSP Server	Остановить сервер LSP
+Load Plugins from ./plugins	Загрузить модули из ./plugins
+Breeze Dark Color Scheme	Тёмная цветовая схема Breeze
+No diagnostics	Нет сообщений диагностики
+No symbols	Нет символов
+No changes	Нет изменений
+Not a Git repository	Это не репозиторий Git
+No .kateproject in this folder	В этой папке нет файла .kateproject
+File name, or :line	Имя файла или :строка
+Run a shell command	Выполнить команду оболочки
+Regex error: {}	Ошибка регулярного выражения: {}
+Could not save settings: {}	Не удалось сохранить настройки: {}
+Save failed: {}	Не удалось сохранить: {}
+Saved {}	Сохранено: {}
+Opened {}	Открыто: {}
+Open failed: {}	Не удалось открыть: {}
+Copied {} chars	Скопировано знаков: {}
+Line {}	Строка {}
+LSP connected: {}	LSP подключён: {}
+LSP diagnostics: {}	Диагностика LSP: {}
+LSP exited: {}	LSP завершил работу: {}
+New document	Новый документ
+Saved {} file(s)	Сохранено файлов: {}
+Saved {} file(s). Not saved: {}	Сохранено файлов: {}. Не сохранены: {}
+{}: no file name yet, use Save As	{}: имя файла не задано, используйте «Сохранить как»
+{} document(s) with unsaved changes were kept open	Оставлены открытыми несохранённые документы: {}
+Saved session {}	Сеанс сохранён: {}
+Session save failed: {}	Не удалось сохранить сеанс: {}
+Could not open {}: {}	Не удалось открыть {}: {}
+Replaced {} occurrence(s)	Выполнено замен: {}
+Replace error: {}	Ошибка замены: {}
+Found {} match(es)	Найдено совпадений: {}
+Search error: {}	Ошибка поиска: {}
+Bookmark added at line {}	Закладка добавлена в строке {}
+Bookmark removed at line {}	Закладка удалена из строки {}
+Vi Mode ON (NORMAL)	Режим Vi включён (ОБЫЧНЫЙ)
+Vi Mode OFF	Режим Vi выключен
+Plugin {}: {}	Модуль {}: {}
+enabled	включён
+disabled	выключен
+Loaded {} external plugin(s) from {}	Загружено внешних модулей: {} (из {})
+Loaded {}; {} error(s): {}	Загружено: {}; ошибок: {}: {}
+LSP stopped	LSP остановлен
+Starting {}...	Запуск {}...
+No default LSP configured for {}	Сервер LSP для {} не настроен
+Stopped running shell command	Команда остановлена
+Loaded session ({} file(s))	Сеанс загружен (файлов: {})
+Session load failed: {}	Не удалось загрузить сеанс: {}

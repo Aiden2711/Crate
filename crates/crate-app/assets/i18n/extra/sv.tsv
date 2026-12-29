@@ -1,0 +1,49 @@
+Start LSP Server	Starta LSP-servern
+Stop LSP Server	Stoppa LSP-servern
+Load Plugins from ./plugins	Läs in insticksprogram från ./plugins
+Breeze Dark Color Scheme	Färgschemat Breeze mörkt
+No diagnostics	Inga diagnostikmeddelanden
+No symbols	Inga symboler
+No changes	Inga ändringar
+Not a Git repository	Inte ett Git-arkiv
+No .kateproject in this folder	Ingen .kateproject i den här katalogen
+File name, or :line	Filnamn eller :rad
+Run a shell command	Kör ett skalkommando
+Regex error: {}	Fel i reguljärt uttryck: {}
+Could not save settings: {}	Kunde inte spara inställningarna: {}
+Save failed: {}	Kunde inte spara: {}
+Saved {}	Sparade: {}
+Opened {}	Öppnade: {}
+Open failed: {}	Kunde inte öppna: {}
+Copied {} chars	Kopierade tecken: {}
+Line {}	Rad {}
+LSP connected: {}	LSP ansluten: {}
+LSP diagnostics: {}	LSP-diagnostik: {}
+LSP exited: {}	LSP avslutades: {}
+New document	Nytt dokument
+Saved {} file(s)	Sparade filer: {}
+Saved {} file(s). Not saved: {}	Sparade filer: {}. Inte sparade: {}
+{}: no file name yet, use Save As	{}: inget filnamn ännu, använd ”Spara som”
+{} document(s) with unsaved changes were kept open	Dokument med osparade ändringar som hölls öppna: {}
+Saved session {}	Sessionen sparad: {}
+Session save failed: {}	Kunde inte spara sessionen: {}
+Could not open {}: {}	Kunde inte öppna {}: {}
+Replaced {} occurrence(s)	Gjorda ersättningar: {}
+Replace error: {}	Fel vid ersättning: {}
+Found {} match(es)	Hittade träffar: {}
+Search error: {}	Sökfel: {}
+Bookmark added at line {}	Bokmärke tillagt på rad {}
+Bookmark removed at line {}	Bokmärke borttaget från rad {}
+Vi Mode ON (NORMAL)	Vi-läge på (NORMAL)
+Vi Mode OFF	Vi-läge av
+Plugin {}: {}	Insticksprogram {}: {}
+enabled	aktiverat
+disabled	inaktiverat
+Loaded {} external plugin(s) from {}	Externa insticksprogram inlästa: {} (från {})
+Loaded {}; {} error(s): {}	Inlästa: {}; fel: {}: {}
+LSP stopped	LSP stoppad
+Starting {}...	Startar {}...
+No default LSP configured for {}	Ingen LSP-server inställd för {}
+Stopped running shell command	Kommandot stoppades
+Loaded session ({} file(s))	Sessionen inläst (filer: {})
+Session load failed: {}	Kunde inte läsa in sessionen: {}

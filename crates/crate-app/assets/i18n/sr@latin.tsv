@@ -1,0 +1,261 @@
+F&ind:	Nađi:
+Search...	Traži...
+File	Fajl
+Edit	Uređivanje
+Selection	Izbor
+View	Prikaz
+Go	Kretanje
+Projects	Projekti
+LSP Client	LSP klijent
+Sessions	Sesije
+Tools	Alatke
+Settings	Podešavanje
+Help	Pomoć
+New	Novo
+Open...	Otvori...
+Open Recent	Otvori nedavni
+Clear List	Očisti spisak
+Save	Sačuvaj
+Save As...	Sačuvaj kao...
+Save All	Sačuvaj sve
+Close	Zatvori
+Close All	Zatvori sve
+Quit	Napusti
+Undo	Opozovi
+Redo	Ponovi
+Cut	Iseci
+Copy	Kopiraj
+Paste	Nalepi
+Select All	Izaberi sve
+Deselect	Poništi izbor
+Find...	Nađi...
+Find Next	Nađi sledeće
+Find Previous	Nađi prethodno
+Replace...	Zameni...
+Replace	Zameni
+Replace All	Zameni sve
+Find:	Nađi:
+Replace:	Zameni:
+Match case	Poklopi veličinu
+Regular expression	regularni izraz
+Search in Files	Nađi u fajlovima
+Split Vertical	Podeli uspravno
+Split Horizontal	Podeli vodoravno
+Close Current View	Zatvori tekući prikaz
+Tool Views	Prikazi alatki
+Documents	Dokumenti|/|$[svojstva aku 'Dokumente']
+Project	Projekt
+Symbol Outline	Struktura simbola
+Output	Izlaz
+Diagnostics	Dijagnostika
+Search	Traži
+Enlarge Font	Povećaj font
+Shrink Font	Smanji font
+Quick Open	Brzo otvori
+Previous Tab	Prethodni jezičak
+Next Tab	Sledeći jezičak
+Back	Nazad
+Forward	Napred
+Bookmarks	Obeleživači
+Open Folder...	Otvori fasciklu...
+Reload	Učitaj ponovo
+New Session	Nova sesija
+Save Session As...	Sačuvaj sesiju kao...
+Manage Sessions...	Upravljaj sesijama...
+Vi Input Mode	Vijev režim unosa
+Show Statusbar	Prikaži traku stanja
+Show Scrollbar Mini-Map	Mini‑mapa u klizačkoj traci
+Plugins	Priključci
+Welcome Page	Stranica dobrodošlice
+Welcome	Dobro došli
+Welcome to Crate	Dobro došli u Crate
+Crate - Advanced Text Editor	Crate, napredni uređivač teksta
+New File	Novi fajl
+Open File...	Otvori fajl...
+Recent Documents and Projects	Nedavni dokumenti i projekti
+No recent documents or projects	Nema nedavnih dokumenata ni projekata
+Saved Sessions	Sačuvane sesije
+No saved sessions	Nema sačuvanih sesija
+Visit homepage	Poseti domaću stranicu
+Get involved	Uključi se
+Read handbook	Pročitaj priručnik
+Show the welcome page for new windows	Prikaži stranicu dobrodošlice za novi prozor
+Untitled	Neimenovano
+Line	red
+Column	Kolona
+Modified	izmenjen
+Terminal	Terminal
+Clear	Očisti
+Stop	Zaustavi
+Search text	Tekst koji treba potražiti
+Replacement text	Tekst kojim se zamenjuje
+Unknown command: :{}	Naredba :{} ne postoji.
+The document "{}" has been modified. Do you want to save your changes or discard them?	Dokument „{}“ je izmenjen. Želite li da sačuvate ili odbacite izmene?
+Close Document	Zatvori dokument
+Discard	Odbaci
+Cancel	Odustani
+New Window	Novi prozor
+Open With	Otvori pomoću
+Reload All	Učitaj sve ponovo
+Close Other	Zatvori druge
+Close Orphaned	Zatvori siročiće
+Close Window	Zatvori prozor
+File Actions	Radnje nad fajlom
+Split View	Podela prikaza
+Sidebar Buttons	Dugmad bočne trake
+Focus Toolview	Fokusiraj prikaz alatki
+Windows	Prozori
+Go to Previous Location	Idi na prethodnu lokaciju
+Go to Next Location	Idi na sledeću lokaciju
+Recent Sessions	Nedavne sesije
+All Sessions	Sve sesije
+Save Session	Sačuvaj sesiju
+Diagnostics View	Prikaz dijagnostike
+Window Color Scheme	Šema boja prozora
+Show Tabs	Prikaži jezičke
+Show Path in Titlebar	Putanja u naslovnoj traci
+Show Navigation Bar	Prikaži traku za navigaciju
+Rename...	Preimenuj...
+Delete	Obriši
+Compare	Uporedi
+Copy Location	Kopiraj lokaciju
+Copy Filename	Kopiraj ime fajla
+Open Containing Folder	Otvori obuhvatajuću fasciklu
+Properties	Svojstva
+Previous Split View	Prethodni podeljeni prikaz
+Next Split View	Sledeći podeljeni prikaz
+Left Split View	Levi podeljeni prikaz
+Right Split View	Desni podeljeni prikaz
+Upward Split View	Gornji podeljeni prikaz
+Downward Split View	Donji podeljeni prikaz
+Move Document to New Vertical Split	Premesti dokument u novu uspravnu podelu
+Move Document to New Horizontal Split	Premesti dokument u novu vodoravnu podelu
+Toggle Orientation	Prebaci orijentaciju
+Close Inactive Views	Zatvori neaktivne prikaze
+Hide Inactive Views	Sakrij neaktivne prikaze
+Toggle Scroll Synchronization	Uključi/isključi sinhronizaciju klizanja
+Move Splitter Left	Pomeri razdvajač ulevo
+Move Splitter Right	Pomeri razdvajač udesno
+Move Splitter Up	Pomeri razdvajač nagore
+Move Splitter Down	Pomeri razdvajač nadole
+Show Sidebars	Prikaži bočne trake
+Hide All Tool Views	Sakrij sve prikaze alatki
+Show {} Button	Prikaži dugme „{}“
+Main Toolbar	Glavna traka
+Hamburger Menu Toolbar	Traka alatki sa hamburger menijem
+Quick Fix	Brza popravka
+Next Item	Sledeća stavka
+Previous Item	Prethodna stavka
+Clear Diagnostics Filter	Očisti filter dijagnostike
+Show Hover Info	Prikaži podatke pri lebdenju
+All	sve
+Errors	Greške
+Warnings	Upozorenja
+Filter...	Filter...
+Other Application...	Drugi program...
+Copy as HTML	Kopiraj kao HTML
+Input Modes	Režimi unosa
+Overwrite Mode	Prebrisavanje
+Read Only Mode	Samo za čitanje
+Find Variants	Nađi varijante
+Block Selection Mode	Blokovski izbor
+Toggle Comment	Zakomentariši/otkomentariši
+Join Lines	Spoji redove
+Clean Indentation	Očisti uvlačanje
+Apply Word Wrap	Prelomi redove
+Word Wrap	Prelamanje teksta
+Borders	Ivice
+Code Folding	Sažimanje koda
+Show Non-Printable Spaces	Neispisivi razmaci
+Select to Matching Bracket	Izaberi do parnjačke zagrade
+Mode	Režim
+Highlighting	Isticanje
+Indentation	Uvlačenje
+Encoding	Kodiranje
+Add Byte Order Mark (BOM)	Dodaj marker redosleda bajtova (BOM)
+End of Line	Kraj reda
+Scripts	Skripte
+Switch to Command Line	Na komandnu liniju
+Invoke Code Completion	Pozovi dopunjavanje kôda
+Word Completion	Dopuna reči
+Spelling	Pravopis
+Normal	običan
+Find Selected	Nađi izabrano
+Find Selected Backwards	Nađi izabrano unazad
+Uppercase	U velika slova
+Lowercase	U mala slova
+Capitalize	Veliko prvo slovo
+Dynamic Word Wrap Indicators	Pokazatelji dinamičkog preloma
+Static Word Wrap	Statičko prelamanje teksta
+Show Static Word Wrap Marker	Graničnik statičkog preloma
+Show Icon Border	Pojas ikonica
+Show Line Numbers	Brojevi redova
+Show Scrollbar Marks	Zarezi u klizačkoj traci
+Show Folding Markers	Ručke za sažimanje
+Fold Toplevel Nodes	Sažmi čvorove na vrhu
+Unfold Toplevel Nodes	Razvij čvorove na vrhu
+Clear All Bookmarks	Ukloni sve obeleživače
+Mode:	Režim:
+Plain text	obični tekst
+Whole words	cele reči
+Escape sequences	izbegavački nizovi
+Find All	Nađi sve
+Full Screen Mode	Preko celog ekrana
+Show Menubar	Prikaži traku menija
+What's This?	Šta je ovo?
+Donate	Donacija
+About KDE	O KDE‑u
+Print Preview	Pregled pred štampanje
+Default	podrazumevano
+Toolbars Shown	Prikazane trake alatki
+Find in Files	Nađi u fajlovima
+Find in Files Variants	Nađi u fajlovima — varijante
+Go to Next Match	Na sledeće poklapanje
+Go to Previous Match	Na prethodno poklapanje
+Find in Files (in a New Tab)	Nađi u fajlovima (u novom jezičku)
+Cut Matching Lines	Iseci poklopljene redove
+Copy Matching Lines	Kopiraj poklopljene redove
+Next	Sledeće
+Replace Checked	Zameni obeležene
+In Open Files	u otvorenim fajlovima
+In Current File	u tekućem fajlu
+In Folder	u fascikli
+Activate Previous Project	Aktiviraj prethodni projekat
+Activate Next Project	Aktiviraj sledeći projekat
+Close Project	Zatvori projekat
+Close All Projects	Zatvori sve projekte
+Close Orphaned Projects	Zatvori projekte bez otvorenih dokumenata
+Project TODOs	Zadaci projekta
+External Tools	Spoljašnje alatke
+Commit	Predaj
+Staged	Pripremljeno
+Untracked	Nepraćeno
+Go to Definition	Idi na definiciju
+Go to Declaration	Idi na deklaraciju
+Go to Type Definition	Idi na definiciju tipa
+Find Implementations	Nađi izvedbe
+Highlight	Istakni
+Symbol Info	Podaci o simbolu
+Search and Go to Symbol	Traži i idi na simbol
+Format	Formatiraj
+Expand Selection	Raširi izbor
+Shrink Selection	Smanji izbor
+Close All Dynamic Reference Tabs	Zatvori sve dinamičke jezičke sa upućivanjima
+Restart LSP Server	Ponovo pokreni LSP server
+Restart All LSP Servers	Ponovo pokreni sve LSP servere
+More options	Više opcija
+Symbols	simboli
+Previous Document	Prethodni dokument
+Next Document	Sledeći dokument
+Show Active Document	Prikaži aktivni dokument
+Show Terminal Panel	Prikaži panel terminala
+Focus Terminal Panel	Fokusiraj panel terminala
+Split Terminal Vertically	Podeli terminal uspravno
+Split Terminal Horizontally	Podeli terminal vodoravno
+New Terminal Tab	Novi jezičak terminala
+Pipe to Terminal	Prosledi u terminal
+Synchronize Terminal with Current Document	Sinhronizuj terminal sa dokumentom
+Run Current Document	Izvrši dokument
+Filter Through Command...	Filtriraj kroz naredbu...
+Last Used Views	Poslednje korišćeni prikazi
+Breeze Dark	Povetarac tamni

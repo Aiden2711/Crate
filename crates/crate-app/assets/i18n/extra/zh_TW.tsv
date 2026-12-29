@@ -1,0 +1,49 @@
+Start LSP Server	啟動 LSP 伺服器
+Stop LSP Server	停止 LSP 伺服器
+Load Plugins from ./plugins	從 ./plugins 載入外掛程式
+Breeze Dark Color Scheme	Breeze 深色色彩配置
+No diagnostics	沒有診斷訊息
+No symbols	沒有符號
+No changes	沒有變更
+Not a Git repository	不是 Git 儲存庫
+No .kateproject in this folder	此資料夾中沒有 .kateproject
+File name, or :line	檔案名稱，或 :行號
+Run a shell command	執行 Shell 指令
+Regex error: {}	正規表示式錯誤：{}
+Could not save settings: {}	無法儲存設定：{}
+Save failed: {}	儲存失敗：{}
+Saved {}	已儲存：{}
+Opened {}	已開啟：{}
+Open failed: {}	開啟失敗：{}
+Copied {} chars	已複製字元數：{}
+Line {}	第 {} 行
+LSP connected: {}	LSP 已連線：{}
+LSP diagnostics: {}	LSP 診斷訊息：{}
+LSP exited: {}	LSP 已結束：{}
+New document	新文件
+Saved {} file(s)	已儲存檔案數：{}
+Saved {} file(s). Not saved: {}	已儲存檔案數：{}。未儲存：{}
+{}: no file name yet, use Save As	{}：尚無檔案名稱，請使用「另存新檔」
+{} document(s) with unsaved changes were kept open	因有未儲存的變更而保持開啟的文件數：{}
+Saved session {}	已儲存工作階段：{}
+Session save failed: {}	工作階段儲存失敗：{}
+Could not open {}: {}	無法開啟 {}：{}
+Replaced {} occurrence(s)	已取代處數：{}
+Replace error: {}	取代錯誤：{}
+Found {} match(es)	找到的符合項目數：{}
+Search error: {}	搜尋錯誤：{}
+Bookmark added at line {}	已在第 {} 行加入書籤
+Bookmark removed at line {}	已移除第 {} 行的書籤
+Vi Mode ON (NORMAL)	Vi 模式已開啟（一般模式）
+Vi Mode OFF	Vi 模式已關閉
+Plugin {}: {}	外掛程式 {}：{}
+enabled	已啟用
+disabled	已停用
+Loaded {} external plugin(s) from {}	已載入外部外掛程式數：{}（來自 {}）
+Loaded {}; {} error(s): {}	已載入：{}；錯誤數：{}：{}
+LSP stopped	LSP 已停止
+Starting {}...	正在啟動 {}...
+No default LSP configured for {}	沒有為 {} 設定 LSP 伺服器
+Stopped running shell command	已停止指令
+Loaded session ({} file(s))	已載入工作階段（檔案數：{}）
+Session load failed: {}	工作階段載入失敗：{}

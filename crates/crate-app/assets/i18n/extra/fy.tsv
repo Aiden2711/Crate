@@ -1,0 +1,88 @@
+Selection	Seleksje
+Projects	Projekten
+LSP Client	LSP-kliïnt
+Open...	Iepenje...
+Save As...	Bewarje as...
+Save All	Alles bewarje
+Match case	Haadlettergefoelich
+Search in Files	Sykje yn triemmen
+Project	Projekt
+Symbol Outline	Symboaloersjoch
+Output	Utfier
+Diagnostics	Diagnostyk
+Search	Sykje
+Go to Line...	Gean nei rigel...
+Previous Tab	Foarich ljepblêd
+Next Tab	Folgjend ljepblêd
+Toggle Bookmark	Blêdwizer oan/út
+Open Folder...	Map iepenje...
+Start LSP Server	LSP-tsjinner starte
+Stop LSP Server	LSP-tsjinner stopje
+Save Session As...	Sesje bewarje as...
+Vi Input Mode	Vi-ynfiermodus
+Load Plugins from ./plugins	Ynstekkers lade út ./plugins
+Breeze Dark Color Scheme	Tsjuster kleureskema Breeze
+Show Scrollbar Mini-Map	Minikaart op skowbalke toane
+Welcome Page	Wolkomstside
+Welcome	Wolkom
+Welcome to Crate	Wolkom by Crate
+New File	Nije triem
+Recent Documents and Projects	Resinte dokuminten en projekten
+No recent documents or projects	Gjin resinte dokuminten of projekten
+Saved Sessions	Bewarre sesjes
+No saved sessions	Gjin bewarre sesjes
+Visit homepage	Webside besykje
+Get involved	Doch mei
+Read handbook	Hânboek lêze
+Show the welcome page for new windows	De wolkomstside toane yn nije finsters
+Line	Rigel
+Column	Kolom
+No diagnostics	Gjin diagnostyske meldingen
+No symbols	Gjin symboalen
+No changes	Gjin feroarings
+Not a Git repository	Gjin Git-repository
+No .kateproject in this folder	Gjin .kateproject yn dizze map
+File name, or :line	Triemnamme of :rigel
+Run a shell command	In shellkommando útfiere
+Regex error: {}	Flater yn reguliere útdrukking: {}
+Could not save settings: {}	Koe de ynstellings net bewarje: {}
+Save failed: {}	Bewarjen mislearre: {}
+Saved {}	Bewarre: {}
+Opened {}	Iepene: {}
+Open failed: {}	Iepenjen mislearre: {}
+Copied {} chars	Kopiearre tekens: {}
+Line {}	Rigel {}
+LSP connected: {}	LSP ferbûn: {}
+LSP diagnostics: {}	LSP-meldingen: {}
+LSP exited: {}	LSP ôfsletten: {}
+New document	Nij dokumint
+Saved {} file(s)	Bewarre triemmen: {}
+Saved {} file(s). Not saved: {}	Bewarre triemmen: {}. Net bewarre: {}
+{}: no file name yet, use Save As	{}: noch gjin triemnamme, brûk "Bewarje as"
+{} document(s) with unsaved changes were kept open	Iepen holden dokuminten mei net bewarre feroarings: {}
+Saved session {}	Sesje bewarre: {}
+Session save failed: {}	Bewarjen fan sesje mislearre: {}
+Could not open {}: {}	Koe {} net iepenje: {}
+Replaced {} occurrence(s)	Utfierde ferfangings: {}
+Replace error: {}	Flater by ferfangen: {}
+Found {} match(es)	Fûne oerienkomsten: {}
+Search error: {}	Flater by sykjen: {}
+Bookmark added at line {}	Blêdwizer tafoege op rigel {}
+Bookmark removed at line {}	Blêdwizer fuorthelle fan rigel {}
+Vi Mode ON (NORMAL)	Vi-modus oan (NORMAAL)
+Vi Mode OFF	Vi-modus út
+Plugin {}: {}	Ynstekker {}: {}
+enabled	ynskeakele
+disabled	útskeakele
+Loaded {} external plugin(s) from {}	Eksterne ynstekkers laden: {} (út {})
+Loaded {}; {} error(s): {}	Laden: {}; flaters: {}: {}
+LSP stopped	LSP stoppe
+Starting {}...	{} wurdt start...
+No default LSP configured for {}	Gjin LSP-tsjinner ynsteld foar {}
+Stopped running shell command	Kommando stoppe
+Loaded session ({} file(s))	Sesje laden (triemmen: {})
+Session load failed: {}	Laden fan sesje mislearre: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	It dokumint "{}" is feroare. Wolle jo de feroarings bewarje of ferwerpe?
+Discard	Ferwerpe
+Cancel	Ofbrekke
+Terminal	Terminal

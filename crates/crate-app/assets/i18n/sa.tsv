@@ -1,0 +1,305 @@
+F&ind:	अन्वेषय:
+Search...	अन्वेषण...
+File	संचिका
+Edit	सम्पादयन्तु
+Selection	चयनम्
+View	दृश्यं
+Go	गच्छ
+Projects	परियोजना
+LSP Client	LSP ग्राहिका
+Sessions	सत्रम्
+Tools	उपकरणाः
+Settings	समयोजनानि
+Help	साहाय्यम्‌
+New	नूतनम्‌
+Open...	उद्घाटित...
+Open Recent	Open Recent
+Clear List	स्पष्ट सूची
+Save	रक्ष्
+Save As...	Save As...
+Save All	सर्वे रक्षतु
+Close	पिधानं करोतु
+Close All	सर्वाणि पिधाय
+Quit	परिजहातु
+Undo	Undo
+Redo	पुनःकर
+Cut	सहt
+Copy	प्रतिलिपि
+Paste	पेस्ट
+Select All	All इति चयनं कुर्वन्तु
+Deselect	Deslect
+Find...	अन्वेषय...
+Find Next	Find Next
+Find Previous	पूर्वपूर्वं ज्ञातव्यम्
+Replace...	प्रत्याहृ...
+Replace	प्रत्याहृ
+Replace All	प्रतिस्थापनं All
+Find:	अन्वेषय:
+Replace:	प्रत्याहृ:
+Match case	मेलप्रकरणम्
+Regular expression	नियमित अभिव्यक्ति
+Search in Files	सञ्चिकासु अन्वेष्टुम्
+Split Vertical	विभक्त लम्बवत
+Split Horizontal	विभक्त क्षैतिजः
+Close Current View	वर्तमान दृश्य पिधाय
+Tool Views	साधनम् दृश्यानि
+Documents	दस्तावेजाः
+Project	प्रकल्प
+Symbol Outline	प्रतीक रूपरेखा
+Output	उत्पादनम्
+Diagnostics	निदानम्
+Search	अन्वेषण
+Enlarge Font	Font विस्तारित करें
+Shrink Font	संकुचित फॉन्ट
+Quick Open	त्वरित उद्घाटित
+Go to Line...	रेखायां गच्छन्तु...
+Previous Tab	पूर्व ट्याब्
+Next Tab	अग्रिमः ट्याब्
+Back	पृष्ठभागः
+Forward	अग्रतः
+Bookmarks	पुस्तकचिह्न
+Open Folder...	पुटं उद्घाटयन्तु...
+Reload	पुनः आरोपयन्तु
+New Session	नव सत्र
+Save Session As...	यथा सत्रं रक्षन्तु...
+Manage Sessions...	सत्रं प्रबन्धयन्तु...
+Vi Input Mode	Vi इनपुट मोड
+Show Statusbar	Statusbar दर्शयतु
+Show Scrollbar Mini-Map	स्क्रॉलबार लघु-नक्शा दर्शयतु
+Plugins	प्लगिन्स्
+Welcome Page	स्वागत पृष्ठ
+Welcome	स्वागतम्‌
+Welcome to Crate	Crate इत्यत्र स्वागतम्
+New File	नवीन सञ्चिका
+Open File...	सञ्चिकां उद्घाटयतु...
+Recent Documents and Projects	अद्यतनदस्तावेजाः परियोजनाश्च
+No recent documents or projects	अद्यतनदस्तावेजाः परियोजना वा न
+Saved Sessions	रक्षिताः सत्राः
+No saved sessions	न रक्षिताः सत्राः
+Visit homepage	मुखपृष्ठं पश्यन्तु
+Get involved	प्रवृत्त हो जाओ
+Read handbook	हस्तपुस्तिका पठन्तु
+Show the welcome page for new windows	नूतनगवाक्ष कृते स्वागतपृष्ठं दर्शयतु
+Untitled	अनामिका
+Line	पंक्ति
+Column	स्तम्भः
+Modified	परिवर्तित
+Terminal	टर्मिनल्
+Clear	स्वच्छं कुर्वन्तु
+Stop	विरमतु
+Search text	अन्वेषणार्थं पाठः
+Replacement text	प्रतिस्थापनार्थं पाठः
+Unknown command: :{}	एतादृशः आदेशः नास्ति: ":{}" ।
+The document "{}" has been modified. Do you want to save your changes or discard them?	{} इति दस्तावेजं परिवर्तितम् अस्ति । किं भवन्तः स्वपरिवर्तनानि रक्षितुं इच्छन्ति वा परित्यक्तुं इच्छन्ति वा?
+Close Document	दस्तावेजं बन्दं कुर्वन्तु
+Discard	परित्यजतु
+Cancel	निरसयतु
+New Window	नवीन गवाक्ष
+Open With	एतेन सह उद्घाटयन्तु
+Reload All	सर्वाणि पुनः आरोपयन्तु
+Close Other	अन्ये पिधाय
+Close Orphaned	अनाथः पिधाय
+Close Window	गवाक्ष बन्दं कुरु
+File Actions	सञ्चिकाक्रियाः
+Split View	विभक्त दृश्य
+Sidebar Buttons	पार्श्वपट्टिका गण्डाः
+Focus Toolview	पकरणदृश्यम् केन्द्रीक्रियताम्
+Go to Previous Location	पूर्वस्थानं गच्छन्तु
+Go to Next Location	अग्रिमस्थानं गच्छन्तु
+Recent Sessions	हाले सत्र
+All Sessions	सर्व सत्रम्
+Save Session	सत्रं रक्षतु
+Diagnostics View	निदानं दृश्यम्
+Window Color Scheme	गवाक्षस्य रङ्गस्य योजना
+Show Tabs	टेब्स् दर्शयतु
+Show Path in Titlebar	शीर्षकपट्टिकायां मार्गं दर्शयतु
+Show Navigation Bar	नेविगेशन बार दर्शयतु
+Rename...	नामान्तरितम्...
+Delete	विलोपयन्तु
+Compare	तूल
+Copy Location	प्रतिलिपि स्थानम्
+Copy Filename	सञ्चिकानाम प्रतिलिपि कुर्वन्तु
+Open Containing Folder	समाविष्टं पुटं उद्घाटयन्तु
+Properties	गुणाः
+Previous Split View	पूर्व विभक्त दृश्य
+Next Split View	अग्रिमः विभक्तदृश्यः
+Left Split View	वामविभक्तदृश्यम्
+Right Split View	दक्षिण विभक्त दृश्य
+Upward Split View	ऊर्ध्वं विभक्तं दृश्यम्
+Downward Split View	अधोमुखी विभक्त दृश्य
+Move Document to New Vertical Split	दस्तावेजं नवीन ऊर्ध्वाधर विभाजन इत्यत्र स्थानान्तरयन्तु
+Move Document to New Horizontal Split	दस्तावेजं नवीन क्षैतिजविभाजनं प्रति स्थानान्तरयन्तु
+Toggle Orientation	अभिविन्यासं टॉगल कुर्वन्तु
+Close Inactive Views	निष्क्रियदृश्यानि बन्दं कुर्वन्तु
+Hide Inactive Views	निष्क्रियदृश्यानि गोपयन्तु
+Toggle Scroll Synchronization	स्क्रॉल समन्वयनं टॉगल कुर्वन्तु
+Move Splitter Left	विभाजकं वामभागे चालयन्तु
+Move Splitter Right	विभाजकं दक्षिणतः चालयन्तु
+Move Splitter Up	विभाजकं उपरि चालयन्तु
+Move Splitter Down	विभाजकं अधः चालयन्तु
+Show Sidebars	पार्श्वपट्टिकाः दर्शयतु
+Hide All Tool Views	सर्वाणि साधनदृश्यानि गोपयन्तु
+Show {}	{} दर्शयतु
+Show {} Button	{} गण्डं दर्शयतु
+Focus {}	{} केन्द्रीक्रियताम्
+Main Toolbar	मुख्य साधनपट्टी
+Hamburger Menu Toolbar	हैम्बर्गर विकल्पसूचि साधनशलाका
+Quick Fix	शीघ्रं निराकरणम्
+Next Item	अग्रिमः द्रव्यम्
+Previous Item	पूर्व द्रव्यम्
+Clear Diagnostics Filter	निदानं फ़िल्टरं स्वच्छं कुर्वन्तु
+Show Hover Info	Hover सूचनां दर्शयतु
+All	सर्वे
+Errors	दोषाः
+Warnings	चेतावनी
+Filter...	फ़िल्टर...
+Other Application...	अन्य अनुप्रयोग...
+Save As with Encoding...	Encoding इत्यनेन सह यथा रक्षन्तु...
+Save Copy As...	Copy As...
+Print/Export	मुद्रण/निर्यात
+Copy as HTML	HTML इति प्रतिलिपिं कुर्वन्तु
+Copy File Location	सञ्चिकास्थानं प्रतिलिख्यताम्
+Paste From File	सञ्चिकातः पेस्ट् कुर्वन्तु
+Swap with Clipboard Contents	Clipboard Contents इत्यनेन सह स्वैपं कुर्वन्तु
+Clipboard History Paste	क्लिपबोर्ड इतिहास पेस्ट
+Input Modes	इनपुट मोड्स
+Overwrite Mode	Overwrite मोड
+Read Only Mode	केवलपठनविधिः
+Find Variants	वेरिएंट ज्ञात करें
+Block Selection Mode	Block चयन मोड
+Toggle Comment	टिप्पणी टॉगल करें
+Join Lines	रेखाः सम्मिलितं कुर्वन्तु
+Capitalization	कैपिटलीकरण
+Clean Indentation	स्वच्छ इन्डेंटेशन
+Convert Indentation to Spaces	Indentation इत्येतत् Spaces इत्यत्र परिवर्तयन्तु
+Convert Indentation to Tabs	Indentation इत्येतत् Tabs इत्यत्र परिवर्तयन्तु
+Format Indentation	स्वरूप इन्डेंटेशन
+Align On...	Align On...
+Apply Word Wrap	शब्द लपेटं प्रयोजयन्तु
+Add Caret above Cursor	Cursor इत्यस्य उपरि Caret इति योजयन्तु
+Add Caret below Cursor	Cursor इत्यस्य अधः Caret इति योजयन्तु
+Add Cursors to Line Ends	Line Ends मध्ये Cursors योजयन्तु
+Find and Select Next Occurrence	Next Occurrence अन्विष्य चयनं कुर्वन्तु
+Find and Select All Occurrences	सर्वाणि घटनानि अन्वेष्य चयनं कुर्वन्तु
+Reset Font Size	Font Size पुनः सेट् करें
+Word Wrap	शब्दवेष्टनम्
+Borders	सीमाः
+Code Folding	कोड तह
+Auto Reload Document	स्वतः दस्तावेजं पुनः लोडं कुर्वन्तु
+Show Non-Printable Spaces	अमुद्रणयोग्यस्थानानि दर्शयतु
+Force RTL Direction	बल आरटीएल दिशा
+Go to Previous Editing Location	पूर्वसम्पादनस्थानं गच्छन्तु
+Go to Next Editing Location	अग्रिम सम्पादनस्थानं गच्छन्तु
+Go to Previous Modified Line	पूर्वसंशोधितपङ्क्तिं गच्छन्तु
+Go to Next Modified Line	Next Modified Line इत्यत्र गच्छन्तु
+Go to Matching Bracket	Matching Bracket इत्यत्र गच्छन्तु
+Select to Matching Bracket	Matching Bracket इति चिनोतु
+Mode	मोड
+Highlighting	हाइलाइटिंग
+Indentation	इण्डेन्टेशन
+Encoding	Encoding
+Add Byte Order Mark (BOM)	Add Byte आदेश चिह्न (BOM)
+End of Line	पङ्क्तिसमाप्तिः
+Scripts	स्क्रिप्ट्
+Switch to Command Line	Command Line इत्यत्र स्विच कुर्वन्तु
+Invoke Code Completion	कोड समाप्तिम् आह्वयन्तु
+Word Completion	शब्द समाप्ति
+Spelling	वर्तनी
+Text to Speech	Text to Speech इति
+Editor Color Theme	संपादक रङ्ग विषय
+Export as HTML...	HTML रूपेण Export...
+Switch to Next Input Mode	Next Input Mode इत्यत्र गच्छन्तु
+Normal	सामान्य
+Find Selected	चयनितं ज्ञातव्यम्
+Find Selected Backwards	चयनितं पश्चात् अन्वेष्टुम्
+Uppercase	बृहत्
+Lowercase	लघु
+Capitalize	कैपिटल कर
+Dynamic Word Wrap Indicators	गतिशील शब्द लपेट सूचक
+Static Word Wrap	स्थिर शब्द लपेट
+Show Static Word Wrap Marker	स्थिर शब्द लपेट मार्कर दर्शयतु
+Show Icon Border	चिह्न सीमा दर्शयतु
+Show Line Numbers	Line Numbers दर्शयतु
+Show Scrollbar Marks	Scrollbar चिह्नानि दर्शयतु
+Show Folding Markers	तह मार्करः दर्शयतु
+Toggle Current Node	वर्तमान नोड् Toggle कुर्वन्तु
+Toggle Contained Nodes	Contained Nodes Toggle कुर्वन्तु
+Fold Toplevel Nodes	Toplevel Nodes गुना करें
+Unfold Toplevel Nodes	Toplevel Nodes अनफोल्ड
+Clear All Bookmarks	Clear All बुकमार्क्स
+Mode:	मोडः :
+Plain text	सादा पाठः
+Whole words	सम्पूर्ण शब्द
+Escape sequences	पलायनक्रमाः
+Find All	सर्वं ज्ञातव्यम्
+Full Screen Mode	Full स्क्रीन मोड
+Application Style	अनुप्रयोगशैली
+Show Menubar	शो & मेनूबार
+Configure Language...	Language विन्यस्तं कुर्वन्तु...
+Configure Keyboard Shortcuts...	कीबोर्ड Shortcuts विन्यस्तं कुर्वन्तु...
+Configure Toolbars...	Toolbars विन्यस्तं कुर्वन्तु...
+Configure {}...	{} विन्यस्तं कुर्वन्तु...
+{} Handbook	{} हस्तपुस्तिका
+What's This?	किम् इदम् ?
+Report Bug...	रिपोर्ट बग...
+Donate	वितरणं
+About {}	{} इत्यस्य विषये
+About KDE	विषये & WHERE इति
+Print...	मुद्रण...
+Print Preview	मुद्रण पूर्वावलोकनw
+Default	मूलभूतम्‌
+Toolbars Shown	साधनशलाकाः दर्शिताः
+Find Action...	कर्म अन्वेष्टुम्...
+Find in Files	सञ्चिकासु अन्वेष्टुम्
+Find in Files Variants	"सञ्चिकानां रूपान्तराणि" इत्यत्र अन्वेषणं कुर्वन्तु
+Go to Next Match	अग्रिम-मेलनं गच्छन्तु
+Go to Previous Match	पूर्वमेलनं गच्छन्तु
+Find in Files (in a New Tab)	सञ्चिकासु अन्वेष्टुम् (नव ट्याब् मध्ये)
+Cut Matching Lines	मिलान रेखाः कटयतु
+Copy Matching Lines	मिलान रेखाः प्रतिलिपि कुर्वन्तु
+Next	अग्रिम
+Replace Checked	प्रतिस्थापनं परीक्षितम्
+In Open Files	उद्घाटितसञ्चिकासु
+In Current File	वर्तमानसञ्चिकायां
+In Folder	पुटे
+Activate Previous Project	पूर्व परियोजना सक्रिय करें
+Activate Next Project	अग्रिमः परियोजना सक्रियं कुर्वन्तु
+Close Project	परियोजनां बन्दं कुर्वन्तु
+Close All Projects	सर्वाणि परियोजनानि बन्दं कुर्वन्तु
+Close Orphaned Projects	अनाथ परियोजनानि बन्दं कुर्वन्तु
+Project TODOs	परियोजना कर्तव्यम्
+Commit	प्रतिबद्धतु
+Staged	मञ्चितः
+Untracked	अनिवृत्तः
+Go to Definition	परिभाषा इति गच्छन्तु
+Go to Declaration	घोषणापत्रं गच्छन्तु
+Go to Type Definition	प्रकार परिभाषा इत्यत्र गच्छन्तु
+Find Implementations	कार्यान्वयनम् अन्वेष्टुम्
+Highlight	प्रमुखाकृष्टि
+Symbol Info	प्रतीक सूचना
+Search and Go to Symbol	"अन्वेषणम्" तथा "गच्छतु" इति चिह्नम्
+Format	प्रारूपं कुर्वन्तु
+Expand Selection	चयनं विस्तारयतु
+Shrink Selection	संकोचन चयन
+Close All Dynamic Reference Tabs	सर्वाणि गतिशीलसन्दर्भट्याब्स् बन्दं कुर्वन्तु
+Restart LSP Server	LSP वितारकाणि पुनः आरभत
+Restart All LSP Servers	सर्वाणि LSP वितारकाणि पुनः आरभत
+More options	अधिकविकल्पाः
+Symbols	प्रतीकाः
+Previous Document	पूर्व दस्तावेज
+Next Document	अग्रिमः दस्तावेजः
+Show Active Document	सक्रिय दस्तावेजं दर्शयतु
+Show Terminal Panel	Show टर्मिनल पैनल
+Focus Terminal Panel	फोकस टर्मिनल पैनल
+Split Terminal Vertically	Split टर्मिनल लंबवत
+Split Terminal Horizontally	विभक्त टर्मिनल क्षैतिज रूप से
+New Terminal Tab	नव टर्मिनल ट्याब्
+Pipe to Terminal	पाइप टू टर्मिनल
+Synchronize Terminal with Current Document	Synchronize टर्मिनल् वर्तमान दस्तावेजेन सह
+Run Current Document	वर्तमान दस्तावेजं चालयन्तु
+Filter Through Command...	आदेशद्वारा छानतु...
+External Tools	बाह्यसाधनम्
+Last Used Views	अन्तिमप्रयुक्तानि दृश्यानि
+Breeze Classic	हवा क्लासिक
+Breeze Dark	वायुः अन्धकारः
+Breeze Light	वायु प्रकाश

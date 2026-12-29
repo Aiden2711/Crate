@@ -1,0 +1,135 @@
+F&ind:	शोधा:
+File	फाईल
+Edit	संपादन
+View	दृश्य
+Go	जा
+Projects	परियोजना
+Sessions	सत्र
+Tools	साधने
+Settings	संयोजना
+Help	मदत
+New	नवीन
+Open...	उघडा...
+Open Recent	अलिकडील उघडा
+Clear List	यादी रिकामी करा
+Save	साठवा
+Save As...	असे साठवा...
+Close	बंद करा
+Close All	सर्व बंद करा
+Quit	बाहेर पडा
+Undo	पूर्ववत करा
+Redo	पुन्हा करा
+Cut	कापा
+Copy	प्रत करा
+Paste	चिटकवा
+Select All	सर्व निवडा
+Deselect	निवड काढून टाका
+Find...	शोधा...
+Find Next	पुढील शोधा
+Find Previous	मागील शोधा
+Replace...	बदला...
+Replace	बदला
+Replace All	सर्व बदला
+Find:	शोधा:
+Replace:	बदला:
+Regular expression	नियमित अभिव्यक्ति
+Split Vertical	उभे विभाजित
+Split Horizontal	आडवे विभाजित
+Close Current View	वर्तमान दृश्य बंद करा
+Tool Views	साधन दृश्ये
+Documents	दस्तऐवज
+Search	शोधा
+Enlarge Font	फॉन्ट मोठा करा
+Shrink Font	फॉन्ट लहान करा
+Quick Open	त्वरित उघडा
+Back	मागे
+Forward	पुढे
+Bookmarks	ओळखचिन्हे
+Reload	पुन्हा दाखल करा
+New Session	नवीन सत्र
+Save Session As...	सत्र असे साठवा...
+Manage Sessions...	सत्र व्यवस्थापीत करा...
+Vi Input Mode	Vi इनपुट पद्धत
+Show Statusbar	स्थितीपट्टी दर्शवा
+Show Scrollbar Mini-Map	स्क्रॉल पट्टी लहान-नकाशा दर्शवा
+Plugins	प्लगइन्स
+Open File...	फाईल उघडा...
+Untitled	शिर्षकहीन
+Modified	बदल दिनांक
+Terminal	टर्मिनल
+Clear	पुसून टाका
+Stop	थांबा
+Search text	शोधावयाचा मजकूर
+Replacement text	या सह मजकूर बदला
+Close Document	दस्तऐवज बंद करा
+Discard	सोडुन द्या
+Open With	यामध्ये उघडा
+Split View	विभाजित दृश्य
+Save Session	सत्र साठवा
+Show Path in Titlebar	शिर्षकपट्टीत मार्ग दर्शवा
+Rename...	नाव बदला...
+Previous Split View	मागील विभाजित दृश्य
+Next Split View	पुढील विभाजित दृश्य
+Close Inactive Views	निष्क्रिय दृश्य बंद करा
+Move Splitter Left	विभाजक डावीकडे हलवा
+Move Splitter Right	विभाजक उजवीकडे हलवा
+Move Splitter Up	विभाजक वर हलवा
+Move Splitter Down	विभाजक खाली हलवा
+Show Sidebars	बाजूच्या पट्ट्या दर्शवा
+Show {}	दर्शवा {}
+Main Toolbar	मुख्य साधनपट्टी
+Input Modes	इनपुट पद्धती
+Overwrite Mode	खोडून लिहायची पद्धत
+Read Only Mode	फक्त वाचण्यासाठीची पद्धत
+Find Variants	वेगळे प्रकार शोधा
+Block Selection Mode	ब्लॉक निवड पद्धत
+Join Lines	ओळी जोडा
+Clean Indentation	समास स्वच्छ करा
+Apply Word Wrap	शब्द गुंडाळणे लागू करा
+Word Wrap	शब्द गुंडाळणे
+Borders	किनारे
+Code Folding	कोड फोल्डिंग
+Mode	पद्धत
+Highlighting	स्पष्ट करणे
+Indentation	समास
+Encoding	एन्कोडिंग
+Add Byte Order Mark (BOM)	बाइट ऑर्डर मार्क जोडा (BOM)
+End of Line	ओळीची समाप्ती
+Scripts	स्क्रिप्ट
+Switch to Command Line	आदेश ओळीवर जा
+Invoke Code Completion	कोड पूर्णत्व आह्वान
+Word Completion	शब्द पूर्णत्व
+Spelling	वर्णलेखन
+Delete	काढून टाका
+Properties	गुणधर्म
+Normal	सामान्य
+Find Selected	निवडलेले शोधा
+Find Selected Backwards	निवडलेले मागील शोधा
+Uppercase	अप्परकेस
+Lowercase	लोअरकेस
+Capitalize	केपिटलाइझ
+Dynamic Word Wrap Indicators	गतिमान शब्द गुंडाळणे निर्देशक
+Static Word Wrap	स्थैतिक शब्द गुंडाळणे
+Show Static Word Wrap Marker	स्थैतिक शब्द गुंडाळणे निशाण दर्शवा
+Show Icon Border	चिन्ह किनारा दर्शवा
+Show Line Numbers	ओळ क्रमांक दर्शवा
+Show Scrollbar Marks	स्क्रॉल पट्टी चिन्ह दर्शवा
+Show Folding Markers	फोल्डिंग निशाण दर्शवा
+Fold Toplevel Nodes	वरच्या पातळीचे नोड फोल्ड करा
+Unfold Toplevel Nodes	वरच्या पातळीचे नोड अनफोल्ड करा
+Clear All Bookmarks	सर्व ओळखचिन्हे साफ करा
+Plain text	साधा मजकूर
+Whole words	पूर्ण शब्द
+Escape sequences	सुटका क्रम
+Find All	सर्व शोधा:
+Full Screen Mode	पूर्ण स्क्रीन पद्धत
+Show Menubar	मेन्यूपट्टी दर्शवा
+{} Handbook	{} पुस्तिका
+What's This?	हे काय आहे?
+About {}	{} विषयी
+About KDE	केडीई विषयी
+Print Preview	छपाई पूर्वावलोकन
+Default	मूलभूत
+Toolbars Shown	दर्शविलेल्या साधनपट्ट्या
+Pipe to Terminal	टर्मिनलकडे पाईप करा
+All	सर्व

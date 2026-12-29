@@ -1,0 +1,49 @@
+Start LSP Server	Avvia il server LSP
+Stop LSP Server	Ferma il server LSP
+Load Plugins from ./plugins	Carica le estensioni da ./plugins
+Breeze Dark Color Scheme	Schema di colori Brezza scuro
+No diagnostics	Nessuna diagnostica
+No symbols	Nessun simbolo
+No changes	Nessuna modifica
+Not a Git repository	Non è un deposito Git
+No .kateproject in this folder	Nessun file .kateproject in questa cartella
+File name, or :line	Nome del file o :riga
+Run a shell command	Esegui un comando di shell
+Regex error: {}	Errore nell'espressione regolare: {}
+Could not save settings: {}	Impossibile salvare le impostazioni: {}
+Save failed: {}	Salvataggio non riuscito: {}
+Saved {}	Salvato: {}
+Opened {}	Aperto: {}
+Open failed: {}	Apertura non riuscita: {}
+Copied {} chars	Caratteri copiati: {}
+Line {}	Riga {}
+LSP connected: {}	LSP connesso: {}
+LSP diagnostics: {}	Diagnostica LSP: {}
+LSP exited: {}	LSP terminato: {}
+New document	Nuovo documento
+Saved {} file(s)	File salvati: {}
+Saved {} file(s). Not saved: {}	File salvati: {}. Non salvati: {}
+{}: no file name yet, use Save As	{}: manca ancora il nome del file, usa «Salva come»
+{} document(s) with unsaved changes were kept open	Documenti con modifiche non salvate lasciati aperti: {}
+Saved session {}	Sessione salvata: {}
+Session save failed: {}	Salvataggio della sessione non riuscito: {}
+Could not open {}: {}	Impossibile aprire {}: {}
+Replaced {} occurrence(s)	Sostituzioni effettuate: {}
+Replace error: {}	Errore di sostituzione: {}
+Found {} match(es)	Corrispondenze trovate: {}
+Search error: {}	Errore di ricerca: {}
+Bookmark added at line {}	Segnalibro aggiunto alla riga {}
+Bookmark removed at line {}	Segnalibro rimosso dalla riga {}
+Vi Mode ON (NORMAL)	Modalità Vi attivata (NORMALE)
+Vi Mode OFF	Modalità Vi disattivata
+Plugin {}: {}	Estensione {}: {}
+enabled	attivata
+disabled	disattivata
+Loaded {} external plugin(s) from {}	Estensioni esterne caricate: {} (da {})
+Loaded {}; {} error(s): {}	Caricate: {}; errori: {}: {}
+LSP stopped	LSP fermato
+Starting {}...	Avvio di {}...
+No default LSP configured for {}	Nessun server LSP configurato per {}
+Stopped running shell command	Comando interrotto
+Loaded session ({} file(s))	Sessione caricata (file: {})
+Session load failed: {}	Caricamento della sessione non riuscito: {}

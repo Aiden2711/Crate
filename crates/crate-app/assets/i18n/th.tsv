@@ -1,0 +1,130 @@
+F&ind:	ค้นหา:
+File	แฟ้ม
+Edit	แก้ไข
+View	มุมมอง
+Go	ไป
+Sessions	กลุ่มงาน
+Tools	เครื่องมือ
+Settings	ตั้งค่า
+Help	ช่วยเหลือ
+New	สร้างใหม่
+Open...	เปิด...
+Open Recent	เปิดที่เคยเรียกใช้
+Clear List	ล้างรายการ
+Save	บันทึก
+Save As...	บันทึกเป็น...
+Close	ปิด
+Close All	ปิดทั้งหมด
+Quit	ออก
+Undo	เลิกทำ
+Redo	ทำซ้ำ
+Cut	ตัด
+Copy	คัดลอก
+Paste	วาง
+Select All	เลือกทั้งหมด
+Deselect	ยกเลิกการเลือก
+Find...	ค้นหา...
+Find Next	ค้นหาตัวต่อไป
+Find Previous	ค้นหาก่อนหน้านี้
+Replace...	แทนที่...
+Replace	แทนที่
+Replace All	แทนที่ทั้งหมด
+Find:	ค้นหา:
+Replace:	แทนที่:
+Regular expression	เงื่อนไขการค้นหา
+Split Vertical	แยกทางแนวตั้ง
+Split Horizontal	แยกทางแนวนอน
+Close Current View	ปิดมุมมองปัจจุบัน
+Tool Views	มุมมองเครื่องมือ
+Documents	เอกสาร
+Enlarge Font	ขยายขนาดตัวอักษร
+Shrink Font	ลดขนาดตัวอักษร
+Quick Open	เปิดใช้ด่วน
+Back	ย้อนกลับ
+Forward	ต่อไป
+Bookmarks	ที่คั่นหน้า
+Reload	เรียกใหม่
+New Session	กลุ่มงานใหม่
+Save Session As...	บันทึกกลุ่มงานเป็น...
+Manage Sessions...	จัดการกลุ่มงาน...
+Vi Input Mode	โหมดป้อนข้อมูลแบบ Vi
+Show Statusbar	แสดงแถบสถานะ
+Plugins	ส่วนเสริมต่าง ๆ
+Crate - Advanced Text Editor	Crate - เครื่องมือแก้ไขข้อความขั้นสูง
+Open File...	เปิดแฟ้ม...
+Untitled	ยังไม่กำหนดชื่อ
+Modified	แก้ไขเมื่อ
+Terminal	เทอร์มินัล
+Clear	ล้าง
+Stop	หยุด
+Search text	ข้อความที่จะค้นหา
+Replacement text	ข้อความที่จะใช้แทนที่
+Unknown command: :{}	ไม่พบคำสั่ง: ":{}"
+Close Document	ปิดเอกสาร
+Discard	ละทิ้ง
+Open With	เปิดใช้ด้วย
+Split View	แยกมุมมอง
+Save Session	บันทึกกลุ่มงาน
+Rename...	เปลี่ยนชื่อ...
+Previous Split View	มุมมองแยกก่อนหน้า
+Next Split View	มุมมองแยกถัดไป
+Show Sidebars	แสดงแถบข้าง
+Show {}	แสดง{}
+Main Toolbar	แถบเครื่องมือหลัก
+Copy as HTML	คัดลอกเป็นรูปแบบ HTML
+Overwrite Mode	โหมดเขียนทับ
+Read Only Mode	โหมดอ่านได้อย่างเดียว
+Block Selection Mode	โหมดการเลือกเป็นบล็อก
+Toggle Comment	เปิด/ปิดคำอธิบาย
+Join Lines	เชื่อมบรรทัด
+Clean Indentation	ล้างการเยื้องระยะ
+Apply Word Wrap	ทำการตัดคำ
+Borders	กรอบ
+Code Folding	การพับเก็บโคัดต้นฉบับ
+Select to Matching Bracket	เลือกจนถึงวงเล็บที่เข้าคู่กัน
+Mode	โหมด
+Highlighting	การทำตัวเน้น
+Indentation	การเยื้องระยะ
+Encoding	ชุดรหัสภาษา
+Add Byte Order Mark (BOM)	เพิ่มเครื่องหมายลำดับไบต์ (Byte Order Mark - BOM)
+End of Line	รูปแบบการจบบรรทัด
+Scripts	สคริปต์
+Switch to Command Line	สลับไปยังบรรทัดคำสั่ง
+Invoke Code Completion	เติมโค้ดต้นฉบับให้สมบูรณ์
+Word Completion	การเติมคำให้สมบูรณ์
+Spelling	ตรวจคำสะกด
+Delete	ลบ
+Properties	คุณสมบัติ
+Normal	ปกติ
+Find Selected	ค้นหาส่วนที่เลือกไว้
+Find Selected Backwards	ค้นหาที่ส่วนเลือกไว้ย้อนกลับ
+Uppercase	อักษรตัวพิมพ์ใหญ่
+Lowercase	อักษรตัวพิมพ์เล็ก
+Capitalize	ตัวพิมพ์ใหญ่
+Dynamic Word Wrap Indicators	ตัวชี้ตำแหน่งตัดคำแบบไม่ตายตัว
+Static Word Wrap	ตัดคำแบบตายตัว
+Show Static Word Wrap Marker	แสดงจุดตัดคำตายตัว
+Show Icon Border	แสดงกรอบของไอคอน
+Show Line Numbers	แสดงหมายเลขบรรทัด
+Show Scrollbar Marks	แสดงตัวบ่งชี้คั่นหน้าบนแถบเลื่อน
+Show Folding Markers	แสดงการเน้นส่วนพับเก็บได้
+Clear All Bookmarks	ล้างคั่นหน้าทั้งหมด
+Plain text	ข้อความธรรมดา
+Whole words	ตรงกันทุกคำ
+Escape sequences	ลำดับ Escape
+Find All	ค้นหาทั้งหมด
+Full Screen Mode	โหมดเต็มหน้าจอ
+Show Menubar	แสดงแถบเมนู
+{} Handbook	คู่มือ {}
+What's This?	นี่คืออะไร ?
+About {}	เกี่ยวกับ {}
+About KDE	เกี่ยวกับ KDE
+Print Preview	ตัวอย่างก่อนพิมพ์
+Default	ค่าปริยาย
+Toolbars Shown	แสดงแถบเครื่องมือ
+Find Action...	หาการกระทำ
+Pipe to Terminal	ส่งผลลัพธ์ไปยังเทอร์มินัล
+Synchronize Terminal with Current Document	ปรับเทียบข้อมูลเทอร์มินัลกับเอกสารปัจจุบัน
+All	ทั้งหมด
+Open Containing Folder	เปิดโฟลเดอร์ที่บรรจุ
+Other Application...	โปรแกรมอื่น

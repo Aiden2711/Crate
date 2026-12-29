@@ -1,0 +1,274 @@
+F&ind:	Αναζήτηση:
+Search...	Αναζήτηση...
+File	Αρχείο
+Edit	Επεξεργασία
+Selection	Επιλογή
+View	Προβολή
+Go	Μετάβαση
+Projects	Έργα
+LSP Client	Πελάτης LSP
+Sessions	Συνεδρίες
+Tools	Εργαλεία
+Settings	Ρυθμίσεις
+Help	Βοήθεια
+New	Νέο
+Open...	Άνοιγμα...
+Open Recent	Άνοιγμα πρόσφατου
+Clear List	Καθαρισμός λίστας
+Save	Αποθήκευση
+Save As...	Αποθήκευση ως...
+Save All	Αποθήκευση όλων
+Close	Κλείσιμο
+Close All	Κλείσιμο όλων
+Quit	Τερματισμός
+Undo	Αναίρεση
+Redo	Επαναφορά
+Cut	Αποκοπή
+Copy	Αντιγραφή
+Paste	Επικόλληση
+Select All	Επιλογή όλων
+Deselect	Αποεπιλογή
+Find...	Αναζήτηση...
+Find Next	Αναζήτηση επόμενου
+Find Previous	Αναζήτηση προηγούμενου
+Replace...	Αντικατάσταση...
+Replace	Αντικατάσταση
+Replace All	Αντικατάσταση όλων
+Find:	Αναζήτηση:
+Replace:	Αντικατάσταση:
+Match case	Ταίριασμα πεζών-κεφαλαίων
+Regular expression	Κανονική έκφραση
+Search in Files	Εύρεση σε ανοικτά αρχεία
+Split Vertical	Κατακόρυφος χωρισμός
+Split Horizontal	Οριζόντιος χωρισμός
+Close Current View	Κλείσιμο τρέχουσας προβολής
+Tool Views	Προβολές εργαλείων
+Documents	Έγγραφα
+Project	Έργο
+Symbol Outline	Περίγραμμα συμβόλων
+Output	Έξοδος
+Diagnostics	Διαγνωστικά
+Search	Αναζήτηση
+Enlarge Font	Μεγέθυνση γραμματοσειράς
+Shrink Font	Σμίκρυνση γραμματοσειράς
+Quick Open	Γρήγορο άνοιγμα
+Go to Line...	Μετάβαση στη γραμμή...
+Previous Tab	Προηγούμενη καρτέλα
+Next Tab	Επόμενη καρτέλα
+Back	Πίσω
+Forward	Μπροστά
+Bookmarks	Σελιδοδείκτες
+Open Folder...	Άνοιγμα φακέλου...
+Reload	Επαναφόρτωση
+New Session	Νέα συνεδρία
+Save Session As...	Αποθήκευση συνεδρίας ως...
+Manage Sessions...	Διαχείριση συνεδριών...
+Vi Input Mode	Λειτουργία εισαγωγής Vi
+Show Statusbar	Εμφάνιση γραμμής κατάστασης
+Show Scrollbar Mini-Map	Εμφάνιση μινι-χάρτη γραμμής κύλισης
+Plugins	Πρόσθετα
+Welcome Page	Σελίδα υποδοχής
+Welcome	Καλώς ήρθατε
+Welcome to Crate	Καλώς ήρθατε στο Crate
+Crate - Advanced Text Editor	Crate - Προηγμένος επεξεργαστής κειμένου
+New File	Νέο αρχείο
+Open File...	Άνοιγμα αρχείου...
+Recent Documents and Projects	Πρόσφατα έγγραφα και έργα
+No recent documents or projects	Κανένα πρόσφατο έγγραφο ή έργο
+Saved Sessions	Αποθηκευμένες συνεδρίες
+No saved sessions	Καμία αποθηκευμένη συνεδρία
+Visit homepage	Επίσκεψη ιστοσελίδας
+Get involved	Ασχοληθείτε
+Read handbook	Διαβάστε το εγχειρίδιο
+Show the welcome page for new windows	Εμφάνιση σελίδας υποδοχής για νέο παράθυρο
+Untitled	Χωρίς τίτλο
+Line	Γραμμή
+Column	Στήλη
+Modified	Τροποποιημένο
+Terminal	Τερματικό
+Clear	Καθαρισμός
+Stop	Διακοπή
+Search text	Κείμενο προς αναζήτηση
+Replacement text	Κείμενο αντικατάστασης
+Unknown command: :{}	Δεν υπάρχει τέτοια εντολή: ":{}"
+The document "{}" has been modified. Do you want to save your changes or discard them?	Το έγγραφο «{}» τροποποιήθηκε. Θέλετε να αποθηκεύσετε τις αλλαγές ή να τις απορρίψετε;
+Close Document	Κλείσιμο εγγράφου
+Discard	Απόρριψη
+Cancel	Ακύρωση
+New Window	Νέο παράθυρο
+Open With	Άνοιγμα με
+Reload All	Επαναφόρτωση όλων
+Close Other	Κλείσιμο των άλλων
+Close Orphaned	Κλείσιμο ορφανών
+Close Window	Κλείσιμο παραθύρου
+File Actions	Ενέργειες αρχείου
+Split View	Διαίρεση προβολής
+Sidebar Buttons	Κουμπιά πλευρικής μπάρας
+Focus Toolview	Προβολή εργαλείων εστίασης
+Windows	Παράθυρα
+Go to Previous Location	Μετάβαση σε προηγούμενη τοποθεσία
+Go to Next Location	Μετάβαση σε επόμενη τοποθεσία
+Recent Sessions	Πρόσφατες συνεδρίες
+All Sessions	Όλες οι συνεδρίες
+Save Session	Αποθήκευση συνεδρίας
+Diagnostics View	Προβολή διαγνωστικών
+Window Color Scheme	Σχήμα χρώματος παραθύρου
+Show Tabs	Εμφάνιση καρτελών
+Show Path in Titlebar	Εμφάνιση διαδρομής στη γραμμή τίτλου
+Show Navigation Bar	Να εμφανιστεί η γραμμή πλοήγησης
+Rename...	Μετονομασία...
+Delete	Διαγραφή
+Compare	Σύγκριση
+Copy Location	Αντιγραφή τοποθεσίας
+Copy Filename	Αντιγραφή ονόματος αρχείου
+Open Containing Folder	Άνοιγμα φακέλου
+Properties	Ιδιότητες
+Previous Split View	Προηγούμενη διαιρεμένη προβολή
+Next Split View	Επόμενη διαιρεμένη προβολή
+Left Split View	Αριστερή διαιρεμένη προβολή
+Right Split View	Δεξιά διαιρεμένη προβολή
+Upward Split View	Διαίρεση προβολής προς τα πάνω
+Downward Split View	Διαίρεση προβολής προς τα κάτω
+Move Document to New Vertical Split	Να μεταφερθεί το έγγραφο σε νέο κατακόρυφο διαμέρισμα
+Move Document to New Horizontal Split	Να μεταφερθεί το έγγραφο στο νέο οριζόντιο διαμέρισμα
+Toggle Orientation	Εναλλαγή προσανατολισμού
+Close Inactive Views	Κλείσιμο τρεχουσών προβολών
+Hide Inactive Views	Απόκρυψη ανενεργών προβολών
+Toggle Scroll Synchronization	Εναλλαγή συγχρονισμού κύλισης
+Move Splitter Left	Μετακίνηση διαχωριστικού αριστερά
+Move Splitter Right	Μετακίνηση διαχωριστικού δεξιά
+Move Splitter Up	Μετακίνηση διαχωριστικού πάνω
+Move Splitter Down	Μετακίνηση διαχωριστικού κάτω
+Show Sidebars	Εμφάνιση πλευρικών μπαρών
+Hide All Tool Views	Απόκρυψη όλων των προβολών εργαλείων
+Show {}	Εμφάνιση {}
+Show {} Button	Εμφάνιση κουμπιού {}
+Focus {}	Εστίαση {}
+Main Toolbar	Κύρια γραμμή εργαλείων
+Hamburger Menu Toolbar	Γραμμή εργαλείων μενού hamburger
+Quick Fix	Γρήγορη διόρθωση
+Next Item	Επόμενο αντικείμενο
+Previous Item	Προηγούμενο αντικείμενο
+Clear Diagnostics Filter	Καθαρισμός φίλτρου διαγνωστικών
+Show Hover Info	Εμφάνιση Πληροφοριών Αιώρησης
+All	Όλα
+Errors	Σφάλματα
+Warnings	Προειδοποιήσεις
+Filter...	Φιλτράρισμα...
+Other Application...	Άλλη εφαρμογή...
+Save As with Encoding...	Αποθήκευση ως με κωδικοποίηση...
+Save Copy As...	Αποθήκευση αντιγράφου ως...
+Copy as HTML	Αντιγραφή ως HTML
+Input Modes	Λειτουργίες εισαγωγής
+Overwrite Mode	Λειτουργία αντικατάστασης
+Read Only Mode	Κατάσταση μόνο ανάγνωσης
+Find Variants	Εύρεση παραλλαγών
+Block Selection Mode	Κατάσταση επιλογής τμημάτων
+Toggle Comment	Εναλλαγή σχολίου
+Join Lines	Ένωση γραμμών
+Clean Indentation	Καθάρισμα χρήσης εσοχής
+Apply Word Wrap	Εφαρμογή αναδίπλωσης λέξεων
+Word Wrap	Αναδίπλωση λέξεων
+Borders	Περιγράμματα
+Code Folding	Τύλιγμα κώδικα
+Show Non-Printable Spaces	Εμφάνιση μη εκτυπώσιμων κενών διαστημάτων
+Select to Matching Bracket	Επιλογή στην αγκύλη που ταιριάζει
+Mode	Λειτουργία
+Highlighting	Τονισμός
+Indentation	Χρήση εσοχών
+Encoding	Κωδικοποίηση
+Add Byte Order Mark (BOM)	Προσθήκη χαρακτήρων που δηλώνουν τη σειρά των ψηφιολέξεων (BOM)
+End of Line	Τέλος γραμμής
+Scripts	Σενάρια
+Switch to Command Line	Μετάβαση στη γραμμή εντολών
+Invoke Code Completion	Κλήση συμπλήρωσης κώδικα
+Word Completion	Συμπλήρωση λέξεων
+Spelling	Ορθογραφία
+Export as HTML...	Εξαγωγή ως HTML...
+Switch to Next Input Mode	Εναλλαγή στην επόμενη λειτουργία εισαγωγής
+Normal	Κανονικό
+Find Selected	Αναζήτηση επιλεγμένου
+Find Selected Backwards	Αναζήτηση επιλεγμένου προς τα πίσω
+Uppercase	Κεφαλαία
+Lowercase	Μικρά
+Capitalize	Πρώτο γράμμα κεφαλαίο
+Dynamic Word Wrap Indicators	Δείκτες δυναμικής αναδίπλωσης λέξεων
+Static Word Wrap	Στατική αναδίπλωση λέξεων
+Show Static Word Wrap Marker	Εμφάνιση σημαδιού στατικής αναδίπλωσης λέξεων
+Show Icon Border	Εμφάνιση περιθωρίου εικονιδίων
+Show Line Numbers	Εμφάνιση αριθμών γραμμής
+Show Scrollbar Marks	Εμφάνιση σημαδιών γραμμής κύλισης
+Show Folding Markers	Εμφάνιση δεικτών τυλίγματος κώδικα
+Fold Toplevel Nodes	Τύλιγμα κόμβων κορυφής
+Unfold Toplevel Nodes	Ξετύλιγμα κόμβων κορυφής
+Clear All Bookmarks	Καθαρισμός όλων των σελιδοδεικτών
+Mode:	Λειτουργία:
+Plain text	Απλό κείμενο
+Whole words	Ολόκληρες λέξεις
+Escape sequences	Ακολουθίες διαφυγής
+Find All	Αναζήτηση όλων
+Full Screen Mode	Λειτουργία πλήρους οθόνης
+Show Menubar	Εμφάνιση γραμμής μενού
+Configure Language...	Διαμόρφωση γλώσσας...
+Configure Keyboard Shortcuts...	Διαμόρφωση συντομεύσεων πληκτρολογίου...
+Configure Toolbars...	Διαμόρφωση γραμμών εργαλείων...
+Configure {}...	Διαμόρφωση του {}...
+{} Handbook	Εγχειρίδιο του {}
+What's This?	Τι είναι αυτό
+Report Bug...	Αναφορά σφάλματος...
+Donate	Δωρεά
+About {}	Σχετικά με το {}
+About KDE	Σχετικά με το KDE
+Print...	Εκτύπωση...
+Print Preview	Προεπισκόπηση εκτύπωσης
+Default	Προκαθορισμένο
+Toolbars Shown	Εμφάνιση γραμμών εργαλείων
+Find in Files	Εύρεση σε ανοικτά αρχεία
+Find in Files Variants	Εύρεση σε παραλλαγές αρχείων
+Go to Next Match	Μετάβαση στο επόμενο ταίριασμα
+Go to Previous Match	Μετάβαση στο προηγούμενο ταίριασμα
+Find in Files (in a New Tab)	Εύρεση σε αρχεία (σε μια νέα καρτέλα)
+Cut Matching Lines	Αποκοπή γραμμών που ταιριάζουν
+Copy Matching Lines	Αντιγραφή γραμμών που ταιριάζουν
+Next	Επόμενο
+Replace Checked	Αντικατάσταση επιλεγμένων
+In Open Files	Σε ανοικτά αρχεία
+In Current File	Στο τρέχον αρχείο
+In Folder	Σε φάκελο
+Activate Previous Project	Ενεργοποίηση προηγούμενου έργου
+Activate Next Project	Ενεργοποίηση επόμενου έργου
+Close Project	Κλείσιμο έργου
+Close All Projects	Κλείσιμο όλων των έργων
+Close Orphaned Projects	Κλείσιμο ορφανών έργων
+Project TODOs	Μελλοντικά έργα
+Commit	Υποβολή
+Staged	Σε προετοιμασία υποβολής
+Go to Definition	Μετάβαση στον ορισμό
+Go to Declaration	Μετάβαση στη δήλωση
+Go to Type Definition	Μετάβαση στον ορισμό τύπου
+Find Implementations	Εύρεση υλοποιήσεων
+Highlight	Τονισμός
+Symbol Info	Πληροφορίες συμβόλων
+Search and Go to Symbol	Αναζήτηση και μετάβαση στο σύμβολο
+Format	Τύπος
+Expand Selection	Επέκταση επιλογής
+Shrink Selection	Συρρίκνωση επιλογής
+Close All Dynamic Reference Tabs	Κλείσιμο όλων των δυναμικών καρτελών αναφοράς
+Restart LSP Server	Επανεκκίνηση εξυπηρετητή LSP
+Restart All LSP Servers	Επανεκκίνηση όλων των εξυπηρετητών LSP
+More options	Περισσότερες επιλογές
+Symbols	Σύμβολα
+Previous Document	Προηγούμενο έγγραφο
+Next Document	Επόμενο έγγραφο
+Show Active Document	Εμφάνιση ενεργού εγγράφου
+Show Terminal Panel	Εμφάνιση πίνακα τερματικού
+Focus Terminal Panel	Εστίαση πίνακα τερματικού
+Pipe to Terminal	Ανακατεύθυνση προς το τερματικό
+Synchronize Terminal with Current Document	Συγχρονισμός τερματικού με το τρέχον έγγραφο
+Run Current Document	Εκτέλεση τρέχοντος εγγράφου
+Filter Through Command...	Φίλτρο με την εντολή...
+External Tools	Εξωτερικά εργαλεία
+Last Used Views	Πρόσφατες προβολές
+Breeze Classic	Breeze κλασικό
+Breeze Dark	Breeze σκούρο
+Breeze Light	Breeze φωτεινό

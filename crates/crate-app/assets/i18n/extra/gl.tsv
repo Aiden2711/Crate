@@ -1,0 +1,50 @@
+Toggle Bookmark	Conmutar o marcador
+Start LSP Server	Iniciar o servidor LSP
+Stop LSP Server	Deter o servidor LSP
+Load Plugins from ./plugins	Cargar complementos de ./plugins
+Breeze Dark Color Scheme	Esquema de cores Breeze escuro
+No diagnostics	Non hai diagnósticos
+No symbols	Non hai símbolos
+No changes	Non hai cambios
+Not a Git repository	Non é un repositorio Git
+No .kateproject in this folder	Non hai ningún .kateproject neste cartafol
+File name, or :line	Nome de ficheiro ou :liña
+Run a shell command	Executar unha orde do intérprete
+Regex error: {}	Erro na expresión regular: {}
+Could not save settings: {}	Non se puideron gardar os axustes: {}
+Save failed: {}	Fallou o gardado: {}
+Saved {}	Gardado: {}
+Opened {}	Aberto: {}
+Open failed: {}	Fallou a apertura: {}
+Copied {} chars	Caracteres copiados: {}
+Line {}	Liña {}
+LSP connected: {}	LSP conectado: {}
+LSP diagnostics: {}	Diagnósticos de LSP: {}
+LSP exited: {}	LSP rematou: {}
+New document	Novo documento
+Saved {} file(s)	Ficheiros gardados: {}
+Saved {} file(s). Not saved: {}	Ficheiros gardados: {}. Non gardados: {}
+{}: no file name yet, use Save As	{}: aínda non ten nome de ficheiro, use «Gardar como»
+{} document(s) with unsaved changes were kept open	Documentos con cambios sen gardar que seguen abertos: {}
+Saved session {}	Sesión gardada: {}
+Session save failed: {}	Fallou o gardado da sesión: {}
+Could not open {}: {}	Non se puido abrir {}: {}
+Replaced {} occurrence(s)	Substitucións feitas: {}
+Replace error: {}	Erro ao substituír: {}
+Found {} match(es)	Coincidencias atopadas: {}
+Search error: {}	Erro na busca: {}
+Bookmark added at line {}	Marcador engadido na liña {}
+Bookmark removed at line {}	Marcador retirado da liña {}
+Vi Mode ON (NORMAL)	Modo Vi activado (NORMAL)
+Vi Mode OFF	Modo Vi desactivado
+Plugin {}: {}	Complemento {}: {}
+enabled	activado
+disabled	desactivado
+Loaded {} external plugin(s) from {}	Complementos externos cargados: {} (de {})
+Loaded {}; {} error(s): {}	Cargados: {}; erros: {}: {}
+LSP stopped	LSP detido
+Starting {}...	Iniciando {}...
+No default LSP configured for {}	Non hai ningún servidor LSP configurado para {}
+Stopped running shell command	Orde detida
+Loaded session ({} file(s))	Sesión cargada (ficheiros: {})
+Session load failed: {}	Fallou a carga da sesión: {}

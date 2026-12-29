@@ -1,0 +1,146 @@
+F&ind:	Nađi:
+File	Datoteka
+Edit	Izmijeni
+View	Prikaz
+Go	Kreni
+Projects	Projekti
+Sessions	Sesije
+Tools	Alati
+Settings	Postavke
+Help	Pomoć
+New	Novo
+Open...	Otvori...
+Open Recent	Otvori skorašnje
+Clear List	Očisti spisak
+Save	Snimi
+Save As...	Sačuvaj kao...
+Close	Zatvori
+Close All	Zatvori sve
+Quit	Izađi
+Undo	Poništi
+Redo	Ponovi
+Cut	Isijeci
+Copy	Kopiraj
+Paste	Umetni
+Select All	Izaberi sve
+Deselect	Poništi izbor
+Find...	Nađi...
+Find Next	Nađi sljedeće
+Find Previous	Nađi prethodno
+Replace...	Zamijeni...
+Replace	Zamijeni
+Replace All	Zamijeni sve
+Find:	Nađi:
+Replace:	Zamijeni:
+Regular expression	regularni izraz
+Split Vertical	Podijeli uspravno
+Split Horizontal	Podijeli vodoravno
+Close Current View	Zatvori tekući prikaz
+Tool Views	Prikazi alatki
+Documents	Dokumentii
+Search	Traži
+Enlarge Font	Povećaj font
+Shrink Font	Smanji font
+Quick Open	Brzo otvori
+Back	Nazad
+Forward	Naprijed
+Bookmarks	Obilježivači
+Reload	Učitaj ponovo
+New Session	Nova sesija
+Save Session As...	Sačuvati sesiju kao...
+Manage Sessions...	Upravljaj sesijama...
+Vi Input Mode	Režim unosa poput editora 'vi'
+Show Statusbar	Prikaži traku stanja
+Show Scrollbar Mini-Map	Prikaži mini mapu klizne trake
+Plugins	Priključci
+Crate - Advanced Text Editor	Crate, napredni uređivač teksta
+Open File...	Otvaranje datoteke...
+Untitled	Neimenovano
+Line	Linija
+Modified	izmijenjen
+Terminal	Terminal
+Clear	Očisti
+Stop	Stop
+Search text	Tekst koji treba potražiti
+Replacement text	Tekst kojim se zamjenjuje
+Close Document	Zatvori dokument
+Discard	Odbaci
+Open With	Otvori pomoću
+Split View	Razvoji prikaz
+Save Session	Sačuvaj sesiju
+Show Path in Titlebar	Prikaži putanju u naslovnoj traci
+Rename...	Preimenuj...
+Previous Split View	Prethodni podijeljeni prikaz
+Next Split View	Sljedeći podijeljeni prikaz
+Close Inactive Views	Zatvori neaktivni prikaz
+Move Splitter Left	Pomjeri razdvajač lijevo
+Move Splitter Right	Pomjeri razdvajač desno
+Move Splitter Up	Pomjeri razdvajač gore
+Move Splitter Down	Pomjeri razdvajač dolje
+Show Sidebars	Prikaži bočne trake
+Show {}	Prikaži {}
+Main Toolbar	Glavna alatna traka
+Overwrite Mode	Prebrisavanje
+Read Only Mode	Samo za čitanje
+Find Variants	Nađi varijante
+Block Selection Mode	Blokovski izbor
+Toggle Comment	Zakomentariši/otkomentariši
+Join Lines	Spoji redove
+Clean Indentation	Očisti uvlačanje
+Apply Word Wrap	Prelomi redove
+Borders	Ivice
+Code Folding	Sažimanje koda
+Select to Matching Bracket	Izaberi do parnjačke zagrade
+Mode	Režim
+Highlighting	Isticanje
+Indentation	Uvlačenje
+Encoding	Kodiranje
+Add Byte Order Mark (BOM)	Dodaj marker redoslijeda bajtova (BOM)
+End of Line	Kraj reda
+Scripts	Skripte
+Switch to Command Line	Na komandnu liniju
+Invoke Code Completion	Pozovi dopunu kôda
+Word Completion	Dopuna riječi
+Spelling	Pravopis
+Delete	Obriši
+Properties	Svojstva
+Normal	običan
+Find Selected	Nađi izabrano
+Find Selected Backwards	Nađi izabrano unazad
+Uppercase	U velika slova
+Lowercase	U mala slova
+Capitalize	Veliko prvo slovo
+Dynamic Word Wrap Indicators	Pokazatelji dinamičkog prijeloma
+Static Word Wrap	Statičko prelamanje teksta
+Show Static Word Wrap Marker	Graničnik statičkog prijeloma
+Show Icon Border	Pojas ikona
+Show Line Numbers	Brojevi redova
+Show Scrollbar Marks	Zarezi u klizačkoj traci
+Show Folding Markers	Ručke za sažimanje
+Fold Toplevel Nodes	Umotaj čvorove na najvišem nivou
+Clear All Bookmarks	Ukloni sve obilježivače
+Plain text	običan tekst
+Whole words	cijele riječi
+Escape sequences	izbjegavački nizovi
+Find All	Nađi sve
+Full Screen Mode	Preko cijelog ekrana
+Show Menubar	Prikaži traku menija
+{} Handbook	Priručnik za {}
+What's This?	Šta je ovo?
+About {}	O modulu {}
+About KDE	O KDE‑u
+Print Preview	Pregled pred štampanje
+Default	podrazumijevano
+Toolbars Shown	Prikazane alatne trake
+Go to Next Match	Idi na naredno poklapanje
+Go to Previous Match	Idi na prethodno poklapanje
+Next	Sljedeće
+Close Other	Zatvori druge
+Previous Document	Prethodni dokument
+Next Document	Naredni dokument
+Pipe to Terminal	Proslijedi u terminal
+Synchronize Terminal with Current Document	Sinhronizuj terminal sa dokumentom
+Last Used Views	Zadnje korišteni pogledi
+All	Sve
+Open Containing Folder	Otvorite fasciklu koja sadrži
+Breeze Dark	Breeze tamna

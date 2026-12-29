@@ -1,0 +1,49 @@
+Start LSP Server	LSP-server starten
+Stop LSP Server	LSP-server stoppen
+Load Plugins from ./plugins	Plug-ins laden uit ./plugins
+Breeze Dark Color Scheme	Kleurenschema Breeze Donker
+No diagnostics	Geen diagnostische meldingen
+No symbols	Geen symbolen
+No changes	Geen wijzigingen
+Not a Git repository	Geen Git-repository
+No .kateproject in this folder	Geen .kateproject in deze map
+File name, or :line	Bestandsnaam of :regel
+Run a shell command	Een shellopdracht uitvoeren
+Regex error: {}	Fout in reguliere expressie: {}
+Could not save settings: {}	Kon de instellingen niet opslaan: {}
+Save failed: {}	Opslaan mislukt: {}
+Saved {}	Opgeslagen: {}
+Opened {}	Geopend: {}
+Open failed: {}	Openen mislukt: {}
+Copied {} chars	Gekopieerde tekens: {}
+Line {}	Regel {}
+LSP connected: {}	LSP verbonden: {}
+LSP diagnostics: {}	LSP-meldingen: {}
+LSP exited: {}	LSP afgesloten: {}
+New document	Nieuw document
+Saved {} file(s)	Opgeslagen bestanden: {}
+Saved {} file(s). Not saved: {}	Opgeslagen bestanden: {}. Niet opgeslagen: {}
+{}: no file name yet, use Save As	{}: nog geen bestandsnaam, gebruik ‘Opslaan als’
+{} document(s) with unsaved changes were kept open	Open gehouden documenten met niet-opgeslagen wijzigingen: {}
+Saved session {}	Sessie opgeslagen: {}
+Session save failed: {}	Opslaan van sessie mislukt: {}
+Could not open {}: {}	Kon {} niet openen: {}
+Replaced {} occurrence(s)	Uitgevoerde vervangingen: {}
+Replace error: {}	Fout bij vervangen: {}
+Found {} match(es)	Gevonden overeenkomsten: {}
+Search error: {}	Fout bij zoeken: {}
+Bookmark added at line {}	Bladwijzer toegevoegd op regel {}
+Bookmark removed at line {}	Bladwijzer verwijderd van regel {}
+Vi Mode ON (NORMAL)	Vi-modus aan (NORMAAL)
+Vi Mode OFF	Vi-modus uit
+Plugin {}: {}	Plug-in {}: {}
+enabled	ingeschakeld
+disabled	uitgeschakeld
+Loaded {} external plugin(s) from {}	Externe plug-ins geladen: {} (uit {})
+Loaded {}; {} error(s): {}	Geladen: {}; fouten: {}: {}
+LSP stopped	LSP gestopt
+Starting {}...	{} wordt gestart...
+No default LSP configured for {}	Geen LSP-server ingesteld voor {}
+Stopped running shell command	Opdracht gestopt
+Loaded session ({} file(s))	Sessie geladen (bestanden: {})
+Session load failed: {}	Laden van sessie mislukt: {}

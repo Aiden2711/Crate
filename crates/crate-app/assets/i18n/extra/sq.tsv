@@ -1,0 +1,94 @@
+Selection	Përzgjedhje
+Projects	Projekte
+LSP Client	Klient LSP
+Sessions	Sesione
+Clear List	Spastro listën
+Save All	Ruaji të gjitha
+Close All	Mbylli të gjitha
+Match case	Dallo shkronjat e mëdha
+Search in Files	Kërko në kartela
+Split Vertical	Ndaje vertikalisht
+Split Horizontal	Ndaje horizontalisht
+Close Current View	Mbylle pamjen e tanishme
+Project	Projekt
+Symbol Outline	Përvijim simbolesh
+Output	Përfundime
+Diagnostics	Diagnostikime
+Search	Kërko
+Quick Open	Hapje e shpejtë
+Go to Line...	Shko te rreshti...
+Previous Tab	Skeda e mëparshme
+Next Tab	Skeda pasuese
+Toggle Bookmark	Vër/hiq faqerojtësin
+Open Folder...	Hap dosje...
+Start LSP Server	Nis shërbyesin LSP
+Stop LSP Server	Ndal shërbyesin LSP
+Save Session As...	Ruaje sesionin si...
+Vi Input Mode	Mënyra e dhënies Vi
+Load Plugins from ./plugins	Ngarko shtojcat nga ./plugins
+Breeze Dark Color Scheme	Skema e errët e ngjyrave Breeze
+Show Scrollbar Mini-Map	Shfaq minihartën te shtylla e rrëshqitjes
+Welcome Page	Faqja e mirëseardhjes
+Welcome	Mirë se vini
+Welcome to Crate	Mirë se vini te Crate
+New File	Kartelë e re
+Recent Documents and Projects	Dokumente dhe projekte së fundi
+No recent documents or projects	S’ka dokumente apo projekte së fundi
+Saved Sessions	Sesione të ruajtur
+No saved sessions	S’ka sesione të ruajtur
+Visit homepage	Vizitoni faqen hyrëse
+Get involved	Përfshihuni
+Read handbook	Lexoni doracakun
+Show the welcome page for new windows	Shfaq faqen e mirëseardhjes në dritare të reja
+Line	Rresht
+Column	Shtyllë
+No diagnostics	Nuk ka diagnostikime
+No symbols	Nuk ka simbole
+No changes	Nuk ka ndryshime
+Not a Git repository	Nuk është depo Git
+No .kateproject in this folder	Nuk ka .kateproject në këtë dosje
+File name, or :line	Emri i kartelës, ose :rreshti
+Run a shell command	Ekzekuto një urdhër shelli
+Regex error: {}	Gabim në shprehjen e rregullt: {}
+Could not save settings: {}	Rregullimet s’u ruajtën dot: {}
+Save failed: {}	Ruajtja dështoi: {}
+Saved {}	U ruajt: {}
+Opened {}	U hap: {}
+Open failed: {}	Hapja dështoi: {}
+Copied {} chars	Shenja të kopjuara: {}
+Line {}	Rreshti {}
+Unknown command: :{}	Urdhër i panjohur: :{}
+LSP connected: {}	LSP u lidh: {}
+LSP diagnostics: {}	Diagnostikime LSP: {}
+LSP exited: {}	LSP përfundoi: {}
+New document	Dokument i ri
+Saved {} file(s)	Kartela të ruajtura: {}
+Saved {} file(s). Not saved: {}	Kartela të ruajtura: {}. Të paruajtura: {}
+{}: no file name yet, use Save As	{}: ende pa emër kartele, përdorni “Ruaje si”
+{} document(s) with unsaved changes were kept open	Dokumente me ndryshime të paruajtura që mbetën hapur: {}
+Saved session {}	Sesioni u ruajt: {}
+Session save failed: {}	Ruajtja e sesionit dështoi: {}
+Could not open {}: {}	S’u hap dot {}: {}
+Replaced {} occurrence(s)	Zëvendësime të kryera: {}
+Replace error: {}	Gabim zëvendësimi: {}
+Found {} match(es)	Përputhje të gjetura: {}
+Search error: {}	Gabim kërkimi: {}
+Bookmark added at line {}	U shtua faqerojtës te rreshti {}
+Bookmark removed at line {}	U hoq faqerojtësi nga rreshti {}
+Vi Mode ON (NORMAL)	Mënyra Vi aktive (NORMALE)
+Vi Mode OFF	Mënyra Vi joaktive
+Plugin {}: {}	Shtojca {}: {}
+enabled	e aktivizuar
+disabled	e çaktivizuar
+Loaded {} external plugin(s) from {}	Shtojca të jashtme të ngarkuara: {} (nga {})
+Loaded {}; {} error(s): {}	Të ngarkuara: {}; gabime: {}: {}
+LSP stopped	LSP u ndal
+Starting {}...	Po niset {}...
+No default LSP configured for {}	S’ka shërbyes LSP të formësuar për {}
+Stopped running shell command	Urdhri u ndal
+Loaded session ({} file(s))	Sesioni u ngarkua (kartela: {})
+Session load failed: {}	Ngarkimi i sesionit dështoi: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	Dokumenti “{}” është ndryshuar. Doni t’i ruani ndryshimet apo t’i hidhni tej?
+Discard	Hidhi tej
+Cancel	Anuloje
+Dynamic Word Wrap	Mbështjellje dinamike e fjalëve

@@ -1,0 +1,301 @@
+F&ind:	Najít:
+Search...	Hledat...
+File	Soubor
+Edit	Úpravy
+Selection	Výběr
+View	Pohled
+Go	Přejít
+Projects	Projekty
+LSP Client	Klient LSP
+Sessions	Sezení
+Tools	Nástroje
+Settings	Nastavení
+Help	Nápověda
+New	Nový
+Open...	Otevřít...
+Open Recent	Otevřít nedávný
+Clear List	Smazat seznam
+Save	Uložit
+Save As...	Uložit jako...
+Save All	Uložit vše
+Close	Zavřít
+Close All	Zavřít vše
+Quit	Ukončit
+Undo	Zpět
+Redo	Znovu
+Cut	Vyjmout
+Copy	Kopírovat
+Paste	Vložit
+Select All	Vybrat vše
+Deselect	Zrušit výběr
+Find...	Najít...
+Find Next	Najít následující
+Find Previous	Najít předchozí
+Replace...	Nahradit...
+Replace	Nahradit
+Replace All	Nahradit vše
+Find:	Najít:
+Replace:	Nahradit:
+Match case	Rozlišovat malá/VELKÁ
+Regular expression	Regulární výraz
+Search in Files	Najít v souborech
+Split Vertical	Rozdělit svisle
+Split Horizontal	Rozdělit vodorovně
+Close Current View	Zavřít aktuální pohled
+Tool Views	Nástrojové pohledy
+Documents	Dokumenty
+Project	Projekt
+Symbol Outline	Symbol Outline
+Output	Výstup
+Diagnostics	Diagnostika
+Search	Hledat
+Enlarge Font	Zvětšit písmo
+Shrink Font	Zmenšit písmo
+Quick Open	Rychle otevřít
+Go to Line...	Přejít na řádku...
+Previous Tab	Předchozí karta
+Next Tab	Následující karta
+Back	Zpět
+Forward	Vpřed
+Bookmarks	Záložky
+Open Folder...	Otevřít složku...
+Reload	Znovu načíst
+New Session	Nové sezení
+Save Session As...	Uložit sezení jako...
+Manage Sessions...	Spravovat sezení...
+Vi Input Mode	Vstupní režim Vi
+Show Statusbar	Zobrazovat stavový panel
+Show Scrollbar Mini-Map	Zobrazit minimapu posuvníku
+Plugins	Zásuvné moduly
+Welcome Page	Uvítací stránka
+Welcome	Vítejte
+Welcome to Crate	Vítejte ve Crate
+Crate - Advanced Text Editor	Crate - rozšířený textový editor KDE
+New File	Nový soubor
+Open File...	Otevřít soubor...
+Recent Documents and Projects	Nedávné dokumenty a projekty
+No recent documents or projects	Žádné nedávné dokumenty nebo projekty
+Saved Sessions	Uložená sezení
+No saved sessions	Žádné uložené sezení
+Visit homepage	Navštivte domovskou stránku
+Get involved	Zapojte se
+Read handbook	Přečtěte si příručku
+Show the welcome page for new windows	Zobrazit uvítací stránku pro nové okno
+Untitled	Nepojmenovaný
+Line	Řádek
+Column	Sloupec
+Modified	Změněno
+Terminal	Terminál
+Clear	Vymazat
+Stop	Zastavit
+Search text	Hledat text
+Replacement text	Text k nahrazení
+Unknown command: :{}	Takový příkaz neexistuje: ":{}"
+The document "{}" has been modified. Do you want to save your changes or discard them?	Dokument "{}" byl změněn. Přejete si uložit změny nebo je zapomenout?
+Close Document	Zavřít dokument
+Discard	Zahodit
+Cancel	Zrušit
+New Window	Nové okno
+Open With	Otevřít pomocí
+Reload All	Znovu načíst vše
+Close Other	Zavřít ostatní
+Close Orphaned	Zavřít osiřelé
+Close Window	Zavřít okno
+File Actions	Činnosti souboru
+Split View	Rozdělit pohled
+Sidebar Buttons	Tlačítka postranních panelů
+Focus Toolview	Zaměřit zobrazení nástroje
+Windows	Okna
+Go to Previous Location	Přejít na předchozí umístění
+Go to Next Location	Přejít na následující umístění
+Recent Sessions	Nedávná sezení
+All Sessions	Všechna sezení
+Save Session	Uložit sezení
+Diagnostics View	Diagnostický pohled
+Window Color Scheme	Barevné schéma okna
+Show Tabs	Zobrazovat karty
+Show Path in Titlebar	Zobrazovat cestu v pruhu s názvem
+Show Navigation Bar	Zobrazit navigační lištu
+Rename...	Přejmenovat...
+Delete	Smazat
+Compare	Porovnat
+Copy Location	Kopírovat umístění
+Copy Filename	Kopírovat název souboru
+Open Containing Folder	Otevřít odpovídající složku
+Properties	Vlastnosti
+Previous Split View	Předchozí rozdělený pohled
+Next Split View	Následující rozdělený pohled
+Left Split View	Levý rozdělený pohled
+Right Split View	Pravý rozdělený pohled
+Upward Split View	Horní rozdělený pohled
+Downward Split View	Spodní rozdělený pohled
+Move Document to New Vertical Split	Přesunout dokument do nového svislého rozdělení
+Move Document to New Horizontal Split	Přesunout dokument do nového vodorovného rozdělení
+Toggle Orientation	Přepnout orientaci
+Close Inactive Views	Zavřít neaktivní pohledy
+Hide Inactive Views	Skrýt neaktivní pohledy
+Toggle Scroll Synchronization	Přepnout synchronizaci rolování
+Move Splitter Left	Přesunout oddělovač doleva
+Move Splitter Right	Přesunout oddělovač doprava
+Move Splitter Up	Přesunout oddělovač nahoru
+Move Splitter Down	Přesunout oddělovač dolů
+Show Sidebars	Zobrazit postranní panely
+Hide All Tool Views	Skrýt všechny nástrojové pohledy
+Show {}	Zobrazit '{}'
+Show {} Button	Zobrazit tlačítko {}
+Focus {}	Zaměřit na {}
+Main Toolbar	Hlavní panel nástrojů
+Hamburger Menu Toolbar	Hamburgerová nástrojová lišta
+Quick Fix	Rychlá oprava
+Next Item	Následující položka
+Previous Item	Předchozí položka
+Clear Diagnostics Filter	Vyčistit diagnostický filtr
+Show Hover Info	Zobrazit informace při přejetí myší
+All	Vše
+Errors	Chyby
+Warnings	Varování
+Filter...	Filtrovat...
+Other Application...	Jiná aplikace...
+Save As with Encoding...	Uložit jako s kódováním...
+Save Copy As...	Uložit kopii jako...
+Print/Export	Tisknout/Exportovat
+Copy as HTML	Kopírovat jako HTML
+Copy File Location	Kopírovat umístění souboru
+Paste From File	Vložit ze souboru
+Input Modes	Vstupní režimy
+Overwrite Mode	Režim přepisování
+Read Only Mode	Režim pouze pro čtení
+Find Variants	Najít varianty
+Block Selection Mode	Režim blokového výběru
+Toggle Comment	Přepnout komentář
+Join Lines	Spojit řádky
+Capitalization	Převod na velká písmena
+Clean Indentation	Smazat odsazení
+Convert Indentation to Spaces	Převést odsazení na mezery.
+Convert Indentation to Tabs	Převést odsazení na Tabulátory.
+Format Indentation	Odsazení formátu
+Align On...	Zarovnat na...
+Apply Word Wrap	Zalomit řádky napevno
+Reset Font Size	Resetovat velikost písma
+Word Wrap	Lámání slov
+Borders	Okraje
+Code Folding	Skládání kódu
+Auto Reload Document	Automaticky znovu načíst dokument
+Force RTL Direction	Vynutit směr zprava doleva
+Select to Matching Bracket	Vybrat text do odpovídající závorky
+Mode	Režim
+Highlighting	Zvýraznění
+Indentation	Odsazování
+Encoding	Kódování
+Add Byte Order Mark (BOM)	Přidat značku pořadí bajtů (BOM)
+End of Line	Konec řádku
+Scripts	Skripty
+Switch to Command Line	Přepnout na příkazovou řádku
+Invoke Code Completion	Provést doplnění kódu
+Word Completion	Doplňování slov
+Spelling	Kontrola pravopisu
+Text to Speech	Hlasová syntéza
+Export as HTML...	Exportovat do HTML...
+Switch to Next Input Mode	Přepnout do následujícího vstupního režimu
+Normal	Normální
+Find Selected	Najít vybrané
+Find Selected Backwards	Najít vybrané zpět
+Uppercase	Velká písmena
+Lowercase	Malá písmena
+Capitalize	Velká počáteční písmena
+Dynamic Word Wrap Indicators	Ukazatele pohyblivého zalamování řádků
+Static Word Wrap	Pevné zalamování řádků
+Show Static Word Wrap Marker	Zobrazit značky pevného zalamování řádků
+Show Icon Border	Ukázat pruh s ikonami
+Show Line Numbers	Zobrazovat čísla řádků
+Show Scrollbar Marks	Zobrazit značky na posuvnících
+Show Folding Markers	Zobrazit značky skládání
+Fold Toplevel Nodes	Sbalit vrchní úroveň
+Unfold Toplevel Nodes	Rozbalit vrchní úroveň
+Clear All Bookmarks	Vymazat všechny záložky
+Mode:	Režim:
+Plain text	Prostý text
+Whole words	Celá slova
+Escape sequences	Escape sekvence
+Find All	Najít vše
+Full Screen Mode	Celoobrazovkový režim
+Application Style	Styl aplikací
+Show Menubar	Zobrazovat hlavní nabídku
+Configure Language...	Nastavit jazyk...
+Configure Keyboard Shortcuts...	Nastavit klávesové zkratky...
+Configure Toolbars...	Nastavit panely nástrojů...
+Configure {}...	Nastavit {}...
+{} Handbook	Příručka aplikace '{}'
+What's This?	Co je toto?
+Report Bug...	Nahlásit chybu...
+Donate	Přispějte
+About {}	O aplikaci '{}'
+About KDE	O prostředí KDE
+Print...	Tisknout...
+Print Preview	Náhled před tiskem
+Default	Výchozí
+Toolbars Shown	Zobrazené panely nástrojů
+Find Action...	Najít činnost
+Find in Files	Najít v souborech
+Find in Files Variants	Hledat ve variantách souborů
+Go to Next Match	Přejít na následující výskyt
+Go to Previous Match	Přejít na předchozí výskyt
+Find in Files (in a New Tab)	Hledat v souborech (v nové kartě)
+Cut Matching Lines	Vyjmout odpovídající řádky
+Copy Matching Lines	Kopírovat odpovídající řádky
+Next	Následující
+Replace Checked	Nahradit vybrané
+In Open Files	V otevřených souborech
+In Current File	V současném souboru
+In Folder	Ve složce
+Activate Previous Project	Aktivovat předchozí projekt
+Activate Next Project	Aktivovat další projekt
+Close Project	Zavřít projekt
+Close All Projects	Zavřít všechny projekty
+Close Orphaned Projects	Zavřít osiřelé projekty
+Project TODOs	Úlohy projektu
+External Tools	Externí nástroje
+Commit	Commit
+Staged	Staged
+Untracked	Untracked
+Go to Definition	Přejít na definici
+Go to Declaration	Přejít na deklaraci
+Go to Type Definition	Přejít na definici typu
+Find Implementations	Najít implementace
+Highlight	Zvýraznění
+Symbol Info	Informace o symbolu
+Search and Go to Symbol	Hledat a přejít na symbol
+Format	Formátovat
+Expand Selection	Rozbalit výběr
+Shrink Selection	Zmenšit výběr
+Close All Dynamic Reference Tabs	Zavřít všechny dynamické referenční karty
+Restart LSP Server	Restartovat server LSP
+Restart All LSP Servers	Restartovat všechny servery LSP
+More options	Více možností
+Symbols	Symboly
+Previous Document	Předchozí dokument
+Next Document	Následující dokument
+Show Active Document	Zobrazit aktivní dokument
+Show Terminal Panel	Zobrazit panel terminálu
+Focus Terminal Panel	Přepnout na panel terminálu
+Split Terminal Vertically	Rozdělit terminály svisle
+Split Terminal Horizontally	Rozdělit terminály vodorovně
+New Terminal Tab	Nová karta terminálu
+Pipe to Terminal	Poslat rourou na terminál
+Synchronize Terminal with Current Document	Synchronizovat terminál se současným dokumentem
+Run Current Document	Spustit současný dokument
+Filter Through Command...	Filtrovat pomocí příkazu...
+Last Used Views	Naposledy použité pohledy
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Tab	Tab
+Ins	Insert
+Space	Mezerník
+Left	Vlevo
+Right	Vpravo
+Up	Nahoru
+Down	Dolů
+Breeze Classic	Breeze Classic
+Breeze Dark	Breeze Tmavé
+Breeze Light	Breeze Světlé

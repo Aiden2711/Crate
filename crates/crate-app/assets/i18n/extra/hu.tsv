@@ -1,0 +1,52 @@
+Save All	Összes mentése
+Start LSP Server	LSP-kiszolgáló indítása
+Stop LSP Server	LSP-kiszolgáló leállítása
+Load Plugins from ./plugins	Bővítmények betöltése innen: ./plugins
+Breeze Dark Color Scheme	Breeze sötét színséma
+Show the welcome page for new windows	Üdvözlőoldal megjelenítése új ablakokban
+No diagnostics	Nincs diagnosztikai üzenet
+No symbols	Nincsenek szimbólumok
+No changes	Nincs változás
+Not a Git repository	Nem Git-tároló
+No .kateproject in this folder	Ebben a mappában nincs .kateproject fájl
+File name, or :line	Fájlnév vagy :sor
+Run a shell command	Parancsértelmező-parancs futtatása
+Regex error: {}	Hibás reguláris kifejezés: {}
+Could not save settings: {}	Nem sikerült menteni a beállításokat: {}
+Save failed: {}	A mentés sikertelen: {}
+Saved {}	Mentve: {}
+Opened {}	Megnyitva: {}
+Open failed: {}	A megnyitás sikertelen: {}
+Copied {} chars	Másolt karakterek: {}
+Line {}	{}. sor
+LSP connected: {}	LSP csatlakozva: {}
+LSP diagnostics: {}	LSP diagnosztika: {}
+LSP exited: {}	Az LSP kilépett: {}
+New document	Új dokumentum
+Saved {} file(s)	Mentett fájlok: {}
+Saved {} file(s). Not saved: {}	Mentett fájlok: {}. Nem mentett: {}
+{}: no file name yet, use Save As	{}: még nincs fájlneve, használja a „Mentés másként” parancsot
+{} document(s) with unsaved changes were kept open	Nyitva tartott, nem mentett dokumentumok: {}
+Saved session {}	Munkamenet mentve: {}
+Session save failed: {}	A munkamenet mentése sikertelen: {}
+Could not open {}: {}	Nem sikerült megnyitni ({}): {}
+Replaced {} occurrence(s)	Elvégzett cserék: {}
+Replace error: {}	Hiba a cserénél: {}
+Found {} match(es)	Találatok: {}
+Search error: {}	Hiba a keresésnél: {}
+Bookmark added at line {}	Könyvjelző hozzáadva a(z) {}. sorban
+Bookmark removed at line {}	Könyvjelző eltávolítva a(z) {}. sorból
+Vi Mode ON (NORMAL)	Vi mód bekapcsolva (NORMÁL)
+Vi Mode OFF	Vi mód kikapcsolva
+Plugin {}: {}	Bővítmény {}: {}
+enabled	bekapcsolva
+disabled	kikapcsolva
+Loaded {} external plugin(s) from {}	Betöltött külső bővítmények: {} (innen: {})
+Loaded {}; {} error(s): {}	Betöltve: {}; hibák: {}: {}
+LSP stopped	LSP leállítva
+Starting {}...	{} indítása...
+No default LSP configured for {}	Nincs LSP-kiszolgáló beállítva ehhez: {}
+Stopped running shell command	Parancs leállítva
+Loaded session ({} file(s))	Munkamenet betöltve (fájlok: {})
+Session load failed: {}	A munkamenet betöltése sikertelen: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	A(z) „{}” dokumentum módosult. Menti a változtatásokat, vagy elveti őket?

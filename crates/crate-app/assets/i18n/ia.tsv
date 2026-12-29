@@ -1,0 +1,307 @@
+F&ind:	Trova:
+Search...	Cerca...
+File	File
+Edit	Edita
+Selection	Selection
+View	Vista
+Go	Vade
+Projects	Projectos
+LSP Client	Cliente LSP
+Sessions	Sessiones
+Tools	Instrumentos
+Settings	Preferentias
+Help	Adjuta
+New	Nove
+Open...	Aperi
+Open Recent	Aperi recente
+Clear List	Netta Lista
+Save	Salveguarda
+Save As...	Salva como...
+Save All	Salveguarda omne
+Close	Claude
+Close All	Claude Omne
+Quit	Quita
+Undo	Annulla
+Redo	Reface
+Cut	Talia
+Copy	Copia
+Paste	Colla
+Select All	Selectiona Tote
+Deselect	De-selectiona
+Find...	Trova...
+Find Next	Trova proxime
+Find Previous	Trova precedente
+Replace...	Reimplacia...
+Replace	Reimplacia
+Replace All	Reimplacia tote
+Find:	Trova:
+Replace:	Reimplacia:
+Match case	Distingue inter majusculas e minusculas
+Regular expression	Expression regular
+Search in Files	Trova in files
+Split Vertical	Divide vertical
+Split Horizontal	Divide Horizontal
+Close Current View	Claude vista currente
+Tool Views	Vistas de instrumento
+Documents	Documentos
+Project	Projecto
+Symbol Outline	Schizzo de symbolo
+Output	Exito
+Diagnostics	Diagnostica
+Search	Cerca
+Enlarge Font	Allarga font
+Shrink Font	Restringe font
+Quick Open	Aperi session rapidemente
+Go to Line...	Vade al rango...
+Previous Tab	Previe scheda
+Next Tab	Proxime scheda
+Back	Retro
+Forward	Avante
+Bookmarks	Marcator de libro
+Open Folder...	Aperi dossier...
+Reload	Recarga
+New Session	Nove session
+Save Session As...	Salveguarda session como...
+Manage Sessions...	Administra sessiones...
+Vi Input Mode	Modo de Insertar de Vi
+Show Statusbar	Monstrar barra de stato
+Show Scrollbar Mini-Map	Monstra mini-map de barra de rolar
+Plugins	Plug-ins
+Welcome Page	Pagina de benvenite
+Welcome	Benvenite
+Welcome to Crate	Benvenite a Crate
+Crate - Advanced Text Editor	Crate - Editor avantiate de texto
+New File	Nove file
+Open File...	Aperi file...
+Recent Documents and Projects	Documentos e projectos recente
+No recent documents or projects	Neciun documentos e projecto recente
+Saved Sessions	Sessiones Salveguarda
+No saved sessions	Necun session salveguardate
+Visit homepage	Visita pagina domo o principal
+Get involved	Sea involvite
+Read handbook	Lege Manual
+Show the welcome page for new windows	Monstra pagina de benvenite per nove fenestra
+Untitled	Sin titulo
+Line	Rango
+Column	Columna
+Modified	Modificate
+Terminal	Terminal
+Clear	Netta
+Stop	Stoppa
+Search text	Texto de cercar
+Replacement text	Texto de reimplaciar con
+Unknown command: :{}	Necun tal commando: ":{}"
+The document "{}" has been modified. Do you want to save your changes or discard them?	Le documento '{}' ha essite modificate.Tu vole salveguardar tu modificationes o abandonar los?
+Close Document	Claude documento
+Discard	Abandona
+Cancel	Cancella
+New Window	Nove Fenestra
+Open With	Aperir con
+Reload All	Recarga omne
+Close Other	Claude altere
+Close Orphaned	Claude orphano
+Close Window	Claude Fenestra
+File Actions	Actiones de File
+Split View	Scinde Vista
+Sidebar Buttons	Buttones de barra lateral
+Focus Toolview	Focalisa Vista de Instrumento
+Windows	Fenestras
+Go to Previous Location	Vade a previe location
+Go to Next Location	Vade a proxime location
+Recent Sessions	Session Recente
+All Sessions	Omne Sessiones
+Save Session	Salveguarda session
+Diagnostics View	Vista de Diagnostica
+Window Color Scheme	Schema de Color de Fenestra
+Show Tabs	Monstra schedas
+Show Path in Titlebar	Monstra percurso in barra de titulo
+Show Navigation Bar	Monstra barra de navigation
+Rename...	Renomina...
+Delete	Dele
+Compare	Compara
+Copy Location	Copia location
+Copy Filename	Copia nomine de file
+Open Containing Folder	Aperi dossier continente
+Properties	Proprietates
+Previous Split View	Previe vista dividite
+Next Split View	Proxime vista dividite
+Left Split View	Vista dividite de sinistra
+Right Split View	Vista dividite de dextera
+Upward Split View	Vista dividite in alto
+Downward Split View	Vista dividite a basso
+Move Document to New Vertical Split	Move Documento a un Nove Fissura Vertical
+Move Document to New Horizontal Split	Move Documento a un Nove Fissura Horizontall
+Toggle Orientation	Commuta orientation
+Close Inactive Views	Claude vistas inactive
+Hide Inactive Views	Cela vistas inactive
+Toggle Scroll Synchronization	Commuta synchtonisation de rolar
+Move Splitter Left	Move divisor a sinistra
+Move Splitter Right	Move divisor a dextera
+Move Splitter Up	Move divisor in alto
+Move Splitter Down	Move divisor a basso
+Show Sidebars	Monstra barras lateral
+Hide All Tool Views	Cela omne Vistas de instrumento
+Show {}	Monstra {}
+Show {} Button	Monstra button {}
+Focus {}	Foco {}
+Main Toolbar	Barra de instrumento principal
+Hamburger Menu Toolbar	Barra de instrumento de Hamburger Menu
+Quick Fix	Correction Rapide
+Next Item	Proxime elemento
+Previous Item	Previe elemento
+Clear Diagnostics Filter	Clara Filtro de Diagnostica
+Show Hover Info	Monstra/Cela Info de Hover (passar supra)
+All	Omne
+Errors	Errores
+Warnings	Avisos
+Filter...	Filtro...
+Other Application...	Altere Application...
+Save As with Encoding...	Salveguarda como con codifica...
+Save Copy As...	Salveguarda copia como...
+Print/Export	Imprime/Exporta
+Copy as HTML	Copia como HTML
+Copy File Location	Copia location de file
+Paste From File	Colla ex file
+Swap with Clipboard Contents	Commuta con contentos del area de transferentia
+Clipboard History Paste	Colla Chronologia de area de transferentia
+Input Modes	Modo de Insertar
+Overwrite Mode	Modo de super scriptura
+Read Only Mode	Modo de sol lectura
+Find Variants	Trova variantes
+Block Selection Mode	Modo de selection de bloco
+Toggle Comment	Il habilita/dishabilita commento
+Join Lines	Junge lineas
+Capitalization	Capitalisation (Il pone in majuscule) :
+Clean Indentation	Netta indentation
+Convert Indentation to Spaces	Converte Indentation a Spatios
+Convert Indentation to Tabs	Converte Indentation a Tabs (Tabulationes)
+Format Indentation	Forma Indentation
+Align On...	Alinea sur ...
+Apply Word Wrap	Applica un excision de parola
+Add Caret above Cursor	Adde CAret supra Cursor
+Add Caret below Cursor	Adde Caret abasso de cursor
+Add Cursors to Line Ends	Adde cursores a fines de linea
+Find and Select Next Occurrence	Trova e selige proxime occurrentia
+Find and Select All Occurrences	Trova e selige omne occurrentias
+Reset Font Size	Refixa Grandor de Font
+Word Wrap	Torno de parola
+Borders	Limites
+Code Folding	Plicabile de codice
+Auto Reload Document	Auto recarga documento
+Show Non-Printable Spaces	Monstra spatios non imprimibile
+Force RTL Direction	Fortia Direction RTL (Dextera a Sinistra)
+Go to Previous Editing Location	Vade a previe location de modification
+Go to Next Editing Location	Vade al proxime location de modificar
+Go to Previous Modified Line	Vade al previe rango modificate
+Go to Next Modified Line	Vade  al proxime rango modificate
+Go to Matching Bracket	Vade al parenthese correspondente
+Select to Matching Bracket	Selectiona usque le clausura/apertura de parenthese
+Mode	Modo
+Highlighting	Evidentiar
+Indentation	Indentation
+Encoding	Codificante
+Add Byte Order Mark (BOM)	Adde un marca de ordine de Byte (BOM)
+End of Line	Fin de linea
+Scripts	Scripts
+Switch to Command Line	Passa al linea de commando
+Invoke Code Completion	Invoca le completion del codice
+Word Completion	Completion de parola
+Spelling	Orthographia
+Text to Speech	Texto-a-Discurso (TextToSpeech)
+Editor Color Theme	Editor de Thema de Color
+Export as HTML...	Exporta como HTML...
+Switch to Next Input Mode	Commuta al proxime modo de insertar
+Normal	N
+Find Selected	Trova selectionate
+Find Selected Backwards	Trova textos selectionate de retro
+Uppercase	Majuscule
+Lowercase	Minuscule
+Capitalize	Capitalisa (Il pone in majuscule)
+Dynamic Word Wrap Indicators	Indicatores de excision dynamic de parola
+Static Word Wrap	Torno de parola static
+Show Static Word Wrap Marker	Monstra marcator de excision static de parola
+Show Icon Border	Monstra limite de icone
+Show Line Numbers	Monstra numeros de linea
+Show Scrollbar Marks	Monstra signos del barra de rolar
+Show Folding Markers	Monstra marcatores folding
+Toggle Current Node	Commuta nodo currente
+Toggle Contained Nodes	Commuta nodos contenite
+Fold Toplevel Nodes	Plica le nodos de nivello culmine
+Unfold Toplevel Nodes	Expande nodos de nivello culmine
+Clear All Bookmarks	Netta tote marcatores de libro
+Mode:	Modo:
+Plain text	Texto plan
+Whole words	Parolas integre
+Escape sequences	Sequentias de escape
+Find All	Trova Omne
+Full Screen Mode	Modo de schermo integre
+Application Style	Stilo de Application
+Show Menubar	Monstra barra de menu
+Configure Language...	Configura Linguage ...
+Configure Keyboard Shortcuts...	Configura Vias breve de claviero ...
+Configure Toolbars...	Configura le barras de instrumentos...
+Configure {}...	Configura {}...
+{} Handbook	{} Manual
+What's This?	Que es isto?
+Report Bug...	Reporta Bug...
+Donate	Dona
+About {}	A proposito de {}
+About KDE	A proposito de KDE
+Print...	Imprime...
+Print Preview	Vista Preliminar de Imprimer
+Default	Predefinite
+Toolbars Shown	Barras de instrumentos monstrate
+Find Action...	Trova Action...
+Find in Files	Trova in files
+Find in Files Variants	Cerca in variantes de files
+Go to Next Match	Vade a proxime correspondentia
+Go to Previous Match	Vade a previe correspondentia
+Find in Files (in a New Tab)	Trova in files (in nove scheda)
+Cut Matching Lines	Talia lineas correspondente
+Copy Matching Lines	Copia lineas correspondente
+Next	Proxime
+Replace Checked	Reimplacia marcate
+In Open Files	In Aperi files
+In Current File	In File Currente
+In Folder	In dossier
+Activate Previous Project	Activa previe Projecto
+Activate Next Project	Activa proxime Projecto
+Close Project	Claude projecto
+Close All Projects	Claude omne projectos
+Close Orphaned Projects	Claude projectos orphano
+Project TODOs	Agenda (TODOs) de Projecto
+Commit	Commit (Committer)
+Staged	Staged (organisate)
+Untracked	Non Traciate
+Go to Definition	Vade a definition
+Go to Declaration	Vade a declaration
+Go to Type Definition	Vade a definition de typo
+Find Implementations	Trova Implementationes
+Highlight	Evidentia
+Symbol Info	Info de  Symbolo
+Search and Go to Symbol	Cerca e VA a Symbolo
+Format	Formato
+Expand Selection	Expande selection
+Shrink Selection	Contracte Selection
+Close All Dynamic Reference Tabs	Claude omne scheda de referentia dynamic
+Restart LSP Server	Restarta Servitor LSP
+Restart All LSP Servers	Restarta omne Servitores LSP
+More options	Altere optiones
+Symbols	Symbolos
+Previous Document	Previe documento
+Next Document	Proxime documento
+Show Active Document	Monstra documento active
+Show Terminal Panel	Monstra pannello de Terminal
+Focus Terminal Panel	Focalisa Pannello de Terminal
+Split Terminal Vertically	Divide verticalmente le terminal
+Split Terminal Horizontally	Divide Horizontalmente le terminal
+New Terminal Tab	Nove scheda de Terminal
+Pipe to Terminal	Pipe a terminal
+Synchronize Terminal with Current Document	Synchronisa terminal con documento currente
+Run Current Document	Executa documento currente
+Filter Through Command...	Commando de Filtrar a transverso
+External Tools	Instrumentos externe
+Last Used Views	Ultime vistas usate
+Breeze Classic	Brisa Classic
+Breeze Dark	Brisa obscure
+Breeze Light	Brisa Ligier

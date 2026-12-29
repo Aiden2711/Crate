@@ -1,0 +1,79 @@
+Selection	Вылучэнне
+Projects	Праекты
+LSP Client	Кліент LSP
+Save All	Захаваць усё
+Replace All	Замяніць усё
+Match case	Улічваць рэгістр
+Search in Files	Пошук у файлах
+Tool Views	Віды інструментаў
+Project	Праект
+Symbol Outline	Агляд сімвалаў
+Diagnostics	Дыягностыка
+Search	Пошук
+Toggle Bookmark	Пераключыць закладку
+Open Folder...	Адкрыць папку...
+Start LSP Server	Запусціць сервер LSP
+Stop LSP Server	Спыніць сервер LSP
+Save Session As...	Захаваць сеанс як...
+Vi Input Mode	Рэжым уводу Vi
+Load Plugins from ./plugins	Загрузіць убудовы з ./plugins
+Breeze Dark Color Scheme	Цёмная колеравая схема Breeze
+Show Scrollbar Mini-Map	Паказваць мінікарту на паласе пракруткі
+Welcome Page	Старонка прывітання
+Welcome to Crate	Вітаем у Crate
+Recent Documents and Projects	Нядаўнія дакументы і праекты
+No recent documents or projects	Няма нядаўніх дакументаў і праектаў
+Saved Sessions	Захаваныя сеансы
+No saved sessions	Захаваных сеансаў няма
+Visit homepage	Наведаць хатнюю старонку
+Read handbook	Прачытаць даведнік
+Show the welcome page for new windows	Паказваць старонку прывітання ў новых вокнах
+No diagnostics	Няма дыягнастычных паведамленняў
+No symbols	Няма сімвалаў
+No changes	Няма змен
+Not a Git repository	Гэта не сховішча Git
+No .kateproject in this folder	У гэтай папцы няма файла .kateproject
+File name, or :line	Назва файла або :радок
+Run a shell command	Выканаць загад абалонкі
+Regex error: {}	Памылка рэгулярнага выразу: {}
+Could not save settings: {}	Не ўдалося захаваць налады: {}
+Save failed: {}	Не ўдалося захаваць: {}
+Saved {}	Захавана: {}
+Opened {}	Адкрыта: {}
+Open failed: {}	Не ўдалося адкрыць: {}
+Copied {} chars	Скапіявана знакаў: {}
+Line {}	Радок {}
+LSP connected: {}	LSP далучаны: {}
+LSP diagnostics: {}	Дыягностыка LSP: {}
+LSP exited: {}	LSP завяршыў працу: {}
+New document	Новы дакумент
+Saved {} file(s)	Захавана файлаў: {}
+Saved {} file(s). Not saved: {}	Захавана файлаў: {}. Не захаваны: {}
+{}: no file name yet, use Save As	{}: у файла яшчэ няма назвы, скарыстайцеся «Захаваць як»
+{} document(s) with unsaved changes were kept open	Пакінуты адкрытымі незахаваныя дакументы: {}
+Saved session {}	Сеанс захаваны: {}
+Session save failed: {}	Не ўдалося захаваць сеанс: {}
+Could not open {}: {}	Не ўдалося адкрыць {}: {}
+Replaced {} occurrence(s)	Выканана замен: {}
+Replace error: {}	Памылка замены: {}
+Found {} match(es)	Знойдзена супадзенняў: {}
+Search error: {}	Памылка пошуку: {}
+Bookmark added at line {}	Закладка дададзена ў радку {}
+Bookmark removed at line {}	Закладка выдалена з радка {}
+Vi Mode ON (NORMAL)	Рэжым Vi уключаны (ЗВЫЧАЙНЫ)
+Vi Mode OFF	Рэжым Vi выключаны
+Plugin {}: {}	Убудова {}: {}
+enabled	уключана
+disabled	выключана
+Loaded {} external plugin(s) from {}	Загружана знешніх убудоў: {} (з {})
+Loaded {}; {} error(s): {}	Загружана: {}; памылак: {}: {}
+LSP stopped	LSP спынены
+Starting {}...	Запуск {}...
+No default LSP configured for {}	Сервер LSP для {} не наладжаны
+Stopped running shell command	Загад спынены
+Loaded session ({} file(s))	Сеанс загружаны (файлаў: {})
+Session load failed: {}	Не ўдалося загрузіць сеанс: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	Дакумент «{}» зменены. Захаваць змены ці адкінуць іх?
+Discard	Адкінуць
+Cancel	Скасаваць
+Dynamic Word Wrap	Дынамічны перанос радкоў

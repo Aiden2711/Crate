@@ -1,0 +1,49 @@
+Start LSP Server	LSP 서버 시작
+Stop LSP Server	LSP 서버 정지
+Load Plugins from ./plugins	./plugins에서 플러그인 불러오기
+Breeze Dark Color Scheme	Breeze 어두운 색 배열
+No diagnostics	진단 결과 없음
+No symbols	심볼 없음
+No changes	변경 사항 없음
+Not a Git repository	Git 저장소가 아님
+No .kateproject in this folder	이 폴더에 .kateproject가 없음
+File name, or :line	파일 이름 또는 :줄 번호
+Run a shell command	셸 명령 실행
+Regex error: {}	정규 표현식 오류: {}
+Could not save settings: {}	설정을 저장할 수 없음: {}
+Save failed: {}	저장 실패: {}
+Saved {}	저장함: {}
+Opened {}	열었음: {}
+Open failed: {}	열기 실패: {}
+Copied {} chars	복사한 글자 수: {}
+Line {}	{}번째 줄
+LSP connected: {}	LSP 연결됨: {}
+LSP diagnostics: {}	LSP 진단: {}
+LSP exited: {}	LSP 종료됨: {}
+New document	새 문서
+Saved {} file(s)	저장한 파일 수: {}
+Saved {} file(s). Not saved: {}	저장한 파일 수: {}. 저장하지 못함: {}
+{}: no file name yet, use Save As	{}: 아직 파일 이름이 없습니다. '다른 이름으로 저장'을 사용하십시오
+{} document(s) with unsaved changes were kept open	저장하지 않은 변경 사항이 있어 열어 둔 문서 수: {}
+Saved session {}	세션 저장함: {}
+Session save failed: {}	세션 저장 실패: {}
+Could not open {}: {}	{}을(를) 열 수 없음: {}
+Replaced {} occurrence(s)	바꾼 횟수: {}
+Replace error: {}	바꾸기 오류: {}
+Found {} match(es)	찾은 항목 수: {}
+Search error: {}	찾기 오류: {}
+Bookmark added at line {}	{}번째 줄에 책갈피를 추가함
+Bookmark removed at line {}	{}번째 줄에서 책갈피를 삭제함
+Vi Mode ON (NORMAL)	Vi 모드 켜짐 (일반)
+Vi Mode OFF	Vi 모드 꺼짐
+Plugin {}: {}	플러그인 {}: {}
+enabled	사용함
+disabled	사용 안 함
+Loaded {} external plugin(s) from {}	불러온 외부 플러그인 수: {} (위치: {})
+Loaded {}; {} error(s): {}	불러온 수: {}, 오류 수: {}: {}
+LSP stopped	LSP 정지됨
+Starting {}...	{} 시작 중...
+No default LSP configured for {}	{}에 설정된 LSP 서버가 없음
+Stopped running shell command	명령을 정지함
+Loaded session ({} file(s))	세션을 불러옴 (파일 수: {})
+Session load failed: {}	세션 불러오기 실패: {}

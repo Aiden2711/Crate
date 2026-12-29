@@ -1,0 +1,8 @@
+/target/
+/Kate Source Code/
+*.tmp
+*.swp
+/verify-evidence/
+/dist/
+__pycache__/
+.claude/settings.local.json

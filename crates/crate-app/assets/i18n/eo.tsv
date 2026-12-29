@@ -1,0 +1,305 @@
+F&ind:	Trovi:
+Search...	Serĉi...
+File	Dosiero
+Edit	Redakti
+Selection	Elektado
+View	Surekranigi
+Go	Navigi
+Projects	Projektoj
+LSP Client	LSP-kliento
+Sessions	Sesioj
+Tools	Ilaro
+Settings	Agordoj
+Help	Helpo
+New	Nova
+Open...	Malfermi...
+Open Recent	Malfermi lastajn
+Clear List	Forviŝi liston
+Save	Konservi
+Save As...	Konservi Kiel...
+Save All	Konservi Ĉion
+Close	Fermi
+Close All	Fermi ĉiujn
+Quit	Forlasi
+Undo	Malfari
+Redo	Refari
+Cut	Eltondi
+Copy	Kopii
+Paste	Alglui
+Select All	Elekti ĉiujn
+Deselect	Malelekti ù
+Find...	Trovi...
+Find Next	Trovi sekvan
+Find Previous	Trovi antaŭan
+Replace...	Anstataŭigi...
+Replace	Anstataŭigi
+Replace All	Anstataŭigi Ĉiujn
+Find:	Trovi:
+Replace:	Anstataŭigi:
+Match case	Kongrui usklecon
+Regular expression	Regula esprimo
+Search in Files	Trovi en Dosieroj
+Split Vertical	Dividi Vertikale
+Split Horizontal	Dividi Horizontale
+Close Current View	Fermi la aktualan rigardon
+Tool Views	Ilaj Vidigoj
+Documents	Dokumentoj
+Project	Projekto
+Symbol Outline	Simbolo Skizo
+Output	Eligo
+Diagnostics	Diagnozo
+Search	Serĉi
+Enlarge Font	Pligrandigi tiparon
+Shrink Font	Malpligrandigi tiparon
+Quick Open	Rapida malfermo
+Go to Line...	Iri al Linio...
+Previous Tab	Antaŭa Langeto
+Next Tab	Sekva Langeto
+Back	Reen
+Forward	Antaŭen
+Bookmarks	Legosignoj
+Open Folder...	Malfermi dosierujon...
+Reload	Reŝargi
+New Session	Nova Seanco
+Save Session As...	Konservi seancon kiel...
+Manage Sessions...	Administri Seancojn...
+Vi Input Mode	Vi Eniga Reĝimo
+Show Statusbar	Montri statobreton
+Show Scrollbar Mini-Map	Montri Srollbar Mini-Mapon
+Plugins	Kromaĵoj
+Welcome Page	Bonvena Paĝo
+Welcome	Bonvenon
+Welcome to Crate	Bonvenon al Crate
+New File	Nova Dosiero
+Open File...	Malfermi Dosieron...
+Recent Documents and Projects	Lastatempaj Dokumentoj kaj Projektoj
+No recent documents or projects	Neniuj lastatempaj dokumentoj aŭ projektoj
+Saved Sessions	Konservitaj Seancoj
+No saved sessions	Neniuj konservitaj seancoj
+Visit homepage	Viziti hejmpaĝon
+Get involved	Implikiĝi
+Read handbook	Legi manlibron
+Show the welcome page for new windows	Montri bonvenpaĝon por nova fenestro
+Untitled	Sentitola
+Line	Linio
+Column	Kolumno
+Modified	Ŝanĝita
+Terminal	Terminalo
+Clear	Forviŝi
+Stop	Halti
+Search text	Trovenda teksto
+Replacement text	Teksto por anstataŭigi
+Unknown command: :{}	Ne ekzistas komando: ":{}"
+The document "{}" has been modified. Do you want to save your changes or discard them?	La dokumento "{}" estas modifita. Ĉu vi volas konservi viajn ŝanĝojn aŭ forĵeti ilin?
+Close Document	Fermi dokumenton
+Discard	Forĵeti
+Cancel	Nuligi
+New Window	Nova Fenestro
+Open With	Malfermi per
+Reload All	Reŝargi Ĉion
+Close Other	Fermi Alian
+Close Orphaned	Fermi Orfigitajn
+Close Window	Fermi Fenestron
+File Actions	Dosieraj Agoj
+Split View	Dividita Perspektivo
+Sidebar Buttons	Flankmenuaj Butonoj
+Focus Toolview	Fokusi Ilovidigon
+Go to Previous Location	Iri al Antaŭa Loko
+Go to Next Location	Iri al Sekva Loko
+Recent Sessions	Lastatempaj Seancoj
+All Sessions	Ĉiuj Seancoj
+Save Session	Konservi seancon
+Diagnostics View	Diagnoza Perspektivo
+Window Color Scheme	Fenestra Kolorskemo
+Show Tabs	Montri Langetojn
+Show Path in Titlebar	Montri Vojon en Titolbreto
+Show Navigation Bar	Montri Navigadobreton
+Rename...	Alinomi...
+Delete	Forigi
+Compare	Kompari
+Copy Location	Kopii Lokon
+Copy Filename	Kopii Dosiernomon
+Open Containing Folder	Malfermi Enhavan Dosierujon
+Properties	Trajtoj
+Previous Split View	Antaŭa Split View
+Next Split View	Sekva Split View
+Left Split View	Maldekstren Dividi Vidigon
+Right Split View	Dekstren Dividi Vidigon
+Upward Split View	Supren Dividi Vidigon
+Downward Split View	Malsupren Dividi Vidigon
+Move Document to New Vertical Split	Movu Dokumenton al Nova Vertikala Divido
+Move Document to New Horizontal Split	Movi Dokumenton al Nova Horizontala Divido
+Toggle Orientation	Baskuligi Orientiĝon
+Close Inactive Views	Fermi Neaktivajn Vidojn
+Hide Inactive Views	Kaŝi Neaktivajn Vidojn
+Toggle Scroll Synchronization	Baskuligi Ruluman Sinkronigon
+Move Splitter Left	Movi Disigilon Maldekstren
+Move Splitter Right	Movi Disigilon Dekstren
+Move Splitter Up	Movi Disigilon Supren
+Move Splitter Down	Movi Disigilon Malsupren
+Show Sidebars	Montri flankbretojn
+Hide All Tool Views	Kaŝi Ĉiujn Ilovidigojn
+Show {}	Montri {}
+Show {} Button	Montri {} Butonon
+Focus {}	Fokusi {}
+Main Toolbar	Ĉefa Ilobreto
+Hamburger Menu Toolbar	Hamburger-Menua Ilobreto
+Quick Fix	Rapida Riparo
+Next Item	Sekva ero
+Previous Item	Antaŭa ero
+Clear Diagnostics Filter	Vakigi Diagnozan Filtrilon
+Show Hover Info	Montri Ŝveb-Informojn
+All	Ĉio
+Errors	Eraroj
+Warnings	Avertoj
+Filter...	Filtrilo...
+Other Application...	Alia Apliko...
+Save As with Encoding...	Konservi Kiel kun Kodado...
+Save Copy As...	Konservi Kopion Kiel...
+Print/Export	Presi/Eksporti
+Copy as HTML	Kopii kiel HTML
+Copy File Location	Kopii Dosieran Lokon
+Paste From File	Alglui El Dosiero
+Swap with Clipboard Contents	Interŝanĝi kun Tondujo Enhavo
+Clipboard History Paste	Tonduj-Historia Algluo
+Input Modes	Enigo-Reĝimoj
+Overwrite Mode	Anstataŭiga reĝimo
+Read Only Mode	Nur-Lega Reĝimo
+Find Variants	Trovi Variaĵojn
+Block Selection Mode	Bloka Elektomaniero
+Toggle Comment	Ŝaltigi Komenton
+Join Lines	Kunigi liniojn
+Capitalization	Majuskligo
+Clean Indentation	Purigi Deŝovon
+Convert Indentation to Spaces	Konverti Deŝovon al Spacetoj
+Convert Indentation to Tabs	Konverti Deŝovon al Taboj
+Format Indentation	Formatigi Deŝovon
+Align On...	Vicigi Al...
+Apply Word Wrap	Apliki Vortfaldadon
+Add Caret above Cursor	Aldoni Caret super Kursoro
+Add Caret below Cursor	Aldoni Caret sub Kursoro
+Add Cursors to Line Ends	Aldoni Kursorojn al Liniaj Finoj
+Find and Select Next Occurrence	Trovi kaj Elekti Sekvan Okazon
+Find and Select All Occurrences	Trovi kaj Elekti Ĉiujn Okazojn
+Reset Font Size	Restarigi tiparograndon
+Word Wrap	Vortvolvado
+Borders	Randoj
+Code Folding	Kodfaldado
+Auto Reload Document	Aŭtomate Reŝargi Dokumenton
+Show Non-Printable Spaces	Montri Ne-Preseblajn Spacojn
+Force RTL Direction	Devigi Dekstra-al-Maldekstra Direkto
+Go to Previous Editing Location	Iri al Antaŭa Redakta Loko
+Go to Next Editing Location	Iri al Sekva Redakta Loko
+Go to Previous Modified Line	Iri al Antaŭa Modifita Linio
+Go to Next Modified Line	Iri al Sekva Modifita Linio
+Go to Matching Bracket	Iri al Kongrua Krampo
+Select to Matching Bracket	Selekti ĝis koresponda krampo
+Mode	Reĝimo
+Highlighting	Emfazado
+Indentation	Deŝoviĝo
+Encoding	Kodoprezento
+Add Byte Order Mark (BOM)	Aldoni Bajtan Ordomarkon (BOM)
+End of Line	Linifino
+Scripts	Skriptoj
+Switch to Command Line	Ŝalti al Komandlinio
+Invoke Code Completion	Aktivigi kod-kompletigon
+Word Completion	Vortkompletigo
+Spelling	Literumo
+Text to Speech	Teksto al Parolo
+Editor Color Theme	Redaktila Koloretoso
+Export as HTML...	Eksporti kiel HTML...
+Switch to Next Input Mode	Ŝalti al Sekva Eniga Reĝimo
+Normal	Normala
+Find Selected	Trovi elektitan
+Find Selected Backwards	Trovi elektitan retroire
+Uppercase	Majuskla
+Lowercase	Minuskla
+Capitalize	Majuskligi
+Dynamic Word Wrap Indicators	Indikiloj pri dinamika linifaldo
+Static Word Wrap	Statika Linifaldo
+Show Static Word Wrap Marker	Montri Statikan Linifaldan Indikilon
+Show Icon Border	Montri Piktogramrandon
+Show Line Numbers	Montri Lininombrojn
+Show Scrollbar Marks	Montri Rulumskalajn Indikilojn
+Show Folding Markers	Montri Kodfaldajn Markilojn
+Toggle Current Node	Baskuligi Nunan Nodon
+Toggle Contained Nodes	Baskuligi Enhavitajn Nodojn
+Fold Toplevel Nodes	Faldi Supran Nivelajn Nodojn
+Unfold Toplevel Nodes	Malfaldi Supran Nivelajn Nodojn
+Clear All Bookmarks	Forigi Ĉiujn Legosignojn
+Mode:	Reĝimo:
+Plain text	Simpla teksto
+Whole words	Kompletaj vortoj
+Escape sequences	Eskapsekvencoj
+Find All	Trovi Ĉion
+Full Screen Mode	Tutekrana maniero
+Application Style	Aplikaĵa Stilo
+Show Menubar	Montri menuobreton
+Configure Language...	Agordi Lingvon...
+Configure Keyboard Shortcuts...	Agordi Fulmoklavojn...
+Configure Toolbars...	Agordi Ilobretojn...
+Configure {}...	Agordi {}...
+{} Handbook	Manlibro de {}
+What's This?	Kio estas tio?
+Report Bug...	Raporti Cimon...
+Donate	Donaci
+About {}	Pri {}
+About KDE	Pri KDE
+Print...	Presi...
+Print Preview	Pres-Antaŭrigardo
+Default	Defaŭlta
+Toolbars Shown	Ilobretoj Montritaj
+Find Action...	Trovi Agon...
+Find in Files	Trovi en Dosieroj
+Find in Files Variants	Trovi en Dosieroj Variantoj
+Go to Next Match	Iri al Sekva Kongruo
+Go to Previous Match	Iri al Antaŭa Kongruo
+Find in Files (in a New Tab)	Trovi en Dosieroj (en Nova Langeto)
+Cut Matching Lines	Tranĉi Kongruajn Liniojn
+Copy Matching Lines	Kopii Kongruajn Liniojn
+Next	Sekva
+Replace Checked	Anstataŭigi Markitan
+In Open Files	En Malfermaj Dosieroj
+In Current File	En Nuna Dosiero
+In Folder	En Dosierujo
+Activate Previous Project	Aktivigi Antaŭan Projekton
+Activate Next Project	Aktivigu Sekvan Projekton
+Close Project	Fermi Projekton
+Close All Projects	Fermi Ĉiujn Projektojn
+Close Orphaned Projects	Fermi Orfigitajn Projektojn
+Project TODOs	Projekto TODOs
+Commit	Enmeti
+Staged	Enscenigita
+Untracked	Nespurita
+Go to Definition	Iri al Difino
+Go to Declaration	Iri al Deklaro
+Go to Type Definition	Iri al Tip-Difino
+Find Implementations	Trovi Efektivigojn
+Highlight	Emfazi
+Symbol Info	Simbol-Informo
+Search and Go to Symbol	Serĉi kaj Iri al Simbolo
+Format	Formato
+Expand Selection	Vastigi Elekton
+Shrink Selection	Ŝrumpi Elekton
+Close All Dynamic Reference Tabs	Fermi Ĉiujn Langetojn de Dinamikaj Referencoj
+Restart LSP Server	Rekomenci LSP-Servilon
+Restart All LSP Servers	Rekomenci Ĉiujn LSP-Servilojnn
+More options	Pliaj elektebloj
+Symbols	Simboloj
+Previous Document	Antaŭa Dokumento
+Next Document	Sekva Dokumento
+Show Active Document	Montri Aktivan Dokumenton
+Show Terminal Panel	Montri Terminalan Panelon
+Focus Terminal Panel	Fokusi Terminalan Panelon
+Split Terminal Vertically	Dividi Terminalon Vertikale
+Split Terminal Horizontally	Dividi Terminalon Horizontale
+New Terminal Tab	Nova Terminala Langeto
+Pipe to Terminal	Transmeti al terminalo
+Synchronize Terminal with Current Document	Sinkronigi terminalon per aktuala dokumento
+Run Current Document	Ruli Aktualan Dokumento
+Filter Through Command...	Filtri tra Komando...
+External Tools	Eksteraj Iloj
+Last Used Views	Laste Uzitaj Perspektivoj
+Breeze Classic	Breeze Classic
+Breeze Dark	Breeze Dark
+Breeze Light	Breeze Light

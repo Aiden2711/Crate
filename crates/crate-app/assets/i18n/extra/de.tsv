@@ -1,0 +1,49 @@
+Start LSP Server	LSP-Server starten
+Stop LSP Server	LSP-Server anhalten
+Load Plugins from ./plugins	Module aus ./plugins laden
+Breeze Dark Color Scheme	Farbschema „Breeze Dunkel“
+No diagnostics	Keine Diagnosemeldungen
+No symbols	Keine Symbole
+No changes	Keine Änderungen
+Not a Git repository	Kein Git-Repository
+No .kateproject in this folder	Keine .kateproject-Datei in diesem Ordner
+File name, or :line	Dateiname oder :Zeile
+Run a shell command	Shell-Befehl ausführen
+Regex error: {}	Fehler im regulären Ausdruck: {}
+Could not save settings: {}	Einstellungen konnten nicht gespeichert werden: {}
+Save failed: {}	Speichern fehlgeschlagen: {}
+Saved {}	Gespeichert: {}
+Opened {}	Geöffnet: {}
+Open failed: {}	Öffnen fehlgeschlagen: {}
+Copied {} chars	Kopierte Zeichen: {}
+Line {}	Zeile {}
+LSP connected: {}	LSP verbunden: {}
+LSP diagnostics: {}	LSP-Meldungen: {}
+LSP exited: {}	LSP beendet: {}
+New document	Neues Dokument
+Saved {} file(s)	Gespeicherte Dateien: {}
+Saved {} file(s). Not saved: {}	Gespeicherte Dateien: {}. Nicht gespeichert: {}
+{}: no file name yet, use Save As	{}: noch kein Dateiname, bitte „Speichern unter“ verwenden
+{} document(s) with unsaved changes were kept open	Wegen ungespeicherter Änderungen geöffnete Dokumente: {}
+Saved session {}	Sitzung gespeichert: {}
+Session save failed: {}	Sitzung konnte nicht gespeichert werden: {}
+Could not open {}: {}	{} konnte nicht geöffnet werden: {}
+Replaced {} occurrence(s)	Vorgenommene Ersetzungen: {}
+Replace error: {}	Fehler beim Ersetzen: {}
+Found {} match(es)	Gefundene Treffer: {}
+Search error: {}	Fehler bei der Suche: {}
+Bookmark added at line {}	Lesezeichen in Zeile {} hinzugefügt
+Bookmark removed at line {}	Lesezeichen in Zeile {} entfernt
+Vi Mode ON (NORMAL)	Vi-Modus aktiviert (NORMAL)
+Vi Mode OFF	Vi-Modus deaktiviert
+Plugin {}: {}	Modul {}: {}
+enabled	aktiviert
+disabled	deaktiviert
+Loaded {} external plugin(s) from {}	Externe Module geladen: {} (aus {})
+Loaded {}; {} error(s): {}	Geladen: {}; Fehler: {}: {}
+LSP stopped	LSP angehalten
+Starting {}...	{} wird gestartet ...
+No default LSP configured for {}	Für {} ist kein LSP-Server eingerichtet
+Stopped running shell command	Befehl abgebrochen
+Loaded session ({} file(s))	Sitzung geladen (Dateien: {})
+Session load failed: {}	Sitzung konnte nicht geladen werden: {}

@@ -1,0 +1,54 @@
+Projects	திட்டப்பணிகள்
+LSP Client	LSP கிளையன்ட்
+Symbol Outline	குறியீட்டுச் சுருக்கம்
+Toggle Bookmark	புத்தகக்குறியை இடு/நீக்கு
+Start LSP Server	LSP சேவையகத்தைத் தொடங்கு
+Stop LSP Server	LSP சேவையகத்தை நிறுத்து
+Load Plugins from ./plugins	./plugins இலிருந்து செருகுநிரல்களை ஏற்று
+Breeze Dark Color Scheme	பிரீஸ் இருள் நிறத் திட்டம்
+Crate - Advanced Text Editor	Crate - மேம்பட்ட உரைத் திருத்தி
+No diagnostics	பிழைநீக்கச் செய்திகள் இல்லை
+No symbols	குறியீடுகள் இல்லை
+No changes	மாற்றங்கள் இல்லை
+Not a Git repository	இது Git களஞ்சியம் அல்ல
+No .kateproject in this folder	இந்த அடைவில் .kateproject இல்லை
+File name, or :line	கோப்பின் பெயர், அல்லது :வரி
+Run a shell command	ஷெல் கட்டளையை இயக்கு
+Regex error: {}	சுருங்குறித் தொடர் பிழை: {}
+Could not save settings: {}	அமைப்புகளைச் சேமிக்க முடியவில்லை: {}
+Save failed: {}	சேமிப்பு தோல்வி: {}
+Saved {}	சேமிக்கப்பட்டது: {}
+Opened {}	திறக்கப்பட்டது: {}
+Open failed: {}	திறக்க முடியவில்லை: {}
+Copied {} chars	நகலெடுத்த எழுத்துகள்: {}
+Line {}	வரி {}
+LSP connected: {}	LSP இணைக்கப்பட்டது: {}
+LSP diagnostics: {}	LSP பிழைநீக்க விவரங்கள்: {}
+LSP exited: {}	LSP வெளியேறியது: {}
+New document	புதிய ஆவணம்
+Saved {} file(s)	சேமித்த கோப்புகள்: {}
+Saved {} file(s). Not saved: {}	சேமித்த கோப்புகள்: {}. சேமிக்காதவை: {}
+{}: no file name yet, use Save As	{}: இன்னும் கோப்புப் பெயர் இல்லை, “இப்படி சேமி” என்பதைப் பயன்படுத்தவும்
+{} document(s) with unsaved changes were kept open	சேமிக்காத மாற்றங்களால் திறந்தே உள்ள ஆவணங்கள்: {}
+Saved session {}	அமர்வு சேமிக்கப்பட்டது: {}
+Session save failed: {}	அமர்வைச் சேமிக்க முடியவில்லை: {}
+Could not open {}: {}	{} ஐத் திறக்க முடியவில்லை: {}
+Replaced {} occurrence(s)	செய்த மாற்றீடுகள்: {}
+Replace error: {}	மாற்றுவதில் பிழை: {}
+Found {} match(es)	கண்ட பொருத்தங்கள்: {}
+Search error: {}	தேடல் பிழை: {}
+Bookmark added at line {}	வரி {} இல் புத்தகக்குறி சேர்க்கப்பட்டது
+Bookmark removed at line {}	வரி {} இலிருந்து புத்தகக்குறி நீக்கப்பட்டது
+Vi Mode ON (NORMAL)	Vi முறை இயக்கத்தில் (இயல்பு)
+Vi Mode OFF	Vi முறை அணைக்கப்பட்டது
+Plugin {}: {}	செருகுநிரல் {}: {}
+enabled	இயக்கப்பட்டது
+disabled	முடக்கப்பட்டது
+Loaded {} external plugin(s) from {}	ஏற்றிய வெளிச் செருகுநிரல்கள்: {} ({} இலிருந்து)
+Loaded {}; {} error(s): {}	ஏற்றியவை: {}; பிழைகள்: {}: {}
+LSP stopped	LSP நிறுத்தப்பட்டது
+Starting {}...	{} தொடங்குகிறது...
+No default LSP configured for {}	{} க்கு LSP சேவையகம் அமைக்கப்படவில்லை
+Stopped running shell command	கட்டளை நிறுத்தப்பட்டது
+Loaded session ({} file(s))	அமர்வு ஏற்றப்பட்டது (கோப்புகள்: {})
+Session load failed: {}	அமர்வை ஏற்ற முடியவில்லை: {}

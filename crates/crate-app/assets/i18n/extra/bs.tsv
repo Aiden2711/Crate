@@ -1,0 +1,79 @@
+Selection	Odabir
+LSP Client	LSP klijent
+Save All	Sačuvaj sve
+Match case	Razlikuj velika i mala slova
+Search in Files	Traži u datotekama
+Project	Projekt
+Symbol Outline	Pregled simbola
+Output	Izlaz
+Diagnostics	Dijagnostika
+Go to Line...	Idi na red...
+Previous Tab	Prethodna kartica
+Next Tab	Sljedeća kartica
+Toggle Bookmark	Postavi/ukloni knjižnu oznaku
+Open Folder...	Otvori mapu...
+Start LSP Server	Pokreni LSP poslužitelj
+Stop LSP Server	Zaustavi LSP poslužitelj
+Load Plugins from ./plugins	Učitaj priključke iz ./plugins
+Breeze Dark Color Scheme	Tamna shema boja Breeze
+Welcome Page	Stranica dobrodošlice
+Welcome	Dobro došli
+Welcome to Crate	Dobro došli u Crate
+New File	Nova datoteka
+Recent Documents and Projects	Nedavni dokumenti i projekti
+No recent documents or projects	Nema nedavnih dokumenata ni projekata
+Saved Sessions	Sačuvane sesije
+No saved sessions	Nema sačuvanih sesija
+Visit homepage	Posjeti početnu stranicu
+Get involved	Uključite se
+Read handbook	Pročitaj priručnik
+Show the welcome page for new windows	Prikaži stranicu dobrodošlice u novim prozorima
+Column	Stupac
+No diagnostics	Nema dijagnostičkih poruka
+No symbols	Nema simbola
+No changes	Nema promjena
+Not a Git repository	Nije Git repozitorij
+No .kateproject in this folder	U ovoj mapi nema .kateproject
+File name, or :line	Naziv datoteke ili :red
+Run a shell command	Izvrši naredbu ljuske
+Regex error: {}	Greška u regularnom izrazu: {}
+Could not save settings: {}	Nije moguće sačuvati postavke: {}
+Save failed: {}	Čuvanje nije uspjelo: {}
+Saved {}	Sačuvano: {}
+Opened {}	Otvoreno: {}
+Open failed: {}	Otvaranje nije uspjelo: {}
+Copied {} chars	Kopirani znakovi: {}
+Line {}	Red {}
+Unknown command: :{}	Nema takve naredbe: ":{}"
+LSP connected: {}	LSP povezan: {}
+LSP diagnostics: {}	LSP dijagnostika: {}
+LSP exited: {}	LSP je završio: {}
+New document	Novi dokument
+Saved {} file(s)	Sačuvane datoteke: {}
+Saved {} file(s). Not saved: {}	Sačuvane datoteke: {}. Nesačuvane: {}
+{}: no file name yet, use Save As	{}: datoteka još nema naziv, upotrijebite „Sačuvaj kao”
+{} document(s) with unsaved changes were kept open	Dokumenti s nesačuvanim promjenama koji su ostali otvoreni: {}
+Saved session {}	Sesija sačuvana: {}
+Session save failed: {}	Čuvanje sesije nije uspjelo: {}
+Could not open {}: {}	Nije moguće otvoriti {}: {}
+Replaced {} occurrence(s)	Izvršene zamjene: {}
+Replace error: {}	Greška pri zamjeni: {}
+Found {} match(es)	Pronađena podudaranja: {}
+Search error: {}	Greška pri pretraživanju: {}
+Bookmark added at line {}	Knjižna oznaka dodana u redu {}
+Bookmark removed at line {}	Knjižna oznaka uklonjena iz reda {}
+Vi Mode ON (NORMAL)	Vi način rada uključen (NORMALNI)
+Vi Mode OFF	Vi način rada isključen
+Plugin {}: {}	Priključak {}: {}
+enabled	omogućen
+disabled	onemogućen
+Loaded {} external plugin(s) from {}	Učitani vanjski priključci: {} (iz {})
+Loaded {}; {} error(s): {}	Učitano: {}; greške: {}: {}
+LSP stopped	LSP zaustavljen
+Starting {}...	Pokretanje {}...
+No default LSP configured for {}	Za {} nije postavljen LSP poslužitelj
+Stopped running shell command	Naredba zaustavljena
+Loaded session ({} file(s))	Sesija učitana (datoteke: {})
+Session load failed: {}	Učitavanje sesije nije uspjelo: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	Dokument „{}” je izmijenjen. Želite li sačuvati promjene ili ih odbaciti?
+Cancel	Odustani

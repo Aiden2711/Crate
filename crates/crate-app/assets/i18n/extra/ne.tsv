@@ -1,0 +1,90 @@
+Selection	चयन
+Projects	परियोजना
+LSP Client	LSP क्लाइन्ट
+Clear List	सूची खाली गर्नुहोस्
+Save All	सबै बचत गर्नुहोस्
+Replace All	सबै बदल्नुहोस्
+Match case	ठूलो/सानो अक्षर मिलाउनुहोस्
+Search in Files	फाइलहरूमा खोज्नुहोस्
+Project	परियोजना
+Symbol Outline	प्रतीक रूपरेखा
+Output	परिणाम
+Diagnostics	निदान
+Search	खोज्नुहोस्
+Go to Line...	लाइनमा जानुहोस्...
+Previous Tab	अघिल्लो ट्याब
+Next Tab	अर्को ट्याब
+Toggle Bookmark	पुस्तकचिनो राख्नुहोस्/हटाउनुहोस्
+Open Folder...	फोल्डर खोल्नुहोस्...
+Start LSP Server	LSP सर्भर सुरु गर्नुहोस्
+Stop LSP Server	LSP सर्भर रोक्नुहोस्
+Save Session As...	सत्र यस रूपमा बचत गर्नुहोस्...
+Vi Input Mode	Vi इनपुट मोड
+Load Plugins from ./plugins	./plugins बाट प्लगइन लोड गर्नुहोस्
+Breeze Dark Color Scheme	ब्रीज गाढा रङ योजना
+Show Scrollbar Mini-Map	स्क्रोलबार लघु-नक्सा देखाउनुहोस्
+Welcome Page	स्वागत पृष्ठ
+Welcome	स्वागत छ
+Welcome to Crate	Crate मा स्वागत छ
+Crate - Advanced Text Editor	Crate - उन्नत पाठ सम्पादक
+New File	नयाँ फाइल
+Recent Documents and Projects	हालका कागजात र परियोजना
+No recent documents or projects	हालका कुनै कागजात वा परियोजना छैनन्
+Saved Sessions	बचत गरिएका सत्र
+No saved sessions	कुनै बचत गरिएको सत्र छैन
+Visit homepage	मुख्य पृष्ठ हेर्नुहोस्
+Get involved	सहभागी हुनुहोस्
+Read handbook	पुस्तिका पढ्नुहोस्
+Show the welcome page for new windows	नयाँ सञ्झ्यालमा स्वागत पृष्ठ देखाउनुहोस्
+Line	लाइन
+Column	स्तम्भ
+Stop	रोक्नुहोस्
+No diagnostics	कुनै निदान सन्देश छैन
+No symbols	कुनै प्रतीक छैन
+No changes	कुनै परिवर्तन छैन
+Not a Git repository	यो Git भण्डार होइन
+No .kateproject in this folder	यस फोल्डरमा .kateproject छैन
+File name, or :line	फाइलको नाम, वा :लाइन
+Run a shell command	शेल आदेश चलाउनुहोस्
+Regex error: {}	रेगुलर एक्सप्रेसन त्रुटि: {}
+Could not save settings: {}	सेटिङ बचत गर्न सकिएन: {}
+Save failed: {}	बचत असफल: {}
+Saved {}	बचत गरियो: {}
+Opened {}	खोलियो: {}
+Open failed: {}	खोल्न असफल: {}
+Copied {} chars	प्रतिलिपि गरिएका अक्षर: {}
+Line {}	लाइन {}
+LSP connected: {}	LSP जडान भयो: {}
+LSP diagnostics: {}	LSP निदान: {}
+LSP exited: {}	LSP बन्द भयो: {}
+New document	नयाँ कागजात
+Saved {} file(s)	बचत गरिएका फाइल: {}
+Saved {} file(s). Not saved: {}	बचत गरिएका फाइल: {}. बचत नभएका: {}
+{}: no file name yet, use Save As	{}: अझै फाइलको नाम छैन, “यस रूपमा बचत” प्रयोग गर्नुहोस्
+{} document(s) with unsaved changes were kept open	बचत नगरिएका परिवर्तनका कारण खुला राखिएका कागजात: {}
+Saved session {}	सत्र बचत भयो: {}
+Session save failed: {}	सत्र बचत असफल: {}
+Could not open {}: {}	{} खोल्न सकिएन: {}
+Replaced {} occurrence(s)	गरिएका प्रतिस्थापन: {}
+Replace error: {}	प्रतिस्थापन त्रुटि: {}
+Found {} match(es)	भेटिएका मिलान: {}
+Search error: {}	खोजी त्रुटि: {}
+Bookmark added at line {}	लाइन {} मा पुस्तकचिनो थपियो
+Bookmark removed at line {}	लाइन {} बाट पुस्तकचिनो हटाइयो
+Vi Mode ON (NORMAL)	Vi मोड खुला (सामान्य)
+Vi Mode OFF	Vi मोड बन्द
+Plugin {}: {}	प्लगइन {}: {}
+enabled	सक्षम
+disabled	अक्षम
+Loaded {} external plugin(s) from {}	लोड गरिएका बाह्य प्लगइन: {} ({} बाट)
+Loaded {}; {} error(s): {}	लोड गरिएका: {}; त्रुटि: {}: {}
+LSP stopped	LSP रोकियो
+Starting {}...	{} सुरु हुँदै...
+No default LSP configured for {}	{} का लागि कुनै LSP सर्भर कन्फिगर गरिएको छैन
+Stopped running shell command	आदेश रोकियो
+Loaded session ({} file(s))	सत्र लोड भयो (फाइल: {})
+Session load failed: {}	सत्र लोड असफल: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	कागजात “{}” परिमार्जन गरिएको छ। परिवर्तन बचत गर्ने कि त्याग्ने?
+Discard	त्याग्नुहोस्
+Cancel	रद्द गर्नुहोस्
+Terminal	टर्मिनल

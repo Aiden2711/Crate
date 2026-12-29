@@ -1,0 +1,50 @@
+Toggle Bookmark	Přepnout záložku
+Start LSP Server	Spustit server LSP
+Stop LSP Server	Zastavit server LSP
+Load Plugins from ./plugins	Načíst moduly z ./plugins
+Breeze Dark Color Scheme	Tmavé barevné schéma Breeze
+No diagnostics	Žádná diagnostika
+No symbols	Žádné symboly
+No changes	Žádné změny
+Not a Git repository	Toto není repozitář Git
+No .kateproject in this folder	V této složce není soubor .kateproject
+File name, or :line	Název souboru nebo :řádek
+Run a shell command	Spustit příkaz shellu
+Regex error: {}	Chyba regulárního výrazu: {}
+Could not save settings: {}	Nastavení nelze uložit: {}
+Save failed: {}	Uložení se nezdařilo: {}
+Saved {}	Uloženo: {}
+Opened {}	Otevřeno: {}
+Open failed: {}	Otevření se nezdařilo: {}
+Copied {} chars	Zkopírované znaky: {}
+Line {}	Řádek {}
+LSP connected: {}	LSP připojen: {}
+LSP diagnostics: {}	Diagnostika LSP: {}
+LSP exited: {}	LSP skončil: {}
+New document	Nový dokument
+Saved {} file(s)	Uložené soubory: {}
+Saved {} file(s). Not saved: {}	Uložené soubory: {}. Neuložené: {}
+{}: no file name yet, use Save As	{}: soubor zatím nemá název, použijte „Uložit jako“
+{} document(s) with unsaved changes were kept open	Ponechané otevřené dokumenty s neuloženými změnami: {}
+Saved session {}	Sezení uloženo: {}
+Session save failed: {}	Sezení se nepodařilo uložit: {}
+Could not open {}: {}	Nelze otevřít {}: {}
+Replaced {} occurrence(s)	Provedená nahrazení: {}
+Replace error: {}	Chyba při nahrazování: {}
+Found {} match(es)	Nalezené shody: {}
+Search error: {}	Chyba při hledání: {}
+Bookmark added at line {}	Záložka přidána na řádek {}
+Bookmark removed at line {}	Záložka odebrána z řádku {}
+Vi Mode ON (NORMAL)	Režim Vi zapnut (NORMÁLNÍ)
+Vi Mode OFF	Režim Vi vypnut
+Plugin {}: {}	Modul {}: {}
+enabled	povolen
+disabled	zakázán
+Loaded {} external plugin(s) from {}	Načtené externí moduly: {} (z {})
+Loaded {}; {} error(s): {}	Načteno: {}; chyby: {}: {}
+LSP stopped	LSP zastaven
+Starting {}...	Spouští se {}...
+No default LSP configured for {}	Pro {} není nastaven žádný server LSP
+Stopped running shell command	Příkaz zastaven
+Loaded session ({} file(s))	Sezení načteno (soubory: {})
+Session load failed: {}	Sezení se nepodařilo načíst: {}

@@ -1,0 +1,53 @@
+LSP Client	LSP クライアント
+Symbol Outline	シンボルの概要
+Toggle Bookmark	ブックマークを切り替え
+Start LSP Server	LSP サーバーを起動
+Stop LSP Server	LSP サーバーを停止
+Load Plugins from ./plugins	./plugins からプラグインを読み込む
+Breeze Dark Color Scheme	Breeze ダーク配色
+Show Scrollbar Mini-Map	スクロールバーのミニマップを表示
+No diagnostics	診断はありません
+No symbols	シンボルはありません
+No changes	変更はありません
+Not a Git repository	Git リポジトリではありません
+No .kateproject in this folder	このフォルダに .kateproject はありません
+File name, or :line	ファイル名、または :行番号
+Run a shell command	シェルコマンドを実行
+Regex error: {}	正規表現のエラー: {}
+Could not save settings: {}	設定を保存できませんでした: {}
+Save failed: {}	保存に失敗しました: {}
+Saved {}	保存しました: {}
+Opened {}	開きました: {}
+Open failed: {}	開けませんでした: {}
+Copied {} chars	コピーした文字数: {}
+Line {}	{} 行目
+LSP connected: {}	LSP に接続しました: {}
+LSP diagnostics: {}	LSP の診断: {}
+LSP exited: {}	LSP が終了しました: {}
+New document	新しいドキュメント
+Saved {} file(s)	保存したファイル数: {}
+Saved {} file(s). Not saved: {}	保存したファイル数: {}。未保存: {}
+{}: no file name yet, use Save As	{}: ファイル名がありません。「名前を付けて保存」を使ってください
+{} document(s) with unsaved changes were kept open	未保存の変更があるため開いたままのドキュメント数: {}
+Saved session {}	セッションを保存しました: {}
+Session save failed: {}	セッションの保存に失敗しました: {}
+Could not open {}: {}	{} を開けませんでした: {}
+Replaced {} occurrence(s)	置換した件数: {}
+Replace error: {}	置換のエラー: {}
+Found {} match(es)	見つかった件数: {}
+Search error: {}	検索のエラー: {}
+Bookmark added at line {}	{} 行目にブックマークを追加しました
+Bookmark removed at line {}	{} 行目のブックマークを削除しました
+Vi Mode ON (NORMAL)	Vi モード オン (ノーマル)
+Vi Mode OFF	Vi モード オフ
+Plugin {}: {}	プラグイン {}: {}
+enabled	有効
+disabled	無効
+Loaded {} external plugin(s) from {}	読み込んだ外部プラグイン数: {} (場所: {})
+Loaded {}; {} error(s): {}	読み込み数: {}、エラー数: {}: {}
+LSP stopped	LSP を停止しました
+Starting {}...	{} を起動しています...
+No default LSP configured for {}	{} 用の LSP サーバーは設定されていません
+Stopped running shell command	コマンドを停止しました
+Loaded session ({} file(s))	セッションを読み込みました (ファイル数: {})
+Session load failed: {}	セッションの読み込みに失敗しました: {}

@@ -1,0 +1,49 @@
+Start LSP Server	Запустити сервер LSP
+Stop LSP Server	Зупинити сервер LSP
+Load Plugins from ./plugins	Завантажити додатки з ./plugins
+Breeze Dark Color Scheme	Темна схема кольорів Breeze
+No diagnostics	Немає діагностичних повідомлень
+No symbols	Немає символів
+No changes	Немає змін
+Not a Git repository	Це не сховище Git
+No .kateproject in this folder	У цій теці немає файла .kateproject
+File name, or :line	Назва файла або :рядок
+Run a shell command	Виконати команду оболонки
+Regex error: {}	Помилка формального виразу: {}
+Could not save settings: {}	Не вдалося зберегти налаштування: {}
+Save failed: {}	Не вдалося зберегти: {}
+Saved {}	Збережено: {}
+Opened {}	Відкрито: {}
+Open failed: {}	Не вдалося відкрити: {}
+Copied {} chars	Скопійовано символів: {}
+Line {}	Рядок {}
+LSP connected: {}	LSP з’єднано: {}
+LSP diagnostics: {}	Діагностика LSP: {}
+LSP exited: {}	LSP завершив роботу: {}
+New document	Новий документ
+Saved {} file(s)	Збережено файлів: {}
+Saved {} file(s). Not saved: {}	Збережено файлів: {}. Не збережено: {}
+{}: no file name yet, use Save As	{}: ще немає назви файла, скористайтеся «Зберегти як»
+{} document(s) with unsaved changes were kept open	Залишено відкритими документи з незбереженими змінами: {}
+Saved session {}	Сеанс збережено: {}
+Session save failed: {}	Не вдалося зберегти сеанс: {}
+Could not open {}: {}	Не вдалося відкрити {}: {}
+Replaced {} occurrence(s)	Виконано замін: {}
+Replace error: {}	Помилка заміни: {}
+Found {} match(es)	Знайдено збігів: {}
+Search error: {}	Помилка пошуку: {}
+Bookmark added at line {}	Додано закладку в рядку {}
+Bookmark removed at line {}	Вилучено закладку з рядка {}
+Vi Mode ON (NORMAL)	Режим Vi увімкнено (ЗВИЧАЙНИЙ)
+Vi Mode OFF	Режим Vi вимкнено
+Plugin {}: {}	Додаток {}: {}
+enabled	увімкнено
+disabled	вимкнено
+Loaded {} external plugin(s) from {}	Завантажено зовнішніх додатків: {} (з {})
+Loaded {}; {} error(s): {}	Завантажено: {}; помилок: {}: {}
+LSP stopped	LSP зупинено
+Starting {}...	Запуск {}...
+No default LSP configured for {}	Сервер LSP для {} не налаштовано
+Stopped running shell command	Команду зупинено
+Loaded session ({} file(s))	Сеанс завантажено (файлів: {})
+Session load failed: {}	Не вдалося завантажити сеанс: {}

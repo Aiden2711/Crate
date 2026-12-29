@@ -1,0 +1,257 @@
+F&ind:	Caută:
+Search...	Caută...
+File	Fișier
+Edit	Editare
+Selection	Selecție
+View	Vizualizare
+Go	Mergi
+Projects	Proiecte
+LSP Client	Client LSP
+Sessions	Sesiuni
+Tools	Unelte
+Settings	Configurări
+Help	Ajutor
+New	Nou
+Open...	Deschide...
+Open Recent	Deschide recent
+Clear List	Curăță lista
+Save	Salvează
+Save As...	Salvează ca...
+Save All	Salvează tot
+Close	Închide
+Close All	Închide tot
+Quit	Termină
+Undo	Desfă
+Redo	Refă
+Cut	Taie
+Copy	Copiază
+Paste	Lipește
+Select All	Selectează tot
+Deselect	Deselectează
+Find...	Caută...
+Find Next	Caută următor
+Find Previous	Caută precedent
+Replace...	Înlocuiește...
+Replace	Înlocuiește
+Replace All	Înlocuiește tot
+Find:	Caută:
+Replace:	Înlocuiește:
+Match case	Sensibil la registru
+Regular expression	Expresie regulată
+Search in Files	Găsește în fișiere
+Split Vertical	Desparte pe verticală
+Split Horizontal	Desparte pe orizontală
+Close Current View	Închide vizualizarea curentă
+Tool Views	Vizualizări de unelte
+Documents	Documente
+Project	Proiect
+Symbol Outline	Schema simbolurilor
+Output	Rezultat
+Diagnostics	Diagnosticare
+Search	Caută
+Enlarge Font	Mărește fontul
+Shrink Font	Micșorează fontul
+Quick Open	Deschide rapid
+Go to Line...	Mergi la linia...
+Previous Tab	Fila precedentă
+Next Tab	Fila următoare
+Back	Înapoi
+Forward	Înainte
+Bookmarks	Semne de carte
+Open Folder...	Deschide dosar...
+Reload	Reîncarcă
+New Session	Sesiune nouă
+Save Session As...	Salvează sesiunea ca...
+Manage Sessions...	Gestionează sesiunile...
+Vi Input Mode	Regim de intrare VI
+Show Statusbar	Arată bara de stare
+Plugins	Extensii
+Welcome Page	Pagina de întâmpinare
+Welcome	Bun venit
+Welcome to Crate	Bun venit în Crate
+Crate - Advanced Text Editor	Crate - Un editor de text avansat
+New File	Fișier nou
+Open File...	Deschide fișier...
+Recent Documents and Projects	Documente și proiecte recente
+No recent documents or projects	Nu sunt documente sau proiecte recente
+Saved Sessions	Sesiuni salvate
+No saved sessions	Nu sunt sesiuni salvate
+Visit homepage	Vizitați pagina
+Get involved	Implicați-vă
+Read handbook	Citiți manualul
+Show the welcome page for new windows	Arată pagina de întâmpinare pentru ferestre noi
+Untitled	Fără titlu
+Line	Linie
+Column	Coloană
+Modified	Modificat
+Terminal	Terminal
+Clear	Curăță
+Stop	Oprire
+Search text	Text de căutat
+Replacement text	Textul de înlocuire
+Unknown command: :{}	Această comandă nu există: „:{}”
+The document "{}" has been modified. Do you want to save your changes or discard them?	Documentul „{}” a fost modificat. Doriți să salvați sau să aruncați modificările?
+Close Document	Închide documentul
+Discard	Aruncă
+Cancel	Renunță
+New Window	Fereastră nouă
+Open With	Deschide cu
+Reload All	Reîncarcă toate
+Close Other	Închide celelalte
+Close Orphaned	Închide cele orfane
+Close Window	Închide fereastra
+File Actions	Acțiuni fișier
+Split View	Desparte vizualizarea
+Sidebar Buttons	Butoane în bara laterală
+Focus Toolview	Focalizează vizualizarea de unelte
+Windows	Ferestre
+Go to Previous Location	Mergi la locul precedent
+Go to Next Location	Mergi la locul următor
+Recent Sessions	Sesiuni recente
+All Sessions	Toate sesiunile
+Save Session	Salvează sesiunea
+Diagnostics View	Vizualizare diagnostice
+Window Color Scheme	Schema de culori a ferestrei
+Show Tabs	Arată filele
+Show Path in Titlebar	Arată calea în bara de titlu
+Show Navigation Bar	Arată bara de navigare
+Rename...	Redenumește...
+Delete	Șterge
+Compare	Compară
+Copy Location	Copiază amplasarea
+Copy Filename	Copiază denumirea fișierului
+Open Containing Folder	Deschide dosarul conținător
+Properties	Proprietăți
+Previous Split View	Precedenta vizualizare împărțită
+Next Split View	Următoarea vizualizare împărțită
+Move Document to New Vertical Split	Mută documentul într-o despărțire verticală nouă
+Move Document to New Horizontal Split	Mută documentul într-o despărțire orizontală nouă
+Toggle Orientation	Comută orientarea
+Close Inactive Views	Închide vizualizările inactive
+Hide Inactive Views	Ascunde vizualizările inactive
+Toggle Scroll Synchronization	Comută sincronizarea derulării
+Move Splitter Left	Mută separatorul la stânga
+Move Splitter Right	Mută separatorul la dreapta
+Move Splitter Up	Mută separatorul în sus
+Move Splitter Down	Mută separatorul în jos
+Show Sidebars	Arată bare laterale
+Hide All Tool Views	Ascunde toate vizualizările de unelte
+Show {}	Arată „{}”
+Show {} Button	Arată butonul „{}”
+Focus {}	Focalizează „{}”
+Main Toolbar	Bara de unelte principală
+Hamburger Menu Toolbar	Bară de unelte cu meniu hamburgher
+Quick Fix	Corectare rapidă
+Next Item	Elementul următor
+Previous Item	Elementul precedent
+Clear Diagnostics Filter	Curăță filtrul de diagnostice
+Show Hover Info	Arată informații la planare
+All	Toate
+Errors	Erori
+Warnings	Avertismente
+Filter...	Filtrează...
+Other Application...	Altă aplicație...
+Overwrite Mode	Regim suprascriere
+Read Only Mode	Regim „numai citire”
+Find Variants	Găsește variante
+Block Selection Mode	Regim de selecție în bloc
+Toggle Comment	Comută comentariu
+Join Lines	Alătură liniile
+Clean Indentation	Curăță indentarea
+Apply Word Wrap	Aplică limitare cuvânt
+Reset Font Size	Reinițializează dimensiunea fontului
+Word Wrap	Limitare cuvinte
+Borders	Margini
+Code Folding	Îndosariere cod
+Select to Matching Bracket	Selectează până la paranteza pereche
+Mode	Regim
+Highlighting	Evidențiere
+Indentation	Indentare
+Encoding	Codare
+Add Byte Order Mark (BOM)	Adaugă marcaj de ordine a octeților (BOM)
+End of Line	Sfârșit de linie
+Scripts	Scripturi
+Switch to Command Line	Comută la linia de comandă
+Invoke Code Completion	Completare cod
+Word Completion	Completare cuvinte
+Spelling	Ortografie
+Normal	Normal
+Find Selected	Caută selectat
+Find Selected Backwards	Caută selectat înapoi
+Uppercase	Majuscule
+Lowercase	Minuscule
+Capitalize	Capitalizează
+Dynamic Word Wrap Indicators	Indicatori limitare dinamică a cuvântului
+Static Word Wrap	Limitare statică a cuvintelor
+Show Static Word Wrap Marker	Afișează marcaj limitare statică a cuvântului
+Show Icon Border	Afișează marginea pictogramelor
+Show Line Numbers	Afișează numerele de linie
+Show Scrollbar Marks	Afișează marcajele barei de defilare
+Show Folding Markers	Afișează marcajele de îndosariere
+Clear All Bookmarks	Șterge toate semnele de carte
+Mode:	Regim:
+Plain text	Text simplu
+Whole words	Cuvinte întregi
+Escape sequences	Secvențe de eludare
+Find All	Găsește tot
+Full Screen Mode	Regim de ecran complet
+Application Style	Stil aplicație
+Show Menubar	Arată bara de meniu
+Configure Language...	Configurează limba...
+Configure Keyboard Shortcuts...	Configurează scurtături de tastatură...
+Configure Toolbars...	Configurează barele de unelte...
+Configure {}...	Configurează {}...
+{} Handbook	Manualul {}
+What's This?	Ce înseamnă aceasta?
+Report Bug...	Raportează defect...
+Donate	Donează
+About {}	Despre {}
+About KDE	Despre KDE
+Print...	Tipărește...
+Print Preview	Previzualizare tipărire
+Default	Implicit
+Toolbars Shown	Bare de unelte afișate
+Find Action...	Găsește acțiunea...
+Find in Files	Găsește în fișiere
+Go to Next Match	Mergi la potrivirea următoare
+Go to Previous Match	Mergi la potrivirea precedentă
+Find in Files (in a New Tab)	Găsește în fișiere (în filă nouă)
+Cut Matching Lines	Taie rândurile potrivite
+Copy Matching Lines	Copiază rândurile potrivite
+Next	Următoare
+Replace Checked	Înlocuiește cele bifate
+In Open Files	În fișierele deschise
+In Current File	În fișierul actual
+In Folder	În dosar
+Activate Previous Project	Activează proiectul precedent
+Activate Next Project	Activează proiectul următor
+Close Project	Închide proiectul
+Close All Projects	Închide toate proiectele
+Close Orphaned Projects	Închide proiectele orfane
+Commit	Comite
+Untracked	Neurmărit
+Go to Definition	Mergi la definiție
+Go to Declaration	Mergi la declarație
+Go to Type Definition	Mergi la definiția tipului
+Find Implementations	Găsește implementări
+Highlight	Evidențiere
+Symbol Info	Informații despre simbol
+Search and Go to Symbol	Caută și mergi la simbol
+Format	Formatează
+Expand Selection	Extinde selecția
+Shrink Selection	Îngustează selecția
+Close All Dynamic Reference Tabs	Închide toate filele cu referințe dinamice
+Restart LSP Server	Repornește serverul LSP
+Restart All LSP Servers	Repornește toate serverele LSP
+More options	Opțiuni suplimentare
+Symbols	Simboluri
+Previous Document	Documentul precedent
+Next Document	Documentul următor
+Pipe to Terminal	Canalizează spre terminal
+Synchronize Terminal with Current Document	Sincronizează terminalul cu documentul curent
+Filter Through Command...	Filtrează prin comandă...
+External Tools	Unelte externe
+Last Used Views	Ultimele vizualizări utilizate
+Breeze Classic	Briză, clasic
+Breeze Dark	Briză, întunecat
+Breeze Light	Briză, luminos

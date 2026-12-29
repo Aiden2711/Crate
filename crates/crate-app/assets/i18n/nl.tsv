@@ -1,0 +1,318 @@
+F&ind:	Zoeken:
+Search...	Zoeken...
+File	Bestand
+Edit	Bewerken
+Selection	Selectie
+View	Beeld
+Go	Gaan
+Projects	Projecten
+LSP Client	LSP-client
+Sessions	Sessies
+Tools	Hulpmiddelen
+Settings	Instellingen
+Help	Help
+New	Nieuw
+Open...	Openen...
+Open Recent	Recent openen
+Clear List	Lijst wissen
+Save	Opslaan
+Save As...	Opslaan als...
+Save All	Alles opslaan
+Close	Sluiten
+Close All	Alles sluiten
+Quit	Afsluiten
+Undo	Ongedaan maken
+Redo	Opnieuw
+Cut	Knippen
+Copy	Kopiëren
+Paste	Plakken
+Select All	Alles selecteren
+Deselect	Deselecteren
+Find...	Zoeken...
+Find Next	Volgende zoeken
+Find Previous	Vorige zoeken
+Replace...	Vervangen...
+Replace	Vervangen
+Replace All	Alles vervangen
+Find:	Zoeken:
+Replace:	Vervangen:
+Match case	Hoofd- kleine lettergevoelig
+Regular expression	Reguliere expressie
+Search in Files	Zoeken in bestanden
+Split Vertical	Verticaal opsplitsen
+Split Horizontal	Horizontaal opsplitsen
+Close Current View	Huidig deelvenster sluiten
+Tool Views	Gereedschapsweergaven
+Documents	Documenten
+Project	Project
+Symbol Outline	Structuurweergave symbolen
+Output	Uitvoer
+Diagnostics	Diagnostische meldingen
+Search	Zoeken
+Enlarge Font	Lettertekens vergroten
+Shrink Font	Lettertekens verkleinen
+Quick Open	Snel openen
+Go to Line...	Ga naar regel...
+Previous Tab	Vorig tabblad
+Next Tab	Volgend tabblad
+Back	Terug
+Forward	Vooruit
+Bookmarks	Bladwijzers
+Toggle Bookmark	Bladwijzer omschakelen
+Open Folder...	Map openen...
+Reload	Herladen
+New Session	Nieuwe sessie
+Save Session As...	Sessie opslaan als...
+Manage Sessions...	Sessies beheren...
+Vi Input Mode	Vi-invoermethode
+Show Statusbar	Statusbalk tonen
+Show Scrollbar Mini-Map	Schuifbalk van mini-weergave tonen
+Plugins	Plug-ins
+Welcome Page	Welkomstpagina
+Welcome	Welkom
+Welcome to Crate	Welkom bij Crate
+Crate - Advanced Text Editor	Crate - KDE Advanced Text Editor
+New File	Nieuw bestand
+Open File...	Bestand openen...
+Recent Documents and Projects	Recente documenten en projecten
+No recent documents or projects	Geen recente documenten of projecten
+Saved Sessions	Opgeslagen sessies
+No saved sessions	Geen opgeslagen sessies
+Visit homepage	Homepagina bezoeken
+Get involved	Meedoen
+Read handbook	Handboek lezen
+Show the welcome page for new windows	Welkomstpagina voor nieuw venster tonen
+Untitled	Naamloos
+Line	Regel
+Column	Kolom
+Modified	Gewijzigd
+Terminal	Terminal
+Clear	Wissen
+Stop	Stoppen
+Search text	Te zoeken tekst
+Replacement text	Tekst om mee te vervangen
+Unknown command: :{}	Dit commando bestaat niet: ":{}"
+The document "{}" has been modified. Do you want to save your changes or discard them?	Het document '{}' is gewijzigd. Wilt u de wijzigingen opslaan of verwerpen?
+Close Document	Document sluiten
+Discard	Verwerpen
+Cancel	Annuleren
+New Window	Nieuw venster
+Open With	Openen met
+Reload All	Alles herladen
+Close Other	Andere sluiten
+Close Orphaned	Verweesden sluiten
+Close Window	Venster sluiten
+File Actions	Bestandsacties
+Split View	Beeld splitsen
+Sidebar Buttons	Knoppen in de zijbalk
+Focus Toolview	Hulpmiddelweergave heeft focus
+Windows	Vensters
+Go to Previous Location	Ga naar de vorige locatie
+Go to Next Location	Ga naar de volgende locatie
+Recent Sessions	Recente Sessies
+All Sessions	Alle sessies
+Save Session	Sessie opslaan
+Diagnostics View	Weergave van diagnostische meldingen
+Window Color Scheme	Kleurenschema van venster
+Show Tabs	Tabs tonen
+Show Path in Titlebar	Pad tonen in titelbalk
+Show Navigation Bar	Navigatiebalk tonen
+Rename...	Hernoemen...
+Delete	Verwijderen
+Compare	Vergelijken
+Copy Location	Locatie kopiëren
+Copy Filename	Bestandsnaam kopiëren
+Open Containing Folder	Map openen waarin het zich bevindt
+Properties	Eigenschappen
+Previous Split View	Vorig opgedeeld venster
+Next Split View	Volgend opgedeeld venster
+Left Split View	Linker opgedeelde weergave
+Right Split View	Rechter opgedeelde weergave
+Upward Split View	Bovenste opgedeelde weergave
+Downward Split View	Neerwaarts opgedeelde weergave
+Move Document to New Vertical Split	Document naar nieuwe verticale splitsing verplaatsen
+Move Document to New Horizontal Split	Document naar nieuwe horizontale splitsing verplaatsen
+Toggle Orientation	Oriëntatie omschakelen
+Close Inactive Views	Inactieve weergaven sluiten
+Hide Inactive Views	Inactieve weergaven verbergen
+Toggle Scroll Synchronization	Synchronisatie van schuiven omschakelen
+Move Splitter Left	Splitter naar links schuiven
+Move Splitter Right	Splitter naar rechts schuiven
+Move Splitter Up	Splitter naar boven schuiven
+Move Splitter Down	Splitter naar onderen schuiven
+Show Sidebars	Zijbalken tonen
+Hide All Tool Views	Alle weergaven van hulpmiddelen verbergen
+Show {}	{} tonen
+Show {} Button	Knop {} tonen
+Focus {}	Focus op {}
+Main Toolbar	Hoofdwerkbalk
+Hamburger Menu Toolbar	Werkbalk van hamburgermenu
+Quick Fix	Snelle reparatie
+Next Item	Volgend item
+Previous Item	Vorig item
+Clear Diagnostics Filter	Diagnostisch filter wissen
+Show Hover Info	Informatie bij er boven zweven tonen
+All	Alles
+Errors	Fouten
+Warnings	Waarschuwingen
+Filter...	Filter...
+Other Application...	Andere toepassing...
+Save As with Encoding...	Opslaan als met codering...
+Save Copy As...	Kopie opslaan als...
+Print/Export	Afdrukken/exporteren
+Copy as HTML	Als HTML kopiëren
+Copy File Location	Bestandslocatie kopiëren
+Paste From File	Plakken vanuit bestand
+Swap with Clipboard Contents	Met inhoud van het klembord omwisselen
+Clipboard History Paste	Plakken van klembordgeschiedenis
+Input Modes	Invoermodi
+Overwrite Mode	Overschrijfmodus
+Read Only Mode	Alleen-lezen
+Find Variants	Varianten zoeken
+Block Selection Mode	Blokselectiemodus
+Toggle Comment	Toelichting omschakelen
+Join Lines	Regels samenvoegen
+Capitalization	Hoofdlettergebruik
+Clean Indentation	Insprong opschonen
+Convert Indentation to Spaces	Inspringen naar spaties converteren
+Convert Indentation to Tabs	Inspringen naar tabs converteren
+Format Indentation	Inspringen formatteren
+Align On...	Uitlijnen op...
+Apply Word Wrap	Regelafbreking toepassen
+Add Caret above Cursor	Dakje boven de cursor toevoegen
+Add Caret below Cursor	Dakje onder de cursor toevoegen
+Add Cursors to Line Ends	Cursors aan regeleinden toevoegen
+Find and Select Next Occurrence	Zoek en selecteer volgende overeenkomst
+Find and Select All Occurrences	Zoek en selecteer alle overeenkomsten
+Reset Font Size	Tekengrootte resetten
+Word Wrap	Regelafbreking
+Borders	Randen
+Code Folding	Code-invouwing
+Auto Reload Document	Document automatisch herladen
+Show Non-Printable Spaces	Niet-afdrukbare spaties tonen
+Force RTL Direction	Regelrichting RTL afdwingen
+Go to Previous Editing Location	Ga naar vorige bewerkingslocatie
+Go to Next Editing Location	Ga naar volgende bewerkingslocatie
+Go to Previous Modified Line	Ga naar vorige gewijzigde regel
+Go to Next Modified Line	Ga naar de volgende gewijzigde regel
+Go to Matching Bracket	Ga naar bijhorend vierkante haakje
+Select to Matching Bracket	Selecteren tot bijhorend haakje
+Mode	Modus
+Highlighting	Accentueren
+Indentation	Insprong
+Encoding	Codering
+Add Byte Order Mark (BOM)	Bytevolgordemarkering (BOM) toevoegen
+End of Line	Regeleinde
+Scripts	Scripts
+Switch to Command Line	Overschakelen naar commandoregel
+Invoke Code Completion	Code-aanvulling aanroepen
+Word Completion	Woordaanvulling
+Spelling	Spellingcontrole
+Text to Speech	Uit te spreken tekst
+Editor Color Theme	Kleurenthema van bewerker
+Export as HTML...	Als HTML exporteren...
+Switch to Next Input Mode	Naar volgende invoermodus omschakelen
+Normal	Normaal
+Find Selected	Selectie zoeken
+Find Selected Backwards	Selectie achterwaarts zoeken
+Uppercase	Hoofdletters
+Lowercase	Kleine letters
+Capitalize	Elk woord met hoofdletter laten beginnen
+Dynamic Word Wrap Indicators	Dynamische-regelafbreking-indicators
+Static Word Wrap	Statische regelafbreking
+Show Static Word Wrap Marker	Statische regelafbrekingmarkering tonen
+Show Icon Border	Pictogramrand tonen
+Show Line Numbers	Regelnummering tonen
+Show Scrollbar Marks	Schuifbalkmarkeringen tonen
+Show Folding Markers	Invouwmarkeringen tonen
+Toggle Current Node	Huidige node omschakelen
+Toggle Contained Nodes	Inbegrepen nodes omschakelen
+Fold Toplevel Nodes	Bovenste niveau van nodes invouwen
+Unfold Toplevel Nodes	Bovenste niveau van nodes uitvouwen
+Clear All Bookmarks	Alle bladwijzers verwijderen
+Mode:	Modus:
+Plain text	Platte tekst
+Whole words	Hele woorden
+Escape sequences	Escape sequences
+Find All	Allen zoeken
+Full Screen Mode	Volledig scherm
+Application Style	Stijl van toepassing
+Show Menubar	Menubalk tonen
+Configure Language...	Taal configureren...
+Configure Keyboard Shortcuts...	Sneltoetsen configureren...
+Configure Toolbars...	Werkbalken configureren...
+Configure {}...	{} configureren...
+{} Handbook	{} handboek
+What's This?	Wat is dit?
+Report Bug...	Bug rapporteren...
+Donate	Doneren
+About {}	Info over {}
+About KDE	Over KDE
+Print...	Afdrukken...
+Print Preview	Afdrukvoorbeeld
+Default	Standaard
+Toolbars Shown	Getoonde werkbalken
+Find Action...	Actie zoeken...
+Find in Files	Zoeken in bestanden
+Find in Files Variants	In varianten van bestanden zoeken
+Go to Next Match	Ga naar volgende overeenkomst
+Go to Previous Match	Ga naar vorige overeenkomst
+Find in Files (in a New Tab)	In bestanden zoeken (in een nieuw tabblad)
+Cut Matching Lines	Overeenkomstige regels knippen
+Copy Matching Lines	Overeenkomende regels kopiëren
+Next	Volgende
+Replace Checked	Aangevinkt vervangen
+In Open Files	In geopende bestanden
+In Current File	In huidig bestand
+In Folder	In map
+Activate Previous Project	Vorig project activeren
+Activate Next Project	Volgend project activeren
+Close Project	Project sluiten
+Close All Projects	Alle projecten sluiten
+Close Orphaned Projects	Verweesde projecten sluiten
+Project TODOs	Te-doens in project
+External Tools	Externe hulpmiddelen
+Commit	Vastleggen (commit)
+Staged	Staged
+Untracked	Niet-gevolgd
+Go to Definition	Ga naar definitie
+Go to Declaration	Ga naar declaratie
+Go to Type Definition	Ga naar typedefinitie
+Find Implementations	Implementaties zoeken
+Highlight	Accentuering
+Symbol Info	Symboleninformatie
+Search and Go to Symbol	Symbool Zoeken en Ga-naar
+Format	Formaat
+Expand Selection	Selectie expanderen
+Shrink Selection	Selectie inkrimpen
+Close All Dynamic Reference Tabs	Alle dynamische referentietabbladen sluiten
+Restart LSP Server	LSP-server herstarten
+Restart All LSP Servers	Alle LSP-servers herstarten
+More options	Meer opties
+Symbols	Symbolen
+Previous Document	Vorig document
+Next Document	Volgend document
+Show Active Document	Actieve document tonen
+Show Terminal Panel	Terminalpaneel tonen
+Focus Terminal Panel	Focus op terminalpaneel
+Split Terminal Vertically	Terminal verticaal splitsen
+Split Terminal Horizontally	Terminal horizontaal splitsen
+New Terminal Tab	Nieuw terminaltabblad
+Pipe to Terminal	Pipe naar terminal
+Synchronize Terminal with Current Document	Terminal met huidig document synchroniseren
+Run Current Document	Huidig document uitvoeren
+Filter Through Command...	Filteren via commando...
+Last Used Views	Weergave van laatst-gebruikt
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Tab	Tab
+Ins	Ins
+Space	Spatiebalk
+Left	Pijl links
+Right	Pijl rechts
+Up	Pijl omhoog
+Down	Pijl omlaag
+Breeze Classic	Breeze Classic
+Breeze Dark	Breeze Dark
+Breeze Light	Breeze Light

@@ -1,0 +1,318 @@
+F&ind:	Bul:
+Search...	Ara...
+File	Dosya
+Edit	Düzen
+Selection	Seçim
+View	Görünüm
+Go	Git
+Projects	Projeler
+LSP Client	LSP İstemcisi
+Sessions	Oturumlar
+Tools	Araçlar
+Settings	Ayarlar
+Help	Yardım
+New	Yeni
+Open...	Aç...
+Open Recent	Son Kullanılanı Aç
+Clear List	Listeyi Temizle
+Save	Kaydet
+Save As...	Farklı Kaydet...
+Save All	Tümünü Kaydet
+Close	Kapat
+Close All	Tümünü Kapat
+Quit	Çık
+Undo	Geri Al
+Redo	Yinele
+Cut	Kes
+Copy	Kopyala
+Paste	Yapıştır
+Select All	Tümünü Seç
+Deselect	Seçimi Kaldır
+Find...	Bul...
+Find Next	Sonrakini Bul
+Find Previous	Öncekini Bul
+Replace...	Değiştir...
+Replace	Değiştir
+Replace All	Tümünü Değiştir
+Find:	Bul:
+Replace:	Değiştir:
+Match case	BÜYÜK/küçük harf eşleştir
+Regular expression	Düzenli ifade
+Search in Files	Dosyalarda Bul
+Split Vertical	Dikey Olarak Böl
+Split Horizontal	Yatay Olarak Böl
+Close Current View	Geçerli Görünümü Kapat
+Tool Views	Araç Görünümleri
+Documents	Belgeler
+Project	Proje
+Symbol Outline	Sembol Ana Hattı
+Output	Çıktı
+Diagnostics	Tanılar
+Search	Ara
+Enlarge Font	Yazıtipi Puntosunu Artır
+Shrink Font	Yazıtipi Puntosunu Azalt
+Quick Open	Tez Aç
+Go to Line...	Satıra Git...
+Previous Tab	Önceki Sekme
+Next Tab	Sonraki Sekme
+Back	Geri
+Forward	İleri
+Bookmarks	Yer İmleri
+Toggle Bookmark	Yer İmlerini Aç/Kapat
+Open Folder...	Klasör Aç...
+Reload	Yeniden Yükle
+New Session	Yeni Oturum
+Save Session As...	Oturumu Farklı Kaydet...
+Manage Sessions...	Oturumları Yönet...
+Vi Input Mode	Vi Giriş Kipi
+Show Statusbar	Durum Çubuğunu Göster
+Show Scrollbar Mini-Map	Sarma Çubuğu Mini Haritasını Göster
+Plugins	Eklentiler
+Welcome Page	Karşılama Sayfası
+Welcome	Hoş Geldiniz
+Welcome to Crate	Crate uygulamasına hoş geldiniz
+Crate - Advanced Text Editor	Crate — Gelişmiş Metin Düzenleyicisi
+New File	Yeni Dosya
+Open File...	Dosya Aç...
+Recent Documents and Projects	Son Kullanılan Belgeler ve Projeler
+No recent documents or projects	Son kullanılan belge veya proje yok
+Saved Sessions	Kaydedilmiş Oturumlar
+No saved sessions	Kayıtlı oturum yok
+Visit homepage	Ana sayfayı ziyaret et
+Get involved	Katıl
+Read handbook	El kitabını oku
+Show the welcome page for new windows	Yeni pencerelerde karşılama ekranını göster
+Untitled	Adsız
+Line	Satır
+Column	Sütun
+Modified	Değiştirilmiş
+Terminal	Uçbirim
+Clear	Temizle
+Stop	Durdur
+Search text	Arama yapılacak metin
+Replacement text	Değiştirilecek metin
+Unknown command: :{}	Bu adda bir komut yok: “:{}”
+The document "{}" has been modified. Do you want to save your changes or discard them?	“{}” belgesinde değişiklikler yapıldı. Değişikliklerinizi kaydetmek mi yoksa atmak mı istiyorsunuz?
+Close Document	Belgeyi Kapat
+Discard	At
+Cancel	İptal
+New Window	Yeni Pencere
+Open With	Birlikte Aç
+Reload All	Tümünü Yeniden Yükle
+Close Other	Diğerlerini Kapat
+Close Orphaned	Terk Edilmişi Kapat
+Close Window	Pencereyi Kapat
+File Actions	Dosya Eylemleri
+Split View	Bölünmüş Görünüm
+Sidebar Buttons	Kenar Çubuğu Düğmeleri
+Focus Toolview	Şu Görünüme Odaklan
+Windows	Pencereler
+Go to Previous Location	Önceki Konuma Git
+Go to Next Location	Sonraki Konuma Git
+Recent Sessions	Son Açılan Oturumlar
+All Sessions	Tüm Oturumlar
+Save Session	Oturumu Kaydet
+Diagnostics View	Tanılar Görünümü
+Window Color Scheme	Pencere Renk Teması
+Show Tabs	Sekmeleri Göster
+Show Path in Titlebar	Yolu Başlık Çubuğunda Göster
+Show Navigation Bar	Dolaşım Çubuğunu Göster
+Rename...	Yeniden Adlandır...
+Delete	Sil
+Compare	Karşılaştır
+Copy Location	Konumu Kopyala
+Copy Filename	Dosya Adını Kopyala
+Open Containing Folder	İçeren Klasörü Aç
+Properties	Seçenekler
+Previous Split View	Önceki Bölünmüş Görünüm
+Next Split View	Sonraki Bölünmüş Görünüm
+Left Split View	Sol Bölünmüş Görünüm
+Right Split View	Sağ Bölünmüş Görünüm
+Upward Split View	Yukarı Bölünmüş Görünüm
+Downward Split View	Aşağı Bölünmüş Görünüm
+Move Document to New Vertical Split	Belgeyi Yeni Dikey Bölüntüye Taşı
+Move Document to New Horizontal Split	Belgeyi Yeni Yatay Bölüntüye Taşı
+Toggle Orientation	Yönelimi Değiştir
+Close Inactive Views	Etkin Olmayan Görünümleri Kapat
+Hide Inactive Views	Etkin Olmayan Görünümleri Gizle
+Toggle Scroll Synchronization	Sarma Eşzamanlamasını Aç/Kapat
+Move Splitter Left	Bölücüyü Sola Taşı
+Move Splitter Right	Bölücüyü Sağa Taşı
+Move Splitter Up	Bölücüyü Yukarı Taşı
+Move Splitter Down	Bölücüyü Aşağı Taşı
+Show Sidebars	Kenar Çubuklarını Göster
+Hide All Tool Views	Tüm Araç Görünümlerini Gizle
+Show {}	{}
+Show {} Button	{}
+Focus {}	{}
+Main Toolbar	Ana Araç Çubuğu
+Hamburger Menu Toolbar	Hamburger Menü Araç Çubuğu
+Quick Fix	Tez Düzelt
+Next Item	Sonraki Öge
+Previous Item	Önceki Öge
+Clear Diagnostics Filter	Tanılar Süzgecini Temizle
+Show Hover Info	Üzerine Gelince Bilgi Göster
+All	Tümü
+Errors	Hatalar
+Warnings	Uyarılar
+Filter...	Süz...
+Other Application...	Başka Uygulama...
+Save As with Encoding...	Kodlamayla Farklı Kaydet...
+Save Copy As...	Kopyayı Farklı Kaydet...
+Print/Export	Yazdır/Dışa Aktar
+Copy as HTML	HTML Olarak Kopyala
+Copy File Location	Dosya Konumunu Kopyala
+Paste From File	Dosyadan Yapıştır
+Swap with Clipboard Contents	Pano İçeriği ile Değiştir
+Clipboard History Paste	Pano Geçmişini Yapıştır
+Input Modes	Giriş Kipleri
+Overwrite Mode	Üzerine Yazma Kipi
+Read Only Mode	Saltokunur Kip
+Find Variants	Benzerlerini Bul
+Block Selection Mode	Blok Seçim Kipi
+Toggle Comment	Yorum/Yorumları Kaldır
+Join Lines	Satırları Birbirine Kat
+Capitalization	Harf Küçüklüğü/Büyüklüğü
+Clean Indentation	Girintilemeyi Temizle
+Convert Indentation to Spaces	Girintilemeyi Boşluklara Dönüştür
+Convert Indentation to Tabs	Girintilemeyi Sekmelere Dönüştür
+Format Indentation	Girintilemeyi Biçimlendir
+Align On...	Şuna Göre Hizala...
+Apply Word Wrap	Sözcük Kaydırmayı Uygula
+Add Caret above Cursor	İmlecin Üstüne Ek İmleç Ekle
+Add Caret below Cursor	İmlecin Altına Ek İmleç Ekle
+Add Cursors to Line Ends	Satır Sonlarına İmleçler Ekle
+Find and Select Next Occurrence	Sonraki Oluşu Bul ve Seç
+Find and Select All Occurrences	Tüm Oluşları Bul ve Seç
+Reset Font Size	Yazıtipi Puntosunu Sıfırla
+Word Wrap	Sözcük Kaydırma
+Borders	Kenarlıklar
+Code Folding	Kod Gizleme
+Auto Reload Document	Belgeyi Kendiliğinden Yeniden Yükle
+Show Non-Printable Spaces	Yazdırılmayacak Boşlukları Göster
+Force RTL Direction	Sağdan Sola Yönü Zorla
+Go to Previous Editing Location	Önceki Düzenleme Konumuna Git
+Go to Next Editing Location	Sonraki Düzenleme Konumuna Git
+Go to Previous Modified Line	Önceki Değiştirilen Satıra Git
+Go to Next Modified Line	Sonraki Değiştirilen Satıra Git
+Go to Matching Bracket	Ayracın Eşine Git
+Select to Matching Bracket	Ayracın Eşine Kadar Seç
+Mode	Kip
+Highlighting	Vurgulama
+Indentation	Girintileme
+Encoding	Kodlama
+Add Byte Order Mark (BOM)	Bayt Sırası İmi (BOM) Ekle
+End of Line	Satır Sonu
+Scripts	Betikler
+Switch to Command Line	Komut Satırına Geç
+Invoke Code Completion	Kod Tamamlamayı Başlat
+Word Completion	Sözcük Tamamlama
+Spelling	Yazım Denetimi
+Text to Speech	Konuşma
+Editor Color Theme	Düzenleyici Renk Teması
+Export as HTML...	HTML Olarak Dışa Aktar...
+Switch to Next Input Mode	Sonraki Giriş Kipine Geç
+Normal	Normal
+Find Selected	Seçiliyi Bul
+Find Selected Backwards	Seçiliyi Geriye Doğru Bul
+Uppercase	BÜYÜK Harf
+Lowercase	küçük Harf
+Capitalize	Baş Harfleri Büyük Yap
+Dynamic Word Wrap Indicators	Devingen Sözcük Kaydırma Göstergeleri
+Static Word Wrap	Durağan Sözcük Kaydırma
+Show Static Word Wrap Marker	Durağan Sözcük Kaydırma İmleyicisini Göster
+Show Icon Border	Simge Kenarlığını Göster
+Show Line Numbers	Satır Numaralarını Göster
+Show Scrollbar Marks	Sarma Çubuğu İmlerini Göster
+Show Folding Markers	Katlama İmlerini Göster
+Toggle Current Node	Geçerli Düğümü Aç/Kapat
+Toggle Contained Nodes	Kapsanılan Düğümleri Aç/Kapat
+Fold Toplevel Nodes	En Üst Düzey Düğümleri Katla
+Unfold Toplevel Nodes	En Üst Düzey Düğümleri Aç
+Clear All Bookmarks	Tüm Yer İmlerini Temizle
+Mode:	Kip:
+Plain text	Düz metin
+Whole words	Tam sözcükler
+Escape sequences	Kaçış dizileri
+Find All	Tümünü Bul
+Full Screen Mode	Tam Ekran Kipi
+Application Style	Uygulama Biçemi
+Show Menubar	Menü Çubuğunu Göster
+Configure Language...	Dili Yapılandır...
+Configure Keyboard Shortcuts...	Klavye Kısayollarını Yapılandır...
+Configure Toolbars...	Araç Çubuklarını Yapılandır...
+Configure {}...	{} Uygulamasını Yapılandır...
+{} Handbook	{} El Kitabı
+What's This?	Bu Nedir?
+Report Bug...	Hata Bildir...
+Donate	Bağış Yap
+About {}	{} Hakkında
+About KDE	KDE Hakkında
+Print...	Yazdır...
+Print Preview	Yazdırma Önizlemesi
+Default	Öntanımlı
+Toolbars Shown	Gösterilen Araç Çubukları
+Find Action...	Eylem Bul...
+Find in Files	Dosyalarda Bul
+Find in Files Variants	Dosya Varyantlarında Bul
+Go to Next Match	Sonraki Eşleşmeye Git
+Go to Previous Match	Önceki Eşleşmeye Git
+Find in Files (in a New Tab)	Dosyalarda Bul (Yeni Sekmede)
+Cut Matching Lines	Eşleşen Satırları Kes
+Copy Matching Lines	Eşleşen Satırları Kopyala
+Next	Sonraki
+Replace Checked	İşaretleneni Değiştir
+In Open Files	Açık Dosyalarda
+In Current File	Geçerli Dosyada
+In Folder	Klasörde
+Activate Previous Project	Önceki Projeyi Etkinleştir
+Activate Next Project	Sonraki Projeyi Etkinleştir
+Close Project	Projeyi Kapat
+Close All Projects	Tüm Projeleri Kapat
+Close Orphaned Projects	Yetim Projeleri Kapat
+Project TODOs	Proje Yapılacakları
+External Tools	Dış Araçlar
+Commit	İşle
+Staged	Hazırlandı
+Untracked	İzlenmeyen
+Go to Definition	Tanıma Git
+Go to Declaration	Beyana Git
+Go to Type Definition	Tür Tanımına Git
+Find Implementations	Gerçeklemeleri Bul
+Highlight	Vurgula
+Symbol Info	Sembol Bilgisi
+Search and Go to Symbol	Ara ve Sembole Git
+Format	Biçimlendir
+Expand Selection	Seçimi Genişlet
+Shrink Selection	Seçimi Küçült
+Close All Dynamic Reference Tabs	Tüm Devingen Başvuru Sekmelerini Kapat
+Restart LSP Server	LSP Sunucusunu Yeniden Başlat
+Restart All LSP Servers	Tüm LSP Sunucularını Yeniden Başlat
+More options	Daha fazla seçenekler
+Symbols	Semboller
+Previous Document	Önceki Belge
+Next Document	Sonraki Belge
+Show Active Document	Etkin Belgeyi Göster
+Show Terminal Panel	Uçbirim Panelini Göster
+Focus Terminal Panel	Uçbirim Paneline Odaklan
+Split Terminal Vertically	Uçbirimi Dikey Olarak Böl
+Split Terminal Horizontally	Uçbirimi Yatay Olarak Böl
+New Terminal Tab	Yeni Uçbirim Sekmesi
+Pipe to Terminal	Uçbirime Veriyolu Yap
+Synchronize Terminal with Current Document	Uçbirimi Geçerli Belgeyle Eşzamanla
+Run Current Document	Geçerli Belgeyi Çalıştır
+Filter Through Command...	Komut Aracılığıyla Süz...
+Last Used Views	Son Kullanılan Görünümler
+Ctrl	Kontrol
+Shift	Üst Karakter
+Alt	Seçenek
+Tab	Sekme
+Ins	Ekle
+Space	Boşluk
+Left	Sol
+Right	Sağ
+Up	Yukarı
+Down	Aşağı
+Breeze Classic	Esinti Klasik
+Breeze Dark	Esinti Koyu
+Breeze Light	Esinti Açık

@@ -1,0 +1,274 @@
+F&ind:	Finna:
+Search...	Leita...
+File	Skrá
+Edit	Breyta
+Selection	Val
+View	Skoða
+Go	Fara
+Sessions	Setur
+Tools	Verkfæri
+Settings	Stillingar
+Help	Hjálp
+New	Nýtt
+Open...	Opna...
+Open Recent	Opna nýlegt
+Clear List	Hreinsa lista
+Save	Vista
+Save As...	Vista sem...
+Save All	Vista allt
+Close	Loka
+Close All	Loka öllum
+Quit	Hætta
+Undo	Afturkalla
+Redo	Endurgera
+Cut	Klippa
+Copy	Afrita
+Paste	Líma
+Select All	Velja allt
+Deselect	Afvelja
+Find...	Finna...
+Find Next	Finna næsta
+Find Previous	Finna fyrra
+Replace...	Skipta út...
+Replace	Skipta út
+Replace All	Skipta út öllu
+Find:	Finna:
+Replace:	Skipta út:
+Match case	Samsvara há-/lágstöfum
+Regular expression	Regluleg segð
+Search in Files	Finna í skrám
+Split Vertical	Kljúfa lóðrétt
+Split Horizontal	Kljúfa lárétt
+Close Current View	Loka núverandi gluggahluta
+Tool Views	Verkfærayfirlit
+Documents	Skjöl
+Output	Úttak
+Diagnostics	Greining
+Search	Leita
+Enlarge Font	Stækka letur
+Shrink Font	Minnka letur
+Quick Open	Flýtiopnun
+Go to Line...	Fara í línu...
+Previous Tab	Fyrri flipi
+Next Tab	Næsti flipi
+Back	Til baka
+Forward	Áfram
+Bookmarks	Bókamerki
+Toggle Bookmark	Víxla bókamerkjum af/á
+Open Folder...	Opna möppu...
+Reload	Endurhlaða
+New Session	Ný seta
+Save Session As...	Vista setu sem...
+Manage Sessions...	Umsjón með setum...
+Vi Input Mode	VI-innsetningarsnið
+Show Statusbar	Sýna stöðustiku
+Show Scrollbar Mini-Map	Sýna yfirlitsmynd á skrunstiku
+Plugins	Viðbætur
+Welcome Page	Upphafssíða
+Welcome	Velkomin
+Welcome to Crate	Velkomin í Crate
+Crate - Advanced Text Editor	Crate - öflugur textaritill
+New File	Ný skrá
+Open File...	Opna skrá...
+Recent Documents and Projects	Nýleg skjöl og verkefni
+No recent documents or projects	Engin nýleg skjöl eða verkefni
+Saved Sessions	Vistaðar setur
+No saved sessions	Engar vistaðar setur
+Visit homepage	Skoða heimasíðu
+Get involved	Taka þátt
+Read handbook	Lesa handbókina
+Show the welcome page for new windows	Sýna upphafssíðu í nýjum gluggum
+Untitled	Án titils
+Line	Lína
+Column	Dálkur
+Modified	Breytt
+Terminal	Skjáhermir
+Clear	Hreinsa
+Stop	Stöðva
+Search text	Texti sem á að leita að
+Replacement text	Texti sem kemur í staðinn
+Unknown command: :{}	Engin slík skipun: ":{}"
+The document "{}" has been modified. Do you want to save your changes or discard them?	Skjalinu "{}" hefur verið breytt. Viltu vista breytingarnar eða henda þeim?
+Close Document	Loka skjali
+Discard	Henda
+New Window	Nýr gluggi
+Open With	Opna með
+Reload All	Endurhlaða allt
+Close Other	Loka öðrum
+Close Orphaned	Loka munaðarlausum
+Close Window	Loka glugga
+File Actions	Skráaaðgerðir
+Split View	Kljúfa glugga
+Sidebar Buttons	Hliðarstikuhnappar
+Focus Toolview	Verkfærayfirlit í fókus
+Windows	Gluggar
+Go to Previous Location	Fara á fyrri staðsetningu
+Go to Next Location	Fara á næstu staðsetningu
+Recent Sessions	Nýlegar setur
+All Sessions	Allar setur
+Save Session	Vista setu
+Diagnostics View	Greiningaryfirlit
+Window Color Scheme	Litastef glugga
+Show Tabs	Sýna flipa
+Show Path in Titlebar	Sýna slóð í titilstiku
+Show Navigation Bar	Sýna yfirlitsstiku
+Rename...	Endurnefna...
+Delete	Eyða
+Compare	Bera saman
+Copy Location	Afrita staðsetningu
+Copy Filename	Afrita skráarheiti
+Open Containing Folder	Opna möppu sem skráin er í
+Properties	Eiginleikar
+Previous Split View	Fyrri gluggahluti
+Next Split View	Næsti gluggahluti
+Left Split View	Vinstri gluggahluti
+Right Split View	Hægri gluggahluti
+Upward Split View	Efri gluggahluti
+Downward Split View	Neðri gluggahluta
+Move Document to New Vertical Split	Færa skjal í nýjan lóðréttan gluggahluta
+Move Document to New Horizontal Split	Færa skjal í nýjan láréttan gluggahluta
+Toggle Orientation	Víxla stefnu
+Close Inactive Views	Loka óvirkum gluggahlutum
+Hide Inactive Views	Fela óvirka gluggahluta
+Toggle Scroll Synchronization	Víxla skrunsamstillingu af/á
+Move Splitter Left	Færa skil til vinstri
+Move Splitter Right	Færa skil til hægri
+Move Splitter Up	Færa skil upp
+Move Splitter Down	Færa skil niður
+Show Sidebars	Sýna hliðarstikur
+Hide All Tool Views	Fela öll verkfærayfirlit
+Show {}	Sýna {}
+Show {} Button	Sýna hnappinn {}
+Focus {}	{} í fókus
+Main Toolbar	Aðaltækjastika
+Hamburger Menu Toolbar	Tækjastika í hamborgaravalmynd
+Quick Fix	Flýtiviðgerð
+Next Item	Næsta atriði
+Previous Item	Fyrra atriði
+Clear Diagnostics Filter	Hreinsa greiningarsíu
+Show Hover Info	Sýna upplýsingar við yfirsvif bendils
+All	Allt
+Errors	Villur
+Warnings	Viðvaranir
+Filter...	Sía...
+Other Application...	Annað forrit...
+Save As with Encoding...	Vista með stafatöflu...
+Save Copy As...	Vista afrit sem...
+Print/Export	Prenta/flytja út
+Copy as HTML	Afrita sem HTML
+Copy File Location	Afrita staðsetningu skráar
+Paste From File	Líma úr skrá
+Swap with Clipboard Contents	Skipta út fyrir innihald klippispjalds
+Clipboard History Paste	Límingarferill klippispjalds
+Input Modes	Innsetningarsnið
+Overwrite Mode	Yfirskriftarsnið
+Read Only Mode	Skrifvarið snið
+Find Variants	Finna tilbrigði
+Block Selection Mode	Blokkarvalsstilling
+Toggle Comment	Víxla athugasemd af/á
+Join Lines	Sameina línur
+Capitalization	Hástafir
+Clean Indentation	Hreinsa inndrátt
+Convert Indentation to Spaces	Breyta inndrætti í bil
+Convert Indentation to Tabs	Breyta inndrætti í dálkmerki
+Format Indentation	Forsníða inndrátt
+Align On...	Jafna við...
+Apply Word Wrap	Nota línuskil
+Add Caret above Cursor	Setja inn innskotsmerki fyrir ofan bendil
+Add Caret below Cursor	Setja inn innskotsmerki fyrir neðan bendil
+Add Cursors to Line Ends	Bæta bendlum við línuenda
+Find and Select Next Occurrence	Finna og velja næsta tilvik
+Find and Select All Occurrences	Finna og velja öll tilvik
+Reset Font Size	Endurstilla leturstærð
+Word Wrap	Orðskrið
+Borders	Jaðrar
+Code Folding	Kóðaföldun
+Auto Reload Document	Endurhlaða skjali sjálfkrafa
+Show Non-Printable Spaces	Sýna óprentanleg bil
+Force RTL Direction	Þvinga stefnu frá hægri til vinstri
+Go to Previous Editing Location	Fara á fyrri breytistað
+Go to Next Editing Location	Fara á næsta breytistað
+Go to Previous Modified Line	Fara að fyrri breyttu línu
+Go to Next Modified Line	Fara á næstu breyttu línu
+Go to Matching Bracket	Fara á mótsvarandi sviga
+Select to Matching Bracket	Velja að mótsvarandi sviga
+Mode	Snið
+Highlighting	Textalitun
+Indentation	Inndráttur
+Encoding	Stafatafla
+Add Byte Order Mark (BOM)	Bæta við bætaröðunarmerki (BOM)
+End of Line	Línuending
+Scripts	Skriftur
+Switch to Command Line	Fara í skipanalínu
+Invoke Code Completion	Virkja kóðaútfyllingu
+Word Completion	Sjálfvirk útfylling
+Spelling	Stafsetning
+Text to Speech	Upplestur
+Editor Color Theme	Litaþemu ritils
+Export as HTML...	Flytja út sem HTML...
+Switch to Next Input Mode	Skipta í næsta innsetningarsnið
+Normal	Venjulegt
+Find Selected	Finna valið
+Find Selected Backwards	Finna valið aftur á bak
+Uppercase	Hástafir
+Lowercase	Lágstafir
+Capitalize	Hástafa
+Dynamic Word Wrap Indicators	Orðskriðsmerki
+Static Word Wrap	Varanleg línuskil
+Show Static Word Wrap Marker	Sýna merki fyrir varanleg línuskil
+Show Icon Border	Sýna táknaborða
+Show Line Numbers	Sýna línunúmer
+Show Scrollbar Marks	Sýna skrunstikumerki
+Show Folding Markers	Sýna földunarmerki
+Toggle Current Node	Opna/falda núverandi hnút
+Toggle Contained Nodes	Opna/falda innifalda hnúta
+Fold Toplevel Nodes	Falda efsta stigs hnúta
+Unfold Toplevel Nodes	Opna efsta stigs hnúta
+Clear All Bookmarks	Eyða öllum bókamerkjum
+Mode:	Snið:
+Plain text	Hreinn texti
+Whole words	Heil orð
+Escape sequences	Lausnarrunur
+Find All	Finna allt
+Full Screen Mode	Fylla skjá
+Application Style	Stíll forrits
+Show Menubar	Sýna valmyndastiku
+Configure Language...	Grunnstilla tungumál...
+Configure Keyboard Shortcuts...	Grunnstilla flýtilykla...
+Configure Toolbars...	Grunnstilla verkfærastikur...
+Configure {}...	Grunnstilla {}...
+{} Handbook	{} handbók
+What's This?	Hvað er þetta?
+Report Bug...	Senda villutilkynningu...
+Donate	Styrkja
+About {}	Um {}
+About KDE	Um KDE
+Print...	Prenta...
+Print Preview	Forskoða prentun
+Default	Sjálfgefið
+Toolbars Shown	Sýndar tækjastikur
+Find Action...	Finna aðgerð...
+Find in Files	Finna í skrám
+Find in Files Variants	Finna í skráaafbrigðum
+Go to Next Match	Fara á næstu samsvörun
+Go to Previous Match	Fara á fyrri samsvörun
+Find in Files (in a New Tab)	Finna í skrám (í nýjum flipa)
+Cut Matching Lines	Klippa út samsvarandi línur
+Copy Matching Lines	Afrita samsvarandi línur
+Next	Næsta
+Replace Checked	Skipta út merktu
+In Open Files	Í opnum skrám
+In Current File	Í þessari skrá
+In Folder	Í möppu
+Show Terminal Panel	Sýna skjáhermisspjald
+Focus Terminal Panel	Gefa skjáhermisspjaldi fókus
+Split Terminal Vertically	Kljúfa skjáhermi lóðrétt
+Split Terminal Horizontally	Kljúfa skjáhermi lárétt
+New Terminal Tab	Nýr skjáhermiflipi
+Pipe to Terminal	Senda í pípu í skjáhermi
+Synchronize Terminal with Current Document	Samstilla skjáhermi við núverandi skjal
+Run Current Document	Keyra núverandi skjal
+Filter Through Command...	Sía í gegnum skipun...
+Breeze Classic	Breeze klassík
+Breeze Dark	Breeze dökkt
+Breeze Light	Breeze ljóst

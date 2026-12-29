@@ -1,0 +1,26 @@
+[workspace]
+exclude = ["vendor"]
+resolver = "2"
+members = [
+    "crates/crate-core",
+    "crates/crate-syntax",
+    "crates/crate-app",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/Aiden2711/Crate"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+strip = true
+codegen-units = 1
+
+# See vendor/iced_tiny_skia/CRATE-PATCH.md
+[patch.crates-io]
+iced_tiny_skia = { path = "vendor/iced_tiny_skia" }
+cosmic-text = { path = "vendor/cosmic-text" }
+iced_winit = { path = "vendor/iced_winit" }

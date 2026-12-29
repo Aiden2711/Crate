@@ -1,0 +1,88 @@
+Selection	Избор
+Projects	Проекти
+LSP Client	LSP-клиент
+Open...	Отвори...
+Save As...	Зачувај како...
+Save All	Зачувај сè
+Match case	Разликувај големи и мали букви
+Search in Files	Пребарај во датотеки
+Project	Проект
+Symbol Outline	Преглед на симболи
+Output	Излез
+Diagnostics	Дијагностика
+Search	Пребарај
+Go to Line...	Оди на линија...
+Previous Tab	Претходно јазиче
+Next Tab	Следно јазиче
+Toggle Bookmark	Вклучи/исклучи обележувач
+Open Folder...	Отвори папка...
+Start LSP Server	Стартувај го LSP-серверот
+Stop LSP Server	Запри го LSP-серверот
+Save Session As...	Зачувај ја сесијата како...
+Vi Input Mode	Vi режим на внес
+Load Plugins from ./plugins	Вчитај приклучоци од ./plugins
+Breeze Dark Color Scheme	Темна шема на бои Breeze
+Show Scrollbar Mini-Map	Прикажи мини-карта на лизгачот
+Welcome Page	Страница за добредојде
+Welcome	Добредојдовте
+Welcome to Crate	Добредојдовте во Crate
+New File	Нова датотека
+Recent Documents and Projects	Скорешни документи и проекти
+No recent documents or projects	Нема скорешни документи или проекти
+Saved Sessions	Зачувани сесии
+No saved sessions	Нема зачувани сесии
+Visit homepage	Посети ја домашната страница
+Get involved	Вклучете се
+Read handbook	Прочитајте го прирачникот
+Show the welcome page for new windows	Прикажувај ја страницата за добредојде во нови прозорци
+Line	Линија
+Column	Колона
+No diagnostics	Нема дијагностички пораки
+No symbols	Нема симболи
+No changes	Нема промени
+Not a Git repository	Не е Git-складиште
+No .kateproject in this folder	Нема .kateproject во оваа папка
+File name, or :line	Име на датотека или :линија
+Run a shell command	Изврши команда во школка
+Regex error: {}	Грешка во регуларниот израз: {}
+Could not save settings: {}	Поставките не можеа да се зачуваат: {}
+Save failed: {}	Зачувувањето не успеа: {}
+Saved {}	Зачувано: {}
+Opened {}	Отворено: {}
+Open failed: {}	Отворањето не успеа: {}
+Copied {} chars	Копирани знаци: {}
+Line {}	Линија {}
+LSP connected: {}	LSP е поврзан: {}
+LSP diagnostics: {}	LSP-дијагностика: {}
+LSP exited: {}	LSP заврши: {}
+New document	Нов документ
+Saved {} file(s)	Зачувани датотеки: {}
+Saved {} file(s). Not saved: {}	Зачувани датотеки: {}. Незачувани: {}
+{}: no file name yet, use Save As	{}: сè уште нема име на датотека, користете „Зачувај како“
+{} document(s) with unsaved changes were kept open	Документи со незачувани промени што останаа отворени: {}
+Saved session {}	Сесијата е зачувана: {}
+Session save failed: {}	Зачувувањето на сесијата не успеа: {}
+Could not open {}: {}	Не може да се отвори {}: {}
+Replaced {} occurrence(s)	Направени замени: {}
+Replace error: {}	Грешка при замена: {}
+Found {} match(es)	Најдени совпаѓања: {}
+Search error: {}	Грешка при пребарување: {}
+Bookmark added at line {}	Додаден обележувач на линија {}
+Bookmark removed at line {}	Отстранет обележувач од линија {}
+Vi Mode ON (NORMAL)	Режимот Vi е вклучен (НОРМАЛЕН)
+Vi Mode OFF	Режимот Vi е исклучен
+Plugin {}: {}	Приклучок {}: {}
+enabled	вклучен
+disabled	исклучен
+Loaded {} external plugin(s) from {}	Вчитани надворешни приклучоци: {} (од {})
+Loaded {}; {} error(s): {}	Вчитани: {}; грешки: {}: {}
+LSP stopped	LSP е запрен
+Starting {}...	Стартување на {}...
+No default LSP configured for {}	Нема поставен LSP-сервер за {}
+Stopped running shell command	Командата е запрена
+Loaded session ({} file(s))	Сесијата е вчитана (датотеки: {})
+Session load failed: {}	Вчитувањето на сесијата не успеа: {}
+The document "{}" has been modified. Do you want to save your changes or discard them?	Документот „{}“ е изменет. Дали сакате да ги зачувате промените или да ги отфрлите?
+Discard	Отфрли
+Cancel	Откажи
+Terminal	Терминал

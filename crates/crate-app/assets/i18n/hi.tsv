@@ -1,0 +1,114 @@
+File	फ़ाइल
+Edit	संपादन
+View	देखें
+Go	जाएँ
+Sessions	सत्र
+Tools	औज़ार
+Settings	विन्यास
+Help	मदद
+New	नया
+Open...	खोलें...
+Open Recent	हाल ही का खोलें
+Clear List	सूची साफ करें
+Save	सहेजें
+Save As...	ऐसे सहेजें...
+Close	बंद करें
+Close All	सभी बन्द करें
+Quit	बाहर जाएँ
+Undo	पहले जैसा
+Redo	दोहराएँ
+Cut	काटें
+Copy	नक़ल
+Paste	चिपकाएँ
+Select All	सभी चुनें
+Deselect	अचयनित
+Find...	ढूंढें...
+Find Next	अगला ढूंढें
+Find Previous	पिछला ढूंढें
+Replace...	बदलें...
+Replace	बदलें
+Find:	ढूंढें:
+Replace:	बदलें:
+Regular expression	रेगुलर एक्सप्रेशन
+Split Vertical	खड़ा विभाजित करें
+Split Horizontal	आड़े में विभाजित करें
+Close Current View	मौजूदा दृश्य बंद करें
+Tool Views	औज़ार दृश्य
+Documents	दस्तावेज़
+Enlarge Font	फ़ॉन्ट बड़ा करें
+Shrink Font	फ़ॉन्ट छोटा करें
+Quick Open	त्वरित खोलें
+Previous Tab	पिछला टैब
+Next Tab	अगला टैब
+Back	पीछे
+Forward	आगे
+Bookmarks	पुस्तचिन्ह
+Reload	फिर से लोड करें
+New Session	नया सत्र
+Manage Sessions...	सत्रों का प्रबंधन करें...
+Show Statusbar	स्थिति पट्टी दिखाएँ
+Plugins	प्लगइन्स
+Open File...	फ़ाइल खोलें...
+Untitled	शीर्षकहीन
+Modified	परिवर्धित
+Terminal	टर्मिनल
+Clear	साफ करें
+Stop	रूकें
+Search text	ढूंढा जाने वाला पाठ
+Replacement text	पाठ जिसे बदलना है
+Unknown command: :{}	ऐसा कोई कमांड नहीं: ":{}"
+Close Document	दस्तावेज़ बन्द करें
+Open With	के द्वारा खोलें
+Show Tabs	टैब दिखाएँ
+Show Path in Titlebar	शीर्ष पट्टी पे पाथ दिखाएँ
+Rename...	नाम बदलें...
+Show Sidebars	बाजू पट्टियाँ दिखाएँ
+Show {}	{} दिखाएँ
+Main Toolbar	मुख्य औज़ार पट्टी
+Copy as HTML	एचटीएमएल रूप में नकल करें...
+Overwrite Mode	मिटाकर लिखें मोड
+Read Only Mode	सिर्फ पढ़ने लायक मोड
+Block Selection Mode	ब्लाक चयन मोड
+Join Lines	पंक्तियाँ बढ़ाएँ
+Clean Indentation	हाशिए साफ करें
+Borders	किनारा
+Code Folding	कोड फोल्डिंग
+Select to Matching Bracket	मैचिंग ब्रेकेट चुनें
+Mode	मोड
+Highlighting	उभारना
+Indentation	हाशिया
+Encoding	एनकोडिंग
+End of Line	पंक्ति का अंत
+Switch to Command Line	कमांड लाइन में बदलें
+Invoke Code Completion	कोड पूर्णता लाएं
+Word Completion	शब्द पूर्णता
+Spelling	वर्तनी
+Delete	मिटाएँ
+Properties	गुण
+Uppercase	अपरकेस
+Lowercase	लोअरकेस
+Capitalize	केपिटलाइज़
+Dynamic Word Wrap Indicators	गतिशील वर्ड रैप सूचक (यदि लागू हो)
+Static Word Wrap	स्थिर शब्द रैप
+Show Static Word Wrap Marker	स्थिर वर्ड रैप मार्कर दिखाएँ
+Show Icon Border	प्रतीक किनारा दिखाएँ
+Show Line Numbers	पंक्ति क्रमांक दिखाएँ
+Show Scrollbar Marks	स्क्रॉल पट्टी चिह्न दिखाएँ
+Show Folding Markers	फोल्डिंग निशान दिखाएँ (यदि लागू हो)
+Clear All Bookmarks	सभी पसंद साफ करें
+Full Screen Mode	पूर्ण स्क्रीन मोड
+Show Menubar	मेन्यू पट्टी दिखाएँ
+{} Handbook	{} पुस्तिका
+What's This?	यह क्या है?
+Donate	दान करें
+About {}	{} के बारे में
+About KDE	केडीई के बारे में
+Print Preview	छपाई नमूना
+Default	पूर्वन्यस्त
+Toolbars Shown	औज़ार पट्टियाँ दिखाई
+Pipe to Terminal	टर्मिनल में पाइप करें
+Synchronize Terminal with Current Document	वर्तमान दस्तावेज़ से टर्मिनल सिंक्रोनाइज करें
+All	सभी
+Breeze Classic	ब्रीज़ क्लासिक
+Breeze Dark	ब्रीज़ गहरा
+Breeze Light	ब्रीज़ हलका

@@ -1,0 +1,317 @@
+F&ind:	Знайти:
+Search...	Шукати...
+File	Файл
+Edit	Зміни
+Selection	Позначення
+View	Перегляд
+Go	Перехід
+Projects	Проєкти
+LSP Client	Клієнт LSP
+Sessions	Сеанси
+Tools	Інструменти
+Settings	Параметри
+Help	Довідка
+New	Створити
+Open...	Відкрити...
+Open Recent	Відкрити недавні
+Clear List	Спорожнити список
+Save	Зберегти
+Save As...	Зберегти як...
+Save All	Зберегти все
+Close	Закрити
+Close All	Закрити все
+Quit	Вийти
+Undo	Вернути
+Redo	Повторити
+Cut	Вирізати
+Copy	Копіювати
+Paste	Вставити
+Select All	Вибрати все
+Deselect	Скасувати вибір
+Find...	Знайти...
+Find Next	Знайти далі
+Find Previous	Знайти позаду
+Replace...	Замінити...
+Replace	Замінити
+Replace All	Замінити всі
+Find:	Знайти:
+Replace:	Замінити:
+Match case	Враховувати регістр
+Regular expression	Формальний вираз
+Search in Files	Знайти у файлах
+Split Vertical	Розділити вертикально
+Split Horizontal	Розділити горизонтально
+Close Current View	Закрити поточний перегляд
+Tool Views	Вікна інструментів
+Documents	Документи
+Project	Проєкт
+Symbol Outline	Схема символів
+Output	Виведення
+Diagnostics	Діагностика
+Search	Шукати
+Enlarge Font	Збільшити шрифт
+Shrink Font	Зменшити шрифт
+Quick Open	Швидко відкрити
+Go to Line...	Перейти до рядка...
+Previous Tab	Попередня вкладка
+Next Tab	Наступна вкладка
+Back	Назад
+Forward	Вперед
+Bookmarks	Закладки
+Toggle Bookmark	Перемкнути закладку
+Open Folder...	Відкрити теку...
+Reload	Перезавантажити
+New Session	Новий сеанс
+Save Session As...	Зберегти сеанс як...
+Manage Sessions...	Керування сеансами...
+Vi Input Mode	Режим введення VI
+Show Statusbar	Показувати смужку стану
+Show Scrollbar Mini-Map	Показувати мінікарту на смужці гортання
+Plugins	Додатки
+Welcome Page	Сторінка вітання
+Welcome	Вітаємо
+Welcome to Crate	Вітаємо у Crate
+Crate - Advanced Text Editor	Crate — Потужний текстовий редактор
+New File	Створити файл
+Open File...	Відкрити файл...
+Recent Documents and Projects	Недавні документи і проєкти
+No recent documents or projects	Немає недавніх документів або проєктів
+Saved Sessions	Збережені сеанси
+No saved sessions	Немає збережених сеансів
+Visit homepage	Відвідати сайт
+Get involved	Приєднатися
+Read handbook	Прочитати підручник
+Show the welcome page for new windows	Показувати вітальну сторінку для нових вікон
+Untitled	Без назви
+Line	Рядок
+Column	Позиція
+Modified	Змінено
+Terminal	Термінал
+Clear	Спорожнити
+Stop	Зупинити
+Search text	Текст, який слід шукати
+Replacement text	Замінити цим текстом
+Unknown command: :{}	Не знайдено команди «:{}»
+The document "{}" has been modified. Do you want to save your changes or discard them?	До документа «{}» було внесено зміни. Хочете зберегти внесені зміни чи відкинути їх?
+Close Document	Закрити документ
+Discard	Відкинути
+Cancel	Скасувати
+New Window	Нове вікно
+Open With	Відкрити за допомогою
+Reload All	Перезавантажити всі
+Close Other	Закрити інші
+Close Orphaned	Закрити осиротілі
+Close Window	Закрити вікно
+File Actions	Дії з файлами
+Split View	Розділений перегляд
+Sidebar Buttons	Кнопки на бічній панелі
+Focus Toolview	Фокусувати панель інструментів
+Windows	Вікна
+Go to Previous Location	Повернутися до попереднього місця
+Go to Next Location	Перейти до наступного місця
+Recent Sessions	Останні сеанси
+All Sessions	Усі сеанси
+Save Session	Зберегти сеанс
+Diagnostics View	Панель діагностики
+Window Color Scheme	Схема кольорів вікна
+Show Tabs	Показувати вкладки
+Show Path in Titlebar	Показувати шлях на смужці заголовка
+Show Navigation Bar	Показувати панель навігації
+Rename...	Перейменувати...
+Delete	Вилучити
+Compare	Порівняти
+Copy Location	Копіювати адресу
+Copy Filename	Копіювати назву файла
+Open Containing Folder	Відкрити теку, яка містить дані
+Properties	Властивості
+Previous Split View	Попередній розділ перегляду
+Next Split View	Наступний розділ перегляду
+Left Split View	Лівий розділ перегляду
+Right Split View	Правий розділ перегляду
+Upward Split View	Верхній розділ перегляду
+Downward Split View	Нижній розділ перегляду
+Move Document to New Vertical Split	Пересунути документ до нового вертикального поділу
+Move Document to New Horizontal Split	Пересунути документ до нового горизонтального поділу
+Toggle Orientation	Перемкнути орієнтацію
+Close Inactive Views	Закрити неактивні панелі перегляду
+Hide Inactive Views	Приховати неактивні панелі перегляду
+Toggle Scroll Synchronization	Увімкнути або вимкнути синхронізацію гортання
+Move Splitter Left	Пересунути розділювач ліворуч
+Move Splitter Right	Пересунути розділювач праворуч
+Move Splitter Up	Пересунути розділювач вгору
+Move Splitter Down	Пересунути розділювач вниз
+Show Sidebars	Показати бічні панелі
+Hide All Tool Views	Приховати усі вікна інструментів
+Show {} Button	Показати кнопку {}
+Focus {}	Фокусувати {}
+Main Toolbar	Головний пенал
+Hamburger Menu Toolbar	Панель інструментів кнопки меню
+Quick Fix	Швидке виправлення
+Next Item	Наступний запис
+Previous Item	Попередній запис
+Clear Diagnostics Filter	Вилучити фільтр діагностики
+Show Hover Info	Показувати дані при наведенні
+All	Усе
+Errors	Помилки
+Warnings	Попередження
+Filter...	Фільтрувати...
+Other Application...	Інша програма...
+Save As with Encoding...	Зберегти з іншим кодуванням...
+Save Copy As...	Зберегти копію як...
+Print/Export	Друк/Експорт
+Copy as HTML	Скопіювати як HTML
+Copy File Location	Копіювати місце у файлі
+Paste From File	Вставлення з файла
+Swap with Clipboard Contents	Поміняти місцями із вмістом буфера обміну даними
+Clipboard History Paste	Вставлення з журналу буфера
+Input Modes	Режими введення
+Overwrite Mode	Режим перезапису
+Read Only Mode	Режим тільки для читання
+Find Variants	Знайти варіанти
+Block Selection Mode	Режим прямокутного вибору
+Toggle Comment	Додати або вилучити коментування
+Join Lines	Об'єднати рядки
+Capitalization	Великі літери
+Clean Indentation	Очистити відступ
+Convert Indentation to Spaces	Перетворювати відступи на пробіли
+Convert Indentation to Tabs	Перетворювати відступи на табуляції
+Format Indentation	Форматований відступ
+Align On...	Вирівняти до...
+Apply Word Wrap	Застосувати перенесення слів
+Add Caret above Cursor	Додати каретку над курсором
+Add Caret below Cursor	Додати каретку під курсором
+Add Cursors to Line Ends	Додати курсори на кінцях рядків
+Find and Select Next Occurrence	Знайти і позначити наступний збіг
+Find and Select All Occurrences	Знайти і позначити усі збіги
+Reset Font Size	Скинути розмір шрифту
+Word Wrap	Перенесення слів
+Borders	Межі
+Code Folding	Згортання коду
+Auto Reload Document	Автоперезавантаження документа
+Show Non-Printable Spaces	Показувати недруковані пробіли
+Force RTL Direction	Примусово напрямок справа ліворуч
+Go to Previous Editing Location	Перейти до попереднього місця редагування
+Go to Next Editing Location	Перейти до наступного місця редагування
+Go to Previous Modified Line	Перейти до попереднього зміненого рядка
+Go to Next Modified Line	Перейти до наступного зміненого рядка
+Go to Matching Bracket	Перейти до відповідної дужки
+Select to Matching Bracket	Вибрати до відповідної дужки
+Mode	Режим
+Highlighting	Підсвічування
+Indentation	Відступ
+Encoding	Кодування
+Add Byte Order Mark (BOM)	Додати маску порядку байтів (ППБ)
+End of Line	Кінець рядка
+Scripts	Скрипти
+Switch to Command Line	Перемкнутися до командного рядка
+Invoke Code Completion	Виклик завершення коду
+Word Completion	Завершення слів
+Spelling	Правопис
+Text to Speech	Озвучення тексту
+Editor Color Theme	Тема кольорів редактора
+Export as HTML...	Експортувати як HTML...
+Switch to Next Input Mode	Перемкнутися на наступний режим введення
+Normal	Звичайний
+Find Selected	Знайти вибране
+Find Selected Backwards	Знайти вибране позаду
+Uppercase	Верхній регістр
+Lowercase	Нижній регістр
+Capitalize	З великої літери
+Dynamic Word Wrap Indicators	Помітки динамічного перенесення слів
+Static Word Wrap	Статичне перенесення слів
+Show Static Word Wrap Marker	Показувати помітки статичного перенесення слів
+Show Icon Border	Показувати рамку для піктограм
+Show Line Numbers	Показати номери рядків
+Show Scrollbar Marks	Показувати позначки на смужці гортання
+Show Folding Markers	Показувати маркери згортання
+Toggle Current Node	Перемкнути поточний вузол
+Toggle Contained Nodes	Перемкнути підлеглі вузли
+Fold Toplevel Nodes	Згорнути вузли найвищого рівня
+Unfold Toplevel Nodes	Розгорнути вузли найвищого рівня
+Clear All Bookmarks	Очистити всі закладки
+Mode:	Режим:
+Plain text	Простий текст
+Whole words	Цілі слова
+Escape sequences	Керівні послідовності
+Find All	Знайти всі
+Full Screen Mode	Повноекранний режим
+Application Style	Стиль вікон програм
+Show Menubar	Показати смужку меню
+Configure Language...	Налаштувати мову...
+Configure Keyboard Shortcuts...	Налаштовування клавіатурних скорочень...
+Configure Toolbars...	Налаштувати панелі...
+Configure {}...	Налаштувати {}...
+{} Handbook	Підручник з {}
+What's This?	Що це?
+Report Bug...	Повідомити про ваду...
+Donate	Підтримати фінансово
+About {}	Про {}
+About KDE	Про KDE
+Print...	Надрукувати...
+Print Preview	Перегляд друку
+Default	Типовий
+Toolbars Shown	Показані панелі
+Find Action...	Знайти дію...
+Find in Files	Знайти у файлах
+Find in Files Variants	Знайти у варіантах файлів
+Go to Next Match	Перейти до наступного відповідника
+Go to Previous Match	Перейти до попереднього відповідника
+Find in Files (in a New Tab)	Знайти у файлах (у новій вкладці)
+Cut Matching Lines	Вирізати відповідні рядки
+Copy Matching Lines	Копіювати відповідні рядки
+Next	Далі
+Replace Checked	Замінити у позначених
+In Open Files	У відкритих файлах
+In Current File	У поточному файлі
+In Folder	У теці
+Activate Previous Project	Активувати попередній проєкт
+Activate Next Project	Активувати наступний проєкт
+Close Project	Закрити проєкт
+Close All Projects	Закрити усі проєкти
+Close Orphaned Projects	Закрити осиротілі проєкти
+Project TODOs	Завданян проєкту
+External Tools	Зовнішні інструменти
+Commit	Внести
+Staged	Позначено
+Untracked	Не враховано
+Go to Definition	Перейти до визначення
+Go to Declaration	Перейти до оголошення
+Go to Type Definition	Перейти до визначення типу
+Find Implementations	Знайти реалізації
+Highlight	Підсвітити
+Symbol Info	Відомості щодо символів
+Search and Go to Symbol	Знайти символ і перейти до нього
+Format	Форматувати
+Expand Selection	Розгорнути позначене
+Shrink Selection	Стиснути позначене
+Close All Dynamic Reference Tabs	Закрити усі вкладки із динамічними посиланнями
+Restart LSP Server	Перезапустити сервер LSP
+Restart All LSP Servers	Перезапустити усі сервери LSP
+More options	Додаткові параметри
+Symbols	Символи
+Previous Document	Попередній документ
+Next Document	Наступний документ
+Show Active Document	Показати активний документ
+Show Terminal Panel	Показати панель термінала
+Focus Terminal Panel	Фокус на панель термінала
+Split Terminal Vertically	Розділити термінал вертикально
+Split Terminal Horizontally	Розділити термінал горизонтально
+New Terminal Tab	Створити вкладку термінала
+Pipe to Terminal	Каналом у термінал
+Synchronize Terminal with Current Document	Синхронізувати термінал з поточним документом
+Run Current Document	Запустити поточний документ
+Filter Through Command...	Фільтрувати за допомогою команди...
+Last Used Views	Попередні перегляди
+Ctrl	Ctrl
+Shift	Shift
+Alt	Alt
+Tab	Tab
+Ins	Ins
+Space	Пропуск
+Left	Вліво
+Right	Вправо
+Up	Вгору
+Down	Вниз
+Breeze Classic	Класична Breeze
+Breeze Dark	Темна Breeze
+Breeze Light	Світла Breeze
