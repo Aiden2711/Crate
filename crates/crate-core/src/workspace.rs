@@ -200,6 +200,10 @@ pub struct DocViewState {
     pub scroll_row: usize,
     /// Characters scrolled off to the left, when lines do not wrap.
     pub scroll_col: usize,
+    /// Further cursors, each with where its selection started. They hold only for the text they
+    /// were placed in, the one `carets_serial` counts.
+    pub carets: Vec<(Option<Cursor>, Cursor)>,
+    pub carets_serial: u64,
 }
 
 /// Location history entry (matching Kate's `location_history_test.cpp`: max 50 entries).

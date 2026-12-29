@@ -43,8 +43,8 @@ pub struct Row<Message> {
     /// The coloured pieces of the row's text; a piece's highlight is its background.
     pub spans: Vec<Span<'static, Message, Font>>,
     pub indent: f32,
-    /// Cursor position from the start of the text, its width and colour.
-    pub caret: Option<(f32, f32, Color)>,
+    /// Each cursor's position from the start of the text, its width and colour.
+    pub carets: Vec<(f32, f32, Color)>,
     /// The cells at which its tabs start.
     pub tabs: Vec<usize>,
 }
@@ -71,6 +71,7 @@ pub struct EditorView<'a, Message> {
     /// A press or drag on a line and one of its rows.
     pub on_press: Box<dyn Fn(usize, usize) -> Message + 'a>,
     pub on_drag: Box<dyn Fn(usize, usize) -> Message + 'a>,
+    pub on_right_press: Box<dyn Fn(usize, usize) -> Message + 'a>,
     pub on_scroll: Box<dyn Fn(mouse::ScrollDelta) -> Message + 'a>,
 }
 
@@ -191,7 +192,9 @@ impl<Message> EditorView<'_, Message> {
         }
         (row.number, bits(row.number_color), row.indent.to_bits()).hash(&mut hash);
         (row.mark.as_ref().map(svg::Handle::id), row.change.map(bits), row.background.map(bits)).hash(&mut hash);
-        row.caret.map(|(x, width, color)| (x.to_bits(), width.to_bits(), bits(color))).hash(&mut hash);
+        for &(x, width, color) in &row.carets {
+            (x.to_bits(), width.to_bits(), bits(color)).hash(&mut hash);
+        }
         hash.finish()
     }
 
@@ -354,6 +357,11 @@ impl<Message: Clone + 'static> Widget<Message, iced::Theme, iced::Renderer> for 
                     shell.publish((self.on_press)(line, row));
                 }
             }
+            Event::Mouse(mouse::Event::ButtonPressed(mouse::Button::Right)) => {
+                if let Some((line, row)) = self.row_at(bounds, position.y) {
+                    shell.publish((self.on_right_press)(line, row));
+                }
+            }
             Event::Mouse(mouse::Event::CursorMoved { .. }) if self.dragging => {
                 if let Some((line, row)) = self.row_at(bounds, position.y) {
                     shell.publish((self.on_drag)(line, row));
@@ -397,7 +405,7 @@ impl<Message: Clone + 'static> Widget<Message, iced::Theme, iced::Renderer> for 
             renderer.fill_quad(renderer::Quad { bounds: Rectangle { x, y, width, height }, ..Default::default() }, color);
         };
         let phase = self.hint_scroll(state, bounds);
-        let mut caret = None;
+        let mut carets = Vec::new();
         renderer.with_layer(bounds, |renderer| {
             quad(renderer, bounds.x, bounds.y, bounds.width, bounds.height, self.background);
             quad(renderer, bounds.x, bounds.y, gutter, bounds.height, self.gutter_background);
@@ -467,16 +475,14 @@ impl<Message: Clone + 'static> Widget<Message, iced::Theme, iced::Renderer> for 
                             quad(renderer, at.x + piece.x, y, piece.width, 0.8, span.color.unwrap_or(row.number_color));
                         }
                     }
-                    if let Some((x, width, color)) = row.caret {
-                        caret = Some((at.x + x, y, width, height, color));
-                    }
+                    carets.extend(row.carets.iter().map(|&(x, width, color)| (at.x + x, y, width, height, color)));
                 }
             }
         });
         // Above the text, so a block cursor tints the letter under it. The layer is there even
         // when empty, so that every frame has the same layers.
         renderer.with_layer(bounds, |renderer| {
-            if let Some((x, y, width, height, color)) = caret {
+            for &(x, y, width, height, color) in &carets {
                 quad(renderer, x, y, width, height, color);
             }
         });

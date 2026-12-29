@@ -69,6 +69,8 @@ pub struct TextBuffer {
     undo_stack: Vec<Snapshot>,
     redo_stack: Vec<Snapshot>,
     marks: Rc<LineMarks>,
+    /// Folded lines and the last line each hides.
+    pub(crate) folds: Vec<(usize, usize)>,
     max_undo: usize,
     pub eol: LineEnding,
     pub encoding: EncodingInfo,
@@ -99,6 +101,7 @@ impl TextBuffer {
             undo_stack: Vec::new(),
             redo_stack: Vec::new(),
             marks: Rc::default(),
+            folds: Vec::new(),
             max_undo: 512,
             eol: LineEnding::Lf,
             encoding: EncodingInfo::Utf8 { bom: false },
@@ -166,6 +169,7 @@ impl TextBuffer {
         self.undo_stack.clear();
         self.redo_stack.clear();
         self.marks = Rc::default();
+        self.folds.clear();
         self.revision = 0;
         self.saved_revision = 0;
         self.modified = false;
@@ -367,6 +371,8 @@ impl TextBuffer {
         let at_end = pos == self.rope.byte_len() || self.rope.byte(pos) == b'\n';
         let first = line + usize::from(clean.starts_with('\n') && at_end && pos > self.line_to_byte(line));
         Rc::make_mut(&mut self.marks).replace(first, line + 1, line + 1 + added);
+        let at_start = pos == self.line_to_byte(line) && clean.ends_with('\n');
+        self.move_folds(line, line, added, at_start);
         self.rope.insert(pos, &clean);
         self.last_edit = Some((self.serial, pos));
         self.bump_rev();
@@ -388,6 +394,7 @@ impl TextBuffer {
         self.push_undo(cursor_before);
         let (first, last) = (self.rope.line_of_byte(s), self.rope.line_of_byte(e));
         Rc::make_mut(&mut self.marks).replace(first, last + 1, first + 1);
+        self.move_folds(first, last, 0, false);
         self.rope.delete(s..e);
         self.last_edit = Some((self.serial, s));
         self.bump_rev();
@@ -408,6 +415,8 @@ impl TextBuffer {
             return None;
         }
         let (prev_rope, prev_cursor, marks) = self.undo_stack.pop()?;
+        // The text of another time has its own lines.
+        self.folds.clear();
         let cur = std::mem::replace(&mut self.rope, prev_rope);
         self.redo_stack.push((cur, cursor_now, std::mem::replace(&mut self.marks, marks)));
         self.revision = self.revision.saturating_sub(1);
@@ -421,6 +430,8 @@ impl TextBuffer {
             return None;
         }
         let (next_rope, next_cursor, marks) = self.redo_stack.pop()?;
+        // The text of another time has its own lines.
+        self.folds.clear();
         let cur = std::mem::replace(&mut self.rope, next_rope);
         self.undo_stack.push((cur, cursor_now, std::mem::replace(&mut self.marks, marks)));
         self.bump_rev();
@@ -438,6 +449,43 @@ impl TextBuffer {
             self.revision -= 1;
         }
         end
+    }
+
+    /// Puts each text in place of its bytes, as one step of the history. Returns, in the order
+    /// given, where each text ends afterwards. Ranges that overlap are cut back to what is left.
+    pub fn edit_many(&mut self, edits: &[(usize, usize, String)], cursor_before: Cursor) -> Vec<usize> {
+        if self.read_only {
+            return edits.iter().map(|e| e.1).collect();
+        }
+        let mut order: Vec<usize> = (0..edits.len()).collect();
+        order.sort_by_key(|&i| (edits[i].0, edits[i].1));
+        let mut cut = vec![(0, 0, String::new()); edits.len()];
+        let mut ends = vec![0; edits.len()];
+        let (mut taken, mut removed, mut added) = (0, 0, 0);
+        for &i in &order {
+            let start = self.floor_char_boundary(edits[i].0).max(taken);
+            let end = self.floor_char_boundary(edits[i].1).max(start);
+            let text = normalize_eol(&edits[i].2);
+            ends[i] = start + added - removed + text.len();
+            (taken, removed, added) = (end, removed + end - start, added + text.len());
+            cut[i] = (start, end, text);
+        }
+        let revision = self.revision;
+        let mut steps = 0;
+        // Back to front, so the places still to change stay where they are.
+        for &i in order.iter().rev() {
+            let (start, end, text) = &cut[i];
+            steps += usize::from(end > start) + usize::from(!text.is_empty());
+            self.delete_range(*start, *end, cursor_before);
+            self.insert_at(*start, text, cursor_before);
+        }
+        if steps > 1 {
+            // The first of these steps holds the text as it was before all of them.
+            self.undo_stack.truncate(self.undo_stack.len() - (steps - 1));
+            self.revision = revision.wrapping_add(1);
+            self.modified = self.revision != self.saved_revision;
+        }
+        ends
     }
 
     /// Takes the text from the file again, as a change that can be undone.
@@ -570,5 +618,31 @@ mod block_counting {
             let bytes: usize = line.chars().take(col).map(char::len_utf8).sum();
             assert_eq!(advance(slice, col), (col.min(total), bytes), "column {col}");
         }
+    }
+}
+
+#[cfg(test)]
+mod multiple_edits {
+    use super::*;
+
+    #[test]
+    fn several_edits_are_one_step() {
+        let mut b = TextBuffer::from_str("one two\nthree");
+        let edits = [(8, 13, "3".to_owned()), (0, 3, "uno!".to_owned()), (4, 4, "->".to_owned())];
+        let ends = b.edit_many(&edits, Cursor::default());
+        assert_eq!(b.text(), "uno! ->two\n3");
+        assert_eq!(ends, [12, 4, 7]);
+        assert!(b.modified);
+        b.undo(Cursor::default());
+        assert_eq!((b.text().as_str(), b.modified, b.can_undo()), ("one two\nthree", false, false));
+        b.redo(Cursor::default());
+        assert_eq!(b.text(), "uno! ->two\n3");
+    }
+
+    #[test]
+    fn overlapping_edits_do_not_eat_each_other() {
+        let mut b = TextBuffer::from_str("abcdef");
+        let ends = b.edit_many(&[(1, 3, String::new()), (2, 4, String::new())], Cursor::default());
+        assert_eq!((b.text().as_str(), ends), ("aef", vec![1, 1]));
     }
 }

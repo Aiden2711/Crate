@@ -30,6 +30,8 @@ pub struct BreezePalette {
     pub gutter_line: Color,
     pub active_line_bg: Color,
     pub selection_bg: Color,
+    /// Behind a bracket and its partner.
+    pub bracket_bg: Color,
     pub match_bg: Color,
     pub border: Color,
     /// Lines on the menu and tool bar.
@@ -98,6 +100,7 @@ impl BreezePalette {
         gutter_line: rgb(0x3f4347),
         active_line_bg: rgb(0x2a2e32),
         selection_bg: rgb(0x2d5c76),
+        bracket_bg: rgb(0x000000),
         match_bg: rgb(0x414857),
         border: rgb(0x4c4e51),
         header_line: rgb(0x535659),
@@ -162,6 +165,7 @@ impl BreezePalette {
         gutter_line: rgb(0xd5d5d5),
         active_line_bg: rgb(0xf8f7f6),
         selection_bg: rgb(0x94caef),
+        bracket_bg: rgb(0xffff00),
         match_bg: rgb(0xffff00),
         border: rgb(0xbcbec0),
         header_line: rgb(0xb2b4b6),

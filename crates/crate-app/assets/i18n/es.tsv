@@ -255,6 +255,8 @@ Scripts	Scripts
 Switch to Command Line	Cambiar a línea de órdenes
 Invoke Code Completion	Invocar la terminación de código
 Word Completion	Terminación de palabras
+Reuse Word Above	Reutilizar la palabra de arriba
+Reuse Word Below	Reutilizar la palabra de abajo
 Spelling	Comprobar ortografía
 Text to Speech	Texto a voz
 Editor Color Theme	Tema de color del editor

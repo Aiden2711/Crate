@@ -39,6 +39,14 @@ pub enum Cmd {
     NextHit(bool),
     CopyHits,
     SelectAll,
+    /// A further cursor below, or above.
+    AddCaret(bool),
+    CaretsAtLineEnds,
+    Fold(crate::folding::Fold),
+    /// Finish the word with one from above, or below.
+    ReuseWord(bool),
+    /// Select the next occurrence, or all of them.
+    Occurrences(bool),
     ToggleComment,
     JoinLines,
     Uppercase,
@@ -198,6 +206,9 @@ impl App {
             }
             Cmd::Copy | Cmd::Cut => {
                 let Some(id) = active else { return Task::none() };
+                if self.carets(id).len() > 1 {
+                    return self.copy_carets(id, cmd == Cmd::Cut);
+                }
                 let Some(doc) = self.docs.get(id) else { return Task::none() };
                 let Some((start, end)) = self.active_selection_range(id) else {
                     // Without a selection, the line.
@@ -272,6 +283,27 @@ impl App {
                     (state.anchor, state.cursor) = (Some(Cursor::new(0, 0)), end);
                 }
             }
+            Cmd::AddCaret(down) => {
+                if let Some(id) = active {
+                    self.add_caret(id, down);
+                }
+            }
+            Cmd::CaretsAtLineEnds => {
+                if let Some(id) = active {
+                    self.carets_at_line_ends(id);
+                }
+            }
+            Cmd::Occurrences(all) => {
+                if let Some(id) = active {
+                    self.select_occurrences(id, all);
+                }
+            }
+            Cmd::ReuseWord(below) => self.reuse_word(below),
+            Cmd::Fold(what) => {
+                if let Some(id) = active {
+                    self.fold(id, what);
+                }
+            }
             Cmd::ToggleComment => {
                 if let Some(mark) = self.comment_mark() {
                     self.edit_lines(|lines| toggle_comment(lines, mark));
@@ -343,7 +375,7 @@ impl App {
             Cmd::MatchingBracket(select) => {
                 let Some(id) = active else { return Task::none() };
                 let Some(doc) = self.docs.get(id) else { return Task::none() };
-                if let Some(at) = matching_bracket(&doc.buffer.text(), doc.buffer.cursor_to_byte(cur)) {
+                if let Some((_, at)) = doc.buffer.bracket_pair(cur) {
                     let to = doc.buffer.byte_to_cursor(at);
                     self.set_active_cursor(id, to, true, select);
                 }
@@ -495,7 +527,7 @@ impl App {
     }
 
     /// Puts text in place of a range and the cursor behind it.
-    fn replace(&mut self, id: DocId, start: usize, end: usize, text: &str) {
+    pub(crate) fn replace(&mut self, id: DocId, start: usize, end: usize, text: &str) {
         let cur = self.active_cursor();
         let Some(doc) = self.docs.get_mut(id).filter(|d| !d.buffer.read_only) else { return };
         let end = doc.buffer.replace_range(start, end, text, cur);
@@ -545,18 +577,9 @@ impl App {
     /// The bytes of the word a cursor is in or beside.
     fn word_at(&self, id: DocId, cursor: Cursor) -> Option<(usize, usize)> {
         let doc = self.docs.get(id)?;
-        let line: Vec<char> = doc.buffer.line_text(cursor.line).chars().collect();
-        let is_word = |i: usize| line.get(i).is_some_and(|c| c.is_alphanumeric() || *c == '_');
-        let mut start = cursor.col.min(line.len());
-        let mut end = start;
-        while start > 0 && is_word(start - 1) {
-            start -= 1;
-        }
-        while is_word(end) {
-            end += 1;
-        }
+        let (start, end) = doc.buffer.word_around(cursor)?;
         let byte = |col| doc.buffer.cursor_to_byte(Cursor::new(cursor.line, col));
-        (start < end).then(|| (byte(start), byte(end)))
+        Some((byte(start), byte(end)))
     }
 
     /// Changes the selected text, or without a selection the letter after the cursor (for Capitalize, its word).
@@ -583,7 +606,7 @@ impl App {
     }
 
     /// The selected lines, or the one the cursor is in.
-    fn chosen_lines(&self, id: DocId) -> std::ops::RangeInclusive<usize> {
+    pub(crate) fn chosen_lines(&self, id: DocId) -> std::ops::RangeInclusive<usize> {
         let cur = self.active_cursor();
         let Some((doc, (start, end))) = self.docs.get(id).zip(self.active_selection_range(id)) else { return cur.line..=cur.line };
         let (first, last) = (doc.buffer.byte_to_cursor(start), doc.buffer.byte_to_cursor(end));
@@ -591,7 +614,7 @@ impl App {
         first.line..=if last.col == 0 && last.line > first.line { last.line - 1 } else { last.line }
     }
 
-    fn edit_lines(&mut self, change: impl FnOnce(&[String]) -> Vec<String>) {
+    pub(crate) fn edit_lines(&mut self, change: impl FnOnce(&[String]) -> Vec<String>) {
         let Some(id) = self.active_doc_id() else { return };
         let lines = self.chosen_lines(id);
         let cur = self.active_cursor();
@@ -725,31 +748,6 @@ fn toggle_comment(lines: &[String], mark: &str) -> Vec<String> {
     lines.iter().map(add).collect()
 }
 
-/// The bracket that belongs to the one after or before a position.
-fn matching_bracket(text: &str, at: usize) -> Option<usize> {
-    const PAIRS: [(char, char); 3] = [('(', ')'), ('[', ']'), ('{', '}')];
-    let before = text[..at].char_indices().next_back();
-    let after = text[at..].chars().next().map(|c| (at, c));
-    [after, before].into_iter().flatten().find_map(|(from, bracket)| {
-        let mut depth = 0usize;
-        let mut count = |c: char, up: char, down: char| {
-            if c == up {
-                depth += 1;
-            } else if c == down {
-                depth -= 1;
-            }
-            depth == 0
-        };
-        if let Some(&(open, close)) = PAIRS.iter().find(|p| p.0 == bracket) {
-            text[from..].char_indices().find(|&(_, c)| count(c, open, close)).map(|(i, _)| from + i)
-        } else if let Some(&(open, close)) = PAIRS.iter().find(|p| p.1 == bracket) {
-            text[..from + 1].char_indices().rev().find(|&(_, c)| count(c, close, open)).map(|(i, _)| i)
-        } else {
-            None
-        }
-    })
-}
-
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -767,16 +765,6 @@ mod tests {
         assert_eq!(reindent("\t  x\ty", 4, true), "      x\ty");
         assert_eq!(reindent("      x", 4, false), "\t  x");
         assert_eq!(reindent("  \tx", 4, true), "    x");
-    }
-
-    #[test]
-    fn brackets_find_their_partner() {
-        let text = "a(b[c]{(d)})é";
-        assert_eq!(matching_bracket(text, 1), Some(11));
-        assert_eq!(matching_bracket(text, 12), Some(1));
-        assert_eq!(matching_bracket(text, 3), Some(5));
-        assert_eq!(matching_bracket(text, 9), Some(7));
-        assert_eq!(matching_bracket(text, 0), None);
     }
 
     #[test]

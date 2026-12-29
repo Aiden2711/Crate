@@ -526,8 +526,12 @@ impl App {
         if self.quick_open_open {
             layers = layers.push(dismiss_layer(0.0)).push(self.quick_open());
         }
+        if let Some(list) = self.completion_list() {
+            layers = layers.push(list);
+        }
         if let Some(id) = self.menu {
-            layers = layers.push(dismiss_layer(if self.prefs.show_menubar { MENU_BAR_H } else { 0.0 }));
+            let bar = self.prefs.show_menubar && id != MenuId::Context;
+            layers = layers.push(dismiss_layer(if bar { MENU_BAR_H } else { 0.0 }));
             for popup in self.menu_popups(id) {
                 layers = layers.push(popup);
             }
@@ -617,6 +621,9 @@ impl App {
         if id == MenuId::SearchMode {
             return (self.center_x() + 52.6, self.window_size.height);
         }
+        if id == MenuId::Context {
+            return self.context_at;
+        }
         if id == MenuId::Recent {
             return (9.0 + self.tool_button_width("New"), bar + TOOLBAR_H - 8.0);
         }
@@ -641,7 +648,7 @@ impl App {
             }
             let x_at = x.min(self.window_size.width - shape.width).max(0.0);
             let height = shape.height.min(self.window_size.height - 4.0);
-            let y_at = if parent.is_some() || id == MenuId::SearchMode { y.min(self.window_size.height - height).max(0.0) } else { y };
+            let y_at = if parent.is_some() || matches!(id, MenuId::SearchMode | MenuId::Context) { y.min(self.window_size.height - height).max(0.0) } else { y };
             let next = self.submenu.get(level).copied().filter(|&i| matches!(entries.get(i), Some(Entry::Item(item)) if item.sub.as_ref().is_some_and(|s| !s.is_empty())));
             let popup = self.menu_box(&entries, &shape, level, next, (self.window_size.height - y_at).max(60.0));
             popups.push(container(opaque(popup)).padding(Padding { top: y_at, left: x_at, ..Padding::ZERO }).into());
@@ -652,6 +659,63 @@ impl App {
             entries = item.sub.unwrap_or_default();
         }
         popups
+    }
+
+    /// The words on offer, in a box under the cursor, or over it near the bottom.
+    fn completion_list(&self) -> Option<Element<'_, Message>> {
+        const ROWS: usize = 10;
+        const ROW_H: f32 = 22.0;
+        let list = self.completing()?;
+        let doc = self.docs.get(list.doc)?;
+        let p = self.colors();
+        let vs = self.viewspaces.get(&self.active_vs)?;
+        let top = vs.view_states.get(&list.doc).map_or((0, 0), |s| (s.scroll_line, s.scroll_row));
+        let rows = self.line_rows(self.active_vs, list.doc, doc, list.from.line);
+        let row = wrap::row_of(&rows, list.from.col);
+        // Screen rows between the top of the view and the word.
+        let mut down = 0;
+        let mut line = doc.buffer.shown_at_or_before(top.0);
+        while line < list.from.line && down < 1000 {
+            down += self.line_rows(self.active_vs, list.doc, doc, line).len();
+            line = doc.buffer.next_shown(line);
+        }
+        let down = (down + row).saturating_sub(top.1);
+        let rect = self.view_rect(self.active_vs);
+        let text = Self::row_text(doc.buffer.line(list.from.line), &rows, row, 4096);
+        let size = self.font_size;
+        let left = rect.x + gutter_width(doc.buffer.len_lines(), size, self.is_code(list.doc)) + text_gap(self.is_code(list.doc));
+        let indent = rows[row].indent as f32 * cell_width(size);
+        let x = left + indent + column_x(&text, list.from.col.saturating_sub(rows[row].ch), size);
+        // The ten around the chosen one.
+        let first = list.selected.saturating_sub(ROWS - 1).min(list.words.len().saturating_sub(ROWS));
+        let shown = &list.words[first..(first + ROWS).min(list.words.len())];
+        let longest = shown.iter().map(|w| w.chars().count()).max().unwrap_or(0);
+        let width = (longest as f32 * 8.0 + 32.0).clamp(160.0, 420.0);
+        let height = shown.len() as f32 * ROW_H + 2.0;
+        let below = rect.y + (down + 1) as f32 * line_height(size);
+        let y = if below + height > self.window_size.height { (below - line_height(size) - height).max(0.0) } else { below };
+        let x = x.min(self.window_size.width - width).max(0.0);
+        let mut col = column![].width(width - 2.0);
+        for (i, word) in shown.iter().enumerate() {
+            let index = first + i;
+            let lit = index == list.selected;
+            let entry = button(container(label(word.clone(), p.fg)).height(Length::Fill).align_y(Alignment::Center))
+                .width(Length::Fill)
+                .height(ROW_H)
+                .padding(Padding { left: 8.0, ..Padding::ZERO })
+                .style(move |_, status| button::Style {
+                    background: (lit || matches!(status, button::Status::Hovered)).then(|| p.menu_hover.into()),
+                    text_color: p.fg,
+                    ..Default::default()
+                })
+                .on_press(Message::PickCompletion(index));
+            col = col.push(entry);
+        }
+        let body = container(col)
+            .padding(1)
+            .style(move |_| container::Style { background: Some(p.menu_bg.into()), border: border(p.border, 4.0), ..Default::default() });
+        let placed = column![Space::with_height(y), row![Space::with_width(x), opaque(body)]];
+        Some(placed.into())
     }
 
     fn menu_box<'a>(&self, entries: &[Entry], shape: &MenuShape, level: usize, open: Option<usize>, room: f32) -> Element<'a, Message> {
@@ -1225,13 +1289,18 @@ impl App {
         let st = vs.view_states.get(&doc_id).cloned().unwrap_or_default();
         let rect = self.view_rect(vs_id);
         let total = doc.buffer.len_lines().max(1);
-        let start = st.scroll_line.min(total - 1);
+        let start = doc.buffer.shown_at_or_before(st.scroll_line.min(total - 1));
 
         let spans = self.hl_cache.get(&doc_id).map_or(&[][..], Vec::as_slice);
         let rainbow_on = self.plugins.is_enabled("rainbow-parens");
         let bookmarks_on = self.plugins.is_enabled("bookmarks");
         let diagnostics = doc.url.as_ref().and_then(|u| self.lsp_diagnostics.get(u)).map_or(&[][..], Vec::as_slice);
-        let selection = if focused { self.active_selection_range(doc_id) } else { None };
+        let carets = if focused { self.carets(doc_id) } else { vec![(st.anchor, st.cursor)] };
+        let selections: Vec<(usize, usize)> = if focused {
+            carets.iter().map(|&c| crate::carets::chosen(&doc.buffer, c)).filter(|r| r.0 < r.1).collect()
+        } else {
+            Vec::new()
+        };
         let matches = if focused && self.find_open { self.find_matches.as_slice() } else { &[] };
         let gutter_w = gutter_width(doc.buffer.len_lines(), size, self.is_code(doc_id));
         let block_caret = self.vi.enabled && !matches!(self.vi.mode, ViMode::Insert);
@@ -1244,12 +1313,14 @@ impl App {
         // Only the colours and matches that can reach the screen: searching the whole list again
         // for every row is far too slow on a huge line.
         let view_start = doc.buffer.line_to_byte(start);
-        let view_end = doc.buffer.line_to_byte((start + max_rows).min(total));
+        let last_seen = (1..max_rows).fold(start, |l, _| doc.buffer.next_shown(l).min(total));
+        let view_end = doc.buffer.line_to_byte((last_seen + 1).min(total));
         // Made when a line of ordinary length first needs it: with a huge line it would be a copy of
         // nearly every span.
         let near = std::cell::OnceCell::new();
         let near_matches: Vec<(usize, usize)> = matches.iter().copied().filter(|&(s, e)| s < view_end && e > view_start).collect();
 
+        let brackets: Vec<usize> = focused.then(|| doc.buffer.bracket_pair(st.cursor)).flatten().map_or_else(Vec::new, |(a, b)| vec![a, b]);
         let mut rows = Vec::with_capacity(max_rows);
         let mut depth = 0usize;
         let mut line = start;
@@ -1262,7 +1333,6 @@ impl App {
             }
             let line_byte = doc.buffer.line_to_byte(line);
             let current = st.cursor.line == line;
-            let caret_row = wrap::row_of(&parts, st.cursor.col);
             let mut drawn = first;
             // A line much longer than the screen: narrow to what its drawn rows cover.
             let long = (slice.byte_len() > MAX_STYLED_LINE).then(|| {
@@ -1307,10 +1377,19 @@ impl App {
                 } else {
                     Vec::new()
                 };
-                let caret = st.cursor.col.checked_sub(part.ch).filter(|_| current && focused && caret_row == i).map(|col| {
-                    let (width, color) = if block_caret { ((size * 0.6).round(), Color { a: 0.5, ..p.cursor_fg }) } else { (THICK, p.cursor_fg) };
-                    (column_x(content, col, size), width, color)
-                });
+                let row_carets = carets
+                    .iter()
+                    .filter(|c| focused && c.1.line == line && wrap::row_of(&parts, c.1.col) == i)
+                    .filter_map(|c| {
+                        let (width, color) = if block_caret { ((size * 0.6).round(), Color { a: 0.5, ..p.cursor_fg }) } else { (THICK, p.cursor_fg) };
+                        Some((column_x(content, c.1.col.checked_sub(part.ch)?, size), width, color))
+                    })
+                    .collect();
+                let mut spans = highlighted_line(content, byte, line_spans, &rainbow, &selections, line_matches, &brackets, &p);
+                // What is folded away is shown by a mark after the line that stays.
+                if i + 1 == parts.len() && doc.buffer.folds().iter().any(|f| f.0 == line) {
+                    spans.push(iced::widget::text::Span::new(" \u{2026}").color(p.line_number_active).background(p.selection_bg));
+                }
                 rows.push(editor_view::Row {
                     line,
                     row: i,
@@ -1319,10 +1398,10 @@ impl App {
                     mark,
                     change,
                     background: (current && focused).then_some(p.active_line_bg),
-                    spans: highlighted_line(content, byte, line_spans, &rainbow, selection, line_matches, &p),
+                    spans,
                     indent: (part.indent as f32 * cell).floor(),
                     tabs: wrap::tabs(content, part.indent),
-                    caret,
+                    carets: row_carets,
                 });
                 drawn = i + 1;
             }
@@ -1334,7 +1413,13 @@ impl App {
                 let seen = if self.prefs.wrap { 0 } else { Self::row_text(slice, &parts, 0, columns).len() };
                 depth = depth_after(slice.byte_slice((from + seen).min(slice.byte_len())..), depth);
             }
-            line += 1;
+            let next = doc.buffer.next_shown(line);
+            if rainbow_on && rows.len() < max_rows && next < total {
+                for hidden in line + 1..next {
+                    depth = depth_after(doc.buffer.line(hidden), depth);
+                }
+            }
+            line = next;
         }
 
         let text_area = Element::from(EditorView {
@@ -1356,6 +1441,7 @@ impl App {
             dragging: self.dragging.is_some(),
             on_press: Box::new(move |line, row| Message::LineMouseDown(vs_id, doc_id, line, row)),
             on_drag: Box::new(move |line, row| Message::LineMouseDrag(vs_id, doc_id, line, row)),
+            on_right_press: Box::new(move |line, row| Message::LineRightPress(vs_id, doc_id, line, row)),
             on_scroll: Box::new(move |delta| Message::Wheel(vs_id, delta)),
         });
         if !self.shows_minimap(rect.width) {
@@ -1704,8 +1790,9 @@ fn highlighted_line(
     line_start: usize,
     spans: &[HighlightSpan],
     rainbow: &[RainbowBracket],
-    selection: Option<(usize, usize)>,
+    selections: &[(usize, usize)],
     matches: &[(usize, usize)],
+    brackets: &[usize],
     p: &BreezePalette,
 ) -> Vec<Span<'static, Message, Font>> {
     let line_end = line_start + line.len();
@@ -1727,10 +1814,12 @@ fn highlighted_line(
             Some(r) => (p.rainbow[r.depth % p.rainbow.len()], 0, None),
             None => spans.peek().filter(|s| s.start_byte <= abs).map_or((p.editor_fg, 0, None), |s| code_look(s, p)),
         };
-        let behind = if selection.as_ref().is_some_and(inside) {
+        let behind = if selections.iter().any(inside) {
             Some(p.selection_bg)
         } else if matches.iter().any(inside) {
             Some(p.match_bg)
+        } else if brackets.contains(&abs) {
+            Some(p.bracket_bg)
         } else {
             behind
         };
@@ -1764,7 +1853,7 @@ fn highlighted_line(
         push(from, line.len(), style);
     }
     // Show that a selection continues past the end of the line.
-    if selection.is_some_and(|(s, e)| s <= line_end && e > line_end) {
+    if selections.iter().any(|&(s, e)| s <= line_end && e > line_end) {
         out.push(Span::new(" ").background(p.selection_bg));
     } else if out.is_empty() {
         out.push(Span::new(" "));
@@ -1783,6 +1872,17 @@ mod tests {
             let x = column_x(line, col, 12.0);
             assert_eq!(column_at(line, 12.0, x + 0.5), col, "column {col} at {x}");
         }
+    }
+
+    #[test]
+    fn matching_brackets_are_lit() {
+        let p = BreezePalette::DARK;
+        let lit: Vec<String> = highlighted_line("(ab)", 10, &[], &[], &[], &[], &[10, 13], &p)
+            .iter()
+            .filter(|s| s.highlight.is_some_and(|h| h.background == p.bracket_bg.into()))
+            .map(|s| s.text.to_string())
+            .collect();
+        assert_eq!(lit, ["(", ")"]);
     }
 
     #[test]

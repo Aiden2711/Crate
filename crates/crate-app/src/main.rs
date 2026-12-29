@@ -5,7 +5,10 @@ mod i18n;
 mod languages;
 mod icons;
 mod menu;
+mod carets;
 mod commands;
+mod completion;
+mod folding;
 mod panels;
 mod editor_view;
 mod minimap;
@@ -65,11 +68,31 @@ const SEARCH_INPUT_ID: &str = "search-input";
 const TERMINAL_INPUT_ID: &str = "terminal-input";
 const AUTOSAVE_FILENAME: &str = "crate-last.katesession";
 
-/// Last pointer x position, as `f32` bits.
+/// Last pointer position, as `f32` bits.
 static MOUSE_X: AtomicU32 = AtomicU32::new(0);
+static MOUSE_Y: AtomicU32 = AtomicU32::new(0);
+
+/// How soon a second press at the same place makes a double click.
+const DOUBLE_CLICK: Duration = Duration::from_millis(500);
 
 fn mouse_x() -> f32 {
     f32::from_bits(MOUSE_X.load(Ordering::Relaxed))
+}
+
+fn mouse_y() -> f32 {
+    f32::from_bits(MOUSE_Y.load(Ordering::Relaxed))
+}
+
+/// The last press on the text: when, where, and whether it was the first, second or third there.
+#[derive(Clone, Copy)]
+struct Click {
+    time: Instant,
+    view: ViewSpaceId,
+    doc: DocId,
+    at: Cursor,
+    count: u8,
+    /// What it chose, which dragging on from it keeps.
+    chosen: (Cursor, Cursor),
 }
 
 /// Tool views on the left sidebar, top to bottom.
@@ -123,6 +146,8 @@ enum Message {
     CloseSplit,
     LineMouseDown(ViewSpaceId, DocId, usize, usize),
     LineMouseDrag(ViewSpaceId, DocId, usize, usize),
+    LineRightPress(ViewSpaceId, DocId, usize, usize),
+    PickCompletion(usize),
     PasteText(Option<String>),
     ToggleLeft(LeftTab),
     ToggleBottom(BottomTab),
@@ -365,6 +390,11 @@ struct App {
     plugins: PluginRegistry,
     status_msg: String,
     current_modifiers: Modifiers,
+    last_click: Option<Click>,
+    /// Where the context menu was asked for.
+    context_at: (f32, f32),
+    completion: Option<completion::Completion>,
+    reuse: Option<completion::Reuse>,
 }
 
 impl App {
@@ -557,6 +587,10 @@ impl App {
                 plugins,
                 status_msg: "Ready".into(),
                 current_modifiers: Modifiers::empty(),
+                last_click: None,
+                context_at: (0.0, 0.0),
+                completion: None,
+                reuse: None,
         };
         for id in app.doc_langs.keys().copied().collect::<Vec<_>>() {
             app.request_highlight(id);
@@ -609,6 +643,9 @@ impl App {
         let visible = self.visible_lines(self.active_vs);
         let active = self.active_vs;
         let mut top = None;
+        if let Some(doc) = self.docs.get_mut(doc_id) {
+            doc.buffer.reveal(clamped.line);
+        }
         if let Some(vs) = self.viewspaces.get_mut(&self.active_vs) {
             let st = vs.view_states.entry(doc_id).or_default();
             let origin = st.cursor;
@@ -620,6 +657,7 @@ impl App {
                 st.anchor = None;
             }
             st.cursor = clamped;
+            st.carets.clear();
             top = Some(st.scroll_line);
             if record_history {
                 if origin.line.abs_diff(clamped.line) > visible {
@@ -657,7 +695,8 @@ impl App {
             }
         }
         let start_line = scroll.saturating_sub(15);
-        let end_line = (scroll + INITIAL_LINES + 30).min(doc.buffer.len_lines());
+        let hidden: usize = doc.buffer.folds().iter().map(|f| f.1 - f.0).sum();
+        let end_line = (scroll + INITIAL_LINES + 30 + hidden).min(doc.buffer.len_lines());
         let start_byte = doc.buffer.line_to_byte(start_line);
         let end_byte = if end_line >= doc.buffer.len_lines() {
             doc.buffer.len_bytes()
@@ -777,6 +816,91 @@ impl App {
         let nc = doc.buffer.byte_to_cursor(s);
         self.clear_selection(doc_id);
         Some(nc)
+    }
+
+    /// What one, two or three clicks at a place choose: the place, its word or its line.
+    fn chosen_by_clicks(&self, doc_id: DocId, at: Cursor, count: u8) -> (Cursor, Cursor) {
+        let Some(doc) = self.docs.get(doc_id) else { return (at, at) };
+        match count {
+            2 => doc.buffer.word_around(at).map_or((at, at), |(from, to)| (Cursor::new(at.line, from), Cursor::new(at.line, to))),
+            3 => {
+                let end = if at.line + 1 < doc.buffer.len_lines() { Cursor::new(at.line + 1, 0) } else { Cursor::new(at.line, doc.buffer.line_len(at.line)) };
+                (Cursor::new(at.line, 0), end)
+            }
+            _ => (at, at),
+        }
+    }
+
+    /// A left press on the text, at the place under the pointer.
+    fn press_at(&mut self, vs_id: ViewSpaceId, doc_id: DocId, cur: Cursor) {
+        self.active_vs = vs_id;
+        // Alt+click puts a further cursor there, or takes away the one that is.
+        if self.current_modifiers.alt() {
+            let mut carets = self.carets(doc_id);
+            match carets.iter().position(|c| c.1 == cur) {
+                Some(i) if carets.len() > 1 => drop(carets.remove(i)),
+                Some(_) => {}
+                None => carets.insert(0, (None, cur)),
+            }
+            self.last_click = None;
+            self.dragging = None;
+            return self.set_carets(doc_id, carets);
+        }
+        let shift = self.current_modifiers.shift();
+        let count = self
+            .last_click
+            .filter(|c| !shift && c.time.elapsed() < DOUBLE_CLICK && (c.view, c.doc) == (vs_id, doc_id))
+            .filter(|c| c.at.line == cur.line && c.at.col.abs_diff(cur.col) <= 1)
+            .map_or(1, |c| c.count % 3 + 1);
+        let chosen = self.chosen_by_clicks(doc_id, cur, count);
+        self.last_click = Some(Click { time: Instant::now(), view: vs_id, doc: doc_id, at: cur, count, chosen });
+        if let Some(vs) = self.viewspaces.get_mut(&vs_id) {
+            let st = vs.view_states.entry(doc_id).or_default();
+            // Shift+click stretches the selection from where it started.
+            st.carets.clear();
+            (st.anchor, st.cursor) = if shift { (Some(st.anchor.unwrap_or(st.cursor)), cur) } else { (Some(chosen.0), chosen.1) };
+        }
+        self.dragging = Some((vs_id, doc_id));
+    }
+
+    /// The pointer moved with the button down.
+    fn drag_to(&mut self, vs_id: ViewSpaceId, doc_id: DocId, cur: Cursor) {
+        if self.dragging != Some((vs_id, doc_id)) {
+            return;
+        }
+        // After a double or triple click, whole words or lines are taken.
+        let unit = self.last_click.filter(|c| c.count > 1).map(|c| (c.chosen, self.chosen_by_clicks(doc_id, cur, c.count)));
+        if let Some(vs) = self.viewspaces.get_mut(&vs_id) {
+            let st = vs.view_states.entry(doc_id).or_default();
+            match unit {
+                Some(((from, to), (start, _))) if start < from => (st.anchor, st.cursor) = (Some(to), start),
+                Some(((from, to), (_, end))) => (st.anchor, st.cursor) = (Some(from), end.max(to)),
+                None => st.cursor = cur,
+            }
+        }
+    }
+
+    /// A right press on the text: opens the context menu there.
+    fn right_press_at(&mut self, vs_id: ViewSpaceId, doc_id: DocId, cur: Cursor) {
+        self.active_vs = vs_id;
+        let inside = self.active_selection_range(doc_id).zip(self.docs.get(doc_id)).is_some_and(|((start, end), doc)| {
+            let at = doc.buffer.cursor_to_byte(cur);
+            start <= at && at <= end
+        });
+        if !inside {
+            self.set_active_cursor(doc_id, cur, false, false);
+        }
+        self.dragging = None;
+        self.menu = Some(MenuId::Context);
+        self.submenu.clear();
+        self.context_at = (mouse_x(), mouse_y());
+    }
+
+    /// The place in a document under the pointer, on a given row of a line.
+    fn cursor_under_pointer(&self, vs_id: ViewSpaceId, doc_id: DocId, line: usize, row: usize) -> Cursor {
+        let col = self.column_from_mouse_x(vs_id, doc_id, line, row, mouse_x());
+        let cur = Cursor::new(line, col);
+        self.docs.get(doc_id).map_or(cur, |d| d.buffer.clamp_cursor(cur))
     }
 
     /// Column under a window x coordinate, from the shaped line so wide characters are exact.
@@ -1011,6 +1135,19 @@ impl App {
     }
 
     fn handle_key(&mut self, key: Key, modifiers: Modifiers, text_opt: Option<String>) -> Task<Message> {
+        let free = self.save_prompt.is_none() && self.dialog.is_none() && self.menu.is_none() && !self.find_open;
+        if free && self.completion_key(&key, modifiers) {
+            return Task::none();
+        }
+        let serial = |app: &Self| app.active_doc_id().and_then(|id| app.docs.get(id)).map(|d| d.buffer.serial());
+        let was = serial(self);
+        let task = self.press_key(key.clone(), modifiers, text_opt.clone());
+        let typed = text_opt.filter(|_| serial(self) != was);
+        self.completion_after(&key, modifiers, typed.as_deref());
+        task
+    }
+
+    fn press_key(&mut self, key: Key, modifiers: Modifiers, text_opt: Option<String>) -> Task<Message> {
         // When modals / find bar are open, only handle global Esc / Ctrl+F / Ctrl+P
         if self.save_prompt.is_some() {
             return match key {
@@ -1037,7 +1174,7 @@ impl App {
         let ctrl = modifiers.control() || modifiers.command();
         let shift = modifiers.shift();
         // AltGr arrives as Ctrl+Alt, with the character it types.
-        let typed = modifiers.alt() && text_opt.as_deref().is_some_and(|t| t.chars().any(|c| !c.is_control()));
+        let typed = modifiers.alt() && (modifiers.control() || modifiers.command()) && text_opt.as_deref().is_some_and(|t| t.chars().any(|c| !c.is_control()));
         let ctrl = ctrl && !typed;
 
         // The menus hold the shortcuts. Building them for every letter typed would be a waste.
@@ -1045,6 +1182,14 @@ impl App {
         if !typed && (ctrl || modifiers.alt() || function || key == Key::Named(Named::Insert)) {
             if let Some(Ok(action)) = self.shortcut(&key, modifiers) {
                 return self.update(action);
+            }
+        }
+
+        if !self.find_open && !self.vi.enabled {
+            if let Some(id) = self.active_doc_id() {
+                if self.caret_key(id, &key, modifiers, text_opt.as_deref()) {
+                    return Task::none();
+                }
             }
         }
 
@@ -1063,6 +1208,25 @@ impl App {
                 Key::Named(Named::ArrowUp) if self.bottom == Some(BottomTab::Terminal) => return self.update(Message::TermHistoryUp),
                 Key::Named(Named::ArrowDown) if self.bottom == Some(BottomTab::Terminal) => return self.update(Message::TermHistoryDown),
                 Key::Named(Named::Tab) => return self.update(Message::ToggleQuickOpen),
+                Key::Named(side @ (Named::ArrowLeft | Named::ArrowRight)) if !self.find_open => {
+                    let cur = self.active_cursor();
+                    if let Some(id) = self.active_doc_id() {
+                        self.set_active_cursor(id, self.moved(id, cur, *side, true), false, shift);
+                    }
+                }
+                Key::Named(side @ (Named::Backspace | Named::Delete)) if !self.find_open => {
+                    let cur = self.active_cursor();
+                    if let Some((id, doc)) = self.active_doc_id().and_then(|id| Some((id, self.docs.get(id)?))) {
+                        let range = self.active_selection_range(id).unwrap_or_else(|| {
+                            let other = if *side == Named::Backspace { doc.buffer.word_left(cur) } else { doc.buffer.word_right(cur) };
+                            let (a, b) = (doc.buffer.cursor_to_byte(cur), doc.buffer.cursor_to_byte(other));
+                            (a.min(b), a.max(b))
+                        });
+                        if range.0 < range.1 {
+                            self.replace(id, range.0, range.1, "");
+                        }
+                    }
+                }
                 Key::Named(edge @ (Named::Home | Named::End)) if !self.find_open => {
                     if let Some(doc_id) = self.active_doc_id() {
                         let to = match edge {
@@ -1178,68 +1342,40 @@ impl App {
         }
 
         match key {
-            Key::Named(Named::ArrowLeft) => {
-                let next = if cur.col > 0 {
-                    Cursor::new(cur.line, cur.col - 1)
-                } else if cur.line > 0 {
-                    let prev_len = self
-                        .docs
-                        .get(doc_id)
-                        .map(|d| d.buffer.line_len(cur.line - 1))
-                        .unwrap_or(0);
-                    Cursor::new(cur.line - 1, prev_len)
-                } else {
-                    cur
-                };
-                self.set_active_cursor(doc_id, next, false, shift);
-            }
-            Key::Named(Named::ArrowRight) => {
-                let line_len = self
-                    .docs
-                    .get(doc_id)
-                    .map(|d| d.buffer.line_len(cur.line))
-                    .unwrap_or(0);
-                let total = self.docs.get(doc_id).map(|d| d.buffer.len_lines()).unwrap_or(1);
-                let next = if cur.col < line_len {
-                    Cursor::new(cur.line, cur.col + 1)
-                } else if cur.line + 1 < total {
-                    Cursor::new(cur.line + 1, 0)
-                } else {
-                    cur
-                };
-                self.set_active_cursor(doc_id, next, false, shift);
-            }
-            Key::Named(Named::ArrowUp) => {
-                self.set_active_cursor(doc_id, self.move_by_rows(doc_id, cur, -1), false, shift);
-            }
-            Key::Named(Named::ArrowDown) => {
-                self.set_active_cursor(doc_id, self.move_by_rows(doc_id, cur, 1), false, shift);
-            }
-            Key::Named(Named::Home) => self.set_active_cursor(doc_id, self.row_edge(doc_id, cur, false), false, shift),
-            Key::Named(Named::End) => self.set_active_cursor(doc_id, self.row_edge(doc_id, cur, true), false, shift),
-            Key::Named(Named::PageUp) => {
-                let to = self.move_by_rows(doc_id, cur, -(self.visible_lines(self.active_vs) as isize));
-                self.set_active_cursor(doc_id, to, true, shift);
-            }
-            Key::Named(Named::PageDown) => {
-                let to = self.move_by_rows(doc_id, cur, self.visible_lines(self.active_vs) as isize);
-                self.set_active_cursor(doc_id, to, true, shift);
+            Key::Named(name @ (Named::ArrowLeft | Named::ArrowRight | Named::ArrowUp | Named::ArrowDown | Named::Home | Named::End | Named::PageUp | Named::PageDown)) => {
+                let jump = matches!(name, Named::PageUp | Named::PageDown);
+                self.set_active_cursor(doc_id, self.moved(doc_id, cur, name, false), jump, shift);
             }
             Key::Named(Named::F10) => self.toggle_word_wrap(),
             Key::Named(Named::Enter) => {
                 let cur = self.delete_selection_if_any(doc_id).unwrap_or(cur);
+                let mut added = 0;
                 if let Some(doc) = self.docs.get_mut(doc_id) {
+                    let (indent, strip) = doc.buffer.newline_indent(cur);
                     let pos = doc.buffer.cursor_to_byte(cur);
-                    doc.buffer.insert_at(pos, "\n", cur);
+                    added = indent.chars().count();
+                    doc.buffer.replace_range(pos, pos + strip, &format!("\n{indent}"), cur);
                 }
-                self.set_active_cursor(doc_id, Cursor::new(cur.line + 1, 0), false, false);
+                self.set_active_cursor(doc_id, Cursor::new(cur.line + 1, added), false, false);
                 self.request_highlight(doc_id);
                 self.notify_lsp_change(doc_id);
                 self.refresh_find_matches();
                 self.mark_session_dirty();
             }
+            Key::Named(Named::Tab) if shift => {
+                let width = self.doc_configs.get(&doc_id).map_or(4, |c| c.indent_width);
+                self.edit_lines(|lines| {
+                    let unindent = |l: &String| {
+                        let blanks = l.bytes().take(width).take_while(|&b| b == b' ').count();
+                        l[if l.starts_with('\t') { 1 } else { blanks }..].to_owned()
+                    };
+                    lines.iter().map(unindent).collect()
+                });
+            }
+            Key::Named(Named::Tab) if self.active_selection_range(doc_id).is_some() => {
+                self.edit_lines(|lines| lines.iter().map(|l| if l.is_empty() { String::new() } else { format!("{indent_str}{l}") }).collect());
+            }
             Key::Named(Named::Tab) => {
-                let cur = self.delete_selection_if_any(doc_id).unwrap_or(cur);
                 let added = indent_str.chars().count();
                 if let Some(doc) = self.docs.get_mut(doc_id) {
                     let pos = doc.buffer.cursor_to_byte(cur);
@@ -1492,6 +1628,12 @@ impl App {
                 Event::Window(window::Event::Resized(size)) => self.window_size = size,
                 Event::Window(window::Event::Focused) => self.window_focused = true,
                 Event::Window(window::Event::Unfocused) => self.window_focused = false,
+                Event::Window(window::Event::FileDropped(path)) => {
+                    if path.is_dir() {
+                        self.remember_recent(&path);
+                    }
+                    return self.update(Message::OpenRecent(path));
+                }
                 Event::Keyboard(keyboard::Event::ModifiersChanged(m)) => {
                     self.current_modifiers = m;
                 }
@@ -1511,36 +1653,21 @@ impl App {
                 }
                 _ => {}
             },
-            Message::LineMouseDown(vs_id, doc_id, line_idx, row) => {
-                self.active_vs = vs_id;
-                let col = self.column_from_mouse_x(vs_id, doc_id, line_idx, row, mouse_x());
-                let cur = self
-                    .docs
-                    .get(doc_id)
-                    .map(|d| d.buffer.clamp_cursor(Cursor::new(line_idx, col)))
-                    .unwrap_or(Cursor::new(line_idx, col));
-                if let Some(vs) = self.viewspaces.get_mut(&vs_id) {
-                    let st = vs.view_states.entry(doc_id).or_default();
-                    st.cursor = cur;
-                    st.anchor = Some(cur);
-                }
-                self.dragging = Some((vs_id, doc_id));
+            Message::LineMouseDown(vs_id, doc_id, line, row) => {
+                self.press_at(vs_id, doc_id, self.cursor_under_pointer(vs_id, doc_id, line, row));
             }
-            Message::LineMouseDrag(vs_id, doc_id, line_idx, row) => {
-                if self.dragging == Some((vs_id, doc_id)) {
-                    let col = self.column_from_mouse_x(vs_id, doc_id, line_idx, row, mouse_x());
-                    let cur = self
-                        .docs
-                        .get(doc_id)
-                        .map(|d| d.buffer.clamp_cursor(Cursor::new(line_idx, col)))
-                        .unwrap_or(Cursor::new(line_idx, col));
-                    if let Some(vs) = self.viewspaces.get_mut(&vs_id) {
-                        let st = vs.view_states.entry(doc_id).or_default();
-                        st.cursor = cur;
-                    }
-                }
+            Message::LineMouseDrag(vs_id, doc_id, line, row) => {
+                self.drag_to(vs_id, doc_id, self.cursor_under_pointer(vs_id, doc_id, line, row));
             }
+            Message::LineRightPress(vs_id, doc_id, line, row) => {
+                self.right_press_at(vs_id, doc_id, self.cursor_under_pointer(vs_id, doc_id, line, row));
+            }
+            Message::PickCompletion(index) => self.pick_completion(index),
             Message::PasteText(Some(text)) => {
+                if let Some(id) = self.active_doc_id().filter(|&id| self.carets(id).len() > 1) {
+                    self.paste_carets(id, &text);
+                    return Task::none();
+                }
                 if let Some(doc_id) = self.active_doc_id().filter(|&id| self.docs.get(id).is_some_and(|d| !d.buffer.read_only)) {
                     let cur = self.delete_selection_if_any(doc_id).unwrap_or_else(|| self.active_cursor());
                     if let Some(doc) = self.docs.get_mut(doc_id) {
@@ -1681,7 +1808,7 @@ impl App {
                 self.submenu.clear();
             }
             Message::HoverMenu(menu) => {
-                if self.menu.is_some_and(|open| open != menu) {
+                if self.menu.is_some_and(|open| open != menu && open != MenuId::Context) {
                     self.menu = Some(menu);
                     self.submenu.clear();
                 }
@@ -1704,6 +1831,10 @@ impl App {
             }
             Message::Shortcut(key, modifiers) => return self.handle_key(Key::Character(key.into()), modifiers, None),
             Message::Escape => {
+                if self.completing().is_some() {
+                    self.completion = None;
+                    return Task::none();
+                }
                 if self.save_prompt.take().is_some() {
                     self.discarded.clear();
                 } else if self.menu.is_some() {
@@ -2188,6 +2319,7 @@ impl App {
         let events = iced::event::listen_with(|event, status, _window| {
             if let Event::Mouse(mouse::Event::CursorMoved { position }) = &event {
                 MOUSE_X.store(position.x.to_bits(), Ordering::Relaxed);
+                MOUSE_Y.store(position.y.to_bits(), Ordering::Relaxed);
                 return None;
             }
             if status != iced::event::Status::Captured {
@@ -2199,6 +2331,7 @@ impl App {
                             | window::Event::Resized(_)
                             | window::Event::Focused
                             | window::Event::Unfocused
+                            | window::Event::FileDropped(_)
                     )
                         | Event::Keyboard(keyboard::Event::ModifiersChanged(_) | keyboard::Event::KeyPressed { .. })
                         | Event::Mouse(mouse::Event::ButtonReleased(mouse::Button::Left))
@@ -2443,6 +2576,120 @@ mod tests {
         let wrap = app.prefs.wrap;
         named(&mut app, Named::F10);
         assert_ne!(app.prefs.wrap, wrap);
+    }
+
+    #[test]
+    fn everyday_editing_works_as_in_kate() {
+        let (mut app, _) = App::new(true, true, Vec::new());
+        let _ = app.update(Message::NewDoc);
+        let id = app.active_doc_id().unwrap();
+        let vs = app.active_vs;
+        let key = |app: &mut App, key: Named, m: Modifiers| {
+            let _ = app.handle_key(Key::Named(key), m, None);
+        };
+        let text = |app: &App| app.docs.get(id).unwrap().buffer.text();
+        let chosen = |app: &App| app.active_selection_range(id).map(|(a, b)| text(app)[a..b].to_owned());
+        let at = |app: &App| (app.active_cursor().line, app.active_cursor().col);
+        let put = |app: &mut App, line, col| app.set_active_cursor(id, Cursor::new(line, col), false, false);
+        let (none, ctrl, shift) = (Modifiers::empty(), Modifiers::CTRL, Modifiers::SHIFT);
+        let _ = app.update(Message::PasteText(Some("fn main() {\n    one two\n}".into())));
+
+        // Words.
+        put(&mut app, 1, 4);
+        key(&mut app, Named::ArrowRight, ctrl);
+        assert_eq!(at(&app), (1, 8));
+        key(&mut app, Named::ArrowRight, ctrl | shift);
+        assert_eq!(chosen(&app).as_deref(), Some("two"));
+        key(&mut app, Named::ArrowLeft, ctrl);
+        assert_eq!((at(&app), chosen(&app)), ((1, 8), None));
+        key(&mut app, Named::Backspace, ctrl);
+        assert_eq!(text(&app), "fn main() {\n    two\n}");
+        key(&mut app, Named::Delete, ctrl);
+        assert_eq!(text(&app), "fn main() {\n    \n}");
+
+        // Home stops at the first letter, then at the margin.
+        put(&mut app, 0, 0);
+        let _ = app.update(Message::PasteText(Some("  ".into())));
+        put(&mut app, 0, 6);
+        key(&mut app, Named::Home, none);
+        assert_eq!(at(&app), (0, 2));
+        key(&mut app, Named::Home, none);
+        assert_eq!(at(&app), (0, 0));
+        key(&mut app, Named::Home, none);
+        assert_eq!(at(&app), (0, 2));
+
+        // Enter keeps the indentation.
+        put(&mut app, 0, 13);
+        key(&mut app, Named::Enter, none);
+        assert_eq!((text(&app).lines().nth(1), at(&app)), (Some("  "), (1, 2)));
+
+        // Tab and Shift+Tab move the chosen lines.
+        app.press_at(vs, id, Cursor::new(0, 3));
+        app.current_modifiers = shift;
+        app.press_at(vs, id, Cursor::new(1, 1));
+        app.current_modifiers = none;
+        app.dragging = None;
+        assert_eq!(chosen(&app).as_deref(), Some("n main() {\n "), "Shift+click extends");
+        let before = text(&app);
+        key(&mut app, Named::Tab, none);
+        let after = text(&app);
+        assert!(after.starts_with("      fn main() {\n      \n"), "{after:?}");
+        key(&mut app, Named::Tab, shift);
+        assert_eq!(text(&app), before);
+    }
+
+    #[test]
+    fn clicks_choose_words_and_lines() {
+        let (mut app, _) = App::new(true, true, Vec::new());
+        let _ = app.update(Message::NewDoc);
+        let id = app.active_doc_id().unwrap();
+        let vs = app.active_vs;
+        let _ = app.update(Message::PasteText(Some("alpha beta gamma\nsecond".into())));
+        let chosen = |app: &App| app.active_selection_range(id).map(|(a, b)| app.docs.get(id).unwrap().buffer.text()[a..b].to_owned());
+        app.press_at(vs, id, Cursor::new(0, 8));
+        assert_eq!(chosen(&app), None);
+        app.press_at(vs, id, Cursor::new(0, 8));
+        assert_eq!(chosen(&app).as_deref(), Some("beta"));
+        app.press_at(vs, id, Cursor::new(0, 8));
+        assert_eq!(chosen(&app).as_deref(), Some("alpha beta gamma\n"));
+        app.press_at(vs, id, Cursor::new(0, 8));
+        assert_eq!(chosen(&app), None, "a fourth click starts over");
+
+        // Dragging after a double click takes whole words.
+        app.press_at(vs, id, Cursor::new(0, 8));
+        app.drag_to(vs, id, Cursor::new(0, 13));
+        assert_eq!(chosen(&app).as_deref(), Some("beta gamma"));
+        app.drag_to(vs, id, Cursor::new(0, 2));
+        assert_eq!(chosen(&app).as_deref(), Some("alpha beta"));
+        app.dragging = None;
+
+        // A right click inside the selection keeps it; outside, it moves the cursor.
+        app.right_press_at(vs, id, Cursor::new(0, 3));
+        assert_eq!((app.menu, chosen(&app).as_deref()), (Some(MenuId::Context), Some("alpha beta")));
+        app.right_press_at(vs, id, Cursor::new(1, 2));
+        assert_eq!((app.active_cursor(), chosen(&app)), (Cursor::new(1, 2), None));
+        let labels: Vec<String> = app
+            .menu_entries(MenuId::Context)
+            .into_iter()
+            .filter_map(|e| match e {
+                menu::Entry::Item(item) => Some(item.label),
+                menu::Entry::Separator => None,
+            })
+            .collect();
+        for wanted in ["Undo", "Cut", "Copy", "Paste", "Select All", "Toggle Bookmark"] {
+            assert!(labels.iter().any(|l| l == i18n::t(wanted)), "{wanted} in {labels:?}");
+        }
+    }
+
+    #[test]
+    fn a_dropped_file_opens() {
+        let (mut app, _) = App::new(true, true, Vec::new());
+        let file = std::env::temp_dir().join(format!("crate-drop-{}.txt", std::process::id()));
+        std::fs::write(&file, "dropped").unwrap();
+        let _ = app.update(Message::EventOccurred(Event::Window(window::Event::FileDropped(file.clone()))));
+        let opened = app.active_doc_id().and_then(|id| app.docs.get(id)).map(|d| d.buffer.text());
+        std::fs::remove_file(&file).unwrap();
+        assert_eq!(opened.as_deref(), Some("dropped"));
     }
 
     #[test]

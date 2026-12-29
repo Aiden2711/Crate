@@ -125,7 +125,7 @@ impl App {
     fn step(&self, vs_id: ViewSpaceId, doc_id: DocId, doc: &Document, at: (usize, usize), by: isize) -> (usize, usize) {
         let (mut line, mut row) = at;
         let last = doc.buffer.len_lines().saturating_sub(1);
-        if !self.prefs.wrap {
+        if !self.prefs.wrap && doc.buffer.folds().is_empty() {
             return (line.saturating_add_signed(by).min(last), 0);
         }
         let mut rows = self.line_rows(vs_id, doc_id, doc, line).len();
@@ -133,14 +133,14 @@ impl App {
         for _ in 0..by.unsigned_abs() {
             if by > 0 && row + 1 < rows {
                 row += 1;
-            } else if by > 0 && line < last {
-                line += 1;
+            } else if by > 0 && doc.buffer.next_shown(line) <= last {
+                line = doc.buffer.next_shown(line);
                 row = 0;
                 rows = self.line_rows(vs_id, doc_id, doc, line).len();
             } else if by < 0 && row > 0 {
                 row -= 1;
             } else if by < 0 && line > 0 {
-                line -= 1;
+                line = doc.buffer.shown_at_or_before(line - 1);
                 rows = self.all_rows(vs_id, doc_id, doc, line).len();
                 row = rows - 1;
             } else {
@@ -176,8 +176,8 @@ impl App {
                     col -= 1;
                 }
             }
-            let highest = cursor.line.saturating_sub(visible - 1);
-            top = (top.0.max(highest).min(cursor.line), 0);
+            let highest = self.step(vs_id, doc_id, doc, (cursor.line, 0), -(visible as isize - 1)).0;
+            top = (doc.buffer.shown_at_or_before(top.0.max(highest).min(cursor.line)), 0);
         }
         if let Some(state) = self.viewspaces.get_mut(&vs_id).and_then(|v| v.view_states.get_mut(&doc_id)) {
             (state.scroll_line, state.scroll_row, state.scroll_col) = (top.0, top.1, col);

@@ -25,6 +25,8 @@ pub enum MenuId {
     Tools,
     Settings,
     Help,
+    /// What a right click on the text opens.
+    Context,
     /// Drop-down next to the toolbar's Open button.
     Recent,
     /// The Mode list of the Replace bar.
@@ -279,6 +281,20 @@ impl App {
                 Separator,
                 item("Quit", "Ctrl+Q", Message::Quit).icon(Icon::Exit),
             ],
+            MenuId::Context => menu![
+                item("Undo", "Ctrl+Z", Cmd::Undo).when(doc.is_some_and(|d| d.buffer.can_undo())).icon(Icon::Undo),
+                item("Redo", "Ctrl+Shift+Z", Cmd::Redo).when(doc.is_some_and(|d| d.buffer.can_redo())).icon(Icon::Redo),
+                Separator,
+                item("Cut", "Ctrl+X", Cmd::Cut).when(writable && has_sel).icon(Icon::Cut),
+                item("Copy", "Ctrl+C", Cmd::Copy).when(has_doc).icon(Icon::Copy),
+                item("Paste", "Ctrl+V", Cmd::Paste).when(writable).icon(Icon::Paste),
+                Separator,
+                item("Select All", "Ctrl+A", Cmd::SelectAll).when(has_doc).icon(Icon::SelectAll),
+                item("Deselect", "Ctrl+Shift+A", Message::Deselect).when(has_sel).icon(Icon::SelectNone),
+                Separator,
+                item("Toggle Comment", "Ctrl+/", Cmd::ToggleComment).when(writable && self.comment_mark().is_some()),
+                item("Toggle Bookmark", "Ctrl+B", Message::ToggleBookmark).when(has_doc).icon(Icon::BookmarkNew),
+            ],
             MenuId::Recent => {
                 let mut v: Vec<Entry> = self
                     .prefs
@@ -363,11 +379,11 @@ impl App {
                 grey("Align On...", ""),
                 grey("Apply Word Wrap", ""),
                 Separator,
-                grey("Add Caret above Cursor", "Ctrl+Alt+Up"),
-                grey("Add Caret below Cursor", "Ctrl+Alt+Down"),
-                grey("Add Cursors to Line Ends", "Alt+Shift+I"),
-                grey("Find and Select Next Occurrence", "Alt+J"),
-                grey("Find and Select All Occurrences", "Ctrl+Alt+Shift+J"),
+                item("Add Caret above Cursor", "Ctrl+Alt+Up", Cmd::AddCaret(false)).when(has_doc),
+                item("Add Caret below Cursor", "Ctrl+Alt+Down", Cmd::AddCaret(true)).when(has_doc),
+                item("Add Cursors to Line Ends", "Alt+Shift+I", Cmd::CaretsAtLineEnds).when(has_doc),
+                item("Find and Select Next Occurrence", "Alt+J", Cmd::Occurrences(false)).when(has_doc),
+                item("Find and Select All Occurrences", "Ctrl+Alt+Shift+J", Cmd::Occurrences(true)).when(has_doc),
             ],
             MenuId::View => {
                 let views = |entry: fn(&App, &'static str, &ToolView) -> Item| TOOL_VIEWS.iter().map(move |(name, view)| Entry::from(entry(self, name, view)));
@@ -421,11 +437,11 @@ impl App {
                     sub("Code Folding", menu![
                         grey("Show Folding Markers", "").mark(Mark::Check(false)),
                         Separator,
-                        grey("Toggle Current Node", ""),
-                        grey("Toggle Contained Nodes", ""),
+                        item("Toggle Current Node", "", Cmd::Fold(crate::folding::Fold::Node)).when(has_doc),
+                        item("Toggle Contained Nodes", "", Cmd::Fold(crate::folding::Fold::Contained)).when(has_doc),
                         Separator,
-                        grey("Fold Toplevel Nodes", ""),
-                        grey("Unfold Toplevel Nodes", ""),
+                        item("Fold Toplevel Nodes", "", Cmd::Fold(crate::folding::Fold::Toplevel)).when(has_doc),
+                        item("Unfold Toplevel Nodes", "", Cmd::Fold(crate::folding::Fold::UnfoldToplevel)).when(has_doc),
                     ]),
                     Separator,
                     grey("Auto Reload Document", "").mark(Mark::Check(false)),
@@ -564,7 +580,10 @@ impl App {
                     grey("Switch to Command Line", "F7"),
                     Separator,
                     grey("Invoke Code Completion", "Ctrl+Space"),
-                    sub("Word Completion", vec![]),
+                    sub("Word Completion", menu![
+                        item("Reuse Word Above", "Ctrl+8", Cmd::ReuseWord(false)).when(has_doc),
+                        item("Reuse Word Below", "Ctrl+9", Cmd::ReuseWord(true)).when(has_doc),
+                    ]),
                     Separator,
                     sub("Spelling", vec![]),
                     sub("External Tools", vec![]),

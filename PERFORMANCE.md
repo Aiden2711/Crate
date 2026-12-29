@@ -2,6 +2,23 @@
 
 Windows 11, release build, window of 1600x1000 pixels at 125% scaling.
 
+## Version 0.1.0: opening a file
+
+The released Windows program against Kate 25.12, each started on the same generated Python file, five times in
+turn, middle value. "Text on screen" is the time from starting the process until a picture of its window shows
+text (sampled continuously, so it can read a few tens of milliseconds late for both). Memory is read four seconds
+later: working set, with private bytes in brackets. The windows open at each program's own size.
+
+| | Crate | Kate |
+|---|---:|---:|
+| Text on screen, 50 KB (ms) | 127 | 1139 |
+| Text on screen, 7.5 MB (ms) | 129 | 1185 |
+| Memory, 50 KB (MB) | 32.2 (16.9) | 106.0 (45.0) |
+| Memory, 7.5 MB (MB) | 39.9 (24.2) | 147.5 (86.4) |
+
+The program is 9.98 MB and its zip 4.24 MB. The installed Kate package is 564 MB in 9,688 files.
+Everything below was measured before the latest interface work.
+
 ## Against Kate
 
 Installed Kate 25.12, started as a new anonymous window with its default settings. Every case was run three times

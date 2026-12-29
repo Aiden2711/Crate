@@ -43,6 +43,8 @@ SOURCES = {
     "Close All": [(K, "Clos&e All"), (K, "Close All")],
     "Quit": [(W, "&Quit")],
     "Undo": [(W, "&Undo"), (X, "Undo")],
+    "Reuse Word Above": [(T, "Reuse Word Above")],
+    "Reuse Word Below": [(T, "Reuse Word Below")],
     "Redo": [(W, "Re&do"), (X, "Redo")],
     "Cut": [(W, "Cu&t")],
     "Copy": [(W, "&Copy")],

@@ -44,7 +44,7 @@ Checks that this run's process is alive and responding and that the exe is not o
 ```powershell
 & $d key   -Run r1 end enter ctrl+s     # chords: ctrl/shift/alt + a-z 0-9 enter esc tab backspace delete space arrows home end pageup pagedown backtick
 & $d type  -Run r1 'literal text # [ok]'
-& $d click -Run r1 200 953              # pixel coordinates read off a screenshot
+& $d click -Run r1 200 953              # pixel coordinates read off a screenshot; add right, double, triple or shift
 & $d shot  -Run r1 01-name              # -> verify-evidence\r1\01-name.png
 & $d maximize -Run r1                   # maximise the window
 & $d close -Run r1                      # close the window like the user

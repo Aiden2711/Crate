@@ -6,7 +6,7 @@ State lives in verify-evidence\<run>\run.json. See ..\SKILL.md.
   crate-drive.ps1 doctor  -Run r1
   crate-drive.ps1 key     -Run r1 ctrl+f enter ...
   crate-drive.ps1 type    -Run r1 'literal text'
-  crate-drive.ps1 click   -Run r1 640 400          (pixels in the screenshot)
+  crate-drive.ps1 click   -Run r1 640 400 [right|double|triple|shift|alt]   (pixels in the screenshot)
   crate-drive.ps1 shot    -Run r1 01-name
   crate-drive.ps1 close   -Run r1                  (closes the window; keeps state)
   crate-drive.ps1 cleanup -Run r1                  (stops the app, removes scratch, keeps evidence)
@@ -230,9 +230,22 @@ switch ($Command) {
         [void][CrateWin]::ClientToScreen($h, [ref]$pt)
         [void][CrateWin]::SetCursorPos($pt.X, $pt.Y)
         Start-Sleep -Milliseconds 150
-        [CrateWin]::mouse_event(2, 0, 0, 0, [IntPtr]::Zero)
-        Start-Sleep -Milliseconds 60
-        [CrateWin]::mouse_event(4, 0, 0, 0, [IntPtr]::Zero)
+        # A third word: right, double, triple, shift or alt.
+        $how = "$($Rest[2])"
+        if ($how -notin '', 'right', 'double', 'triple', 'shift', 'alt') { throw "Unknown kind of click '$how'." }
+        $down, $up = if ($how -eq 'right') { 8, 16 } else { 2, 4 }
+        $times = @{ double = 2; triple = 3 }[$how]
+        if (-not $times) { $times = 1 }
+        try {
+            if ($Mods[$how]) { Send-Vk $Mods[$how] $false; Start-Sleep -Milliseconds 80 }
+            for ($i = 0; $i -lt $times; $i++) {
+                [CrateWin]::mouse_event($down, 0, 0, 0, [IntPtr]::Zero)
+                Start-Sleep -Milliseconds 40
+                [CrateWin]::mouse_event($up, 0, 0, 0, [IntPtr]::Zero)
+                Start-Sleep -Milliseconds 60
+            }
+        }
+        finally { if ($Mods[$how]) { Send-Vk $Mods[$how] $true } }
         Start-Sleep -Milliseconds 400
     }
     'shot' {

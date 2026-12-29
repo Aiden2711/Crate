@@ -4,14 +4,27 @@
 
 # Crate
 
-**Kate's editing experience, rebuilt in Rust. No Qt, no KDE Frameworks, one small program.**
+### Kate's editing experience, at a fraction of the weight
+
+**A 4 MB download that opens in a blink. Written in Rust, with no Qt and no KDE Frameworks.**
 
 [![Licence: MIT or Apache-2.0](https://img.shields.io/badge/licence-MIT%20or%20Apache--2.0-blue)](#licence)
 ![Written in Rust](https://img.shields.io/badge/written%20in-Rust-b7410e)
 ![Windows and Linux](https://img.shields.io/badge/platforms-Windows%20%7C%20Linux-444)
 ![Version 0.1.0](https://img.shields.io/badge/version-0.1.0-6b7280)
 
-[Features](#what-you-get) · [Build it](#build-and-run) · [Shortcuts](#shortcuts) · [Speed](#speed-and-memory) · [Limits](#what-is-not-there-yet) · [Licence](#licence)
+<table>
+<tr>
+<td align="center" width="25%"><h2>⚡ 0.13 s</h2>to text on screen<br><sub>Kate: 1.1 s</sub></td>
+<td align="center" width="25%"><h2>🪶 32 MB</h2>of memory<br><sub>Kate: 106 MB</sub></td>
+<td align="center" width="25%"><h2>📦 10 MB</h2>one program file<br><sub>Kate installed: 564 MB</sub></td>
+<td align="center" width="25%"><h2>⬇️ 4 MB</h2>to download<br><sub>Windows zip</sub></td>
+</tr>
+</table>
+
+<sub>Measured against Kate 25.12 on one Windows 11 machine. <a href="#speed-and-memory">Method and limits</a>.</sub>
+
+[Download](https://github.com/Aiden2711/Crate/releases/latest) · [Speed](#speed-and-memory) · [Features](#what-you-get) · [Build it](#build-and-run) · [Shortcuts](#shortcuts) · [Limits](#what-is-not-there-yet) · [Licence](#licence)
 
 <img src="docs/images/editor.png" alt="Crate editing a Rust file in its dark theme, with the Documents panel open" width="100%">
 
@@ -48,6 +61,7 @@ It is an independent project, not made or endorsed by KDE.
 |---|---|
 | **Editing** | Tabs, split views, word wrap, undo and redo, bookmarks, marks on changed lines, comment and case tools, an optional Vi mode |
 | **Finding** | Find and Replace bars, search across open files or a folder, Quick Open, go to line, matching bracket |
+| **Editing** | Multiple cursors, code folding, completion from the words in the file, automatic indentation (newer than the 0.1.0 download) |
 | **Code** | Highlighting for Rust, C, C++, Python, JavaScript, TypeScript, JSON, TOML and Markdown, in Kate's styles; a mini-map |
 | **Tools** | Side panels for documents, project, Git status and symbols; a command runner; an LSP client for diagnostics; plugins |
 | **Kate files** | Reads and writes `.katesession`, `.kateproject`, `.kateconfig` and `kate:` modelines |
@@ -106,22 +120,33 @@ Shortcuts are Kate's, and each menu entry shows its own.
 
 ## Speed and memory
 
-Measured against Kate 25.12 on one Windows 11 machine, with a 7.5 MB Python file:
+Crate draws on the CPU and ships as a single program, so there is little to load and little to keep in memory.
 
-| | Crate | Kate |
+**Opening a file**, version 0.1.0, middle value of five runs:
+
+| | Crate | Kate 25.12 |
 |---|---:|---:|
-| Window appears | 0.4 s | 1.0 s |
-| Memory after opening | 41 MB | 139 MB |
-| Jump to the end of the file | 75 ms | 2.4 s |
-| Save | 28 ms | 244 ms |
+| Text on screen, 50 KB file | **0.13 s** | 1.14 s |
+| Text on screen, 7.5 MB file | **0.13 s** | 1.19 s |
+| Memory, 50 KB file | **32 MB** | 106 MB |
+| Memory, 7.5 MB file | **40 MB** | 148 MB |
 
-These were taken before the latest interface work, three runs per case. Kate is still faster at a few actions. The
-full tables, the method and its limits are in [PERFORMANCE.md](PERFORMANCE.md).
+**Working in a 7.5 MB file**, measured before the latest interface work, three runs per case:
+
+| | Crate | Kate 25.12 |
+|---|---:|---:|
+| Jump to the end of the file | **75 ms** | 2.4 s |
+| Save | **28 ms** | 244 ms |
+| Find next | **3 ms** | 124 ms |
+
+Kate is still faster at a few actions, by up to about 3 ms. Kate also does far more than Crate, which is part of its
+size. Full tables, method and limits are in [PERFORMANCE.md](PERFORMANCE.md).
 
 ## What is not there yet
 
-- **Greyed out in the menus:** printing, multiple cursors, block selection, code folding, spell checking, code
-  completion, text to speech, most LSP actions, Git commit, push and pull, and replacing across files.
+- **Greyed out in the menus:** printing, block selection, spell checking, text to speech, most LSP actions (so
+  completion does not understand the code), Git commit, push and pull, and replacing across files. The full list is
+  in [docs/ROADMAP.md](docs/ROADMAP.md).
 - **Terminal:** it runs one command at a time. Interactive programs such as `vim` do not work.
 - **Fidelity:** the dark theme was compared with Kate at 125% display scaling on Windows. The light theme and other
   scalings were not.
