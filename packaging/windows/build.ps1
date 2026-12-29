@@ -39,10 +39,15 @@ END
 & $rc.FullName /nologo /fo "$out\crate.res" "$out\crate.rc"
 if ($LASTEXITCODE) { throw 'rc.exe failed' }
 
-$env:RUSTFLAGS = "-C target-feature=+crt-static -C link-arg=$out\crate.res"
+# The compiler records source paths in the program; these keep the builder's own folders out of it.
+$cargoHome = if ($env:CARGO_HOME) { $env:CARGO_HOME } else { "$env:USERPROFILE\.cargo" }
+$sysroot = (rustc --print sysroot).Trim()
+# Separated by the unit separator, so that folders with spaces in their names still work.
+$env:CARGO_ENCODED_RUSTFLAGS = @('-C', 'target-feature=+crt-static', '-C', "link-arg=$out\crate.res",
+    "--remap-path-prefix=$cargoHome=cargo", "--remap-path-prefix=$sysroot=rust", "--remap-path-prefix=$root=crate") -join [char]0x1f
 cargo build --release --manifest-path "$root\Cargo.toml" -p crate-app --target x86_64-pc-windows-msvc --target-dir $out
 if ($LASTEXITCODE) { throw 'cargo build failed' }
-Remove-Item Env:RUSTFLAGS
+Remove-Item Env:CARGO_ENCODED_RUSTFLAGS
 
 $name = "crate-$version-windows-x64"
 $stage = "$out\$name"
