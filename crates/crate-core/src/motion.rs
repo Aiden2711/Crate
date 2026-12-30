@@ -36,10 +36,10 @@ impl TextBuffer {
         let in_word = |c: &char| class(*c) == 1;
         let text = if below {
             let rest: usize = after.chars().take_while(in_word).map(char::len_utf8).sum();
-            &text[rest..]
+            &text[rest.min(text.len())..]
         } else {
             let typed: usize = before.chars().rev().take_while(in_word).map(char::len_utf8).sum();
-            &text[..text.len() - typed]
+            &text[..text.len().saturating_sub(typed)]
         };
         // Compared letter by letter: this runs on every key, over every word in reach.
         let lower: Vec<char> = prefix.chars().flat_map(char::to_lowercase).collect();

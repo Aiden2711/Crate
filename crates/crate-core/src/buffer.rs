@@ -2,8 +2,9 @@ pub use crop::{Rope, RopeSlice};
 use crate::marks::LineMarks;
 use std::fs;
 use std::io::Write;
-use std::path::Path;
+use std::path::{Path, PathBuf};
 use std::rc::Rc;
+use std::time::SystemTime;
 
 /// Detected line-ending convention for round-trip safe saves.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -83,10 +84,27 @@ pub struct TextBuffer {
     serial: u64,
     /// The serial before the last insertion or deletion, and the first byte it changed.
     last_edit: Option<(u64, usize)>,
+    /// Several changes are being made into one step of the history.
+    group: Group,
+    /// The file as it was last read or written: its path, time and size.
+    disk: Option<(PathBuf, Stamp)>,
 }
 
-/// The text at one step of the history, where the cursor was, and the changed lines.
-type Snapshot = (Rope, Cursor, Rc<LineMarks>);
+#[derive(Clone, Copy, PartialEq, Eq)]
+enum Group {
+    No,
+    Opening,
+    Open,
+}
+
+type Stamp = (Option<SystemTime>, u64);
+
+fn stamp(path: &Path) -> Option<Stamp> {
+    fs::metadata(path).ok().map(|m| (m.modified().ok(), m.len()))
+}
+
+/// The text at one step of the history, where the cursor was, the changed lines and the revision.
+type Snapshot = (Rope, Cursor, Rc<LineMarks>, usize);
 
 impl Default for TextBuffer {
     fn default() -> Self {
@@ -111,6 +129,8 @@ impl TextBuffer {
             revision: 0,
             serial: 0,
             last_edit: None,
+            group: Group::No,
+            disk: None,
         }
     }
 
@@ -124,6 +144,7 @@ impl TextBuffer {
         let bytes = fs::read(path)?;
         let mut buf = Self::new();
         buf.load_bytes(&bytes);
+        buf.disk = stamp(path).map(|s| (path.to_owned(), s));
         Ok(buf)
     }
 
@@ -166,6 +187,8 @@ impl TextBuffer {
 
         self.rope = Rope::from(normalized.as_ref());
         self.encoding = encoding;
+        // Writing it back would lose every letter that could not be read.
+        self.read_only |= encoding == EncodingInfo::LossyNonUtf8;
         self.undo_stack.clear();
         self.redo_stack.clear();
         self.marks = Rc::default();
@@ -178,6 +201,23 @@ impl TextBuffer {
 
     /// Atomic write (write temp sibling file, flush/sync, rename) preserving BOM + EOL.
     pub fn save_file(&mut self, path: &Path) -> std::io::Result<()> {
+        if self.encoding == EncodingInfo::LossyNonUtf8 {
+            return Err(std::io::Error::other("the file is not UTF-8, and saving it would damage it"));
+        }
+        if let Some((of, known)) = &mut self.disk {
+            if let Some(now) = stamp(path).filter(|now| of == path && now != known) {
+                // Said once: saving again overwrites.
+                *known = now;
+                return Err(std::io::Error::other("another program changed the file. Save again to overwrite it, or use File > Reload"));
+            }
+        }
+        // A link stays a link: the file it names is the one written.
+        let target = match fs::read_link(path) {
+            Ok(to) => fs::canonicalize(path).unwrap_or_else(|_| path.parent().map_or_else(|| to.clone(), |p| p.join(&to))),
+            Err(_) => path.to_owned(),
+        };
+        let written = path;
+        let path = target.as_path();
         let parent = path.parent().unwrap_or_else(|| Path::new("."));
         let file_name = path
             .file_name()
@@ -204,20 +244,27 @@ impl TextBuffer {
             }
             f.into_inner().map_err(std::io::IntoInnerError::into_error)?.sync_all()?;
         }
-        // On Windows, rename fails if target exists in some cases; handle cleanly.
-        if let Err(e) = fs::rename(&tmp_path, path) {
-            if path.exists() {
-                fs::remove_file(path)?;
-                fs::rename(&tmp_path, path)?;
-            } else {
-                let _ = fs::remove_file(&tmp_path);
-                return Err(e);
-            }
+        #[cfg(unix)]
+        if let Ok(old) = fs::metadata(path) {
+            fs::set_permissions(&tmp_path, old.permissions())?;
         }
+        // The original is never taken away first: if this fails, it is still there.
+        if let Err(e) = fs::rename(&tmp_path, path) {
+            let _ = fs::remove_file(&tmp_path);
+            return Err(e);
+        }
+        self.disk = stamp(written).map(|s| (written.to_owned(), s));
         self.saved_revision = self.revision;
         self.modified = false;
         Rc::make_mut(&mut self.marks).save();
         Ok(())
+    }
+
+    /// The file was renamed by us: it is still the one that was read.
+    pub fn moved_to(&mut self, path: &Path) {
+        if let Some((of, _)) = &mut self.disk {
+            *of = path.to_owned();
+        }
     }
 
     /// The lines changed since the document was opened.
@@ -350,10 +397,15 @@ impl TextBuffer {
     }
 
     fn push_undo(&mut self, cursor_before: Cursor) {
+        match self.group {
+            Group::Open => return,
+            Group::Opening => self.group = Group::Open,
+            Group::No => {}
+        }
         if self.undo_stack.len() >= self.max_undo {
             self.undo_stack.remove(0);
         }
-        self.undo_stack.push((self.rope.clone(), cursor_before, self.marks.clone()));
+        self.undo_stack.push((self.rope.clone(), cursor_before, self.marks.clone(), self.revision));
         self.redo_stack.clear();
     }
 
@@ -414,12 +466,12 @@ impl TextBuffer {
         if !self.can_undo() {
             return None;
         }
-        let (prev_rope, prev_cursor, marks) = self.undo_stack.pop()?;
+        let (prev_rope, prev_cursor, marks, revision) = self.undo_stack.pop()?;
         // The text of another time has its own lines.
         self.folds.clear();
         let cur = std::mem::replace(&mut self.rope, prev_rope);
-        self.redo_stack.push((cur, cursor_now, std::mem::replace(&mut self.marks, marks)));
-        self.revision = self.revision.saturating_sub(1);
+        self.redo_stack.push((cur, cursor_now, std::mem::replace(&mut self.marks, marks), self.revision));
+        self.revision = revision;
         self.serial += 1;
         self.modified = self.revision != self.saved_revision;
         Some(self.clamp_cursor(prev_cursor))
@@ -429,25 +481,24 @@ impl TextBuffer {
         if !self.can_redo() {
             return None;
         }
-        let (next_rope, next_cursor, marks) = self.redo_stack.pop()?;
+        let (next_rope, next_cursor, marks, revision) = self.redo_stack.pop()?;
         // The text of another time has its own lines.
         self.folds.clear();
         let cur = std::mem::replace(&mut self.rope, next_rope);
-        self.undo_stack.push((cur, cursor_now, std::mem::replace(&mut self.marks, marks)));
-        self.bump_rev();
+        self.undo_stack.push((cur, cursor_now, std::mem::replace(&mut self.marks, marks), self.revision));
+        self.revision = revision;
+        self.serial += 1;
+        self.modified = self.revision != self.saved_revision;
         Some(self.clamp_cursor(next_cursor))
     }
 
     /// Puts `text` in place of a range as one step of the history. Returns where the text ends.
     pub fn replace_range(&mut self, start: usize, end: usize, text: &str, cursor_before: Cursor) -> usize {
-        let steps = self.undo_stack.len();
         let start = self.floor_char_boundary(start);
+        self.group = Group::Opening;
         self.delete_range(start, end, cursor_before);
         let end = self.insert_at(start, text, cursor_before);
-        if self.undo_stack.len() == steps + 2 {
-            self.undo_stack.pop();
-            self.revision -= 1;
-        }
+        self.group = Group::No;
         end
     }
 
@@ -470,21 +521,14 @@ impl TextBuffer {
             (taken, removed, added) = (end, removed + end - start, added + text.len());
             cut[i] = (start, end, text);
         }
-        let revision = self.revision;
-        let mut steps = 0;
+        self.group = Group::Opening;
         // Back to front, so the places still to change stay where they are.
         for &i in order.iter().rev() {
             let (start, end, text) = &cut[i];
-            steps += usize::from(end > start) + usize::from(!text.is_empty());
             self.delete_range(*start, *end, cursor_before);
             self.insert_at(*start, text, cursor_before);
         }
-        if steps > 1 {
-            // The first of these steps holds the text as it was before all of them.
-            self.undo_stack.truncate(self.undo_stack.len() - (steps - 1));
-            self.revision = revision.wrapping_add(1);
-            self.modified = self.revision != self.saved_revision;
-        }
+        self.group = Group::No;
         ends
     }
 
@@ -493,7 +537,8 @@ impl TextBuffer {
         let new = Self::load_file(path)?;
         let read_only = std::mem::take(&mut self.read_only);
         self.replace_all_text(&new.text(), 0, cursor_before);
-        (self.eol, self.encoding, self.read_only) = (new.eol, new.encoding, read_only);
+        (self.eol, self.encoding, self.read_only) = (new.eol, new.encoding, read_only || new.read_only);
+        self.disk = new.disk;
         self.marks = Rc::default();
         self.saved_revision = self.revision;
         self.modified = false;
@@ -502,7 +547,9 @@ impl TextBuffer {
 
     /// Changes how the text is written to its file.
     pub fn set_format(&mut self, eol: LineEnding, encoding: EncodingInfo) {
-        if (self.eol, self.encoding) != (eol, encoding) && !self.read_only {
+        // Text that could not be read cannot be declared readable.
+        let lossy = self.encoding == EncodingInfo::LossyNonUtf8;
+        if (self.eol, self.encoding) != (eol, encoding) && !self.read_only && !lossy {
             (self.eol, self.encoding) = (eol, encoding);
             self.saved_revision = usize::MAX;
             self.modified = true;
@@ -515,6 +562,7 @@ impl TextBuffer {
             return;
         }
         self.push_undo(cursor_before);
+        self.folds.clear();
         let old = std::mem::replace(&mut self.rope, Rope::from(normalize_eol(new_text).as_str()));
         let marks = Rc::make_mut(&mut self.marks);
         let (before, after) = (old.line_len(), self.rope.line_len());
@@ -548,7 +596,8 @@ impl TextBuffer {
 
     fn bump_rev(&mut self) {
         self.serial += 1;
-        self.revision = self.revision.wrapping_add(1);
+        // Never reused, so no other text can pass for the saved one.
+        self.revision = self.serial as usize;
         self.modified = self.revision != self.saved_revision;
     }
 }

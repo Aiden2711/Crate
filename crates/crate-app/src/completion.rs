@@ -231,3 +231,20 @@ mod tests {
         assert_eq!(last_line(&app), "alpha", "Ctrl+8 is the same command");
     }
 }
+
+#[cfg(test)]
+mod language_server_tests {
+    use crate::{App, Message};
+
+    #[test]
+    fn every_change_is_passed_on_to_the_language_server() {
+        let (mut app, _) = App::new(true, true, Vec::new());
+        let _ = app.update(Message::NewDoc);
+        let id = app.active_doc_id().unwrap();
+        app.lsp_ready = true;
+        for text in ["a", "b"] {
+            let _ = app.update(Message::PasteText(Some(text.into())));
+            assert_eq!(app.lsp_sent.get(&id).copied(), app.docs.get(id).map(|d| d.buffer.serial()));
+        }
+    }
+}

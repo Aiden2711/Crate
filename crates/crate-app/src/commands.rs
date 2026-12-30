@@ -181,7 +181,12 @@ impl App {
                 }
                 if let Some(new) = dialog.save_file().filter(|new| *new != path) {
                     match std::fs::rename(&path, &new) {
-                        Ok(()) => self.set_doc_path(id, new),
+                        Ok(()) => {
+                            if let Some(doc) = self.docs.get_mut(id) {
+                                doc.buffer.moved_to(&new);
+                            }
+                            self.set_doc_path(id, new);
+                        }
                         Err(e) => self.status(e.to_string()),
                     }
                 }

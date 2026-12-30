@@ -1,5 +1,5 @@
 use crate::buffer::{Cursor, TextBuffer};
-use regex::Regex;
+use regex::{Captures, Regex};
 
 /// How the text of a search is read, as in Kate's Mode list.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
@@ -31,7 +31,12 @@ impl FindMode {
 
     /// The text put in place of a match.
     pub fn replacement(self, text: &str) -> String {
-        if self == FindMode::Escapes { unescape(text) } else { text.to_owned() }
+        match self {
+            FindMode::Escapes => unescape(text),
+            // Searched for with a regular expression, but the replacement is meant as typed.
+            FindMode::WholeWords => text.replace('\\', "\\\\"),
+            FindMode::Plain | FindMode::Regex => text.to_owned(),
+        }
     }
 }
 
@@ -74,6 +79,40 @@ mod mode_tests {
     }
 }
 
+fn compile(query: &str, case_sensitive: bool) -> Result<Regex, String> {
+    let pat = if case_sensitive { query.to_owned() } else { format!("(?i){query}") };
+    Regex::new(&pat).map_err(|e| e.to_string())
+}
+
+/// As Kate reads a replacement in Regex mode: `\0` to `\9` are what was captured, and `\n`, `\t`
+/// and `\\` stand for a line break, a tab and a backslash.
+fn expand(template: &str, found: &Captures<'_>) -> String {
+    let mut out = String::new();
+    let mut chars = template.chars();
+    while let Some(c) = chars.next() {
+        if c != '\\' {
+            out.push(c);
+            continue;
+        }
+        match chars.next() {
+            Some(n @ '0'..='9') => out.push_str(found.get(n as usize - '0' as usize).map_or("", |m| m.as_str())),
+            Some('n') => out.push('\n'),
+            Some('t') => out.push('\t'),
+            Some('\\') => out.push('\\'),
+            Some(other) => out.extend(['\\', other]),
+            None => out.push('\\'),
+        }
+    }
+    out
+}
+
+/// What goes in place of the match that starts at byte `start`.
+pub fn replacement_at(buf: &TextBuffer, query: &str, template: &str, case_sensitive: bool, use_regex: bool, start: usize) -> String {
+    let text = buf.text();
+    let found = use_regex.then(|| compile(query, case_sensitive).ok()).flatten();
+    found.as_ref().and_then(|re| re.captures_at(&text, start)).map_or_else(|| template.to_owned(), |c| expand(template, &c))
+}
+
 /// Find all `(start_byte, end_byte)` matches in a single buffer.
 pub fn find_in_buffer(
     buf: &TextBuffer,
@@ -98,12 +137,7 @@ pub fn find_in_str(
         return Ok(Vec::new());
     }
     if use_regex {
-        let pat = if case_sensitive {
-            query.to_owned()
-        } else {
-            format!("(?i){query}")
-        };
-        let re = Regex::new(&pat).map_err(|e| e.to_string())?;
+        let re = compile(query, case_sensitive)?;
         return Ok(re.find_iter(text).map(|m| (m.start(), m.end())).collect());
     }
     if case_sensitive {
@@ -154,13 +188,17 @@ pub fn replace_all_in_buffer(
     if matches.is_empty() {
         return Ok(0);
     }
+    let regex = if use_regex { Some(compile(query, case_sensitive)?) } else { None };
     let count = matches.len();
     let old = buf.text();
     let mut out = String::with_capacity(old.len());
     let mut last = 0usize;
     for (s, e) in matches {
         out.push_str(&old[last..s]);
-        out.push_str(replacement);
+        match regex.as_ref().and_then(|re| re.captures_at(&old, s)) {
+            Some(found) => out.push_str(&expand(replacement, &found)),
+            None => out.push_str(replacement),
+        }
         last = e;
     }
     out.push_str(&old[last..]);

@@ -144,3 +144,27 @@ mod tests {
         assert_eq!(shown(&app), [0, 1, 2, 3, 5, 6, 7, 8, 9], "only what is inside");
     }
 }
+
+#[cfg(test)]
+mod column_tests {
+    use super::Fold;
+    use crate::{commands::Cmd, App, Message};
+    use crate_core::buffer::Cursor;
+    use iced::keyboard::{key::Named, Key, Modifiers};
+
+    #[test]
+    fn moving_down_or_up_past_a_fold_keeps_the_column() {
+        let (mut app, _) = App::new(true, true, Vec::new());
+        app.prefs.wrap = false;
+        let _ = app.update(Message::NewDoc);
+        let id = app.active_doc_id().unwrap();
+        app.doc_langs.insert(id, crate_syntax::LangId::Rust);
+        let _ = app.update(Message::PasteText(Some("fn alpha() {\n    one();\n    two();\n}\nlast".into())));
+        app.set_active_cursor(id, Cursor::new(0, 3), false, false);
+        let _ = app.update(Message::Command(Cmd::Fold(Fold::Node)));
+        for (key, want) in [(Named::ArrowDown, (3, 1)), (Named::ArrowUp, (0, 1)), (Named::PageDown, (4, 1))] {
+            let _ = app.handle_key(Key::Named(key), Modifiers::empty(), None);
+            assert_eq!((app.active_cursor().line, app.active_cursor().col), want, "{key:?}");
+        }
+    }
+}

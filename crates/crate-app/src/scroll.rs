@@ -189,7 +189,16 @@ impl App {
         let vs_id = self.active_vs;
         let Some(doc) = self.docs.get(doc_id) else { return cursor };
         if !self.prefs.wrap {
-            return Cursor::new(cursor.line.saturating_add_signed(by), cursor.col);
+            // Folded lines are not counted.
+            let (mut line, last) = (cursor.line, doc.buffer.len_lines() - 1);
+            for _ in 0..by.unsigned_abs() {
+                line = match by > 0 {
+                    true if doc.buffer.next_shown(line) <= last => doc.buffer.next_shown(line),
+                    false if line > 0 => doc.buffer.shown_at_or_before(line - 1),
+                    _ => break,
+                };
+            }
+            return Cursor::new(line, cursor.col);
         }
         let rows = self.line_rows(vs_id, doc_id, doc, cursor.line);
         let row = wrap::row_of(&rows, cursor.col);

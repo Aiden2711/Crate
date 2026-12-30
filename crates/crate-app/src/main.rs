@@ -22,7 +22,7 @@ mod wrap;
 use crate_core::buffer::Cursor;
 use crate_core::config::EditorConfig;
 use crate_core::ext_plugin::load_plugins_from_dir;
-use crate_core::find::{find_in_buffer, next_match_index, prev_match_index, replace_all_in_buffer, FindMode};
+use crate_core::find::{find_in_buffer, next_match_index, prev_match_index, replace_all_in_buffer, replacement_at, FindMode};
 use crate_core::fuzzy::fuzzy_match;
 use crate_core::git::{git_blame_line, GitBlameInfo};
 use crate_core::lsp::{default_lsp_for_language, LspClient, LspEvent};
@@ -382,6 +382,8 @@ struct App {
     wake: iced::futures::channel::mpsc::UnboundedSender<()>,
     lsp: Option<LspClient>,
     lsp_ready: bool,
+    /// The state of each document the language server has last been told of.
+    lsp_sent: std::collections::HashMap<DocId, u64>,
     lsp_diagnostics: BTreeMap<String, Vec<Diagnostic>>,
     terminal: TerminalPanel,
     // Mouse drag state
@@ -580,6 +582,7 @@ impl App {
                 wake,
                 lsp: None,
                 lsp_ready: false,
+                lsp_sent: Default::default(),
                 lsp_diagnostics: BTreeMap::new(),
                 terminal,
                 dragging: None,
@@ -1096,6 +1099,7 @@ impl App {
             .map(|l| l.display_name().to_ascii_lowercase())
             .unwrap_or_else(|| "plaintext".into());
         let Some(doc) = self.docs.get(doc_id) else { return };
+        self.lsp_sent.insert(doc_id, doc.buffer.serial());
         if let (Some(client), Some(uri)) = (self.lsp.as_mut(), doc.url.as_deref()) {
             let _ = client.did_open(uri, &lang_id, &doc.buffer.text());
         }
@@ -1115,9 +1119,14 @@ impl App {
         if !self.lsp_ready {
             return;
         }
-        let (Some(client), Some(doc)) = (self.lsp.as_mut(), self.docs.get(doc_id)) else { return };
-        if let Some(uri) = &doc.url {
-            let _ = client.did_change_full(uri, doc.buffer.revision() as i64 + 1, &doc.buffer.text());
+        let Some(doc) = self.docs.get(doc_id) else { return };
+        // Once for each state of the text, however many places ask.
+        let serial = doc.buffer.serial();
+        if self.lsp_sent.insert(doc_id, serial) == Some(serial) {
+            return;
+        }
+        if let (Some(client), Some(uri)) = (self.lsp.as_mut(), &doc.url) {
+            let _ = client.did_change_full(uri, serial as i64 + 1, &doc.buffer.text());
         }
     }
 
@@ -1515,8 +1524,12 @@ impl App {
         if let (Some((id, old)), Some((now, new))) = (was, text(self)) {
             if id == now && old != new {
                 self.remember_edit(id);
+                self.notify_lsp_change(id);
             }
         }
+        // Reload All and the like change documents that are not in front.
+        let behind: Vec<DocId> = self.lsp_sent.iter().filter(|&(&id, &sent)| self.docs.get(id).is_some_and(|d| d.buffer.serial() != sent)).map(|(&id, _)| id).collect();
+        behind.into_iter().for_each(|id| self.notify_lsp_change(id));
         self.add_missing_maps();
         if self.status_msg != before {
             self.output.push(self.status_msg.clone());
@@ -1577,6 +1590,7 @@ impl App {
                 LspEvent::Exited(reason) => {
                     self.lsp = None;
                     self.lsp_ready = false;
+                    self.lsp_sent.clear();
                     self.status_msg = i18n::tf("LSP exited: {}", &[&reason]);
                     break;
                 }
@@ -1769,6 +1783,7 @@ impl App {
                     self.hl_cache.remove(&id);
                     self.syntax.forget(id);
                     self.hl_done.remove(&id);
+                    self.lsp_sent.remove(&id);
                 }
                 self.mark_session_dirty();
                 self.flush_session_if_needed(true);
@@ -2104,8 +2119,10 @@ impl App {
                     if let Some(&(s, e)) = self.find_matches.get(idx) {
                         let cur = self.active_cursor();
                         if let Some(doc) = self.docs.get_mut(doc_id) {
-                            doc.buffer.delete_range(s, e, cur);
-                            let end = doc.buffer.insert_at(s, &self.find_mode.replacement(&self.find_replace), cur);
+                            let (pattern, regex) = self.find_mode.pattern(&self.find_query);
+                            let template = self.find_mode.replacement(&self.find_replace);
+                            let new = replacement_at(&doc.buffer, &pattern, &template, self.find_case_sensitive, regex, s);
+                            let end = doc.buffer.replace_range(s, e, &new, cur);
                             let nc = doc.buffer.byte_to_cursor(end);
                             self.set_active_cursor(doc_id, nc, false, false);
                         }
@@ -2216,6 +2233,7 @@ impl App {
                 if self.lsp.is_some() {
                     self.lsp = None;
                     self.lsp_ready = false;
+                    self.lsp_sent.clear();
                     self.lsp_diagnostics.clear();
                     self.status_msg = i18n::t("LSP stopped").into();
                 } else {
